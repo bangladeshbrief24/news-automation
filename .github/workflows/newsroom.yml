@@ -2,11 +2,12 @@ name: Newsroom
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: newsroom
@@ -15,7 +16,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
 
@@ -27,7 +28,7 @@ jobs:
       - name: Install packages
         run: pip install -r requirements.txt
 
-      - name: Run newsroom
+      - name: Run newsroom (about 50 minutes, every minute)
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
@@ -43,16 +44,30 @@ jobs:
           CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
           CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
           CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
-        run: python -m bb24.run
-
-      - name: Save state
-        if: always()
         run: |
           git config user.name "bb24-bot"
           git config user.email "bb24-bot@users.noreply.github.com"
-          git add state
-          if ! git diff --cached --quiet; then
-            git commit -m "state update"
-            git pull --rebase origin ${{ github.ref_name }} || true
-            git push || true
-          fi
+          save_state() {
+            git add state
+            if ! git diff --cached --quiet; then
+              git commit -q -m "state update"
+              git pull -q --rebase origin main || true
+              git push -q || true
+            fi
+          }
+          last=0
+          while [ $SECONDS -lt 3000 ]; do
+            python -m bb24.run || echo "run failed, continuing"
+            if [ $((SECONDS - last)) -ge 600 ]; then
+              save_state
+              last=$SECONDS
+            fi
+            sleep 40
+          done
+          save_state
+
+      - name: Start the next round
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run newsroom.yml --ref main
