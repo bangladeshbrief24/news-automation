@@ -3,15 +3,18 @@
   "paused": false,
   "dry_run": true,
   "pages_enabled": {
-   "main": true
+   "main": true,
+   "dhaka": true
   },
   "plans": {},
-  "no_photo_sources": [],
+  "no_photo_sources": [
+   "jamuna"
+  ],
   "word_replace_extra": {},
   "ramp_start": null,
   "notify_posts": true
  },
- "tg_offset": 893663407,
+ "tg_offset": 893663417,
  "seen": {
   "https://khulnagazette.com/khulnanchal/bagerhat/505890/": "2026-12-02T21:50:02Z",
   "https://khulnagazette.com/khulnanchal/khulna/505886/": "2026-12-02T21:50:02Z",
@@ -1028,7 +1031,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:39:55Z"
+   "next_at": "2026-12-02T22:52:23Z"
   }
  },
  "usage": {
@@ -1057,7 +1060,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-02T22:34:30Z",
+ "last_scan": "2026-12-02T22:41:04Z",
  "last_global_post": "2026-12-02T22:30:54Z",
  "pending_msgs": {},
  "awaiting_edit": null,
