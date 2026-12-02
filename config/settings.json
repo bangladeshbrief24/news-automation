@@ -1,0 +1,22 @@
+{
+  "timezone": "Asia/Dhaka",
+  "gap_minutes_day": [5, 20],
+  "gap_minutes_night": [30, 60],
+  "night_hours": [1, 6],
+  "scan_interval_minutes": 20,
+  "max_new_candidates_per_scan": 45,
+  "story_max_age_hours": 16,
+  "min_score_to_post": 4,
+  "national_lead_min_score": 7,
+  "review_reminder_hours": 2,
+  "review_expire_hours": 3,
+  "max_pending_reviews": 6,
+  "strict_check": true,
+  "bangla_date_offset": 0,
+  "crop_edges": 0.04,
+  "ig_daily_cap": 15,
+  "single_source_auto_categories": ["খেলাধুলা", "বিনোদন", "প্রযুক্তি", "আঞ্চলিক"],
+  "fixed_hashtags": ["#BangladeshBrief24", "#BBNews"],
+  "max_hashtags": 5,
+  "blog_source_line": true
+}

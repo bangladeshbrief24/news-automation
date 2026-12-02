@@ -1,0 +1,232 @@
+"""The 'newsroom brain': triage (editor), write (reporter), check (strict sub-editor)."""
+import json
+import re
+
+from . import core, llm, sources
+
+DIVISIONS = ["খুলনা বিভাগ", "ঢাকা বিভাগ", "চট্টগ্রাম বিভাগ", "রাজশাহী বিভাগ", "বরিশাল বিভাগ",
+             "সিলেট বিভাগ", "রংপুর বিভাগ", "ময়মনসিংহ বিভাগ"]
+REGIONS = DIVISIONS + ["জাতীয়", "আন্তর্জাতিক"]
+TOPICS = ["জাতীয়", "আন্তর্জাতিক", "রাজনীতি", "খেলাধুলা", "বিনোদন", "প্রযুক্তি", "বাংলাদেশ"]
+CATEGORIES = ["রাজনীতি", "অর্থনীতি", "অপরাধ-আদালত", "দুর্ঘটনা", "খেলাধুলা", "বিনোদন", "প্রযুক্তি", "স্বাস্থ্য",
+              "শিক্ষা", "আঞ্চলিক", "আন্তর্জাতিক", "অন্যান্য"]
+
+POLICY = core.read_text(core.CONF + "/policy_short.md")
+
+
+def _system(extra=""):
+    mem = core.memory_tail()
+    s = POLICY
+    if mem:
+        s += "\n\nসম্পাদকের শেখানো পাঠ (এগুলো মেনে চলো):\n" + mem
+    return s + ("\n\n" + extra if extra else "")
+
+
+# ---------------------------------------------------------------- triage
+def triage(st, settings, cids):
+    """Group candidate headlines into events and judge them. Creates/updates stories."""
+    if not cids:
+        return 0
+    created = 0
+    fact = sources.factcheck_titles(st, limit=12)
+    published = [s["event"] for s in st["stories"].values() if s.get("status") in ("published", "queued", "held", "approved")][-15:]
+    for i in range(0, len(cids), 25):
+        batch = cids[i:i + 25]
+        lines = []
+        for n, cid in enumerate(batch, 1):
+            c = st["candidates"][cid]
+            hint = f" [এলাকা-ইঙ্গিত: {c['hint_region']}]" if c.get("hint_region") else ""
+            lines.append(f"{n}|{c['source_name']}|{c['title']}{hint}")
+        user = (
+            "নিচে বিভিন্ন পোর্টালের নতুন শিরোনাম (নম্বর|পোর্টাল|শিরোনাম)। একই ঘটনার শিরোনাম একসঙ্গে গ্রুপ করো।\n"
+            + "\n".join(lines)
+            + "\n\nফ্যাক্ট-চেক সাইটের সাম্প্রতিক শিরোনাম (এগুলো গুজব/যাচাইকৃত বিষয়):\n" + "\n".join(fact)
+            + "\n\nইতিমধ্যে প্রকাশিত/অপেক্ষমাণ ঘটনা:\n" + "\n".join(published)
+            + "\n\nপ্রতিটি গ্রুপের জন্য JSON দাও। শুধু JSON, অন্য কিছু নয়:\n"
+            '{"groups":[{"ids":[নম্বর,...],"event":"ঘটনার এক লাইন","region":"' + "|".join(REGIONS)
+            + '","category":"' + "|".join(CATEGORIES) + '","business":true/false,"score":1-10,'
+            '"routine":true/false,"sensitive":true/false,"sensitive_reason":"","rumor":true/false,'
+            '"dup_published":true/false,"skip":true/false,"skip_reason":""}]}\n'
+            "নিয়ম: score = সময়োপযোগিতা, প্রভাব, খুলনার প্রতি নৈকট্য ও পরিচিত ব্যক্তি/প্রতিষ্ঠান মিলিয়ে ১-১০ (ছোট/বিজ্ঞাপনী/প্রচারমূলক হলে ৩-এর নিচে)। "
+            "region = ঘটনা কোথায় ঘটেছে (ঢাকা শহর ও আশপাশ=ঢাকা বিভাগ; সারা দেশের বিষয়=জাতীয়; বিদেশ=আন্তর্জাতিক)। "
+            "business=true শুধু ব্যবসা-অর্থনীতি-বাজার-ব্যাংক-শিল্প বিষয়ে। routine=true মানে ঝুঁকিহীন নিয়মিত খবর (খেলার ফল, বিনোদন, প্রযুক্তি, অনুষ্ঠান, ত্রাণ-বিতরণ, ভর্তি/পরীক্ষা বিজ্ঞপ্তি, আবহাওয়া)। "
+            "sensitive আটকে রাখার তালিকা নীতিমালার ৮ নম্বরে। ফ্যাক্ট-চেকে গুজব বলা হলে rumor=true। "
+            "পুরোনো, বিজ্ঞাপন, ভিডিও-গ্যালারি, রাশিফল, প্রচারমূলক হলে skip=true।"
+        )
+        try:
+            res = llm.ask(st, "triage", _system(), user, max_tokens=1600)
+        except llm.LLMError as e:
+            core.log("triage failed:", e)
+            break
+        for g in res.get("groups", []):
+            try:
+                ids = [batch[int(n) - 1] for n in g.get("ids", []) if 0 < int(n) <= len(batch)]
+            except Exception:
+                continue
+            if not ids:
+                continue
+            cands = [st["candidates"][c] for c in ids]
+            srcs = {}
+            for c in cands:
+                srcs.setdefault(c["source"], {"id": c["source"], "name": c["source_name"], "url": c["url"],
+                                              "title": c["title"], "image": c.get("image"),
+                                              "kind": c.get("kind", "news")})
+            sid = core.sid_of("|".join(sorted(c["url"] for c in cands)))
+            region = g.get("region") if g.get("region") in REGIONS else (cands[0].get("hint_region") or "জাতীয়")
+            category = g.get("category") if g.get("category") in CATEGORIES else "অন্যান্য"
+            try:
+                score = int(g.get("score", 5))
+            except Exception:
+                score = 5
+            story = {"id": sid, "event": str(g.get("event", cands[0]["title"]))[:200], "region": region,
+                     "category": category, "business": bool(g.get("business")) or all(
+                         s["kind"] == "business" for s in srcs.values()),
+                     "score": max(1, min(10, score)), "routine": bool(g.get("routine")),
+                     "sensitive": bool(g.get("sensitive")), "sensitive_reason": str(g.get("sensitive_reason", ""))[:160],
+                     "sources": list(srcs.values()), "created": core.iso(core.now()), "status": "queued",
+                     "posted_pages": [], "blog": None}
+            story["n_sources"] = len(story["sources"])
+            if g.get("skip") or g.get("rumor") or g.get("dup_published"):
+                why = "গুজব (ফ্যাক্ট-চেক)" if g.get("rumor") else ("আগেই প্রকাশিত" if g.get("dup_published") else g.get("skip_reason", "বাদ"))
+                story["status"] = "dropped"
+                core.decide(st, sid, "বাদ", why)
+            elif story["score"] < settings.get("min_score_to_post", 4):
+                story["status"] = "dropped"
+                core.decide(st, sid, "বাদ", f"স্কোর কম ({story['score']}): {story['event']}")
+            else:
+                trusted = all(
+                    any(x["id"] == s["id"] and x.get("trusted") for x in core.conf("sources.json"))
+                    for s in story["sources"])
+                single_ok = story["routine"] and trusted
+                if story["sensitive"]:
+                    story["status"] = "needs_review"
+                    story["review_reason"] = "সংবেদনশীল: " + story["sensitive_reason"]
+                elif story["n_sources"] < 2 and not single_ok:
+                    story["status"] = "needs_review"
+                    story["review_reason"] = "একটিমাত্র সূত্র"
+                core.decide(st, sid, story["status"], f"{story['event']} | সূত্র {story['n_sources']} | স্কোর {story['score']}")
+            if sid not in st["stories"]:
+                st["stories"][sid] = story
+                created += 1
+            published.append(story["event"])
+        for cid in batch:
+            st["candidates"].pop(cid, None)
+    return created
+
+
+# ---------------------------------------------------------------- write
+def _valid_tag(t):
+    t = re.sub(r"[^\w#ঀ-৿]", "", str(t).replace(" ", ""))
+    if not t:
+        return None
+    if not t.startswith("#"):
+        t = "#" + t
+    return t if 3 <= len(t) <= 30 else None
+
+
+def gather_texts(story, n=2):
+    texts = []
+    for s in story["sources"][:n]:
+        try:
+            a = sources.fetch_article(s["url"])
+        except Exception as e:
+            core.log("article fetch failed", s["url"], e)
+            continue
+        if len(a["text"]) < 120:
+            continue
+        s["image"] = a.get("image") or s.get("image")
+        texts.append({"source": s["name"], "title": a["title"] or s["title"], "text": a["text"][:2000]})
+    return texts
+
+
+def write(st, story, texts, instruction=None):
+    src = "\n\n".join(f"### সূত্র: {t['source']}\nশিরোনাম: {t['title']}\n{t['text']}" for t in texts)
+    user = (
+        f"ঘটনা: {story['event']}\nএলাকা: {story['region']}\n\n{src}\n\n"
+        + (f"সম্পাদকের বিশেষ নির্দেশ: {instruction}\n\n" if instruction else "")
+        + "উপরের সূত্র থেকে নিজের ভাষায় নতুন করে সংবাদ লেখো। শুধু JSON দাও:\n"
+        '{"headline":"সর্বোচ্চ ১২ শব্দ","highlights":["শিরোনামের ১-২টি মূল অংশ, শিরোনাম থেকে হুবহু"],'
+        '"paragraphs":["৪-৭টি অনুচ্ছেদ, প্রতিটি ২-৩ বাক্য"],'
+        '"topic_labels":["' + "|".join(TOPICS) + ' থেকে ১-৩টি"],'
+        '"hashtags":["ঘটনার সঙ্গে মেলে এমন ২টি হ্যাশট্যাগ (স্থান/প্রতিষ্ঠান/বিষয়), স্পেস ছাড়া"],'
+        '"added_facts":["সূত্রে নেই অথচ লেখায় এসেছে এমন কিছু থাকলে এখানে, নইলে খালি"],'
+        '"unclear":["সূত্রগুলোর মধ্যে অমিল বা অস্পষ্ট তথ্য, নইলে খালি"],'
+        '"image_has_logo_risk":false}\n'
+        "সূত্রগুলোর বাক্য হুবহু নেবে না। সূত্রের সঙ্গে সংখ্যা, নাম, স্থান, সময় মিলিয়ে নিও। "
+        "সূত্রে যা নেই তা লিখলে added_facts-এ অবশ্যই জানাবে।"
+    )
+    res = llm.ask(st, "write", _system(), user, max_tokens=2000, temperature=0.4)
+    paras = [core.strip_tags(p) for p in res.get("paragraphs", []) if core.strip_tags(p)]
+    if not res.get("headline") or not paras:
+        raise llm.LLMError("write: empty draft")
+    return {
+        "headline": core.strip_tags(res["headline"]).strip(" .।"),
+        "highlights": [h for h in res.get("highlights", []) if isinstance(h, str)][:2],
+        "paragraphs": paras,
+        "topic_labels": [t for t in res.get("topic_labels", []) if t in TOPICS][:3],
+        "hashtags": [x for x in (_valid_tag(t) for t in res.get("hashtags", [])) if x][:2],
+        "added_facts": [a for a in res.get("added_facts", []) if a],
+        "unclear": [a for a in res.get("unclear", []) if a],
+    }
+
+
+def check(st, draft, texts):
+    """Strict sub-editor: compare draft with sources. Returns (ok, issues)."""
+    src = "\n\n".join(f"### {t['source']}\n{t['text'][:1800]}" for t in texts)
+    user = (
+        "তুমি কড়া সাব-এডিটর। সূত্র ও খসড়া মিলিয়ে দেখো।\n\nসূত্র:\n" + src
+        + "\n\nখসড়া শিরোনাম: " + draft["headline"] + "\nখসড়া:\n" + "\n".join(draft["paragraphs"])
+        + "\n\nশুধু JSON: {\"pass\":true/false,\"issues\":[\"সমস্যা\"]}\n"
+        "pass=false হবে যদি: খসড়ায় এমন তথ্য/নাম/সংখ্যা/সময়/স্থান থাকে যা সূত্রে নেই বা সূত্রের সঙ্গে মেলে না; "
+        "অভিযোগকে নিশ্চিত তথ্য বলা হয়; শিরোনাম লেখার সঙ্গে না মিললে; সূত্রের বাক্য প্রায় হুবহু কপি; "
+        "ভুক্তভোগীর পরিচয় প্রকাশ। ছোটখাটো শব্দ-পছন্দ নিয়ে আপত্তি নয়।"
+    )
+    res = llm.ask(st, "check", _system(), user, max_tokens=900, temperature=0.1)
+    return bool(res.get("pass")), [str(i) for i in res.get("issues", [])][:5]
+
+
+def revise(st, story, draft, instruction):
+    """Apply the owner's edit instruction (or fix issues) to an existing draft."""
+    user = (
+        "বর্তমান খসড়া:\nশিরোনাম: " + draft["headline"] + "\n" + "\n".join(draft["paragraphs"])
+        + "\n\nনির্দেশ: " + instruction
+        + "\n\nনির্দেশ অনুযায়ী বদলাও, কিন্তু নতুন কোনো তথ্য যোগ করবে না। শুধু JSON (আগের কাঠামোয়): "
+        '{"headline":"","highlights":[],"paragraphs":[],"hashtags":[]}'
+    )
+    res = llm.ask(st, "write", _system(), user, max_tokens=1800, temperature=0.2)
+    new = dict(draft)
+    if res.get("headline"):
+        new["headline"] = core.strip_tags(res["headline"]).strip(" .।")
+    if res.get("paragraphs"):
+        new["paragraphs"] = [core.strip_tags(p) for p in res["paragraphs"] if core.strip_tags(p)]
+    if res.get("highlights"):
+        new["highlights"] = [h for h in res["highlights"] if isinstance(h, str)][:2]
+    tags = [x for x in (_valid_tag(t) for t in res.get("hashtags", [])) if x][:2]
+    if tags:
+        new["hashtags"] = tags
+    return new
+
+
+def build_labels(story, draft):
+    labels = ["সর্বশেষ", "আজকের খবর"]
+    labels += draft.get("topic_labels", [])
+    if story["region"] in DIVISIONS:
+        labels.append(story["region"])
+    labels.append("আন্তর্জাতিক" if story["region"] == "আন্তর্জাতিক" else "বাংলাদেশ")
+    if story["score"] >= 8:
+        labels.append("শিরোনাম")
+    out = []
+    for l in labels:
+        if l not in out:
+            out.append(l)
+    return out
+
+
+def apply_word_replace(text, st):
+    rep = dict(core.conf("word_replace.json"))
+    rep.update(st["controls"].get("word_replace_extra", {}))
+    for a, b in rep.items():
+        if a.startswith("_"):
+            continue
+        text = text.replace(a, b)
+    return text

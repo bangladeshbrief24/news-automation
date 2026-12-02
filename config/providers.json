@@ -1,0 +1,16 @@
+[
+  {"name": "groq-gptoss-120b", "base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY",
+   "model": "openai/gpt-oss-120b", "tasks": ["write", "check", "triage"], "rpd": 900, "tpd": 185000, "tpm": 7000,
+   "extra": {"reasoning_effort": "low"}},
+  {"name": "mistral-small", "base_url": "https://api.mistral.ai/v1", "key_env": "MISTRAL_API_KEY",
+   "model": "mistral-small-latest", "tasks": ["write", "check", "triage"], "rpd": 1500, "tpd": 3000000, "tpm": 150000},
+  {"name": "cerebras", "base_url": "https://api.cerebras.ai/v1", "key_env": "CEREBRAS_API_KEY",
+   "model": "gpt-oss-120b", "tasks": ["write", "check", "triage"], "rpd": 1000, "tpd": 900000, "tpm": 50000},
+  {"name": "groq-gptoss-20b", "base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY",
+   "model": "openai/gpt-oss-20b", "tasks": ["triage", "check", "write"], "rpd": 900, "tpd": 185000, "tpm": 7000,
+   "extra": {"reasoning_effort": "low"}},
+  {"name": "groq-qwen", "base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY",
+   "model": "qwen/qwen3.8-27b", "tasks": ["triage", "check", "write"], "rpd": 900, "tpd": 185000, "tpm": 7000},
+  {"name": "openrouter", "base_url": "https://openrouter.ai/api/v1", "key_env": "OPENROUTER_API_KEY",
+   "model": "openai/gpt-oss-120b:free", "tasks": ["triage", "check", "write"], "rpd": 45, "tpd": 400000, "tpm": 20000}
+]

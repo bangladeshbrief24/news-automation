@@ -1,0 +1,20 @@
+[
+  {"key": "main", "id": "910724625447222", "name": "Bangladesh Brief 24", "regions": null,
+   "instagram_id": "17841478133807447", "cap_week1": 15, "cap_after": 30, "business": 4, "national_share": null},
+  {"key": "khulna", "id": "1056168980914658", "name": "Khulna Brief 24", "regions": ["খুলনা বিভাগ"],
+   "extra_tags": ["#KhulnaBrief24"], "cap_week1": 15, "cap_after": 30, "national_share": 0.15},
+  {"key": "dhaka", "id": "1073834995810890", "name": "Dhaka Brief 24", "regions": ["ঢাকা বিভাগ", "ময়মনসিংহ বিভাগ"],
+   "cap_week1": 5, "cap_after": 8, "national_share": 0.2},
+  {"key": "rajshahi", "id": "1115718261617308", "name": "Bangladesh Brief Rajshahi", "regions": ["রাজশাহী বিভাগ", "রংপুর বিভাগ"],
+   "cap_week1": 5, "cap_after": 8, "national_share": 0.2},
+  {"key": "sylhet", "id": "1044405522093148", "name": "Bangladesh Brief Sylhet", "regions": ["সিলেট বিভাগ"],
+   "cap_week1": 5, "cap_after": 8, "national_share": 0.2},
+  {"key": "barisal", "id": "1086400944557643", "name": "Bangladesh Brief Barisal", "regions": ["বরিশাল বিভাগ"],
+   "cap_week1": 5, "cap_after": 8, "national_share": 0.2},
+  {"key": "chattogram", "id": "1029227566947975", "name": "Bangladesh Brief Chattogram", "regions": ["চট্টগ্রাম বিভাগ"],
+   "cap_week1": 5, "cap_after": 8, "national_share": 0.2},
+  {"key": "bangladeshbrief", "id": "975830438957875", "name": "Bangladesh Brief", "regions": null,
+   "cap_week1": 6, "cap_after": 10, "national_share": null},
+  {"key": "business", "id": "1138488632681146", "name": "The Business Story", "regions": null,
+   "business_only": true, "cap_week1": 5, "cap_after": 5}
+]
