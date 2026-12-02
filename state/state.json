@@ -1,20 +1,18 @@
 {
  "controls": {
   "paused": false,
-  "dry_run": true,
+  "dry_run": false,
   "pages_enabled": {
    "main": true,
    "dhaka": true
   },
   "plans": {},
-  "no_photo_sources": [
-   "jamuna"
-  ],
+  "no_photo_sources": [],
   "word_replace_extra": {},
   "ramp_start": null,
   "notify_posts": true
  },
- "tg_offset": 893663417,
+ "tg_offset": 893663426,
  "seen": {
   "https://khulnagazette.com/khulnanchal/bagerhat/505890/": "2026-12-02T21:50:02Z",
   "https://khulnagazette.com/khulnanchal/khulna/505886/": "2026-12-02T21:50:02Z",
@@ -862,7 +860,8 @@
    "review_reason": "একটিমাত্র সূত্র",
    "held_at": "2026-12-02T22:19:52Z",
    "review_msg": 21,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "dry_pages": []
   },
   "d6165f8f66": {
    "id": "d6165f8f66",
@@ -921,106 +920,97 @@
    "held_at": "2026-12-02T22:22:43Z",
    "review_msg": 24,
    "hold_reason": "একটিমাত্র সূত্র",
-   "dry_pages": [
-    "main",
-    "dhaka",
-    "rajshahi",
-    "bangladeshbrief",
-    "sylhet",
-    "barisal",
-    "khulna",
-    "chattogram"
-   ]
+   "dry_pages": []
   }
  },
  "pages": {
   "main": {
    "day": "2026-12-03",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 0
    },
-   "next_at": "2026-12-02T22:59:20Z"
+   "next_at": "2026-12-02T23:06:30Z"
   },
   "khulna": {
    "day": "2026-12-03",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T23:24:44Z"
+   "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
    "day": "2026-12-03",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T23:24:07Z"
+   "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
    "day": "2026-12-03",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T23:10:42Z"
+   "next_at": "2026-12-02T23:04:52Z"
   },
   "sylhet": {
    "day": "2026-12-03",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T23:18:14Z"
+   "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
    "day": "2026-12-03",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T23:11:14Z"
+   "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
    "day": "2026-12-03",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T23:13:20Z"
+   "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
    "day": "2026-12-03",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 0
    },
-   "next_at": "2026-12-02T23:07:47Z"
+   "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
    "day": "2026-12-03",
@@ -1031,7 +1021,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:52:23Z"
+   "next_at": "2026-12-02T23:18:13Z"
   }
  },
  "usage": {
@@ -1060,7 +1050,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-02T22:41:04Z",
+ "last_scan": "2026-12-02T22:52:56Z",
  "last_global_post": "2026-12-02T22:30:54Z",
  "pending_msgs": {},
  "awaiting_edit": null,
