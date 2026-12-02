@@ -1,6 +1,6 @@
 {
  "controls": {
-  "paused": false,
+  "paused": true,
   "dry_run": false,
   "pages_enabled": {
    "main": true,
@@ -12,7 +12,7 @@
   "ramp_start": null,
   "notify_posts": true
  },
- "tg_offset": 893663429,
+ "tg_offset": 893663432,
  "seen": {
   "https://khulnagazette.com/khulnanchal/bagerhat/505890/": "2026-12-02T21:50:02Z",
   "https://khulnagazette.com/khulnanchal/khulna/505886/": "2026-12-02T21:50:02Z",
@@ -887,7 +887,7 @@
    "created": "2026-12-02T22:21:59Z",
    "status": "approved",
    "posted_pages": [],
-   "blog": null,
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post.html",
    "n_sources": 1,
    "review_reason": "একটিমাত্র সূত্র",
    "draft": {
@@ -921,7 +921,12 @@
    "held_at": "2026-12-02T22:22:43Z",
    "review_msg": 24,
    "hold_reason": "একটিমাত্র সূত্র",
-   "dry_pages": []
+   "dry_pages": [],
+   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796252732/bb24/card-1796252731.jpg",
+   "fail": {
+    "rajshahi": 1,
+    "main": 1
+   }
   },
   "40aeb96e22": {
    "id": "40aeb96e22",
@@ -964,7 +969,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T23:06:30Z"
+   "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
    "day": "2026-12-03",
@@ -997,7 +1002,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T23:04:52Z"
+   "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
    "day": "2026-12-03",
@@ -1081,7 +1086,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-02T23:01:19Z",
+ "last_scan": "2026-12-02T23:03:56Z",
  "last_global_post": "2026-12-02T22:30:54Z",
  "pending_msgs": {},
  "awaiting_edit": null,
@@ -1181,7 +1186,16 @@
    "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
- "errors": [],
+ "errors": [
+  {
+   "t": "2026-12-02T23:05:33Z",
+   "m": "পোস্ট ব্যর্থ (Bangladesh Brief Rajshahi): Graph 400: Error validating access token: Session has expired on Tuesday, 01-Dec-26 16:00:00 PST. The current time is Wednesday, 02-Dec-26 15:05:33 PST. (code 190)"
+  },
+  {
+   "t": "2026-12-02T23:06:58Z",
+   "m": "পোস্ট ব্যর্থ (Bangladesh Brief 24): Graph 400: Error validating access token: Session has expired on Tuesday, 01-Dec-26 16:00:00 PST. The current time is Wednesday, 02-Dec-26 15:06:58 PST. (code 190)"
+  }
+ ],
  "source_feeds": {
   "khulnagazette": "https://khulnagazette.com/feed/",
   "pratidinkhulna": "https://pratidinkhulna.com/feed",
@@ -1211,5 +1225,9 @@
    "homepage": true,
    "retry_at": "2026-12-03T21:50:47Z"
   }
+ },
+ "alerts": {
+  "post:rajshahi": "2026-12-02T23:05:33Z",
+  "post:main": "2026-12-02T23:06:58Z"
  }
 }
