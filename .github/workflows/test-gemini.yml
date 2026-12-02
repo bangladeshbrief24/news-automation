@@ -1,0 +1,60 @@
+name: Gemini key test
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test Gemini key and send result to Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          K = os.environ["GEMINI_API_KEY"]
+          T = os.environ["TELEGRAM_BOT_TOKEN"]
+          C = os.environ["TELEGRAM_CHAT_ID"]
+          B = "https://generativelanguage.googleapis.com/v1beta/"
+          def call(url, body=None):
+              req = urllib.request.Request(url, data=json.dumps(body).encode() if body else None,
+                                           headers={"x-goog-api-key": K, "Content-Type": "application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      return r.status, json.loads(r.read())
+              except urllib.error.HTTPError as e:
+                  try:
+                      m = json.loads(e.read()).get("error", {}).get("message", "")
+                  except Exception:
+                      m = ""
+                  return e.code, m[:140]
+          lines = []
+          code, data = call(B + "models?pageSize=200")
+          if code != 200:
+              lines.append("KEY PROBLEM: HTTP %s %s" % (code, data))
+              models = []
+          else:
+              models = [m["name"].split("/")[1] for m in data.get("models", [])
+                        if "generateContent" in m.get("supportedGenerationMethods", [])
+                        and any(x in m["name"] for x in ("flash", "lite", "gemma"))
+                        and not any(x in m["name"] for x in ("image", "tts", "live", "audio", "embedding", "robotics", "computer", "thinking-exp"))]
+              lines.append("Key OK. Models found: %d" % len(models))
+          for name in models[:14]:
+              code, data = call(B + "models/%s:generateContent" % name,
+                                {"contents": [{"parts": [{"text": "এক লাইনে লিখুন: খুলনা কোন বিভাগে?"}]}]})
+              if code == 200:
+                  try:
+                      t = data["candidates"][0]["content"]["parts"][0]["text"].strip().replace("\n", " ")[:50]
+                  except Exception:
+                      t = "(empty)"
+                  lines.append("OK  %s -> %s" % (name, t))
+              else:
+                  lines.append("FAIL %s -> %s %s" % (name, code, data))
+          text = "Gemini test result:\n" + "\n".join(lines)
+          print(text)
+          req = urllib.request.Request("https://api.telegram.org/bot%s/sendMessage" % T,
+                                       data=json.dumps({"chat_id": C, "text": text[:4000]}).encode(),
+                                       headers={"Content-Type": "application/json"})
+          urllib.request.urlopen(req, timeout=30).read()
+          PY
