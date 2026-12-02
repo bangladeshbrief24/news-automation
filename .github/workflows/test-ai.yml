@@ -1,0 +1,60 @@
+name: AI test
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test Mistral and Groq, send result to Telegram
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          T = os.environ["TELEGRAM_BOT_TOKEN"]
+          C = os.environ["TELEGRAM_CHAT_ID"]
+          PROMPT = ("আপনি একজন সাংবাদিক। নিচের তথ্য নিজের ভাষায় ২ বাক্যে সংবাদের মতো করে লিখুন, কিছু যোগ করবেন না: "
+                    "খুলনার সোনাডাঙ্গা এলাকায় আজ সকালে একটি গ্যাসের সিলিন্ডার বিস্ফোরণে তিনজন আহত হয়েছেন। "
+                    "তাঁদের খুলনা মেডিকেল কলেজ হাসপাতালে ভর্তি করা হয়েছে। ফায়ার সার্ভিস আগুন নিয়ন্ত্রণে আনে।")
+          def chat(url, key, model):
+              body = {"model": model, "messages": [{"role": "user", "content": PROMPT}], "max_tokens": 400}
+              req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
+                  "Authorization": "Bearer " + key, "Content-Type": "application/json",
+                  "User-Agent": "Mozilla/5.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=90) as r:
+                      d = json.loads(r.read())
+                      return "OK", d["choices"][0]["message"]["content"].strip().replace("\n", " ")[:260]
+              except urllib.error.HTTPError as e:
+                  try:
+                      m = e.read().decode()[:160]
+                  except Exception:
+                      m = ""
+                  return "FAIL %s" % e.code, m
+              except Exception as e:
+                  return "FAIL", str(e)[:120]
+          lines = []
+          mk = os.environ.get("MISTRAL_API_KEY", "")
+          if mk:
+              for m in ["mistral-small-latest", "mistral-large-latest"]:
+                  s, t = chat("https://api.mistral.ai/v1/chat/completions", mk, m)
+                  lines.append("MISTRAL %s [%s]: %s" % (m, s, t))
+          else:
+              lines.append("MISTRAL key not set")
+          gk = os.environ.get("GROQ_API_KEY", "")
+          if gk:
+              for m in ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]:
+                  s, t = chat("https://api.groq.com/openai/v1/chat/completions", gk, m)
+                  lines.append("GROQ %s [%s]: %s" % (m, s, t))
+          else:
+              lines.append("GROQ key not set")
+          text = "AI test result:\n\n" + "\n\n".join(lines)
+          print(text)
+          req = urllib.request.Request("https://api.telegram.org/bot%s/sendMessage" % T,
+                                       data=json.dumps({"chat_id": C, "text": text[:4000]}).encode(),
+                                       headers={"Content-Type": "application/json"})
+          urllib.request.urlopen(req, timeout=30).read()
+          PY
