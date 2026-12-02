@@ -11,7 +11,7 @@
   "ramp_start": null,
   "notify_posts": true
  },
- "tg_offset": 893663397,
+ "tg_offset": 893663404,
  "seen": {
   "https://khulnagazette.com/khulnanchal/bagerhat/505890/": "2026-12-02T21:50:02Z",
   "https://khulnagazette.com/khulnanchal/khulna/505886/": "2026-12-02T21:50:02Z",
@@ -329,7 +329,9 @@
   "https://www.tbsnews.net/sports/ruman-becomes-first-bangladeshi-archer-win-world-cup-medal": "2026-12-02T21:50:36Z",
   "https://www.tbsnews.net/sports/sarfaraz-blames-another-batting-collapse-loss": "2026-12-02T21:50:36Z",
   "https://www.tbsnews.net/sports/rohit-ton-guides-india-seventh-straight-wc-win-over-pakistan": "2026-12-02T21:50:36Z",
-  "https://www.tbsnews.net/sports/proteas-thrash-afghans-grab-first-win": "2026-12-02T21:50:36Z"
+  "https://www.tbsnews.net/sports/proteas-thrash-afghans-grab-first-win": "2026-12-02T21:50:36Z",
+  "https://www.ittefaq.com.bd/824193/%E0%A6%B8%E0%A6%BF%E0%A6%86%E0%A6%B0%E0%A6%AA%E0%A6%BF%E0%A6%A1%E0%A6%BF-%E0%A6%B8%E0%A6%A8%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A7%A8%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A7%8B-%E0%A6%89%E0%A6%AA%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95": "2026-12-02T22:18:58Z",
+  "https://npbnews.com/religion-news/islam/63699": "2026-12-02T22:21:55Z"
  },
  "candidates": {
   "55c4f6d790": {
@@ -828,7 +830,96 @@
    "added": "2026-12-02T21:50:29Z"
   }
  },
- "stories": {},
+ "stories": {
+  "fa57eb67b9": {
+   "id": "fa57eb67b9",
+   "event": "সিআরপিডি সনদের ২০ বছর, এখনো উপেক্ষিত রাজনৈতিক অধিকার",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "ittefaq",
+     "name": "ইত্তেফাক",
+     "url": "https://www.ittefaq.com.bd/824193/%E0%A6%B8%E0%A6%BF%E0%A6%86%E0%A6%B0%E0%A6%AA%E0%A6%BF%E0%A6%A1%E0%A6%BF-%E0%A6%B8%E0%A6%A8%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A7%A8%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A7%8B-%E0%A6%89%E0%A6%AA%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95",
+     "title": "সিআরপিডি সনদের ২০ বছর, এখনো উপেক্ষিত রাজনৈতিক অধিকার",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-02T22:19:10Z",
+   "status": "held",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "review_reason": "একটিমাত্র সূত্র",
+   "held_at": "2026-12-02T22:19:52Z",
+   "review_msg": 21,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+  },
+  "d6165f8f66": {
+   "id": "d6165f8f66",
+   "event": "সৌদি আরব ২০২৭ সালের হজ নিবন্ধন কার্যক্রম শুরু করেছে",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://npbnews.com/religion-news/islam/63699",
+     "title": "২০২৭ সালের হজ নিবন্ধন কার্যক্রম শুরু করেছে সৌদি আরব",
+     "image": "https://img.npbnews.com/resize/1200x630x2/assets/news_photos/2026/12/03/image-63699-1796250031.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-02T22:21:59Z",
+   "status": "approved",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "review_reason": "একটিমাত্র সূত্র",
+   "draft": {
+    "headline": "সৌদি আরব শুরু করেছে ২০২৭ হজ নিবন্ধন",
+    "highlights": [
+     "২০২৭ সালের হজ নিবন্ধন কার্যক্রম শুরু করেছে সৌদি আরব",
+     "হজ ও ওমরাহ মন্ত্রণালয় চালু করেছে নুসুক হজ প্ল্যাটফর্ম"
+    ],
+    "paragraphs": [
+     "সৌদি আরবের হজ ও ওমরাহ মন্ত্রণালয় ২০২৭ হজ মৌসুমের জন্য নিবন্ধন চালু করেছে। সরাসরি হজ কর্মসূচির আওতাভুক্ত দেশগুলোর সম্ভাব্য হজযাত্রীরা নুসুক হজ অনলাইন প্ল্যাটফর্মে নিবন্ধন করতে পারবেন।",
+     "নুসুক হজের মাধ্যমে হজযাত্রীরা নিবন্ধন, প্যাকেজ নির্বাচন, বুকিং এবং সরাসরি অর্থ পরিশোধ করতে পারবেন, কোনো মধ্যস্থতাকারীর প্রয়োজন না থাকায় প্রক্রিয়া সহজ হবে। প্রাথমিকভাবে নিবন্ধনকারী হজযাত্রীরা নুসুকে অ্যাকাউন্ট খুলে তথ্য প্রদান করে আবেদন সম্পন্ন করবেন।",
+     "২৪ ডিসেম্বর থেকে হজ প্যাকেজের তালিকা দেখা, তুলনা করা এবং ডিজিটাল ওয়ালেট সক্রিয় করা যাবে। প্যাকেজের বুকিং ৯ জানুয়ারি ২০২৭ থেকে শুরু হবে। নিবন্ধনের পরে আবেদন প্রগতি অনলাইনে ট্র্যাক করা সম্ভব এবং সর্বোচ্চ সাতজন পরিবারের সদস্য যুক্ত করা যাবে।",
+     "হজ গাইড হিসেবে কাজ করতে ইচ্ছুকদেরও নুসুক হজের ‘ট্যুর গাইড’ সেবার মাধ্যমে আবেদন করার সুযোগ থাকবে। নির্বাচিত প্রার্থীর তথ্য মন্ত্রণালয়ের অনুমোদিত হজসেবা প্রদানকারী সংস্থাগুলোর কাছে পাঠানো হবে।",
+     "মন্ত্রণালয় তৃতীয় পক্ষের ওয়েবসাইট বা অননুমোদিত মধ্যস্থতাকারীর মাধ্যমে কোনো লেনদেন না করার সতর্কতা দিয়েছে, এবং নিবন্ধন সহায়তার জন্য সরাসরি কথোপকথন, ই‑মেইল ও কল সেন্টার ব্যবহার করা যাবে।"
+    ],
+    "topic_labels": [
+     "আন্তর্জাতিক"
+    ],
+    "hashtags": [
+     "#SaudiArabia",
+     "#Hajj"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "labels": [
+    "সর্বশেষ",
+    "আজকের খবর",
+    "আন্তর্জাতিক"
+   ],
+   "held_at": "2026-12-02T22:22:43Z",
+   "review_msg": 24,
+   "hold_reason": "একটিমাত্র সূত্র"
+  }
+ },
  "pages": {
   "main": {
    "day": "2026-12-03",
@@ -839,7 +930,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:11:02Z"
+   "next_at": "2026-12-02T22:25:27Z"
   },
   "khulna": {
    "day": "2026-12-03",
@@ -850,7 +941,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:17:03Z"
+   "next_at": "2026-12-02T22:29:32Z"
   },
   "dhaka": {
    "day": "2026-12-03",
@@ -861,7 +952,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:08:04Z"
+   "next_at": "2026-12-02T22:25:27Z"
   },
   "rajshahi": {
    "day": "2026-12-03",
@@ -872,7 +963,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:09:44Z"
+   "next_at": "2026-12-02T22:25:27Z"
   },
   "sylhet": {
    "day": "2026-12-03",
@@ -883,7 +974,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:15:02Z"
+   "next_at": "2026-12-02T22:27:30Z"
   },
   "barisal": {
    "day": "2026-12-03",
@@ -894,7 +985,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:15:22Z"
+   "next_at": "2026-12-02T22:27:30Z"
   },
   "chattogram": {
    "day": "2026-12-03",
@@ -905,7 +996,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:17:24Z"
+   "next_at": "2026-12-02T22:29:32Z"
   },
   "bangladeshbrief": {
    "day": "2026-12-03",
@@ -916,7 +1007,7 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:13:35Z"
+   "next_at": "2026-12-02T22:26:08Z"
   },
   "business": {
    "day": "2026-12-03",
@@ -927,14 +1018,14 @@
     "business": 0,
     "any": 0
    },
-   "next_at": "2026-12-02T22:05:23Z"
+   "next_at": "2026-12-02T22:25:27Z"
   }
  },
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-02",
-   "req": 1,
-   "tok": 3900,
+   "req": 5,
+   "tok": 11907,
    "cool_until": null
   },
   "mistral-small": {
@@ -956,7 +1047,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-02T22:02:52Z",
+ "last_scan": "2026-12-02T22:21:44Z",
  "last_global_post": null,
  "pending_msgs": {},
  "awaiting_edit": null,
@@ -964,7 +1055,38 @@
   "day": "",
   "n": 0
  },
- "decisions": [],
+ "decisions": [
+  {
+   "t": "2026-12-02T22:19:10Z",
+   "story": "fa57eb67b9",
+   "what": "needs_review",
+   "why": "সিআরপিডি সনদের ২০ বছর, এখনো উপেক্ষিত রাজনৈতিক অধিকার | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-02T22:19:52Z",
+   "story": "fa57eb67b9",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-02T22:21:59Z",
+   "story": "d6165f8f66",
+   "what": "needs_review",
+   "why": "সৌদি আরব ২০২৭ সালের হজ নিবন্ধন কার্যক্রম শুরু করেছে | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-02T22:22:43Z",
+   "story": "d6165f8f66",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "একটিমাত্র সূত্র"
+  },
+  {
+   "t": "2026-12-02T22:24:06Z",
+   "story": "d6165f8f66",
+   "what": "অনুমোদন",
+   "why": "সম্পাদক"
+  }
+ ],
  "errors": [],
  "source_feeds": {
   "khulnagazette": "https://khulnagazette.com/feed/",
