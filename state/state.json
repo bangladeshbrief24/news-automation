@@ -4114,9 +4114,11 @@
     }
    ],
    "created": "2026-12-04T07:26:32Z",
-   "status": "approved",
+   "status": "published",
    "posted_pages": [
-    "main"
+    "main",
+    "sylhet",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_793.html",
    "n_sources": 1,
@@ -4163,7 +4165,9 @@
    ],
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796379440/bb24/card-1796379440.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152218435085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152218435085510",
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122135182400812234",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122137944686883930"
    }
   },
   "ba3d2a8377": {
@@ -5933,7 +5937,7 @@
   }
  },
  "last_scan": "2026-12-04T10:08:51Z",
- "last_global_post": "2026-12-04T10:17:46Z",
+ "last_global_post": "2026-12-04T10:28:22Z",
  "pending_msgs": {},
  "awaiting_edit": null,
  "ig_today": {
@@ -7032,6 +7036,18 @@
    "story": "87a0c543d0",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_793.html"
+  },
+  {
+   "t": "2026-12-04T10:22:44Z",
+   "story": "87a0c543d0",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Sylhet (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_793.html"
+  },
+  {
+   "t": "2026-12-04T10:28:21Z",
+   "story": "87a0c543d0",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_793.html"
   }
  ],
  "errors": [
@@ -7078,22 +7094,7 @@
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-02T23:06:58Z"
  },
- "waves": [
-  {
-   "sid": "87a0c543d0",
-   "page": "sylhet",
-   "kind": "regional",
-   "at": "2026-12-04T10:21:55Z",
-   "tries": 0
-  },
-  {
-   "sid": "87a0c543d0",
-   "page": "bangladeshbrief",
-   "kind": "any",
-   "at": "2026-12-04T10:28:02Z",
-   "tries": 0
-  }
- ],
+ "waves": [],
  "next_wave_at": "2026-12-04T11:02:16Z",
  "posted_log": {
   "main": [
@@ -7113,7 +7114,8 @@
    "মেহেরপুরে মাদ্রাসার দুই শিক্ষককে ধর্ষণের অভিযোগে মামলা দাখিল"
   ],
   "sylhet": [
-   "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার"
+   "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
+   "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু"
   ],
   "barisal": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার"
@@ -7125,7 +7127,8 @@
   "bangladeshbrief": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
    "বান্দরবানে কেএনএফ গুলিবর্ষণে তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
-   "মেহেরপুরে মাদ্রাসার দুই শিক্ষককে ধর্ষণের অভিযোগে মামলা দাখিল"
+   "মেহেরপুরে মাদ্রাসার দুই শিক্ষককে ধর্ষণের অভিযোগে মামলা দাখিল",
+   "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু"
   ]
  }
 }
