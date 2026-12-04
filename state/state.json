@@ -11256,14 +11256,16 @@
     }
    ],
    "created": "2026-12-04T17:18:24Z",
-   "status": "approved",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
     "dhaka",
     "rajshahi",
     "sylhet",
-    "barisal"
+    "barisal",
+    "chattogram",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_05.html",
    "n_sources": 1,
@@ -11315,7 +11317,9 @@
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122140171610772872",
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122149986596737459",
     "sylhet": "https://www.facebook.com/122135171912812234/posts/122135220998812234",
-    "barisal": "https://www.facebook.com/122140620662736288/posts/122140684424736288"
+    "barisal": "https://www.facebook.com/122140620662736288/posts/122140684424736288",
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122140687514789099",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122137995506883930"
    }
   },
   "95cc13e981": {
@@ -12384,8 +12388,10 @@
    ],
    "created": "2026-12-04T19:20:29Z",
    "status": "approved",
-   "posted_pages": [],
-   "blog": null,
+   "posted_pages": [
+    "main"
+   ],
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_33.html",
    "n_sources": 2,
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
    "draft": {
@@ -12420,7 +12426,17 @@
    ],
    "held_at": "2026-12-04T19:22:15Z",
    "review_msg": 191,
-   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
+   "wave": true,
+   "planned_pages": [
+    "main",
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796412854/bb24/card-1796412854.jpg",
+   "fb_links": {
+    "main": "https://www.facebook.com/122152202895085510/posts/122152258479085510"
+   }
   },
   "3de95aeed4": {
    "id": "3de95aeed4",
@@ -12505,20 +12521,20 @@
   "main": {
    "day": "2026-12-05",
    "posted": {
-    "total": 1,
+    "total": 2,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 2
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
    "day": "2026-12-05",
    "posted": {
-    "total": 1,
+    "total": 2,
     "regional": 0,
-    "national": 1,
+    "national": 2,
     "business": 0,
     "any": 0
    },
@@ -12582,11 +12598,11 @@
   "bangladeshbrief": {
    "day": "2026-12-05",
    "posted": {
-    "total": 1,
+    "total": 2,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 2
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
@@ -12629,7 +12645,7 @@
   }
  },
  "last_scan": "2026-12-04T19:20:08Z",
- "last_global_post": "2026-12-04T19:19:27Z",
+ "last_global_post": "2026-12-04T19:34:42Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -12647,33 +12663,9 @@
  "awaiting_edit": null,
  "ig_today": {
   "day": "2026-12-05",
-  "n": 1
+  "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-04T11:09:54Z",
-   "story": "d155a9a818",
-   "what": "queued",
-   "why": "পশ্চিমবঙ্গ বিধানসভায় বিরোধীদলীয় নেতা হলেন ঋতব্রত | সূত্র 2 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-04T11:09:54Z",
-   "story": "b5615e66a3",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): শিল্পী হওয়ার চেয়ে ভাইরাল হওয়াটা এখন বেশি লাভজনক মনে হচ্ছে: প্রভা"
-  },
-  {
-   "t": "2026-12-04T11:09:54Z",
-   "story": "3aeb66906c",
-   "what": "queued",
-   "why": "অবিলম্বে মিয়ানমার জান্তার সঙ্গে সব সম্পর্ক ছিন্ন করার আহ্বান আসিয়ানকে | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-04T11:09:54Z",
-   "story": "aec147c4c6",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): গান-নাচ-আবৃত্তিতে ফেনীতে প্রথম আলোর প্রতিষ্ঠাবার্ষিকী উদ্‌যাপন"
-  },
   {
    "t": "2026-12-04T11:09:54Z",
    "story": "1b26f862fb",
@@ -14149,6 +14141,30 @@
    "story": "ba4b5ab25c",
    "what": "অনুমোদন",
    "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-04T19:25:50Z",
+   "story": "0901fb7862",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_05.html"
+  },
+  {
+   "t": "2026-12-04T19:30:05Z",
+   "story": "0901fb7862",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_05.html"
+  },
+  {
+   "t": "2026-12-04T19:34:09Z",
+   "story": "ba4b5ab25c",
+   "what": "ওয়েভ শুরু",
+   "why": "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা দিলেন আইজেনকট → main, khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-04T19:34:40Z",
+   "story": "ba4b5ab25c",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_33.html"
   }
  ],
  "errors": [
@@ -14197,21 +14213,21 @@
  },
  "waves": [
   {
-   "sid": "0901fb7862",
-   "page": "chattogram",
+   "sid": "ba4b5ab25c",
+   "page": "khulna",
    "kind": "national",
-   "at": "2026-12-04T19:25:36Z",
+   "at": "2026-12-04T19:37:59Z",
    "tries": 0
   },
   {
-   "sid": "0901fb7862",
+   "sid": "ba4b5ab25c",
    "page": "bangladeshbrief",
    "kind": "any",
-   "at": "2026-12-04T19:29:28Z",
+   "at": "2026-12-04T19:43:16Z",
    "tries": 0
   }
  ],
- "next_wave_at": "2026-12-04T19:33:42Z",
+ "next_wave_at": "2026-12-04T20:25:41Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -14224,7 +14240,8 @@
    "ডুমুরিয়ায় ৬ বছর বয়সী ফাতেমা খাতুনের নিখোঁজে নিহতের দেহ উদ্ধার",
    "খুলনা বিভাগে ১১৬ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জে ৫৯",
    "মোকামতলায় প্রধানমন্ত্রী সফরে লক্ষাধিক মানুষের সমাগম প্রত্যাশা",
-   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া"
+   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
+   "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট"
   ],
   "khulna": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -14254,13 +14271,15 @@
   ],
   "chattogram": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
-   "বান্দরবানে কেএনএফ গুলিবর্ষণে তিন বিজিবি সদস্যের মরদেহ উদ্ধার"
+   "বান্দরবানে কেএনএফ গুলিবর্ষণে তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
+   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া"
   ],
   "bangladeshbrief": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
    "বান্দরবানে কেএনএফ গুলিবর্ষণে তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
    "মেহেরপুরে মাদ্রাসার দুই শিক্ষককে ধর্ষণের অভিযোগে মামলা দাখিল",
-   "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু"
+   "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু",
+   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া"
   ]
  }
 }
