@@ -12010,9 +12010,12 @@
     }
    ],
    "created": "2026-12-04T17:59:20Z",
-   "status": "approved",
-   "posted_pages": [],
-   "blog": null,
+   "status": "published",
+   "posted_pages": [
+    "main",
+    "bangladeshbrief"
+   ],
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_846.html",
    "n_sources": 1,
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ ও দাবি",
    "draft": {
@@ -12050,7 +12053,17 @@
     "জাতীয়",
     "রাজনীতি",
     "বাংলাদেশ"
-   ]
+   ],
+   "wave": true,
+   "planned_pages": [
+    "main",
+    "bangladeshbrief"
+   ],
+   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796418482/bb24/card-1796418482.jpg",
+   "fb_links": {
+    "main": "https://www.facebook.com/122152202895085510/posts/122152263531085510",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138002574883930"
+   }
   },
   "079ec3030f": {
    "id": "079ec3030f",
@@ -12125,7 +12138,7 @@
     }
    ],
    "created": "2026-12-04T17:59:20Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -12879,11 +12892,11 @@
   "main": {
    "day": "2026-12-05",
    "posted": {
-    "total": 3,
+    "total": 4,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 3
+    "any": 4
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
@@ -12956,11 +12969,11 @@
   "bangladeshbrief": {
    "day": "2026-12-05",
    "posted": {
-    "total": 3,
+    "total": 4,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 3
+    "any": 4
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
@@ -13003,7 +13016,7 @@
   }
  },
  "last_scan": "2026-12-04T21:00:46Z",
- "last_global_post": "2026-12-04T20:34:25Z",
+ "last_global_post": "2026-12-04T21:13:25Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -13021,33 +13034,9 @@
  "awaiting_edit": "0370259e44",
  "ig_today": {
   "day": "2026-12-05",
-  "n": 3
+  "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-04T12:33:18Z",
-   "story": "81666b8971",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-04T12:33:18Z",
-   "story": "49ad46715d",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-04T12:34:22Z",
-   "story": "6dc8b0e207",
-   "what": "queued",
-   "why": "কেএনএফ প্রধান নাথান বম ছিলেন ঢাবির চারুকলার শিক্ষার্থী, যুক্ত ছিলেন বাম রাজনীতিতে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-04T12:34:22Z",
-   "story": "bfbb7c8622",
-   "what": "queued",
-   "why": "চাকরি দেবে পল্লী কর্ম-সহায়ক ফাউন্ডেশন, আবেদন অনলাইনে | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-04T12:34:22Z",
    "story": "3914b56509",
@@ -14523,67 +14512,91 @@
    "story": "56eeec5193",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-04T21:07:57Z",
+   "story": "f6f235cc77",
+   "what": "ওয়েভ শুরু",
+   "why": "স্পিকারের ভারতীয় বয়ান দাফনকে হেফাজতে ইসলামের সমর্থন → main, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-04T21:08:24Z",
+   "story": "f6f235cc77",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_846.html"
+  },
+  {
+   "t": "2026-12-04T21:13:24Z",
+   "story": "f6f235cc77",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_846.html"
+  },
+  {
+   "t": "2026-12-04T21:14:06Z",
+   "story": "45bb18ae4a",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-04T20:54:37Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T20:55:18Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T20:55:59Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T20:56:40Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T20:57:21Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T20:58:02Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T20:58:43Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T20:59:24Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T21:00:05Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T21:00:46Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T21:01:45Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T21:02:26Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T21:03:07Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T21:03:49Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
    "t": "2026-12-04T21:04:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:05:13Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:05:54Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:06:35Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:07:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:07:57Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:09:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:09:48Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:10:29Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:11:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:11:51Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:12:32Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:13:13Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:14:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T21:14:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -14622,7 +14635,7 @@
   "post:main": "2026-12-02T23:06:58Z"
  },
  "waves": [],
- "next_wave_at": "2026-12-04T21:07:40Z",
+ "next_wave_at": "2026-12-04T22:05:13Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -14637,7 +14650,8 @@
    "মোকামতলায় প্রধানমন্ত্রী সফরে লক্ষাধিক মানুষের সমাগম প্রত্যাশা",
    "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
    "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট",
-   "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক"
+   "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক",
+   "স্পিকারের ভারতীয় বয়ান দাফনকে সমর্থন হেফাজতে ইসলাম"
   ],
   "khulna": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -14678,7 +14692,8 @@
    "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু",
    "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
    "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট",
-   "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক"
+   "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক",
+   "স্পিকারের ভারতীয় বয়ান দাফনকে সমর্থন হেফাজতে ইসলাম"
   ]
  }
 }
