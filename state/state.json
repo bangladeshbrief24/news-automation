@@ -4314,7 +4314,7 @@
     }
    ],
    "created": "2026-12-04T06:05:51Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -4340,7 +4340,7 @@
     }
    ],
    "created": "2026-12-04T06:05:51Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -4470,7 +4470,7 @@
     }
    ],
    "created": "2026-12-04T06:05:51Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -4548,7 +4548,7 @@
     }
    ],
    "created": "2026-12-04T06:05:51Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -4605,7 +4605,7 @@
     }
    ],
    "created": "2026-12-04T06:05:51Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -4663,7 +4663,7 @@
     }
    ],
    "created": "2026-12-04T06:05:51Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -4689,7 +4689,7 @@
     }
    ],
    "created": "2026-12-04T06:05:51Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -4715,7 +4715,7 @@
     }
    ],
    "created": "2026-12-04T06:05:51Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12007,9 +12007,10 @@
     }
    ],
    "created": "2026-12-04T18:40:01Z",
-   "status": "approved",
+   "status": "published",
    "posted_pages": [
-    "main"
+    "main",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_572.html",
    "n_sources": 1,
@@ -12057,7 +12058,8 @@
    ],
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796421943/bb24/card-1796421943.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152267533085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152267533085510",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138005910883930"
    }
   },
   "d60b5a0d0a": {
@@ -12616,7 +12618,7 @@
   }
  },
  "last_scan": "2026-12-04T22:01:19Z",
- "last_global_post": "2026-12-04T22:06:07Z",
+ "last_global_post": "2026-12-04T22:11:10Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -12637,12 +12639,6 @@
   "n": 5
  },
  "decisions": [
-  {
-   "t": "2026-12-04T12:36:10Z",
-   "story": "ce007544bc",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং সূত্রে উল্লেখিত মূল সংখ্যা/ফলাফল (যেমন নিহতের সংখ্যা) অন্তর্ভুক্ত নয়; এছাড়া ক্রিয়ার শেষ‑পদ অনুপযুক্ত (\"প্রশ্ন\" নয়, \"প্রশ্ন করা হয়েছে\" বা \"নির্ধারণ\" ইত্যাদি ব্যবহার করা উচিত)।"
-  },
   {
    "t": "2026-12-04T12:38:15Z",
    "story": "ce007544bc",
@@ -14136,67 +14132,73 @@
    "story": "ea009db11c",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_572.html"
+  },
+  {
+   "t": "2026-12-04T22:11:09Z",
+   "story": "ea009db11c",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_572.html"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-04T21:55:53Z",
+   "t": "2026-12-04T22:06:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T21:56:34Z",
+   "t": "2026-12-04T22:07:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T21:57:15Z",
+   "t": "2026-12-04T22:08:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T21:57:55Z",
+   "t": "2026-12-04T22:08:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T21:58:36Z",
+   "t": "2026-12-04T22:09:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T21:59:17Z",
+   "t": "2026-12-04T22:10:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T21:59:58Z",
+   "t": "2026-12-04T22:10:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T22:00:39Z",
+   "t": "2026-12-04T22:11:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T22:01:19Z",
+   "t": "2026-12-04T22:12:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T22:02:15Z",
+   "t": "2026-12-04T22:13:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T22:02:56Z",
+   "t": "2026-12-04T22:13:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T22:03:36Z",
+   "t": "2026-12-04T22:14:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T22:04:17Z",
+   "t": "2026-12-04T22:15:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T22:04:58Z",
+   "t": "2026-12-04T22:15:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T22:05:39Z",
+   "t": "2026-12-04T22:16:36Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -14234,15 +14236,7 @@
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-02T23:06:58Z"
  },
- "waves": [
-  {
-   "sid": "ea009db11c",
-   "page": "bangladeshbrief",
-   "kind": "any",
-   "at": "2026-12-04T22:10:42Z",
-   "tries": 0
-  }
- ],
+ "waves": [],
  "next_wave_at": "2026-12-04T22:56:45Z",
  "posted_log": {
   "main": [
@@ -14302,7 +14296,8 @@
    "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
    "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট",
    "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক",
-   "স্পিকারের ভারতীয় বয়ান দাফনকে সমর্থন হেফাজতে ইসলাম"
+   "স্পিকারের ভারতীয় বয়ান দাফনকে সমর্থন হেফাজতে ইসলাম",
+   "বিএনপির ভুল নীতির সুযোগ নিচ্ছে আওয়ামী লীগ: মাহমুদা আলম মিতু"
   ]
  }
 }
