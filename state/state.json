@@ -9,12 +9,12 @@
   "plans": {},
   "no_photo_sources": [],
   "word_replace_extra": {},
-  "ramp_start": null,
+  "ramp_start": "2026-12-04",
   "notify_posts": true,
   "approval_mode": "relaxed",
   "photo_crops": {}
  },
- "tg_offset": 893663439,
+ "tg_offset": 893663443,
  "seen": {
   "https://khulnagazette.com/khulnanchal/bagerhat/505890/": "2026-12-02T21:50:02Z",
   "https://khulnagazette.com/khulnanchal/khulna/505886/": "2026-12-02T21:50:02Z",
@@ -622,7 +622,14 @@
   "https://npbnews.com/religion-news/islam/63831": "2026-12-04T05:32:49Z",
   "https://npbnews.com/religion-news/63761": "2026-12-04T05:32:49Z",
   "https://npbnews.com/religion-news/islam/11548": "2026-12-04T05:32:49Z",
-  "https://npbnews.com/weather-news/63532": "2026-12-04T05:32:49Z"
+  "https://npbnews.com/weather-news/63532": "2026-12-04T05:32:49Z",
+  "https://khulnagazette.com/khela/506130/": "2026-12-04T05:45:04Z",
+  "https://www.prothomalo.com/business/bank/9bsyu3wkkq": "2026-12-04T05:45:06Z",
+  "https://www.ittefaq.com.bd/824439/%E0%A6%A8%E0%A7%87%E0%A6%9F%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%9C-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE": "2026-12-04T05:45:07Z",
+  "https://www.ittefaq.com.bd/824438/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A6%A6%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2-%E0%A7%A7%E0%A7%A9-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0%C2%A0": "2026-12-04T05:45:07Z",
+  "https://timestodaybd.com/details/প্রধানমন্ত্রীকে-স্বাগত-জানাতে-৫৫-মণ-ধান-দিয়ে-বিশাল-তোরণ-নির্মাণ": "2026-12-04T05:45:16Z",
+  "https://timestodaybd.com/details/জয়পুরহাটে-বাস-থ্রি-হুইলার-সংঘর্ষে-নিহত-২": "2026-12-04T05:45:16Z",
+  "https://timestodaybd.com/details/শিল্পী-হওয়ার-চেয়ে-ভাইরাল-হওয়া-বেশি-লাভজনক-প্রভা": "2026-12-04T05:45:16Z"
  },
  "candidates": {
   "55c4f6d790": {
@@ -1750,17 +1757,245 @@
    "dry_pages": [],
    "wave": false,
    "planned_pages": []
+  },
+  "8b98fa63ac": {
+   "id": "8b98fa63ac",
+   "event": "প্রোটিয়াদের সিরিজ হারানোর স্বপ্ন দেখছে বাংলাদেশ",
+   "region": "খুলনা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khela/506130/",
+     "title": "এখনও প্রোটিয়াদের সিরিজ হারানোর স্বপ্ন দেখছে বাংলাদেশ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T05:45:23Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "6a22bc1d82": {
+   "id": "6a22bc1d82",
+   "event": "মজুরি বোর্ডে মূল বেতন নিয়ে সাত ঘন্টা দর-কষাকষি, সিদ্ধান্ত হয়নি",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/business/bank/9bsyu3wkkq",
+     "title": "মজুরি বোর্ডে মূল বেতন নিয়ে সাত ঘন্টা দর-কষাকষি, সিদ্ধান্ত হয়নি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-07/9f3faea1-7381-4466-84a4-008d5124a12f/Screenshot_2023_07_25_121413.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T05:45:23Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "8c23af8850": {
+   "id": "8c23af8850",
+   "event": "নেটফ্লিক্সে পাকিস্তানের প্রথম অরিজিনাল সিরিজ মুক্তি পায়",
+   "region": "আন্তর্জাতিক",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "ittefaq",
+     "name": "ইত্তেফাক",
+     "url": "https://www.ittefaq.com.bd/824439/%E0%A6%A8%E0%A7%87%E0%A6%9F%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%9C-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE",
+     "title": "নেটফ্লিক্সে আজ মুক্তি পাচ্ছে পাকিস্তানের প্রথম অরিজিনাল সিরিজ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T05:45:23Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "8afa6edc88": {
+   "id": "8afa6edc88",
+   "event": "দেশি মদপানের পর ১৩ জনের মৃত্যু",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "দুর্ঘটনা",
+   "sources": [
+    {
+     "id": "ittefaq",
+     "name": "ইত্তেফাক",
+     "url": "https://www.ittefaq.com.bd/824438/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A6%A6%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2-%E0%A7%A7%E0%A7%A9-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0%C2%A0",
+     "title": "দেশি মদপানের পর একে একে প্রাণ গেল ১৩ জনের",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T05:45:23Z",
+   "status": "held",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "review_reason": "সংবেদনশীল: দুর্ঘটনা",
+   "held_at": "2026-12-04T05:46:04Z",
+   "review_msg": 98,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+  },
+  "4df80a9690": {
+   "id": "4df80a9690",
+   "event": "প্রধানমন্ত্রী স্বাগত জানাতে ৫৫ মণ ধান দিয়ে তোরণ নির্মাণ",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/প্রধানমন্ত্রীকে-স্বাগত-জানাতে-৫৫-মণ-ধান-দিয়ে-বিশাল-তোরণ-নির্মাণ",
+     "title": "প্রধানমন্ত্রীকে স্বাগত জানাতে ৫৫ মণ ধান দিয়ে বিশাল তোরণ নির্মাণ",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/84bf026f-063b-4da9-b0c2-7c8de29bad16-7PAxnM.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T05:45:23Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "af198aad81": {
+   "id": "af198aad81",
+   "event": "জয়পুরহাটে বাস-থ্রি হুইলার সংঘর্ষে ২ জন নিহত",
+   "region": "রাজশাহী বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "দুর্ঘটনা",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/জয়পুরহাটে-বাস-থ্রি-হুইলার-সংঘর্ষে-নিহত-২",
+     "title": "জয়পুরহাটে বাস-থ্রি হুইলার সংঘর্ষে নিহত ২",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4a7b3dbf-ab1b-41bd-9cac-8e9ecdc2de64-vLwnLz.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T05:45:23Z",
+   "status": "approved",
+   "posted_pages": [
+    "main"
+   ],
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_04.html",
+   "n_sources": 1,
+   "review_reason": "সংবেদনশীল: দুর্ঘটনা",
+   "draft": {
+    "headline": "জয়পুরহাটে বাস‑থ্রি হুইলার সংঘর্ষে দুই নারী নিহত",
+    "highlights": [
+     "জয়পুরহাটে বাস‑থ্রি হুইলার সংঘর্ষে দুই নারী নিহত"
+    ],
+    "paragraphs": [
+     "রাজশাহী বিভাগের জয়পুরহাটে পুরানাপৈল রেলগেট এলাকায় শুক্রবার (৪ ডিসেম্বর) সকাল ৮টার পর বাস ও থ্রি হুইলারের মুখোমুখি সংঘর্ষ ঘটেছে। এতে দুই নারী যাত্রী প্রাণ হারিয়েছেন এবং পাঁচজন আহত হয়েছে।",
+     "সদর থানার উপপরিদর্শক আনোয়ার হোসেন জানান, ঢাকা থেকে হিলিগামী দূরপাল্লা বাসটি বিরামপুর থেকে জয়পুরহাটগামী থ্রি হুইলারের সঙ্গে ধাক্কা খেয়েছে। সংঘর্ষের ফলে থ্রি হুইলারের এক নারী যাত্রী ঘটনাস্থলেই মারা যান।",
+     "আহতদের মধ্যে আরেকজন নারী যাত্রীকে জরুরি সেবায় হাসপাতালে নেওয়া হয়, তবে গুরুতর অবস্থায় তিনি পরবর্তীতে মারা যান। বাকি পাঁচজন আহতকে জয়পুরহাটের ৪০০ শয্যাবিশিষ্ট জেনারেল হাসপাতালে ভর্তি করা হয়েছে।",
+     "নিহত দুই নারীর পরিচয় শনাক্তের কাজ বর্তমানে চলমান। পুলিশের মতে, দুর্ঘটনার সুনির্দিষ্ট কারণ এবং দায়িত্বশীল পক্ষের তদন্ত এখনও চলছে।"
+    ],
+    "topic_labels": [
+     "জাতীয়",
+     "বাংলাদেশ"
+    ],
+    "hashtags": [
+     "#জয়পুরহাট",
+     "#ট্রাফিকদুর্ঘটনা"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "labels": [
+    "সর্বশেষ",
+    "আজকের খবর",
+    "জাতীয়",
+    "বাংলাদেশ",
+    "রাজশাহী বিভাগ"
+   ],
+   "held_at": "2026-12-04T05:46:49Z",
+   "review_msg": 99,
+   "hold_reason": "সংবেদনশীল: দুর্ঘটনা",
+   "wave": true,
+   "planned_pages": [
+    "main",
+    "rajshahi",
+    "bangladeshbrief"
+   ],
+   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796363256/bb24/card-1796363256.jpg"
+  },
+  "06fc34258e": {
+   "id": "06fc34258e",
+   "event": "শিল্পী হওয়ার চেয়ে ভাইরাল হওয়া বেশি লাভজনক: প্রভা",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/শিল্পী-হওয়ার-চেয়ে-ভাইরাল-হওয়া-বেশি-লাভজনক-প্রভা",
+     "title": "শিল্পী হওয়ার চেয়ে ভাইরাল হওয়া বেশি লাভজনক: প্রভা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/ce6e5a23-9ca5-4e91-8993-5b87f426fef6-v8GYjL.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T05:45:23Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
   "main": {
    "day": "2026-12-04",
    "posted": {
-    "total": 0,
+    "total": 1,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 0
+    "any": 1
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
@@ -1789,8 +2024,8 @@
   "rajshahi": {
    "day": "2026-12-04",
    "posted": {
-    "total": 0,
-    "regional": 0,
+    "total": 1,
+    "regional": 1,
     "national": 0,
     "business": 0,
     "any": 0
@@ -1833,11 +2068,11 @@
   "bangladeshbrief": {
    "day": "2026-12-04",
    "posted": {
-    "total": 0,
+    "total": 1,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 0
+    "any": 1
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
@@ -1856,8 +2091,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-04",
-   "req": 1,
-   "tok": 3963,
+   "req": 4,
+   "tok": 10455,
    "cool_until": null
   },
   "mistral-small": {
@@ -1879,13 +2114,13 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-04T05:36:04Z",
- "last_global_post": "2026-12-02T22:30:54Z",
+ "last_scan": "2026-12-04T05:45:03Z",
+ "last_global_post": "2026-12-04T05:48:06Z",
  "pending_msgs": {},
  "awaiting_edit": null,
  "ig_today": {
-  "day": "",
-  "n": 0
+  "day": "2026-12-04",
+  "n": 1
  },
  "decisions": [
   {
@@ -1989,6 +2224,84 @@
    "story": "40aeb96e22",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-04T05:45:23Z",
+   "story": "8b98fa63ac",
+   "what": "queued",
+   "why": "প্রোটিয়াদের সিরিজ হারানোর স্বপ্ন দেখছে বাংলাদেশ | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-04T05:45:23Z",
+   "story": "6a22bc1d82",
+   "what": "queued",
+   "why": "মজুরি বোর্ডে মূল বেতন নিয়ে সাত ঘন্টা দর-কষাকষি, সিদ্ধান্ত হয়নি | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-04T05:45:23Z",
+   "story": "8c23af8850",
+   "what": "queued",
+   "why": "নেটফ্লিক্সে পাকিস্তানের প্রথম অরিজিনাল সিরিজ মুক্তি পায় | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-04T05:45:23Z",
+   "story": "8afa6edc88",
+   "what": "needs_review",
+   "why": "দেশি মদপানের পর ১৩ জনের মৃত্যু | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-04T05:45:23Z",
+   "story": "4df80a9690",
+   "what": "queued",
+   "why": "প্রধানমন্ত্রী স্বাগত জানাতে ৫৫ মণ ধান দিয়ে তোরণ নির্মাণ | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-04T05:45:23Z",
+   "story": "af198aad81",
+   "what": "needs_review",
+   "why": "জয়পুরহাটে বাস-থ্রি হুইলার সংঘর্ষে ২ জন নিহত | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-04T05:45:23Z",
+   "story": "06fc34258e",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): শিল্পী হওয়ার চেয়ে ভাইরাল হওয়া বেশি লাভজনক: প্রভা"
+  },
+  {
+   "t": "2026-12-04T05:46:04Z",
+   "story": "8afa6edc88",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-04T05:46:49Z",
+   "story": "af198aad81",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সংবেদনশীল: দুর্ঘটনা"
+  },
+  {
+   "t": "2026-12-04T05:47:31Z",
+   "story": "af198aad81",
+   "what": "অনুমোদন",
+   "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-04T05:47:32Z",
+   "story": "af198aad81",
+   "what": "অনুমোদন",
+   "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-04T05:47:32Z",
+   "story": "af198aad81",
+   "what": "ওয়েভ শুরু",
+   "why": "জয়পুরহাটে বাস-থ্রি হুইলার সংঘর্ষে ২ জন নিহত → main, rajshahi, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-04T05:48:05Z",
+   "story": "af198aad81",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_04.html"
   }
  ],
  "errors": [
@@ -2035,6 +2348,21 @@
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-02T23:06:58Z"
  },
- "waves": [],
- "next_wave_at": "2026-12-04T05:42:57Z"
+ "waves": [
+  {
+   "sid": "af198aad81",
+   "page": "rajshahi",
+   "kind": "regional",
+   "at": "2026-12-04T05:54:14Z",
+   "tries": 0
+  },
+  {
+   "sid": "af198aad81",
+   "page": "bangladeshbrief",
+   "kind": "any",
+   "at": "2026-12-04T05:57:57Z",
+   "tries": 0
+  }
+ ],
+ "next_wave_at": "2026-12-04T06:32:32Z"
 }
