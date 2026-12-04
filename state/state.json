@@ -7220,9 +7220,10 @@
     }
    ],
    "created": "2026-12-04T11:09:54Z",
-   "status": "approved",
+   "status": "published",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_934.html",
    "n_sources": 1,
@@ -7266,7 +7267,8 @@
    ],
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796390136/bb24/card-1796390136.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152230933085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152230933085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122131648430692424"
    }
   },
   "fd20ed10f9": {
@@ -8392,7 +8394,7 @@
   }
  },
  "last_scan": "2026-12-04T13:13:46Z",
- "last_global_post": "2026-12-04T13:16:01Z",
+ "last_global_post": "2026-12-04T13:21:44Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -8409,12 +8411,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-02T22:22:43Z",
-   "story": "d6165f8f66",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "একটিমাত্র সূত্র"
-  },
   {
    "t": "2026-12-02T22:24:06Z",
    "story": "d6165f8f66",
@@ -9908,6 +9904,12 @@
    "story": "c1c2a34899",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_934.html"
+  },
+  {
+   "t": "2026-12-04T13:21:43Z",
+   "story": "c1c2a34899",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_934.html"
   }
  ],
  "errors": [
@@ -9954,15 +9956,7 @@
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-02T23:06:58Z"
  },
- "waves": [
-  {
-   "sid": "c1c2a34899",
-   "page": "khulna",
-   "kind": "national",
-   "at": "2026-12-04T13:21:09Z",
-   "tries": 0
-  }
- ],
+ "waves": [],
  "next_wave_at": "2026-12-04T13:56:29Z",
  "posted_log": {
   "main": [
@@ -9973,7 +9967,8 @@
    "বান্দরবান হাতিছড়া সীমান্তে কেএনএফ-কেএনএ হামলায় এক সেনা নিহত"
   ],
   "khulna": [
-   "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার"
+   "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
+   "বান্দরবান হাতিছড়া সীমান্তে কেএনএফ-কেএনএ হামলায় এক সেনা নিহত"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার"
