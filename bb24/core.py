@@ -88,7 +88,7 @@ def env(name, default=""):
 DEFAULT_STATE = {
     "controls": {"paused": False, "dry_run": True, "pages_enabled": {}, "plans": {},
                  "no_photo_sources": [], "word_replace_extra": {}, "ramp_start": None,
-                 "notify_posts": True},
+                 "notify_posts": True, "approval_mode": "relaxed", "photo_crops": {}},
     "tg_offset": 0,
     "seen": {},
     "candidates": {},
@@ -102,6 +102,8 @@ DEFAULT_STATE = {
     "ig_today": {"day": "", "n": 0},
     "decisions": [],
     "errors": [],
+    "waves": [],
+    "next_wave_at": None,
     "source_feeds": {},
 }
 

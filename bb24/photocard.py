@@ -51,6 +51,30 @@ def _tokens(headline, highlights):
                 for j in range(i, i + len(pw)):
                     marks[j] = True
                 break
+    if not any(marks) and words:
+        import difflib
+        for phrase in highlights or []:
+            pw = [strip(x) for x in phrase.split()]
+            n = len(pw)
+            if not n:
+                continue
+            best, bi = 0.0, -1
+            for i in range(0, len(words) - n + 1):
+                r = difflib.SequenceMatcher(None, " ".join(clean[i:i + n]), " ".join(pw)).ratio()
+                if r > best:
+                    best, bi = r, i
+            if best >= 0.6:
+                for j in range(bi, bi + n):
+                    marks[j] = True
+    if not any(marks) and len(words) >= 4:
+        head = 0
+        for i, w in enumerate(words[:5]):
+            if w.endswith(","):
+                head = i + 1
+                break
+        k = head if 1 <= head <= 4 else 2
+        for j in range(k):
+            marks[j] = True
     return list(zip(words, marks))
 
 
@@ -165,3 +189,17 @@ def photo_quality(photo_bytes, min_side=500):
     if w / h < 0.6 or w / h > 2.6:
         return False, f"ছবির অনুপাত অস্বাভাবিক ({w}x{h})"
     return True, ""
+
+
+def crop_bytes(data, crop):
+    """Trim fractions of each edge (top/bottom/left/right) - removes portal logo strips and corner marks.
+    Returns JPEG bytes."""
+    im = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert("RGB")
+    w, h = im.size
+    l, t = int(w * crop.get("left", 0)), int(h * crop.get("top", 0))
+    r, b = int(w * crop.get("right", 0)), int(h * crop.get("bottom", 0))
+    if w - l - r > 200 and h - t - b > 200:
+        im = im.crop((l, t, w - r, h - b))
+    out = io.BytesIO()
+    im.save(out, "JPEG", quality=92, optimize=True)
+    return out.getvalue()

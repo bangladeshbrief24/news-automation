@@ -16,8 +16,10 @@ HELP = (
     "/live — সত্যিকারের পোস্ট চালু   /dry — শুধু পরীক্ষা (কিছু পোস্ট হবে না)\n"
     "/scan — এখনই নতুন খবর খোঁজা\n"
     "/nophoto জামুনা — ওই সূত্রের ছবি আর নেওয়া হবে না   /photook জামুনা — আবার নেওয়া হবে\n"
+    "/crop npbnews 3 17 — ওই সূত্রের ছবির ওপর ৩% ও নিচ থেকে ১৭% ছেঁটে ফেলা (লোগো-পট্টি সরাতে); ডিফল্টে ফিরতে /crop npbnews reset\n"
     "/word লাশ=মরদেহ — ক্যাপশনে শব্দ বদলের নিয়ম যোগ\n"
     "/notify on|off — প্রতি পোস্টের জানান দেওয়া\n"
+    "/approval relaxed|strict — একক সূত্রের খবরেও অনুমতি চাইবে (strict) নাকি নির্ভরযোগ্য সূত্র হলে নিজে দেবে (relaxed)\n"
     "/sources — কোন সূত্র কীভাবে পড়া হচ্ছে\n"
     "/new — নিজের খবর লেখানো (শীঘ্রই)"
 )
@@ -43,13 +45,14 @@ def status_text(st, settings):
     lines = [("⏸ বিরতিতে" if c["paused"] else "▶️ চালু") + " | " + ("🧪 ড্রাই-রান (কিছু পোস্ট হচ্ছে না)" if c["dry_run"] else "🔴 লাইভ")]
     lines.append("সপ্তাহ: " + ("১ম (কম সংখ্যা)" if scheduler.is_week1(st) else "২য় থেকে (পূর্ণ সংখ্যা)"))
     now = core.now()
+    nw = core.parse_iso(st.get("next_wave_at"))
+    lines.append("পরের নতুন খবরের ওয়েভ ≈ " + (nw.astimezone(core.TZ).strftime("%H:%M") if nw else "-")
+                 + f" | পেজ-ভিত্তিক অপেক্ষমাণ পোস্ট: {len(st['waves'])}")
     for p in scheduler.pages():
         ps = scheduler.day_state(st, p)
         pl = scheduler.plan(st, p)
         on = "✅" if scheduler.enabled(st, p) else "⛔"
-        nxt = core.parse_iso(ps.get("next_at"))
-        nx = nxt.astimezone(core.TZ).strftime("%H:%M") if nxt else "-"
-        lines.append(f"{on} {p['name']}: {ps['posted']['total']}/{pl['total']} | পরের ≈ {nx}")
+        lines.append(f"{on} {p['name']}: {ps['posted']['total']}/{pl['total']}")
     stories = st["stories"].values()
     cnt = lambda s: sum(1 for x in stories if x["status"] == s)
     lines.append(f"\nঅপেক্ষমাণ খবর: {cnt('queued') + cnt('approved')} | আপনার উত্তরের অপেক্ষায়: {cnt('held') + cnt('held_photo')} | পর্যালোচনা-সারি: {cnt('needs_review')}")
@@ -120,12 +123,17 @@ def cmd_set(st, args):
 def go_live(st):
     st["controls"]["dry_run"] = False
     st["controls"]["ramp_start"] = None
+    st["waves"] = []
+    st["next_wave_at"] = None
     for s in st["stories"].values():
         s["dry_pages"] = []
+        s["wave"] = False
+        s["planned_pages"] = []
+        if s["status"] == "published":
+            s["status"] = "queued"
     for p in scheduler.pages():
         ps = scheduler.day_state(st, p)
         ps["posted"] = {"total": 0, "regional": 0, "national": 0, "business": 0, "any": 0}
-        ps["next_at"] = None
 
 
 def command(st, settings, text):
@@ -158,6 +166,9 @@ def command(st, settings, text):
     elif cmd == "/scan":
         st["last_scan"] = None
         tg.send("🔎 পরের রানে নতুন খবর খোঁজা হবে।")
+    elif cmd == "/approval":
+        c["approval_mode"] = "strict" if args and args[0].lower() == "strict" else "relaxed"
+        tg.send("অনুমতির নিয়ম: " + c["approval_mode"] + (" (একক সূত্র হলেই জিজ্ঞেস করবে)" if c["approval_mode"] == "strict" else " (নির্ভরযোগ্য সূত্রের সাধারণ খবর নিজে ছাপবে; সংবেদনশীলে সবসময় জিজ্ঞেস করবে)"))
     elif cmd == "/notify":
         c["notify_posts"] = bool(args and args[0].lower() in ("on", "চালু", "yes"))
         tg.send("🔔 প্রতি পোস্টের জানান: " + ("চালু" if c["notify_posts"] else "বন্ধ"))
@@ -176,6 +187,27 @@ def command(st, settings, text):
         if cmd == "/photook" and src["id"] in lst:
             lst.remove(src["id"])
         tg.send(f"ছবি নেওয়া হবে না এমন সূত্র: {', '.join(lst) or 'কেউ নেই'}")
+    elif cmd == "/crop":
+        if len(args) < 2:
+            tg.send("ব্যবহার: /crop npbnews 3 17  (ওপর% নিচ%, চাইলে বাঁ% ডান%ও)। রিসেট: /crop npbnews reset")
+            return
+        want = args[0].lower()
+        src = next((x for x in core.conf("sources.json") if want == x["id"] or want in x["name"].lower()), None)
+        if not src:
+            tg.send("এই সূত্র চিনতে পারিনি। /sources দেখুন।")
+            return
+        if args[1].lower() in ("reset", "রিসেট"):
+            c["photo_crops"].pop(src["id"], None)
+            tg.send("ডিফল্ট ছাঁটাইয়ে ফিরেছে।")
+            return
+        try:
+            v = [min(40, max(0, _num(x))) / 100 for x in args[1:5]]
+        except Exception:
+            tg.send("সংখ্যা বুঝতে পারিনি। উদাহরণ: /crop npbnews 3 17")
+            return
+        names = ["top", "bottom", "left", "right"]
+        c["photo_crops"][src["id"]] = {names[i]: v[i] for i in range(len(v))}
+        tg.send(f"✅ {src['name']}-এর ছবি থেকে ছাঁটা হবে: " + ", ".join(f"{n} {int(x*100)}%" for n, x in c["photo_crops"][src["id"]].items()))
     elif cmd == "/word":
         m = re.match(r"/word\s+(.+?)=(.+)", text.strip(), re.S)
         if not m:
@@ -248,7 +280,7 @@ def callback(st, settings, cq):
     from . import run as R
     data = cq.get("data", "")
     mid = cq["message"]["message_id"]
-    tg.answer(cq["id"])
+    tg.answer(cq["id"], "পেয়েছি")
     if data == "live_yes":
         go_live(st)
         tg.edit_text(mid, "🔴 লাইভ চালু। এখন থেকে সত্যিকারের পোস্ট যাবে। বন্ধ করতে /pause বা /dry")

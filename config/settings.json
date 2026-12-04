@@ -1,8 +1,21 @@
 {
   "timezone": "Asia/Dhaka",
-  "gap_minutes_day": [5, 20],
-  "gap_minutes_night": [30, 60],
-  "night_hours": [1, 6],
+  "gap_minutes_day": [
+    5,
+    20
+  ],
+  "gap_minutes_night": [
+    30,
+    60
+  ],
+  "wave_page_gap_minutes": [
+    3,
+    8
+  ],
+  "night_hours": [
+    1,
+    6
+  ],
   "scan_interval_minutes": 20,
   "max_new_candidates_per_scan": 45,
   "story_max_age_hours": 16,
@@ -13,10 +26,24 @@
   "max_pending_reviews": 6,
   "strict_check": true,
   "bangla_date_offset": 0,
-  "crop_edges": 0.04,
+  "crop_edges": 0.0,
   "ig_daily_cap": 15,
-  "single_source_auto_categories": ["খেলাধুলা", "বিনোদন", "প্রযুক্তি", "আঞ্চলিক"],
-  "fixed_hashtags": ["#BangladeshBrief24", "#BBNews"],
+  "single_source_auto_categories": [
+    "খেলাধুলা",
+    "বিনোদন",
+    "প্রযুক্তি",
+    "আঞ্চলিক"
+  ],
+  "fixed_hashtags": [
+    "#BangladeshBrief24",
+    "#BBNews"
+  ],
   "max_hashtags": 5,
-  "blog_source_line": true
+  "blog_source_line": true,
+  "photo_crop_default": {
+    "top": 0.04,
+    "bottom": 0.07,
+    "left": 0.03,
+    "right": 0.03
+  }
 }

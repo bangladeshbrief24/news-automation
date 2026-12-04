@@ -30,7 +30,16 @@ def alert(st, key, text, hours=6):
 
 
 # ----------------------------------------------------------------- photo
-def pick_photo(st, story):
+def crop_for(st, settings, src):
+    c = dict(settings.get("photo_crop_default", {}))
+    for x in core.conf("sources.json"):
+        if x["id"] == src["id"]:
+            c.update(x.get("photo_crop", {}))
+    c.update(st["controls"].get("photo_crops", {}).get(src["id"], {}))
+    return c
+
+
+def pick_photo(st, story, settings):
     urls = []
     if story.get("photo_override_url"):
         urls.append((story["photo_override_url"], {"id": "owner", "name": "আপনার পাঠানো"}))
@@ -48,6 +57,8 @@ def pick_photo(st, story):
             continue
         ok, reason = photocard.photo_quality(data)
         if ok:
+            if s["id"] != "owner":
+                data = photocard.crop_bytes(data, crop_for(st, settings, s))
             return data, s
         why.append(f"{s['name']}: {reason}")
     raise Hold("photo", "; ".join(why) or "কোনো সূত্রে ছবি পাওয়া যায়নি")
@@ -111,7 +122,7 @@ def build_card(st, settings, story, photo):
 def post_to_page(st, settings, story, page, kind, tokens):
     dry = st["controls"]["dry_run"]
     prepare(st, story, settings)
-    photo, psrc = pick_photo(st, story)
+    photo, psrc = pick_photo(st, story, settings)
     card = build_card(st, settings, story, photo)
     d = story["draft"]
     caption = make_caption(st, settings, page, d)
@@ -120,7 +131,6 @@ def post_to_page(st, settings, story, page, kind, tokens):
                 f"ছবির সূত্র: {psrc['name']}\nলেবেল: {', '.join(story.get('labels', []))}\n\n{caption}")
         tg.send_photo(card, note)
         story.setdefault("dry_pages", []).append(page["key"])
-        scheduler.count_post(st, page, kind)
         core.decide(st, story["id"], "ড্রাই-রান", f"{page['name']} ({kind})")
         return True
     # ---- live
@@ -137,7 +147,6 @@ def post_to_page(st, settings, story, page, kind, tokens):
         story["card_url"] = publish.cloud_upload(card, "card")
     post_id = publish.fb_photo(page["id"], token, story["card_url"], caption)
     story.setdefault("posted_pages", []).append(page["key"])
-    scheduler.count_post(st, page, kind)
     core.save_state(st)
     try:
         publish.fb_comment(post_id, token, "বিস্তারিত পড়ুন 👉 " + story["blog"])
@@ -262,44 +271,72 @@ def run(argv):
         core.log(traceback.format_exc())
     # ---- expire old stories
     for s in st["stories"].values():
-        if s["status"] in ("queued", "approved", "needs_review") and not scheduler._fresh(s, settings):
+        if s["status"] in ("queued", "approved", "needs_review") and not scheduler.fresh(s, settings):
             s["status"] = "expired"
-    # ---- post at most one item
-    tokens = {} if ctl["dry_run"] else publish.page_tokens([p["id"] for p in pagelist])
-    for page in scheduler.due_pages(st, settings):
-        story, kind = scheduler.pick_story(st, settings, page)
-        if not story:
-            ps = scheduler.day_state(st, page)
-            ps["next_at"] = core.iso(core.now() + dt.timedelta(minutes=12))
+    # ---- waves: create a new one every 5-20 minutes, then post the due items page by page
+    if ctl["dry_run"]:
+        tokens = {}
+    else:
+        tokens = publish.page_tokens([p["id"] for p in pagelist])
+    nxt = core.parse_iso(st.get("next_wave_at"))
+    if nxt is None or nxt <= core.now():
+        if len(st["waves"]) > 12:
+            st["next_wave_at"] = core.iso(core.now() + dt.timedelta(minutes=3))
+        else:
+            story = scheduler.make_wave(st, settings)
+            if story:
+                core.decide(st, story["id"], "ওয়েভ শুরু", f"{story['event']} → {', '.join(story['planned_pages'])}")
+                st["next_wave_at"] = core.iso(core.now() + dt.timedelta(minutes=scheduler.wave_gap_minutes(st, settings)))
+            else:
+                st["next_wave_at"] = core.iso(core.now() + dt.timedelta(minutes=4))
+    due = sorted((w for w in st["waves"] if core.parse_iso(w["at"]) <= core.now()), key=lambda w: w["at"])
+    for w in due[:3]:
+        story = st["stories"].get(w["sid"])
+        page = scheduler.page_by_key(w["page"])
+        if st["controls"]["paused"]:
+            break
+        if not story or not page or story["status"] not in ("queued", "approved") or not scheduler.enabled(st, page):
+            st["waves"].remove(w)
+            if page:
+                scheduler.refund(st, page, w["kind"])
             continue
         try:
-            post_to_page(st, settings, story, page, kind, tokens)
-            scheduler.schedule_next(st, page, settings)
+            post_to_page(st, settings, story, page, w["kind"], tokens)
+            st["waves"].remove(w)
             st["last_global_post"] = core.iso(core.now())
             if not ctl["ramp_start"] and not ctl["dry_run"]:
                 ctl["ramp_start"] = core.today_bd()
-            break
+            core.save_state(st)
         except Hold as h:
+            scheduler.cancel_story_items(st, story["id"])
             if h.kind == "photo":
                 send_photo_request(st, story, h.reason)
             else:
                 send_review(st, story, h.reason)
-            continue  # posting never stops: try the next page/story in the same run
         except llm.LLMError as e:
             err(st, "AI", e)
             alert(st, "llm", "AI সেবা এই মুহূর্তে কাজ করছে না (সীমা শেষ বা ত্রুটি)। কিছুক্ষণ পর নিজে আবার চেষ্টা করবে। /status দেখুন।", 3)
-            ps = scheduler.day_state(st, page)
-            ps["next_at"] = core.iso(core.now() + dt.timedelta(minutes=15))
+            w["at"] = core.iso(core.now() + dt.timedelta(minutes=10))
             break
         except Exception as e:
             msg = err(st, f"পোস্ট ব্যর্থ ({page['name']})", e)
             core.log(traceback.format_exc())
-            story.setdefault("fail", {})
-            story["fail"][page["key"]] = story["fail"].get(page["key"], 0) + 1
-            alert(st, "post:" + page["key"], f"পোস্ট ব্যর্থ — {msg}", 2)
-            ps = scheduler.day_state(st, page)
-            ps["next_at"] = core.iso(core.now() + dt.timedelta(minutes=10))
-            break
+            if "code 190" in str(e) or "access token" in str(e).lower():
+                ctl["paused"] = True
+                alert(st, "fbtoken", "ফেসবুকের পেজ-টোকেনের মেয়াদ শেষ বা ভুল। সব পোস্ট থামিয়ে দিয়েছি। FB_PAGES_RAW নতুন করে বানিয়ে GitHub secret বদলান, তারপর /resume দিন।", 6)
+                break
+            w["tries"] = w.get("tries", 0) + 1
+            if w["tries"] >= 3:
+                st["waves"].remove(w)
+                scheduler.refund(st, page, w["kind"])
+                story.setdefault("fail", {})[page["key"]] = 3
+                alert(st, "post:" + page["key"], f"পোস্ট ব্যর্থ, এই খবর এই পেজে বাদ — {msg}", 2)
+            else:
+                w["at"] = core.iso(core.now() + dt.timedelta(minutes=8))
+    # a story with nothing left to post is finished
+    for s in st["stories"].values():
+        if s.get("wave") and s["status"] in ("queued", "approved") and not any(w["sid"] == s["id"] for w in st["waves"]):
+            s["status"] = "published"
     core.save_state(st)
 
 

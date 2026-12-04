@@ -97,7 +97,8 @@ def triage(st, settings, cids):
                 trusted = all(
                     any(x["id"] == s["id"] and x.get("trusted") for x in core.conf("sources.json"))
                     for s in story["sources"])
-                single_ok = story["routine"] and trusted
+                relaxed = st["controls"].get("approval_mode", "relaxed") == "relaxed"
+                single_ok = trusted and (story["routine"] or relaxed)
                 if story["sensitive"]:
                     story["status"] = "needs_review"
                     story["review_reason"] = "সংবেদনশীল: " + story["sensitive_reason"]
