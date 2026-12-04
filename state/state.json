@@ -14,7 +14,7 @@
   "approval_mode": "relaxed",
   "photo_crops": {}
  },
- "tg_offset": 893663492,
+ "tg_offset": 893663495,
  "seen": {
   "https://khulnagazette.com/khulnanchal/bagerhat/505890/": "2026-12-02T21:50:02Z",
   "https://khulnagazette.com/khulnanchal/khulna/505886/": "2026-12-02T21:50:02Z",
@@ -1241,7 +1241,10 @@
   "https://www.prothomalo.com/bangladesh/capital/naq3f8ukes": "2026-12-04T19:20:11Z",
   "https://www.ittefaq.com.bd/824568/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B9%E0%A7%81%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%AC-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%A0%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A7%9C": "2026-12-04T19:20:13Z",
   "https://timestodaybd.com/details/ছবি-তোলার-কথা-বলে-বন্ধুর-আইফোন-নিয়ে-উধাও-ফেরত-চাইলে-হুমকি": "2026-12-04T19:20:21Z",
-  "https://npbnews.com/sports-news/63731": "2026-12-04T19:20:22Z"
+  "https://npbnews.com/sports-news/63731": "2026-12-04T19:20:22Z",
+  "https://www.prothomalo.com/video/bangladesh/dps4kgpym7": "2026-12-04T19:40:22Z",
+  "https://www.prothomalo.com/bangladesh/crime/frabodmlsk": "2026-12-04T19:40:22Z",
+  "https://www.prothomalo.com/bangladesh/cji93lvmjs": "2026-12-04T19:40:22Z"
  },
  "candidates": {
   "55c4f6d790": {
@@ -10759,7 +10762,8 @@
    "planned_pages": [],
    "held_at": "2026-12-04T17:44:04Z",
    "review_msg": null,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "373ead36e7": {
    "id": "373ead36e7",
@@ -12387,9 +12391,11 @@
     }
    ],
    "created": "2026-12-04T19:20:29Z",
-   "status": "approved",
+   "status": "published",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_33.html",
    "n_sources": 2,
@@ -12435,7 +12441,9 @@
    ],
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796412854/bb24/card-1796412854.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152258479085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152258479085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122131679342692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122137996460883930"
    }
   },
   "3de95aeed4": {
@@ -12511,6 +12519,89 @@
     }
    ],
    "created": "2026-12-04T19:20:29Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "0370259e44": {
+   "id": "0370259e44",
+   "event": "বিজিবি মহাপরিচালক দাবি করেছেন সদস্যদের ওপর কাপুরুষোচিত হামলা চালানো হয়েছে",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "সেনা/বিজিবি/জাতীয় নিরাপত্তা সংক্রান্ত দাবি",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/video/bangladesh/dps4kgpym7",
+     "title": "বিজিবি সদস্যদের ওপর কাপুরুষোচিত হামলা চালানো হয়েছে: মহাপরিচালক",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/jsbmrt7y/15f4abb9-2cba-4745-9b02-5cd4c21238c4.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T19:40:40Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "review_reason": "সংবেদনশীল: সেনা/বিজিবি/জাতীয় নিরাপত্তা সংক্রান্ত দাবি",
+   "held_at": "2026-12-04T19:41:22Z",
+   "review_msg": 196,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+  },
+  "9d69bceb7c": {
+   "id": "9d69bceb7c",
+   "event": "মোটরসাইকেল রাখা নিয়ে ঝগড়ায় বৃদ্ধের মৃত্যু",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "হত্যা/অপরাধ",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/frabodmlsk",
+     "title": "গলিতে মোটরসাইকেল রাখা নিয়ে কথা–কাটাকাটি, মারধর, প্রাণ গেল বৃদ্ধের",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-05%2Fa3qupf92%2Fprothomalo-bangla2026-01-23v0i11hbq%E0%A7%A7.avif?rect=0%2C49%2C621%2C326&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T19:40:40Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "review_reason": "সংবেদনশীল: হত্যা/অপরাধ"
+  },
+  "6c442e105b": {
+   "id": "6c442e105b",
+   "event": "মানসিকভাবে অসুস্থ ব্যক্তি নিখোঁজ হওয়ায় জিডি করা হয়েছে",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/cji93lvmjs",
+     "title": "যাত্রাবাড়ী থেকে মানসিকভাবে অসুস্থ ব্যক্তি নিখোঁজ, জিডি",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T19:40:40Z",
    "status": "queued",
    "posted_pages": [],
    "blog": null,
@@ -12639,13 +12730,13 @@
   },
   "groq-qwen": {
    "day": "2026-12-04",
-   "req": 42,
-   "tok": 183718,
+   "req": 43,
+   "tok": 188063,
    "cool_until": null
   }
  },
- "last_scan": "2026-12-04T19:20:08Z",
- "last_global_post": "2026-12-04T19:34:42Z",
+ "last_scan": "2026-12-04T19:40:19Z",
+ "last_global_post": "2026-12-04T19:43:40Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -12660,60 +12751,12 @@
    "type": "photo"
   }
  },
- "awaiting_edit": null,
+ "awaiting_edit": "0370259e44",
  "ig_today": {
   "day": "2026-12-05",
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-04T11:09:54Z",
-   "story": "1b26f862fb",
-   "what": "queued",
-   "why": "সকালের পর দুপুরে দর সমন্বয়, সোনার ভরি আগের দামে ফিরল | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-04T11:09:54Z",
-   "story": "fad31d7e0c",
-   "what": "queued",
-   "why": "দেখা হলো না অনাগত সন্তানকে, হেলিকপ্টারে যাচ্ছে ফিরোজের নিথর দেহ—অপেক্ষায় অন্তঃসত্ত্বা স্ত্রী-শিশু | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-04T11:09:54Z",
-   "story": "8b47d57cbd",
-   "what": "queued",
-   "why": "উড্ডয়নের ১৯ মিনিট পর শাহজালাল বিমানবন্দরে উড়োজাহাজের জরুরি অবতরণ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-04T11:09:54Z",
-   "story": "c1c2a34899",
-   "what": "queued",
-   "why": "সীমান্তে ২০ সন্ত্রাসীর বিরুদ্ধে দুই ঘণ্টা লড়াই করেন পাঁচ সেনা-বিজিবি | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-04T11:09:54Z",
-   "story": "fd20ed10f9",
-   "what": "queued",
-   "why": "ইজতেমা ছেড়ে চলে যাচ্ছেন সাদপন্থিরা | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-04T11:44:34Z",
-   "story": "3504b53cfa",
-   "what": "ওয়েভ শুরু",
-   "why": "সারাদেশে ১১৬ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জে ৫৯ → main, khulna"
-  },
-  {
-   "t": "2026-12-04T11:44:36Z",
-   "story": "3504b53cfa",
-   "what": "ছবির জন্য আটকানো",
-   "why": "আপনার পাঠানো: ছবি ছোট (715x429); খুলনা গেজেট: ডাউনলোড হয়নি"
-  },
-  {
-   "t": "2026-12-04T12:30:13Z",
-   "story": "c1c2a34899",
-   "what": "ওয়েভ শুরু",
-   "why": "সীমান্তে ২০ সন্ত্রাসীর বিরুদ্ধে দুই ঘণ্টা লড়াই করেন পাঁচ সেনা-বিজিবি → main, khulna"
-  },
   {
    "t": "2026-12-04T12:31:18Z",
    "story": "c1c2a34899",
@@ -14165,6 +14208,54 @@
    "story": "ba4b5ab25c",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_33.html"
+  },
+  {
+   "t": "2026-12-04T19:38:16Z",
+   "story": "ba4b5ab25c",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_33.html"
+  },
+  {
+   "t": "2026-12-04T19:40:40Z",
+   "story": "0370259e44",
+   "what": "needs_review",
+   "why": "বিজিবি মহাপরিচালক দাবি করেছেন সদস্যদের ওপর কাপুরুষোচিত হামলা চালানো হয়েছে | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-04T19:40:40Z",
+   "story": "9d69bceb7c",
+   "what": "needs_review",
+   "why": "মোটরসাইকেল রাখা নিয়ে ঝগড়ায় বৃদ্ধের মৃত্যু | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-04T19:40:40Z",
+   "story": "6c442e105b",
+   "what": "queued",
+   "why": "মানসিকভাবে অসুস্থ ব্যক্তি নিখোঁজ হওয়ায় জিডি করা হয়েছে | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-04T19:41:22Z",
+   "story": "0370259e44",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-04T19:42:05Z",
+   "story": "0370259e44",
+   "what": "বাতিল",
+   "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-04T19:42:06Z",
+   "story": "0370259e44",
+   "what": "বাতিল",
+   "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-04T19:43:39Z",
+   "story": "ba4b5ab25c",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_33.html"
   }
  ],
  "errors": [
@@ -14175,6 +14266,26 @@
   {
    "t": "2026-12-02T23:06:58Z",
    "m": "পোস্ট ব্যর্থ (Bangladesh Brief 24): Graph 400: Error validating access token: Session has expired on Tuesday, 01-Dec-26 16:00:00 PST. The current time is Wednesday, 02-Dec-26 15:06:58 PST. (code 190)"
+  },
+  {
+   "t": "2026-12-04T19:42:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T19:42:48Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T19:43:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T19:44:22Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T19:45:02Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -14211,22 +14322,7 @@
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-02T23:06:58Z"
  },
- "waves": [
-  {
-   "sid": "ba4b5ab25c",
-   "page": "khulna",
-   "kind": "national",
-   "at": "2026-12-04T19:37:59Z",
-   "tries": 0
-  },
-  {
-   "sid": "ba4b5ab25c",
-   "page": "bangladeshbrief",
-   "kind": "any",
-   "at": "2026-12-04T19:43:16Z",
-   "tries": 0
-  }
- ],
+ "waves": [],
  "next_wave_at": "2026-12-04T20:25:41Z",
  "posted_log": {
   "main": [
@@ -14249,7 +14345,8 @@
    "খুলনায় ইউটিউব নাটক 'দূরের মানুষ' ২৩ ঘণ্টায় ২৬ লাখ ভিউ",
    "ডুমুরিয়ায় ৬ বছর বয়সী ফাতেমা খাতুনের নিখোঁজে নিহতের দেহ উদ্ধার",
    "খুলনা বিভাগে ১১৬ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জে ৫৯",
-   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া"
+   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
+   "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -14279,7 +14376,8 @@
    "বান্দরবানে কেএনএফ গুলিবর্ষণে তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
    "মেহেরপুরে মাদ্রাসার দুই শিক্ষককে ধর্ষণের অভিযোগে মামলা দাখিল",
    "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু",
-   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া"
+   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
+   "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট"
   ]
  }
 }
