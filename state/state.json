@@ -8556,9 +8556,10 @@
     }
    ],
    "created": "2026-12-04T13:14:08Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_717.html",
    "n_sources": 1,
@@ -8601,7 +8602,8 @@
    "photo_override_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796399597/bb24/owner-1796399596.jpg",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796400932/bb24/card-1796400932.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152245537085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152245537085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122131664168692424"
    }
   },
   "b5902b7d00": {
@@ -10630,7 +10632,7 @@
   }
  },
  "last_scan": "2026-12-04T16:16:41Z",
- "last_global_post": "2026-12-04T16:16:00Z",
+ "last_global_post": "2026-12-04T16:22:53Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -10651,12 +10653,6 @@
   "n": 10
  },
  "decisions": [
-  {
-   "t": "2026-12-04T07:26:32Z",
-   "story": "87a0c543d0",
-   "what": "needs_review",
-   "why": "সিলেটে ওয়াজ মাহফিলে পদদলিত হয়ে দুজনের মৃত্যু | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-04T07:26:32Z",
    "story": "ba3d2a8377",
@@ -12150,6 +12146,12 @@
    "story": "2886836049",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-04T16:22:47Z",
+   "story": "f09171af1e",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_717.html"
   }
  ],
  "errors": [
@@ -12196,15 +12198,7 @@
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-02T23:06:58Z"
  },
- "waves": [
-  {
-   "sid": "f09171af1e",
-   "page": "khulna",
-   "kind": "regional",
-   "at": "2026-12-04T16:22:07Z",
-   "tries": 0
-  }
- ],
+ "waves": [],
  "next_wave_at": "2026-12-04T16:36:06Z",
  "posted_log": {
   "main": [
@@ -12220,7 +12214,8 @@
   "khulna": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
    "বান্দরবান হাতিছড়া সীমান্তে কেএনএফ-কেএনএ হামলায় এক সেনা নিহত",
-   "খুলনায় ইউটিউব নাটক 'দূরের মানুষ' ২৩ ঘণ্টায় ২৬ লাখ ভিউ"
+   "খুলনায় ইউটিউব নাটক 'দূরের মানুষ' ২৩ ঘণ্টায় ২৬ লাখ ভিউ",
+   "ডুমুরিয়ায় ৬ বছর বয়সী ফাতেমা খাতুনের নিখোঁজে নিহতের দেহ উদ্ধার"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার"
