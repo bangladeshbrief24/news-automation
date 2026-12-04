@@ -10971,7 +10971,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -12990,12 +12990,6 @@
  "decisions": [
   {
    "t": "2026-12-04T12:33:18Z",
-   "story": "4edcc76741",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-04T12:33:18Z",
    "story": "9a3955d25b",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
@@ -14487,67 +14481,73 @@
    "story": "2dad7b4ad7",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_555.html"
+  },
+  {
+   "t": "2026-12-04T20:44:20Z",
+   "story": "72ef1283a8",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-04T20:32:08Z",
+   "t": "2026-12-04T20:44:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:32:49Z",
+   "t": "2026-12-04T20:45:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:33:29Z",
+   "t": "2026-12-04T20:45:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:34:10Z",
+   "t": "2026-12-04T20:46:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:35:08Z",
+   "t": "2026-12-04T20:47:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:35:48Z",
+   "t": "2026-12-04T20:47:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:36:29Z",
+   "t": "2026-12-04T20:48:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:37:10Z",
+   "t": "2026-12-04T20:49:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:37:51Z",
+   "t": "2026-12-04T20:49:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:38:32Z",
+   "t": "2026-12-04T20:50:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:39:12Z",
+   "t": "2026-12-04T20:51:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:39:53Z",
+   "t": "2026-12-04T20:51:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:40:34Z",
+   "t": "2026-12-04T20:52:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:41:58Z",
+   "t": "2026-12-04T20:53:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-04T20:42:38Z",
+   "t": "2026-12-04T20:53:54Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
