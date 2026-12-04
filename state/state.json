@@ -11407,8 +11407,10 @@
    ],
    "created": "2026-12-04T17:38:46Z",
    "status": "approved",
-   "posted_pages": [],
-   "blog": null,
+   "posted_pages": [
+    "main"
+   ],
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_190.html",
    "n_sources": 1,
    "review_reason": "সংবেদনশীল: সেনা/বিজিবি/জাতীয় নিরাপত্তা সংক্রান্ত দাবি",
    "draft": {
@@ -11444,7 +11446,16 @@
     "আজকের খবর",
     "জাতীয়",
     "বাংলাদেশ"
-   ]
+   ],
+   "wave": true,
+   "planned_pages": [
+    "main",
+    "bangladeshbrief"
+   ],
+   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796428400/bb24/card-1796428400.jpg",
+   "fb_links": {
+    "main": "https://www.facebook.com/122152202895085510/posts/122152272423085510"
+   }
   },
   "edea6f9b30": {
    "id": "edea6f9b30",
@@ -12458,11 +12469,11 @@
   "main": {
    "day": "2026-12-05",
    "posted": {
-    "total": 5,
+    "total": 6,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 5
+    "any": 6
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
@@ -12535,11 +12546,11 @@
   "bangladeshbrief": {
    "day": "2026-12-05",
    "posted": {
-    "total": 5,
+    "total": 6,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 5
+    "any": 6
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
@@ -12582,7 +12593,7 @@
   }
  },
  "last_scan": "2026-12-04T23:42:46Z",
- "last_global_post": "2026-12-04T22:11:10Z",
+ "last_global_post": "2026-12-04T23:53:48Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -12604,21 +12615,9 @@
  "awaiting_edit": "0370259e44",
  "ig_today": {
   "day": "2026-12-05",
-  "n": 5
+  "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-04T12:53:35Z",
-   "story": "c6c58e9caa",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-04T12:53:35Z",
-   "story": "3192028e33",
-   "what": "queued",
-   "why": "নতুন অ্যাকশন সিনেমায় দেখা যাবে জয়া আহসানকে? | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-04T12:53:35Z",
    "story": "6e162317f1",
@@ -14106,67 +14105,79 @@
    "story": "28e4091a88",
    "what": "ছবির জন্য আটকানো",
    "why": "খুলনা গেজেট: ছবি ছোট (640x359)"
+  },
+  {
+   "t": "2026-12-04T23:53:14Z",
+   "story": "a7efcf5a09",
+   "what": "ওয়েভ শুরু",
+   "why": "সীমান্তে অস্ত্র হাতে উদ্ধার কার্যক্রম পর্যবেক্ষণে বিজিবি মহাপরিচালক উপস্থিত। → main, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-04T23:53:47Z",
+   "story": "a7efcf5a09",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_190.html"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-04T23:37:20Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:38:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:38:41Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:39:22Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:40:03Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:40:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:41:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:42:05Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:42:46Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:43:42Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:44:22Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:45:03Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:45:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-04T23:46:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
    "t": "2026-12-04T23:47:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:47:48Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:48:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:49:09Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:49:50Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:50:31Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:51:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:51:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:52:33Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:53:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:54:29Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:55:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:55:51Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:56:32Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-04T23:57:13Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -14204,8 +14215,16 @@
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-02T23:06:58Z"
  },
- "waves": [],
- "next_wave_at": "2026-12-04T23:53:02Z",
+ "waves": [
+  {
+   "sid": "a7efcf5a09",
+   "page": "bangladeshbrief",
+   "kind": "any",
+   "at": "2026-12-04T23:57:43Z",
+   "tries": 0
+  }
+ ],
+ "next_wave_at": "2026-12-05T00:41:17Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -14222,7 +14241,8 @@
    "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট",
    "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক",
    "স্পিকারের ভারতীয় বয়ান দাফনকে সমর্থন হেফাজতে ইসলাম",
-   "বিএনপির ভুল নীতির সুযোগ নিচ্ছে আওয়ামী লীগ: মাহমুদা আলম মিতু"
+   "বিএনপির ভুল নীতির সুযোগ নিচ্ছে আওয়ামী লীগ: মাহমুদা আলম মিতু",
+   "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ],
   "khulna": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
