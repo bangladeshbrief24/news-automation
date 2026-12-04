@@ -125,6 +125,23 @@ def fb_photo(page_id, token, image_url, caption):
     return j.get("post_id") or j.get("id")
 
 
+def fb_check(post_id, token):
+    """Ask Facebook about the post we just made. Returns (permalink, is_published)."""
+    r = requests.get(f"{GRAPH}/{post_id}", params={"fields": "permalink_url,is_published", "access_token": token}, timeout=60)
+    j = {}
+    try:
+        j = r.json()
+    except Exception:
+        pass
+    if r.status_code != 200 or "error" in j:
+        # photo ids sometimes refuse these fields; fall back to the plain link
+        return f"https://www.facebook.com/{post_id}", None
+    link = j.get("permalink_url") or ""
+    if link.startswith("/"):
+        link = "https://www.facebook.com" + link
+    return link or f"https://www.facebook.com/{post_id}", j.get("is_published")
+
+
 def fb_comment(post_id, token, message):
     return _graph(f"{post_id}/comments", token, {"message": message}).get("id")
 

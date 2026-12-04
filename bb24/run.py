@@ -1,4 +1,5 @@
 """One run of the newsroom: Telegram -> scan -> review queue -> post at most one item."""
+import time
 import datetime as dt
 import sys
 import traceback
@@ -146,12 +147,22 @@ def post_to_page(st, settings, story, page, kind, tokens):
     if not story.get("card_url"):
         story["card_url"] = publish.cloud_upload(card, "card")
     post_id = publish.fb_photo(page["id"], token, story["card_url"], caption)
+    if not post_id:
+        raise RuntimeError(f"{page['name']}: ফেসবুক পোস্ট আইডি ফেরত দেয়নি, পোস্ট হয়েছে ধরা যাচ্ছে না")
+    fb_link, published = publish.fb_check(post_id, token)
     story.setdefault("posted_pages", []).append(page["key"])
+    story.setdefault("fb_links", {})[page["key"]] = fb_link
     core.save_state(st)
-    try:
-        publish.fb_comment(post_id, token, "বিস্তারিত পড়ুন 👉 " + story["blog"])
-    except Exception as e:
-        err(st, f"কমেন্ট ব্যর্থ ({page['name']})", e)
+    comment_ok = True
+    for attempt in range(2):
+        try:
+            publish.fb_comment(post_id, token, "বিস্তারিত পড়ুন 👉 " + story["blog"])
+            comment_ok = True
+            break
+        except Exception as e:
+            comment_ok = False
+            err(st, f"কমেন্ট ব্যর্থ ({page['name']})", e)
+            time.sleep(5)
     # Instagram (main page only)
     if page.get("instagram_id"):
         ig = st["ig_today"]
@@ -166,7 +177,14 @@ def post_to_page(st, settings, story, page, kind, tokens):
                 err(st, "Instagram ব্যর্থ", e)
     core.decide(st, story["id"], "পোস্ট", f"{page['name']} ({kind}) {story['blog']}")
     if st["controls"].get("notify_posts", True):
-        tg.send(f"✅ {page['name']}\n{d['headline']}\n{story['blog']}")
+        note = (f"✅ {page['name']} — ফেসবুকে পোস্ট হয়েছে\n{d['headline']}\n\n"
+                f"📘 ফেসবুক: {fb_link}\n📰 ব্লগার: {story['blog']}")
+        if published is False:
+            note += "\n⚠️ ফেসবুক বলছে পোস্টটি 'প্রকাশিত' নয় — অ্যাপ Development মোডে থাকলে এমন হয়"
+        if not comment_ok:
+            note += "\n⚠️ কমেন্টে ব্লগ লিঙ্ক বসেনি (কারণ /status-এ দেখুন)"
+        if not tg.send_photo(card, note):
+            tg.send(note)
     return True
 
 
