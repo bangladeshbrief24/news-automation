@@ -966,7 +966,21 @@
   "https://timestodaybd.com/details/পল্টনে-ট্রাক-সিএনজি-সংঘর্ষে-নিহত-১": "2026-12-04T12:53:26Z",
   "https://timestodaybd.com/details/বাংলাদেশ-ব্যাংকের-অধীনে-অফিসার-পদে-চাকরির-সুযোগ": "2026-12-04T12:53:26Z",
   "https://npbnews.com/political-news/jamaat-e-islami/63938": "2026-12-04T12:53:27Z",
-  "https://npbnews.com/sports-news/cricket/63675": "2026-12-04T12:53:27Z"
+  "https://npbnews.com/sports-news/cricket/63675": "2026-12-04T12:53:27Z",
+  "https://khulnagazette.com/khulnanchal/khulna/506221/": "2026-12-04T13:13:47Z",
+  "https://www.prothomalo.com/entertainment/dhallywood/nr5vthbhxl": "2026-12-04T13:13:49Z",
+  "https://www.bondhushava.com/feature/w5608t11ch": "2026-12-04T13:13:49Z",
+  "https://www.prothomalo.com/lifestyle/health/5a1vmtrgyg": "2026-12-04T13:13:49Z",
+  "https://www.kishoralo.com/feature/khqgnrh6yn": "2026-12-04T13:13:49Z",
+  "https://www.prothomalo.com/bangladesh/capital/2b17rjdfp7": "2026-12-04T13:13:49Z",
+  "https://www.prothomalo.com/bangladesh/district/5p3nmz8j1y": "2026-12-04T13:13:49Z",
+  "https://www.prothomalo.com/bangladesh/district/us72p89vf8": "2026-12-04T13:13:49Z",
+  "https://www.ittefaq.com.bd/824515/%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%87%E0%A6%BE%E0%A6%81%E0%A6%9C-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%AE%E0%A7%8B%E0%A6%AB%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%87%E0%A6%81%E0%A6%9A%E0%A7%87": "2026-12-04T13:13:50Z",
+  "https://www.ittefaq.com.bd/824514/%E0%A6%AE%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AC%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A6%82%E0%A7%9F%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81%E0%A6%A4%E0%A7%87%E0%A6%87-%E0%A7%AA-%E0%A6%89%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%A8%E0%A7%87%E0%A6%87": "2026-12-04T13:13:50Z",
+  "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3987336": "2026-12-04T13:13:51Z",
+  "https://timestodaybd.com/details/এবার-মিডিয়া-কাপ-ক্রিকেটের-ঘোষণা-এবিজি-চেয়ারম্যানের": "2026-12-04T13:13:58Z",
+  "https://timestodaybd.com/details/বান্দরবানে-নিহত-৩-বিজিবি-সদস্যের-লাশ-ঢামেক-মর্গে-রাতে-ময়নাতদন্ত": "2026-12-04T13:13:58Z",
+  "https://npbnews.com/opinion/63942": "2026-12-04T13:13:59Z"
  },
  "candidates": {
   "55c4f6d790": {
@@ -7207,11 +7221,16 @@
    ],
    "created": "2026-12-04T11:09:54Z",
    "status": "approved",
-   "posted_pages": [],
-   "blog": null,
+   "posted_pages": [
+    "main"
+   ],
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_934.html",
    "n_sources": 1,
-   "wave": false,
-   "planned_pages": [],
+   "wave": true,
+   "planned_pages": [
+    "main",
+    "khulna"
+   ],
    "draft": {
     "headline": "বান্দরবান হাতিছড়া সীমান্তে কেএনএফ-কেএনএ হামলায় এক সেনা নিহত",
     "highlights": [
@@ -7244,7 +7263,11 @@
     "জাতীয়",
     "বাংলাদেশ",
     "শিরোনাম"
-   ]
+   ],
+   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796390136/bb24/card-1796390136.jpg",
+   "fb_links": {
+    "main": "https://www.facebook.com/122152202895085510/posts/122152230933085510"
+   }
   },
   "fd20ed10f9": {
    "id": "fd20ed10f9",
@@ -7875,26 +7898,390 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "f09171af1e": {
+   "id": "f09171af1e",
+   "event": "ডুমুরিয়ায় নিখোঁজ শিশুর মরদেহ খড়ের গাদার নিচে পাওয়া",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khulnanchal/khulna/506221/",
+     "title": "ডুমুরিয়ায় নিখোঁজের পাঁচ দিন পর খড়ের গাদার নিচে মিলল শিশুর মরদেহ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "b5902b7d00": {
+   "id": "b5902b7d00",
+   "event": "করাচিতে জন্ম, জেমসের সঙ্গে সংসার, তারপর কোথায় হারালেন চাঁদনী",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/entertainment/dhallywood/nr5vthbhxl",
+     "title": "করাচিতে জন্ম, জেমসের সঙ্গে সংসার, তারপর কোথায় হারালেন চাঁদনী",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/a586vpvc/3def0771f170deb9f480026b3caacf36_5ef6f80cb4894.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "a039026219": {
+   "id": "a039026219",
+   "event": "বীর প্রতীক খেতাবের কথা জানতেন না তারাবানু, জানলেন ২২ বছর পর",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.bondhushava.com/feature/w5608t11ch",
+     "title": "বীর প্রতীক খেতাবের কথা জানতেন না তারাবানু, জানলেন ২২ বছর পর",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-03/emse2eio/Bangladeshi-Freedom-Fighters-Poster.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "a890278d00": {
+   "id": "a890278d00",
+   "event": "ককলিয়ার ইমপ্ল্যান্ট বা বায়োনিক কান কী, সুবিধা–অসুবিধা জানুন",
+   "region": "জাতীয়",
+   "category": "স্বাস্থ্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/lifestyle/health/5a1vmtrgyg",
+     "title": "ককলিয়ার ইমপ্ল্যান্ট বা বায়োনিক কান কী, সুবিধা–অসুবিধা জানুন",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "6a1465ef43": {
+   "id": "6a1465ef43",
+   "event": "শিশুর মন বোঝার সহজ কৌশল",
+   "region": "জাতীয়",
+   "category": "শিক্ষা",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.kishoralo.com/feature/khqgnrh6yn",
+     "title": "শিশুর মন বোঝার সহজ কৌশল",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-12/107533f9-ded0-43d2-b924-847696a600ab/_SY_7036.JPG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "3106bc1427": {
+   "id": "3106bc1427",
+   "event": "ডিএনসিসি কাপের উদ্বোধনে গ্যাস বেলুন বিস্ফোরণ",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/capital/2b17rjdfp7",
+     "title": "ডিএনসিসি কাপের উদ্বোধনে গ্যাস বেলুন বিস্ফোরণ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/6db2g2zn/DNCC-Firecrackers.JPG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "b70d619bea": {
+   "id": "b70d619bea",
+   "event": "সীমান্তে এ হামলা পূর্বপরিকল্পিত: বিজিবি মহাপরিচালক",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/5p3nmz8j1y",
+     "title": "সীমান্তে এ হামলা পূর্বপরিকল্পিত: বিজিবি মহাপরিচালক",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/zif8uce8/BGB.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "b7b52b995e": {
+   "id": "b7b52b995e",
+   "event": "কুমিল্লায় ৭২ ঘণ্টায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের ৭৭ নেতা-কর্মী আটক",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/us72p89vf8",
+     "title": "কুমিল্লায় ৭২ ঘণ্টায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ৭৭ নেতা-কর্মী আটক",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/56z113dt/cumilla.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "5e74bdce64": {
+   "id": "5e74bdce64",
+   "event": "বান্দরবানে নিখোঁজ বিজিবি সদস্য মোফাজ্জালের বেঁচে ফেরার প্রার্থনায় পরিবার",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "ittefaq",
+     "name": "ইত্তেফাক",
+     "url": "https://www.ittefaq.com.bd/824515/%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%87%E0%A6%BE%E0%A6%81%E0%A6%9C-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%AE%E0%A7%8B%E0%A6%AB%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%87%E0%A6%81%E0%A6%9A%E0%A7%87",
+     "title": "বান্দরবানে নিখোঁজ বিজিবি সদস্য মোফাজ্জালের বেঁচে ফেরার প্রার্থনায় পরিবার",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "bff0be63fa": {
+   "id": "bff0be63fa",
+   "event": "মোস্তাফিজের দুর্দান্ত বোলিংয়ে শুরুতেই ৪ উইকেট নেই প্রোটিয়াদের",
+   "region": "জাতীয়",
+   "category": "খেলাধুলা",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "ittefaq",
+     "name": "ইত্তেফাক",
+     "url": "https://www.ittefaq.com.bd/824514/%E0%A6%AE%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AC%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A6%82%E0%A7%9F%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81%E0%A6%A4%E0%A7%87%E0%A6%87-%E0%A7%AA-%E0%A6%89%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%A8%E0%A7%87%E0%A6%87",
+     "title": "মোস্তাফিজের দুর্দান্ত বোলিংয়ে শুরুতেই ৪ উইকেট নেই প্রোটিয়াদের",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "bb99b80810": {
+   "id": "bb99b80810",
+   "event": "রাজধানীতে পুলিশের গাড়িতে ককটেল নিক্ষেপের সময় বিস্ফোরণে যুবক আহত",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3987336",
+     "title": "রাজধানীতে পুলিশের গাড়িতে ককটেল নিক্ষেপের সময় বিস্ফোরণে যুবক আহত",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "a972f35fec": {
+   "id": "a972f35fec",
+   "event": "এবার মিডিয়া কাপ ক্রিকেটের ঘোষণা এবিজি চেয়ারম্যানের",
+   "region": "জাতীয়",
+   "category": "খেলাধুলা",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/এবার-মিডিয়া-কাপ-ক্রিকেটের-ঘোষণা-এবিজি-চেয়ারম্যানের",
+     "title": "এবার মিডিয়া কাপ ক্রিকেটের ঘোষণা এবিজি চেয়ারম্যানের",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/6faaa25e-5c45-4188-a987-ef5b616756b1-m4tnj6.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "a07a973cb4": {
+   "id": "a07a973cb4",
+   "event": "বান্দরবানে নিহত ৩ বিজিবি সদস্যের লাশ ঢামেক মর্গে, রাতে ময়নাতদন্ত",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/বান্দরবানে-নিহত-৩-বিজিবি-সদস্যের-লাশ-ঢামেক-মর্গে-রাতে-ময়নাতদন্ত",
+     "title": "বান্দরবানে নিহত ৩ বিজিবি সদস্যের লাশ ঢামেক মর্গে, রাতে ময়নাতদন্ত",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/d7b31322-36f7-474f-a953-a1772a4b4ad5-jEXNKx.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "eef44aea27": {
+   "id": "eef44aea27",
+   "event": "আটটি পরিবারের বুকভরা কান্না, মায়ের ডাকের সংগ্রাম",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 3,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://npbnews.com/opinion/63942",
+     "title": "আটটি পরিবারের বুকভরা কান্না, মায়ের ডাকের সংগ্রাম",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-04T13:14:08Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
   "main": {
    "day": "2026-12-04",
    "posted": {
-    "total": 6,
+    "total": 7,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 6
+    "any": 7
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
    "day": "2026-12-04",
    "posted": {
-    "total": 1,
+    "total": 2,
     "regional": 0,
-    "national": 1,
+    "national": 2,
     "business": 0,
     "any": 0
    },
@@ -7981,8 +8368,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-04",
-   "req": 53,
-   "tok": 179557,
+   "req": 54,
+   "tok": 184464,
    "cool_until": null
   },
   "mistral-small": {
@@ -7993,8 +8380,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-04",
-   "req": 20,
-   "tok": 82706,
+   "req": 21,
+   "tok": 87449,
    "cool_until": null
   },
   "groq-qwen": {
@@ -8004,8 +8391,8 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-04T12:53:18Z",
- "last_global_post": "2026-12-04T10:28:22Z",
+ "last_scan": "2026-12-04T13:13:46Z",
+ "last_global_post": "2026-12-04T13:16:01Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -8019,27 +8406,9 @@
  "awaiting_edit": null,
  "ig_today": {
   "day": "2026-12-04",
-  "n": 6
+  "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-02T22:19:10Z",
-   "story": "fa57eb67b9",
-   "what": "needs_review",
-   "why": "সিআরপিডি সনদের ২০ বছর, এখনো উপেক্ষিত রাজনৈতিক অধিকার | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-02T22:19:52Z",
-   "story": "fa57eb67b9",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-02T22:21:59Z",
-   "story": "d6165f8f66",
-   "what": "needs_review",
-   "why": "সৌদি আরব ২০২৭ সালের হজ নিবন্ধন কার্যক্রম শুরু করেছে | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-02T22:22:43Z",
    "story": "d6165f8f66",
@@ -9443,6 +9812,102 @@
    "story": "ce007544bc",
    "what": "অনুমোদন",
    "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "f09171af1e",
+   "what": "queued",
+   "why": "ডুমুরিয়ায় নিখোঁজ শিশুর মরদেহ খড়ের গাদার নিচে পাওয়া | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "b5902b7d00",
+   "what": "queued",
+   "why": "করাচিতে জন্ম, জেমসের সঙ্গে সংসার, তারপর কোথায় হারালেন চাঁদনী | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "a039026219",
+   "what": "queued",
+   "why": "বীর প্রতীক খেতাবের কথা জানতেন না তারাবানু, জানলেন ২২ বছর পর | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "a890278d00",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): ককলিয়ার ইমপ্ল্যান্ট বা বায়োনিক কান কী, সুবিধা–অসুবিধা জানুন"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "6a1465ef43",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): শিশুর মন বোঝার সহজ কৌশল"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "3106bc1427",
+   "what": "queued",
+   "why": "ডিএনসিসি কাপের উদ্বোধনে গ্যাস বেলুন বিস্ফোরণ | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "b70d619bea",
+   "what": "queued",
+   "why": "সীমান্তে এ হামলা পূর্বপরিকল্পিত: বিজিবি মহাপরিচালক | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "b7b52b995e",
+   "what": "queued",
+   "why": "কুমিল্লায় ৭২ ঘণ্টায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের ৭৭ নেতা-কর্মী আটক | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "5e74bdce64",
+   "what": "queued",
+   "why": "বান্দরবানে নিখোঁজ বিজিবি সদস্য মোফাজ্জালের বেঁচে ফেরার প্রার্থনায় পরিবার | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "bff0be63fa",
+   "what": "queued",
+   "why": "মোস্তাফিজের দুর্দান্ত বোলিংয়ে শুরুতেই ৪ উইকেট নেই প্রোটিয়াদের | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "bb99b80810",
+   "what": "queued",
+   "why": "রাজধানীতে পুলিশের গাড়িতে ককটেল নিক্ষেপের সময় বিস্ফোরণে যুবক আহত | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "a972f35fec",
+   "what": "queued",
+   "why": "এবার মিডিয়া কাপ ক্রিকেটের ঘোষণা এবিজি চেয়ারম্যানের | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "a07a973cb4",
+   "what": "queued",
+   "why": "বান্দরবানে নিহত ৩ বিজিবি সদস্যের লাশ ঢামেক মর্গে, রাতে ময়নাতদন্ত | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-04T13:14:08Z",
+   "story": "eef44aea27",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): আটটি পরিবারের বুকভরা কান্না, মায়ের ডাকের সংগ্রাম"
+  },
+  {
+   "t": "2026-12-04T13:15:29Z",
+   "story": "c1c2a34899",
+   "what": "ওয়েভ শুরু",
+   "why": "সীমান্তে ২০ সন্ত্রাসীর বিরুদ্ধে দুই ঘণ্টা লড়াই করেন পাঁচ সেনা-বিজিবি → main, khulna"
+  },
+  {
+   "t": "2026-12-04T13:15:58Z",
+   "story": "c1c2a34899",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_934.html"
   }
  ],
  "errors": [
@@ -9489,14 +9954,23 @@
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-02T23:06:58Z"
  },
- "waves": [],
- "next_wave_at": "2026-12-04T13:15:13Z",
+ "waves": [
+  {
+   "sid": "c1c2a34899",
+   "page": "khulna",
+   "kind": "national",
+   "at": "2026-12-04T13:21:09Z",
+   "tries": 0
+  }
+ ],
+ "next_wave_at": "2026-12-04T13:56:29Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
    "বান্দরবানে কেএনএফ গুলিবর্ষণে তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
    "মেহেরপুরে মাদ্রাসার দুই শিক্ষককে ধর্ষণের অভিযোগে মামলা দাখিল",
-   "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু"
+   "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু",
+   "বান্দরবান হাতিছড়া সীমান্তে কেএনএফ-কেএনএ হামলায় এক সেনা নিহত"
   ],
   "khulna": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার"
