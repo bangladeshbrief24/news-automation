@@ -103,6 +103,7 @@ DEFAULT_STATE = {
     "decisions": [],
     "errors": [],
     "waves": [],
+    "posted_log": {},
     "next_wave_at": None,
     "source_feeds": {},
 }
@@ -153,6 +154,29 @@ def remember(line: str):
 def memory_tail(n=12):
     lines = [l for l in read_text(MEMORY_FILE).splitlines() if l.strip()]
     return "\n".join(lines[-n:])
+
+
+_DASHES = dict.fromkeys(map(ord, "\u2010\u2011\u2012\u2015\u2043\u058a\ufe58\ufe63\uff0d"), "-")
+_DROP = dict.fromkeys(map(ord, "\u00ad\u200b\u2060\ufeff\u200e\u200f\u202a\u202b\u202c\u202d\u202e"), None)
+_SPACES = dict.fromkeys(map(ord, "\u00a0\u2007\u2009\u200a\u202f\u3000"), " ")
+
+
+def clean_text(s):
+    """Replace look-alike hyphens and remove invisible/odd characters (they show as boxes on the photocard)."""
+    if not s:
+        return s
+    return str(s).translate(_DASHES).translate(_DROP).translate(_SPACES)
+
+
+POST_FLAG = "/tmp/bb24_posted"
+
+
+def mark_posted():
+    """Tell the workflow loop that something was published, so it commits the state right away."""
+    try:
+        open(POST_FLAG, "w").close()
+    except Exception:
+        pass
 
 
 def jitter(lo, hi):

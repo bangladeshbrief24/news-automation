@@ -53,8 +53,24 @@ def blog_html(headline, paragraphs, photo_url, source_names, show_source=True):
     return "\n".join(parts)
 
 
+def blogger_find(title, tok):
+    """An existing post with exactly this title (so a lost state can never create a second blog post)."""
+    try:
+        r = requests.get(f"https://www.googleapis.com/blogger/v3/blogs/{core.env('BLOG_ID')}/posts/search",
+                         params={"q": title, "maxResults": 5}, headers={"Authorization": "Bearer " + tok}, timeout=40)
+        for it in r.json().get("items", []):
+            if (it.get("title") or "").strip() == title.strip():
+                return it.get("url")
+    except Exception as e:
+        core.log("blogger find failed", e)
+    return None
+
+
 def blogger_post(title, content, labels):
     tok = _blogger_token()
+    old = blogger_find(title, tok)
+    if old:
+        return old
     r = requests.post(f"https://www.googleapis.com/blogger/v3/blogs/{core.env('BLOG_ID')}/posts/", timeout=60,
                       headers={"Authorization": "Bearer " + tok},
                       json={"kind": "blogger#post", "title": title, "content": content, "labels": labels})

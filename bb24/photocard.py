@@ -36,6 +36,36 @@ def _text_w(draw, text, font):
     return draw.textlength(text, font=font)
 
 
+_CMAP = None
+
+
+def _supported(text):
+    """Drop characters the Ekush font cannot draw (they would appear as empty boxes)."""
+    global _CMAP
+    text = core_clean(text)
+    if _CMAP is None:
+        try:
+            from fontTools.ttLib import TTFont
+            _CMAP = set(TTFont(FONT).getBestCmap().keys())
+        except Exception:
+            _CMAP = False
+    if not _CMAP:
+        return text
+    keep = []
+    for ch in text:
+        o = ord(ch)
+        if o in _CMAP or ch in " \u200c\u200d":
+            keep.append(ch)
+        elif ch.isspace():
+            keep.append(" ")
+    return "".join(keep)
+
+
+def core_clean(text):
+    from . import core
+    return core.clean_text(text)
+
+
 def _tokens(headline, highlights):
     """Split headline into words, marking those inside a highlighted phrase."""
     words = headline.split()
@@ -66,14 +96,18 @@ def _tokens(headline, highlights):
             if best >= 0.6:
                 for j in range(bi, bi + n):
                     marks[j] = True
+    limit = max(2, int(len(words) * 0.5))
+    if sum(marks) > limit:  # too much yellow looks wrong: keep the first marked words only
+        seen = 0
+        for i, m in enumerate(marks):
+            if m:
+                seen += 1
+                if seen > limit:
+                    marks[i] = False
     if not any(marks) and len(words) >= 4:
-        head = 0
-        for i, w in enumerate(words[:5]):
-            if w.endswith(","):
-                head = i + 1
-                break
-        k = head if 1 <= head <= 4 else 2
-        for j in range(k):
+        # fallback like the owner's samples: the place (first word) + the closing key words
+        marks[0] = True
+        for j in range(max(1, len(words) - 2), len(words)):
             marks[j] = True
     return list(zip(words, marks))
 
@@ -145,7 +179,9 @@ def make_card(photo_bytes, headline, highlights=None, date_line1="", date_line2=
 
     # headline: biggest font that fits in <= 3 lines
     hx0, hy0, hx1, hy1 = HEAD_BOX
-    toks = _tokens(headline.strip(), highlights)
+    headline = _supported(headline).strip()
+    highlights = [_supported(h).strip() for h in (highlights or []) if h]
+    toks = _tokens(headline, highlights)
     chosen = None
     for size in range(64, 33, -2):
         font = _font(size)

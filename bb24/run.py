@@ -99,7 +99,7 @@ def prepare(st, story, settings):
 
 # ----------------------------------------------------------------- publishing one story to one page
 def make_caption(st, settings, page, draft, ig=False, blog=None):
-    head = editor.apply_word_replace(draft["headline"], st)
+    head = core.clean_text(editor.apply_word_replace(draft["headline"], st))
     tags = list(settings.get("fixed_hashtags", [])) + page.get("extra_tags", []) + draft.get("hashtags", [])
     seen, out = set(), []
     for t in tags:
@@ -120,6 +120,42 @@ def build_card(st, settings, story, photo):
     return photocard.to_jpeg(png)
 
 
+class Skip(Exception):
+    pass
+
+
+def _norm(t):
+    import re
+    return re.sub(r"[^\w]+", " ", core.clean_text(t or "")).strip().lower()
+
+
+def _similar(a, b):
+    import difflib
+    a, b = _norm(a), _norm(b)
+    if not a or not b:
+        return False
+    return a == b or difflib.SequenceMatcher(None, a, b).ratio() >= 0.72
+
+
+def already_on_page(st, page, token, headline):
+    """True when this page already carries this news: checks our own log AND the page itself,
+    so a restart that lost the state can never post the same news twice."""
+    for h in st.setdefault("posted_log", {}).get(page["key"], []):
+        if _similar(h, headline):
+            return True
+    if token:
+        try:
+            import requests
+            r = requests.get(f"{publish.GRAPH}/{page['id']}/posts",
+                             params={"fields": "message", "limit": 30, "access_token": token}, timeout=40)
+            for it in r.json().get("data", []):
+                if _similar((it.get("message") or "").split("\n")[0], headline):
+                    return True
+        except Exception as e:
+            core.log("page duplicate check failed", e)
+    return False
+
+
 def post_to_page(st, settings, story, page, kind, tokens):
     dry = st["controls"]["dry_run"]
     prepare(st, story, settings)
@@ -138,6 +174,10 @@ def post_to_page(st, settings, story, page, kind, tokens):
     token = tokens.get(page["id"])
     if not token:
         raise RuntimeError(f"{page['name']}: পেজ টোকেন পাওয়া যায়নি (FB_PAGES_RAW)")
+    if already_on_page(st, page, token, d["headline"]):
+        story.setdefault("posted_pages", []).append(page["key"])
+        core.decide(st, story["id"], "ডুপ্লিকেট এড়ানো", f"{page['name']}-এ এই খবর আগেই আছে")
+        raise Skip()
     if not story.get("blog"):
         blog_photo = publish.cloud_upload(photo, "photo")
         content = publish.blog_html(d["headline"], d["paragraphs"], blog_photo,
@@ -152,7 +192,11 @@ def post_to_page(st, settings, story, page, kind, tokens):
     fb_link, published = publish.fb_check(post_id, token)
     story.setdefault("posted_pages", []).append(page["key"])
     story.setdefault("fb_links", {})[page["key"]] = fb_link
+    log = st.setdefault("posted_log", {}).setdefault(page["key"], [])
+    log.append(d["headline"])
+    del log[:-60]
     core.save_state(st)
+    core.mark_posted()
     comment_ok = True
     for attempt in range(2):
         try:
@@ -324,6 +368,10 @@ def run(argv):
             st["last_global_post"] = core.iso(core.now())
             if not ctl["ramp_start"] and not ctl["dry_run"]:
                 ctl["ramp_start"] = core.today_bd()
+            core.save_state(st)
+        except Skip:
+            st["waves"].remove(w)
+            scheduler.refund(st, page, w["kind"])
             core.save_state(st)
         except Hold as h:
             scheduler.cancel_story_items(st, story["id"])

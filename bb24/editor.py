@@ -146,7 +146,7 @@ def write(st, story, texts, instruction=None):
         f"ঘটনা: {story['event']}\nএলাকা: {story['region']}\n\n{src}\n\n"
         + (f"সম্পাদকের বিশেষ নির্দেশ: {instruction}\n\n" if instruction else "")
         + "উপরের সূত্র থেকে নিজের ভাষায় নতুন করে সংবাদ লেখো। শুধু JSON দাও:\n"
-        '{"headline":"সর্বোচ্চ ১২ শব্দ","highlights":["শিরোনামের ১-২টি মূল অংশ, শিরোনাম থেকে হুবহু"],'
+        '{"headline":"৭-১১ শব্দের পূর্ণাঙ্গ সংবাদ-শিরোনাম (শিরোনাম-নীতিমালা মেনে)","highlights":["শিরোনাম থেকে হুবহু ২-৩টি অংশ: ১) স্থান বা মূল বিষয় (১ শব্দ), ২) মূল ঘটনা/ফল/সংখ্যা (১-৩ শব্দ); শিরোনামের অর্ধেকের বেশি নয়"],'
         '"paragraphs":["৪-৭টি অনুচ্ছেদ, প্রতিটি ২-৩ বাক্য"],'
         '"topic_labels":["' + "|".join(TOPICS) + ' থেকে ১-৩টি"],'
         '"hashtags":["ঘটনার সঙ্গে মেলে এমন ২টি হ্যাশট্যাগ (স্থান/প্রতিষ্ঠান/বিষয়), স্পেস ছাড়া"],'
@@ -154,16 +154,17 @@ def write(st, story, texts, instruction=None):
         '"unclear":["সূত্রগুলোর মধ্যে অমিল বা অস্পষ্ট তথ্য, নইলে খালি"],'
         '"image_has_logo_risk":false}\n'
         "সূত্রগুলোর বাক্য হুবহু নেবে না। সূত্রের সঙ্গে সংখ্যা, নাম, স্থান, সময় মিলিয়ে নিও। "
-        "সূত্রে যা নেই তা লিখলে added_facts-এ অবশ্যই জানাবে।"
+        "সূত্রে যা নেই তা লিখলে added_facts-এ অবশ্যই জানাবে। "
+        "শিরোনাম অবশ্যই ছাপা পত্রিকার মতো ব্যাকরণসম্মত পূর্ণাঙ্গ হবে (নিচের নীতিমালা দেখো), কথ্য বা ভাঙা বাক্য নয়।"
     )
     res = llm.ask(st, "write", _system(), user, max_tokens=2000, temperature=0.4)
     paras = [core.strip_tags(p) for p in res.get("paragraphs", []) if core.strip_tags(p)]
     if not res.get("headline") or not paras:
         raise llm.LLMError("write: empty draft")
     return {
-        "headline": core.strip_tags(res["headline"]).strip(" .।"),
-        "highlights": [h for h in res.get("highlights", []) if isinstance(h, str)][:2],
-        "paragraphs": paras,
+        "headline": core.clean_text(core.strip_tags(res["headline"])).strip(" .।"),
+        "highlights": [core.clean_text(h) for h in res.get("highlights", []) if isinstance(h, str)][:3],
+        "paragraphs": [core.clean_text(p) for p in paras],
         "topic_labels": [t for t in res.get("topic_labels", []) if t in TOPICS][:3],
         "hashtags": [x for x in (_valid_tag(t) for t in res.get("hashtags", [])) if x][:2],
         "added_facts": [a for a in res.get("added_facts", []) if a],
@@ -179,7 +180,7 @@ def check(st, draft, texts):
         + "\n\nখসড়া শিরোনাম: " + draft["headline"] + "\nখসড়া:\n" + "\n".join(draft["paragraphs"])
         + "\n\nশুধু JSON: {\"pass\":true/false,\"issues\":[\"সমস্যা\"]}\n"
         "pass=false হবে যদি: খসড়ায় এমন তথ্য/নাম/সংখ্যা/সময়/স্থান থাকে যা সূত্রে নেই বা সূত্রের সঙ্গে মেলে না; "
-        "অভিযোগকে নিশ্চিত তথ্য বলা হয়; শিরোনাম লেখার সঙ্গে না মিললে; সূত্রের বাক্য প্রায় হুবহু কপি; "
+        "অভিযোগকে নিশ্চিত তথ্য বলা হয়; শিরোনাম লেখার সঙ্গে না মিললে; শিরোনাম ভাঙা, অসম্পূর্ণ, ব্যাকরণ-ভুল বা অস্বাভাবিক হলে (যেমন 'দগ্ধ দুই নারী মারা'; ঠিক রূপ: 'দগ্ধ দুই নারীর মৃত্যু'); সূত্রের বাক্য প্রায় হুবহু কপি; "
         "ভুক্তভোগীর পরিচয় প্রকাশ। ছোটখাটো শব্দ-পছন্দ নিয়ে আপত্তি নয়।"
     )
     res = llm.ask(st, "check", _system(), user, max_tokens=900, temperature=0.1)
@@ -197,11 +198,11 @@ def revise(st, story, draft, instruction):
     res = llm.ask(st, "write", _system(), user, max_tokens=1800, temperature=0.2)
     new = dict(draft)
     if res.get("headline"):
-        new["headline"] = core.strip_tags(res["headline"]).strip(" .।")
+        new["headline"] = core.clean_text(core.strip_tags(res["headline"])).strip(" .।")
     if res.get("paragraphs"):
-        new["paragraphs"] = [core.strip_tags(p) for p in res["paragraphs"] if core.strip_tags(p)]
+        new["paragraphs"] = [core.clean_text(core.strip_tags(p)) for p in res["paragraphs"] if core.strip_tags(p)]
     if res.get("highlights"):
-        new["highlights"] = [h for h in res["highlights"] if isinstance(h, str)][:2]
+        new["highlights"] = [core.clean_text(h) for h in res["highlights"] if isinstance(h, str)][:3]
     tags = [x for x in (_valid_tag(t) for t in res.get("hashtags", [])) if x][:2]
     if tags:
         new["hashtags"] = tags
