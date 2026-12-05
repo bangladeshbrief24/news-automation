@@ -1,0 +1,113 @@
+name: AI provider test
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test every AI key on a real Bengali news task, send the report to Telegram
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          BLUESMINDS_API_KEY: ${{ secrets.BLUESMINDS_API_KEY }}
+          BLUESMINDS_BASE_URL: ${{ secrets.BLUESMINDS_BASE_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 - <<'PY'
+          import os, json, re, time, urllib.request, urllib.error
+          E = os.environ.get
+          SYSTEM = "তুমি একজন অভিজ্ঞ বাংলাদেশি সংবাদ-সম্পাদক। শুধু JSON উত্তর দেবে।"
+          FACTS = ("খুলনার সোনাডাঙ্গা এলাকায় আজ সকালে একটি আবাসিক ভবনে গ্যাস সিলিন্ডার বিস্ফোরণে তিনজন আহত হয়েছেন। "
+                   "তাঁদের মধ্যে একজন নারী। আহতদের খুলনা মেডিকেল কলেজ হাসপাতালে ভর্তি করা হয়েছে। "
+                   "ফায়ার সার্ভিসের দুটি ইউনিট প্রায় ৪০ মিনিটের চেষ্টায় আগুন নিয়ন্ত্রণে আনে। "
+                   "ফায়ার সার্ভিসের কর্মকর্তা বলেন, বিস্ফোরণের কারণ খতিয়ে দেখা হচ্ছে।")
+          PROMPT = ("নিচের তথ্য থেকে দৈনিক পত্রিকার মতো একটি সংবাদ লেখো। শিরোনাম ৭-১১ শব্দের, ব্যাকরণসম্মত (যেমন: 'ঢাকায় সিলিন্ডার বিস্ফোরণে দগ্ধ দুই নারীর মৃত্যু')। "
+                    "কোনো তথ্য যোগ করবে না। শুধু JSON: {\"headline\":\"\",\"paragraphs\":[\"\",\"\",\"\"]}\n\nতথ্য: " + FACTS)
+          def call(url, key, model, extra=None):
+              body = {"model": model, "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": PROMPT}],
+                      "max_tokens": 900, "temperature": 0.3}
+              if extra: body.update(extra)
+              req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
+                  "Authorization": "Bearer " + key, "Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
+              t0 = time.time()
+              try:
+                  with urllib.request.urlopen(req, timeout=120) as r:
+                      d = json.loads(r.read())
+                      rl = {k: v for k, v in r.headers.items() if "ratelimit" in k.lower() and ("remaining" in k.lower() or "limit" in k.lower())}
+                      return True, d["choices"][0]["message"]["content"] or "", round(time.time() - t0, 1), rl, ""
+              except urllib.error.HTTPError as e:
+                  try: m = e.read().decode()[:220]
+                  except Exception: m = ""
+                  return False, "", round(time.time() - t0, 1), {}, "HTTP %s %s" % (e.code, m)
+              except Exception as e:
+                  return False, "", round(time.time() - t0, 1), {}, str(e)[:160]
+          def grade(text):
+              m = re.search(r"\{.*\}", text, re.S)
+              if not m: return "JSON নয়", "", 0
+              try: j = json.loads(m.group(0))
+              except Exception: return "JSON ভাঙা", "", 0
+              h = (j.get("headline") or "").strip()
+              body = " ".join(j.get("paragraphs") or [])
+              score, notes = 0, []
+              bn = sum(1 for c in h + body if "ঀ" <= c <= "৿")
+              tot = max(1, sum(1 for c in h + body if not c.isspace()))
+              if bn / tot > 0.8: score += 2
+              else: notes.append("বাংলা কম")
+              if 4 <= len(h.split()) <= 14: score += 1
+              else: notes.append("শিরোনাম দৈর্ঘ্য")
+              facts = sum(1 for k in ["সোনাডাঙ্গা", "তিনজন", "খুলনা মেডিকেল", "ফায়ার সার্ভিস", "৪০"] if k in body + h or (k == "তিনজন" and ("৩" in body or "3 " in body)))
+              score += facts
+              extra_num = [n for n in re.findall(r"[০-৯0-9]+", body) if n not in ("৪০", "40", "৩", "3", "২", "2", "১", "1")]
+              if extra_num: notes.append("অতিরিক্ত সংখ্যা: " + ",".join(extra_num[:3])); score -= 2
+              return ("ভালো" if score >= 7 else "মোটামুটি" if score >= 5 else "দুর্বল") + " (%d/8)%s" % (score, (" ⚠ " + "; ".join(notes)) if notes else ""), h, score
+          tests = []
+          def add(name, url, key, model, extra=None, needs=None):
+              tests.append((name, url, key, model, extra))
+          if E("GROQ_API_KEY"):
+              add("Groq gpt-oss-120b", "https://api.groq.com/openai/v1/chat/completions", E("GROQ_API_KEY"), "openai/gpt-oss-120b", {"reasoning_effort": "low"})
+          if E("GEMINI_API_KEY"):
+              add("Gemini 3.5 Flash", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), "gemini-3.5-flash")
+              add("Gemini 3.5 Flash-Lite", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), "gemini-3.5-flash-lite")
+          if E("OPENROUTER_API_KEY"):
+              add("OpenRouter gpt-oss-120b:free", "https://openrouter.ai/api/v1/chat/completions", E("OPENROUTER_API_KEY"), "openai/gpt-oss-120b:free")
+          if E("MISTRAL_API_KEY"):
+              add("Mistral small", "https://api.mistral.ai/v1/chat/completions", E("MISTRAL_API_KEY"), "mistral-small-latest")
+          if E("COHERE_API_KEY"):
+              add("Cohere command-a", "https://api.cohere.ai/compatibility/v1/chat/completions", E("COHERE_API_KEY"), "command-a-03-2025")
+          if E("ZAI_API_KEY"):
+              add("Z.AI glm-4.5-flash", "https://api.z.ai/api/paas/v4/chat/completions", E("ZAI_API_KEY"), "glm-4.5-flash", {"thinking": {"type": "disabled"}})
+              add("Z.AI glm-4.7-flash", "https://api.z.ai/api/paas/v4/chat/completions", E("ZAI_API_KEY"), "glm-4.7-flash", {"thinking": {"type": "disabled"}})
+          if E("CLOUDFLARE_API_TOKEN") and E("CLOUDFLARE_ACCOUNT_ID"):
+              u = "https://api.cloudflare.com/client/v4/accounts/%s/ai/v1/chat/completions" % E("CLOUDFLARE_ACCOUNT_ID")
+              add("Cloudflare gpt-oss-120b", u, E("CLOUDFLARE_API_TOKEN"), "@cf/openai/gpt-oss-120b")
+              add("Cloudflare llama-3.3-70b", u, E("CLOUDFLARE_API_TOKEN"), "@cf/meta/llama-3.3-70b-instruct-fp8-fast")
+          if E("NVIDIA_API_KEY"):
+              add("NVIDIA gpt-oss-120b", "https://integrate.api.nvidia.com/v1/chat/completions", E("NVIDIA_API_KEY"), "openai/gpt-oss-120b")
+          if E("BLUESMINDS_API_KEY") and E("BLUESMINDS_BASE_URL"):
+              add("Bluesminds gpt-4o-mini", E("BLUESMINDS_BASE_URL").rstrip("/") + "/chat/completions", E("BLUESMINDS_API_KEY"), "gpt-4o-mini")
+          missing = [n for n, k in [("GROQ_API_KEY","Groq"),("GEMINI_API_KEY","Gemini"),("OPENROUTER_API_KEY","OpenRouter"),("MISTRAL_API_KEY","Mistral"),("COHERE_API_KEY","Cohere"),("ZAI_API_KEY","Z.AI"),("CLOUDFLARE_API_TOKEN","Cloudflare"),("NVIDIA_API_KEY","NVIDIA")] if not E(n)]
+          lines = []
+          for name, url, key, model, extra in tests:
+              ok, text, secs, rl, err = call(url, key, model, extra)
+              if not ok:
+                  lines.append("❌ %s — %s" % (name, err))
+              else:
+                  g, h, sc = grade(text)
+                  lines.append("✅ %s — %ss — %s\n   শিরোনাম: %s%s" % (name, secs, g, h, ("\n   সীমা: " + ", ".join("%s=%s" % kv for kv in list(rl.items())[:3])) if rl else ""))
+          if missing:
+              lines.append("— চাবি বসানো নেই: " + ", ".join(missing))
+          text = "AI প্রোভাইডার পরীক্ষা (একই সংবাদ-কাজ):\n\n" + "\n\n".join(lines)
+          print(text)
+          for i in range(0, len(text), 3800):
+              req = urllib.request.Request("https://api.telegram.org/bot%s/sendMessage" % E("TELEGRAM_BOT_TOKEN"),
+                  data=json.dumps({"chat_id": E("TELEGRAM_CHAT_ID"), "text": text[i:i+3800]}).encode(), headers={"Content-Type": "application/json"})
+              urllib.request.urlopen(req, timeout=30).read()
+          PY
