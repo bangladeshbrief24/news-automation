@@ -25260,7 +25260,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T19:05:27Z",
+   "wave_at": "2026-12-05T19:15:41Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25828,12 +25828,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-05T06:09:07Z",
-   "story": "a99b10a226",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): ব্র্যাকে নিয়োগ বিজ্ঞপ্তি, আবেদন করবেন যেভাবে"
-  },
   {
    "t": "2026-12-05T06:09:07Z",
    "story": "b9660aab3e",
@@ -27327,13 +27321,15 @@
    "story": "ea97fb30e7",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় নারীর রাজনৈতিক অংশগ্রহণ ও নেতৃত্ব বিষয়ক সংলাপ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T19:15:41Z",
+   "story": "ea97fb30e7",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় নারীর রাজনৈতিক অংশগ্রহণ ও নেতৃত্ব বিষয়ক সংলাপ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-04T23:57:55Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-04T23:58:48Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27388,6 +27384,10 @@
   },
   {
    "t": "2026-12-05T19:05:29Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T19:15:42Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27501,7 +27501,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T19:15:29Z",
+ "main_next_at": "2026-12-05T19:25:42Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
