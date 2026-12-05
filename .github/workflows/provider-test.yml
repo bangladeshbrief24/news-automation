@@ -74,10 +74,11 @@ jobs:
           if E("GROQ_API_KEY"):
               add("Groq gpt-oss-120b", "https://api.groq.com/openai/v1/chat/completions", E("GROQ_API_KEY"), "openai/gpt-oss-120b", {"reasoning_effort": "low"})
           if E("GEMINI_API_KEY"):
-              add("Gemini 2.5 Flash", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), "gemini-2.5-flash")
-              add("Gemini 2.5 Flash-Lite", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), "gemini-2.5-flash-lite")
+              add("Gemini 3.5 Flash", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), "gemini-3.5-flash")
+              add("Gemini 3.5 Flash-Lite", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), "gemini-3.5-flash-lite")
           if E("OPENROUTER_API_KEY"):
-              add("OpenRouter gpt-oss-120b:free", "https://openrouter.ai/api/v1/chat/completions", E("OPENROUTER_API_KEY"), "openai/gpt-oss-120b:free")
+              for m in ["meta-llama/llama-3.3-70b-instruct:free", "openai/gpt-oss-20b:free", "qwen/qwen3-next-80b-a3b-instruct:free", "google/gemma-3-27b-it:free", "mistralai/mistral-small-3.2-24b-instruct:free"]:
+                  add("OpenRouter " + m, "https://openrouter.ai/api/v1/chat/completions", E("OPENROUTER_API_KEY"), m)
           if E("MISTRAL_API_KEY"):
               add("Mistral small", "https://api.mistral.ai/v1/chat/completions", E("MISTRAL_API_KEY"), "mistral-small-latest")
           if E("COHERE_API_KEY"):
