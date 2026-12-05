@@ -21926,7 +21926,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T22:15:11Z",
+   "wave_at": "2026-12-05T22:25:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26209,12 +26209,6 @@
  "decisions": [
   {
    "t": "2026-12-05T07:10:01Z",
-   "story": "9a1b48e147",
-   "what": "queued",
-   "why": "অস্ট্রেলিয়ায় বাংলাদেশিদের স্থায়ী বসবাসের আবেদন | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-05T07:10:01Z",
    "story": "48ba652d37",
    "what": "queued",
    "why": "জেলা ফুটবল লিগের পুনরায় আলোচনা | সূত্র 1 | স্কোর 4"
@@ -27706,13 +27700,15 @@
    "story": "7694be6e81",
    "what": "মেইন পেজের পালা",
    "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T22:25:26Z",
+   "story": "7694be6e81",
+   "what": "মেইন পেজের পালা",
+   "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T19:46:58Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-05T19:57:09Z",
    "m": "AI: no provider with a key is configured"
@@ -27767,6 +27763,10 @@
   },
   {
    "t": "2026-12-05T22:15:12Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T22:25:27Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27880,7 +27880,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T22:25:12Z",
+ "main_next_at": "2026-12-05T22:35:27Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
