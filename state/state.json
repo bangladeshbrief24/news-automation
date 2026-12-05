@@ -21818,7 +21818,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T20:42:35Z",
+   "wave_at": "2026-12-05T20:52:46Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26100,12 +26100,6 @@
  "decisions": [
   {
    "t": "2026-12-05T06:49:19Z",
-   "story": "aff812e44b",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): ইবনে সিনায় ক্যারিয়ার গড়ার সুযোগ"
-  },
-  {
-   "t": "2026-12-05T06:49:19Z",
    "story": "ec9fb1de20",
    "what": "বাদ",
    "why": "স্কোর কম (3): রাজীবের বাড়িতে কবরের ঘটনা"
@@ -27597,13 +27591,15 @@
    "story": "7694be6e81",
    "what": "মেইন পেজের পালা",
    "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T20:52:46Z",
+   "story": "7694be6e81",
+   "what": "মেইন পেজের পালা",
+   "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T18:13:40Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-05T18:24:06Z",
    "m": "AI: no provider with a key is configured"
@@ -27658,6 +27654,10 @@
   },
   {
    "t": "2026-12-05T20:42:35Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T20:52:47Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27771,7 +27771,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T20:52:35Z",
+ "main_next_at": "2026-12-05T21:02:47Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
