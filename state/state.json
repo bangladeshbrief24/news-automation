@@ -1284,7 +1284,9 @@
   "https://www.ittefaq.com.bd/824567/%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%85%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%8D%E0%A6%AF%C2%A0%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC-%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A6%95%E0%A7%8D%E0%A6%B0": "2026-12-05T00:03:23Z",
   "https://www.dhakapost.com/international/503067": "2026-12-05T00:03:29Z",
   "https://timestodaybd.com/details/শনিবার-রাজধার-যেসব-মার্কেট-বন্ধ": "2026-12-05T00:03:31Z",
-  "https://timestodaybd.com/details/আজ-৪-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়": "2026-12-05T00:23:45Z"
+  "https://timestodaybd.com/details/আজ-৪-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়": "2026-12-05T00:23:45Z",
+  "https://www.dhakapost.com/national/503069": "2026-12-05T00:44:24Z",
+  "https://www.dhakapost.com/national/502919": "2026-12-05T00:44:24Z"
  },
  "candidates": {
   "5a6581267e": {
@@ -11878,9 +11880,11 @@
     }
    ],
    "created": "2026-12-04T18:19:47Z",
-   "status": "approved",
-   "posted_pages": [],
-   "blog": null,
+   "status": "published",
+   "posted_pages": [
+    "main"
+   ],
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_898.html",
    "n_sources": 1,
    "review_reason": "সংবেদনশীল: হত্যা/অপরাধ",
    "draft": {
@@ -11913,7 +11917,15 @@
     "সর্বশেষ",
     "আজকের খবর",
     "আন্তর্জাতিক"
-   ]
+   ],
+   "wave": true,
+   "planned_pages": [
+    "main"
+   ],
+   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796431298/bb24/card-1796431298.jpg",
+   "fb_links": {
+    "main": "https://www.facebook.com/122152202895085510/posts/122152275831085510"
+   }
   },
   "037aab7aaa": {
    "id": "037aab7aaa",
@@ -12599,17 +12611,69 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "0f56f2f9f5": {
+   "id": "0f56f2f9f5",
+   "event": "সশস্ত্র সংঘাতের মধ্যস্থতা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/503069",
+     "title": "সশস্ত্র সংঘাত বড় হওয়ার আগেই মধ্যস্থতায় জোর বাংলাদেশের সশস্ত্র সংঘাত ও সহিংসতা এড়াতে অসন্তোষ ও উত্তেজনা বড় আকার ধারণ করার আগেই মধ্যস্থতা শুরু করার ওপর গুরুত্ব দিয়েছে...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-05T00:44:31Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "cd09edf0f3": {
+   "id": "cd09edf0f3",
+   "event": "টেকনাফে ৩৫ লাখ টাকার ইয়াবা জব্দ",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/502919",
+     "title": "টেকনাফে ৩৫ লাখ টাকার ইয়াবা জব্দ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-05T00:44:31Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
   "main": {
    "day": "2026-12-05",
    "posted": {
-    "total": 6,
+    "total": 7,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 6
+    "any": 7
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
@@ -12705,8 +12769,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-05",
-   "req": 6,
-   "tok": 17299,
+   "req": 7,
+   "tok": 20588,
    "cool_until": null
   },
   "mistral-small": {
@@ -12728,8 +12792,8 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-05T00:23:32Z",
- "last_global_post": "2026-12-04T23:58:08Z",
+ "last_scan": "2026-12-05T00:44:09Z",
+ "last_global_post": "2026-12-05T00:42:07Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -12751,33 +12815,9 @@
  "awaiting_edit": "0370259e44",
  "ig_today": {
   "day": "2026-12-05",
-  "n": 6
+  "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-04T12:53:35Z",
-   "story": "43f8f6e8b5",
-   "what": "queued",
-   "why": "হবু স্ত্রী সংসদ সদস্য, বিয়ের আগেই সরকারি চাকরি পেলেন ভারতীয় ক্রিকেটার রিঙ্কু | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-04T12:57:05Z",
-   "story": "c1c2a34899",
-   "what": "অনুমোদন",
-   "why": "সম্পাদক"
-  },
-  {
-   "t": "2026-12-04T12:57:07Z",
-   "story": "c1c2a34899",
-   "what": "অনুমোদন",
-   "why": "সম্পাদক"
-  },
-  {
-   "t": "2026-12-04T12:57:49Z",
-   "story": "ce007544bc",
-   "what": "অনুমোদন",
-   "why": "সম্পাদক"
-  },
   {
    "t": "2026-12-04T13:14:08Z",
    "story": "f09171af1e",
@@ -14253,6 +14293,30 @@
    "story": "71821444c3",
    "what": "queued",
    "why": "গাজীপুর ও আশেপাশের এলাকায় সীমিত সময়ের বিদ্যুৎ বন্ধ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-05T00:41:32Z",
+   "story": "d70f6b23c3",
+   "what": "ওয়েভ শুরু",
+   "why": "তেলেঙ্গানায় অনলাইন জুয়ায় সর্বস্বান্ত পরিবারের মায়ের লাঠির আঘাতে ছেলের মৃত্যু → main"
+  },
+  {
+   "t": "2026-12-05T00:42:06Z",
+   "story": "d70f6b23c3",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_898.html"
+  },
+  {
+   "t": "2026-12-05T00:44:31Z",
+   "story": "0f56f2f9f5",
+   "what": "queued",
+   "why": "সশস্ত্র সংঘাতের মধ্যস্থতা | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-05T00:44:31Z",
+   "story": "cd09edf0f3",
+   "what": "queued",
+   "why": "টেকনাফে ৩৫ লাখ টাকার ইয়াবা জব্দ | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
@@ -14352,7 +14416,7 @@
   "post:main": "2026-12-02T23:06:58Z"
  },
  "waves": [],
- "next_wave_at": "2026-12-05T00:41:17Z",
+ "next_wave_at": "2026-12-05T01:26:32Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -14370,7 +14434,8 @@
    "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক",
    "স্পিকারের ভারতীয় বয়ান দাফনকে সমর্থন হেফাজতে ইসলাম",
    "বিএনপির ভুল নীতির সুযোগ নিচ্ছে আওয়ামী লীগ: মাহমুদা আলম মিতু",
-   "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
+   "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক",
+   "অনলাইন জুয়ায় ক্ষতিগ্রস্ত ছেলেকে মারধর করে মৃত্যু"
   ],
   "khulna": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
