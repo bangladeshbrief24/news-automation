@@ -25056,7 +25056,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T18:03:27Z",
+   "wave_at": "2026-12-05T18:13:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25187,7 +25187,7 @@
     }
    ],
    "created": "2026-12-05T13:55:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25624,18 +25624,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-05T06:09:07Z",
-   "story": "5cea3b1abf",
-   "what": "queued",
-   "why": "আসছে গবাদি পশু কার্ড, নাকের ছাপে শনাক্ত হবে পরিচয় | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-05T06:09:07Z",
-   "story": "c8d3cee571",
-   "what": "queued",
-   "why": "রিয়াদের দিকে ধেয়ে আসা ক্ষেপণাস্ত্র প্রতিহতের দাবি সৌদি জোটের | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-05T06:09:07Z",
    "story": "faac8a09df",
@@ -27123,13 +27111,21 @@
    "story": "ea97fb30e7",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় নারীর রাজনৈতিক অংশগ্রহণ ও নেতৃত্ব বিষয়ক সংলাপ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T18:10:16Z",
+   "story": "d9ff673d9e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-05T18:13:39Z",
+   "story": "ea97fb30e7",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় নারীর রাজনৈতিক অংশগ্রহণ ও নেতৃত্ব বিষয়ক সংলাপ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-04T23:53:14Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-04T23:54:29Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27184,6 +27180,10 @@
   },
   {
    "t": "2026-12-05T18:03:28Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T18:13:40Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27297,7 +27297,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T18:13:28Z",
+ "main_next_at": "2026-12-05T18:23:40Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
