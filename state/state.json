@@ -25392,7 +25392,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T19:46:57Z",
+   "wave_at": "2026-12-05T19:57:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25960,12 +25960,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-05T06:43:33Z",
-   "story": "c8d3cee571",
-   "what": "ওয়েভ শুরু",
-   "why": "রিয়াদের দিকে ধেয়ে আসা ক্ষেপণাস্ত্র প্রতিহতের দাবি সৌদি জোটের → main"
-  },
   {
    "t": "2026-12-05T06:43:33Z",
    "story": "c8d3cee571",
@@ -27459,13 +27453,15 @@
    "story": "ea97fb30e7",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় নারীর রাজনৈতিক অংশগ্রহণ ও নেতৃত্ব বিষয়ক সংলাপ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T19:57:08Z",
+   "story": "ea97fb30e7",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় নারীর রাজনৈতিক অংশগ্রহণ ও নেতৃত্ব বিষয়ক সংলাপ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T16:28:57Z",
-   "m": "AI: groq-qwen: HTTP 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m8w7sr60e119f7ddgzep4jb1` service tier `on_demand` on output tokens per minute (OTPM): Li"
-  },
   {
    "t": "2026-12-05T17:32:11Z",
    "m": "AI: no provider with a key is configured"
@@ -27520,6 +27516,10 @@
   },
   {
    "t": "2026-12-05T19:46:58Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T19:57:09Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27633,7 +27633,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T19:56:58Z",
+ "main_next_at": "2026-12-05T20:07:09Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
