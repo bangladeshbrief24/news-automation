@@ -25164,7 +25164,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T18:24:05Z",
+   "wave_at": "2026-12-05T18:34:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25732,12 +25732,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-05T06:09:07Z",
-   "story": "a71cb19313",
-   "what": "queued",
-   "why": "বন্দরে অস্থিরতা ও লাইটার সংকট, বাড়ছে আমদানি-রপ্তানির উদ্বেগ | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-05T06:09:07Z",
    "story": "d98ad12adf",
@@ -27231,13 +27225,15 @@
    "story": "ea97fb30e7",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় নারীর রাজনৈতিক অংশগ্রহণ ও নেতৃত্ব বিষয়ক সংলাপ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T18:34:17Z",
+   "story": "ea97fb30e7",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় নারীর রাজনৈতিক অংশগ্রহণ ও নেতৃত্ব বিষয়ক সংলাপ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-04T23:55:10Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-04T23:55:51Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27292,6 +27288,10 @@
   },
   {
    "t": "2026-12-05T18:24:06Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T18:34:18Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27405,7 +27405,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T18:34:06Z",
+ "main_next_at": "2026-12-05T18:44:18Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
