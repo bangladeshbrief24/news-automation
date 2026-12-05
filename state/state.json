@@ -12521,7 +12521,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12547,7 +12547,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12605,7 +12605,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12657,7 +12657,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12683,7 +12683,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12709,7 +12709,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12735,7 +12735,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12761,7 +12761,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12787,7 +12787,7 @@
     }
    ],
    "created": "2026-12-04T16:37:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17567,7 +17567,8 @@
    "planned_pages": [],
    "held_at": "2026-12-05T06:43:33Z",
    "review_msg": 231,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "faac8a09df": {
    "id": "faac8a09df",
