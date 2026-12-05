@@ -21902,7 +21902,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T21:44:46Z",
+   "wave_at": "2026-12-05T21:54:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26184,12 +26184,6 @@
  "decisions": [
   {
    "t": "2026-12-05T07:10:01Z",
-   "story": "c854c8300a",
-   "what": "queued",
-   "why": "রিয়াল মাদ্রিদের সঙ্গে চুক্তি নবায়ন | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-05T07:10:01Z",
    "story": "62c1bd2886",
    "what": "queued",
    "why": "মোকামতলা উপজেলা, পৌরসভা ও থানার উদ্বোধন | সূত্র 1 | স্কোর 7"
@@ -27681,13 +27675,15 @@
    "story": "7694be6e81",
    "what": "মেইন পেজের পালা",
    "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T21:54:57Z",
+   "story": "7694be6e81",
+   "what": "মেইন পেজের পালা",
+   "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T19:15:42Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-05T19:26:06Z",
    "m": "AI: no provider with a key is configured"
@@ -27742,6 +27738,10 @@
   },
   {
    "t": "2026-12-05T21:44:47Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T21:54:57Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27855,7 +27855,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T21:54:47Z",
+ "main_next_at": "2026-12-05T22:04:57Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
