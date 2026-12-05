@@ -22186,7 +22186,7 @@
     }
    ],
    "created": "2026-12-05T10:32:30Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22278,7 +22278,12 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": true,
+   "planned_pages": [
+    "main",
+    "chattogram"
+   ]
   },
   "41818b1658": {
    "id": "41818b1658",
@@ -24761,11 +24766,11 @@
   "main": {
    "day": "2026-12-05",
    "posted": {
-    "total": 11,
+    "total": 12,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 11
+    "any": 12
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
@@ -24827,8 +24832,8 @@
   "chattogram": {
    "day": "2026-12-05",
    "posted": {
-    "total": 1,
-    "regional": 0,
+    "total": 2,
+    "regional": 1,
     "national": 1,
     "business": 0,
     "any": 0
@@ -24879,9 +24884,9 @@
   },
   "groq-qwen": {
    "day": "2026-12-05",
-   "req": 22,
-   "tok": 126932,
-   "cool_until": "2026-12-05T15:03:57Z"
+   "req": 24,
+   "tok": 136420,
+   "cool_until": "2026-12-05T16:30:57Z"
   }
  },
  "last_scan": "2026-12-05T16:17:42Z",
@@ -24910,24 +24915,6 @@
   "n": 11
  },
  "decisions": [
-  {
-   "t": "2026-12-05T05:07:42Z",
-   "story": "d89faf107c",
-   "what": "queued",
-   "why": "বিয়ের পাঁচ মাসেই নতুন অতিথির অপেক্ষায় টেইলর সুইফট | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-05T05:12:08Z",
-   "story": "51a55f7e20",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-05T05:13:30Z",
-   "story": "71821444c3",
-   "what": "ওয়েভ শুরু",
-   "why": "গাজীপুর ও আশেপাশের এলাকায় সীমিত সময়ের বিদ্যুৎ বন্ধ → main, khulna"
-  },
   {
    "t": "2026-12-05T05:14:34Z",
    "story": "71821444c3",
@@ -26409,13 +26396,27 @@
    "story": "f4b6cbb9c0",
    "what": "অনুমতির জন্য আটকানো",
    "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-05T16:26:51Z",
+   "story": "3b01f00b0a",
+   "what": "ওয়েভ শুরু",
+   "why": "পার্বত্য চট্টগ্রাম শান্তিচুক্তি ছিল জাতির সাথে প্রতারণা: প্রতিরক্ষা উপদেষ্টা → main, chattogram"
+  },
+  {
+   "t": "2026-12-05T16:27:56Z",
+   "story": "3b01f00b0a",
+   "what": "সম্পাদক আপত্তি",
+   "why": "সংবেদনশীল বিষয়: খবরটি সেনাবাহিনী/বিজিবি/জাতীয় নিরাপত্তা সংক্রান্ত দাবি ও রাজনৈতিক সংঘর্ষ (শান্তিচুক্তিকে প্রতারণা বলা) নিয়ে, যা নিয়ম ৮ অনুযায়ী স্বয়ংক্রিয়ভাবে ছাপা যাবে না (sensitive=true)।; শিরোনামে 'প্রতিরক্ষা উপদেষ্টা:' বাক্যের শুরুতে ব্যবহার করা হয়েছে, যা ছাপা-সাংবাদিকতার শিরোনাম নীতিমালা"
+  },
+  {
+   "t": "2026-12-05T16:31:40Z",
+   "story": "9e56d069a0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-04T23:49:50Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-04T23:50:31Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26471,6 +26472,10 @@
   {
    "t": "2026-12-05T15:01:57Z",
    "m": "AI: groq-qwen: HTTP 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m8w7sr60e119f7ddgzep4jb1` service tier `on_demand` on output tokens per minute (OTPM): Li"
+  },
+  {
+   "t": "2026-12-05T16:28:57Z",
+   "m": "AI: groq-qwen: HTTP 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m8w7sr60e119f7ddgzep4jb1` service tier `on_demand` on output tokens per minute (OTPM): Li"
   }
  ],
  "source_feeds": {
@@ -26508,8 +26513,23 @@
   "post:main": "2026-12-02T23:06:58Z",
   "llm": "2026-12-05T15:01:57Z"
  },
- "waves": [],
- "next_wave_at": "2026-12-05T16:26:19Z",
+ "waves": [
+  {
+   "sid": "3b01f00b0a",
+   "page": "main",
+   "kind": "any",
+   "at": "2026-12-05T16:38:57Z",
+   "tries": 0
+  },
+  {
+   "sid": "3b01f00b0a",
+   "page": "chattogram",
+   "kind": "regional",
+   "at": "2026-12-05T16:33:26Z",
+   "tries": 0
+  }
+ ],
+ "next_wave_at": "2026-12-05T17:00:00Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
