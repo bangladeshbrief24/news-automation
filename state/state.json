@@ -1283,7 +1283,8 @@
   "https://npbnews.com/sports-news/football/63978": "2026-12-04T23:42:57Z",
   "https://www.ittefaq.com.bd/824567/%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%85%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%8D%E0%A6%AF%C2%A0%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC-%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A6%95%E0%A7%8D%E0%A6%B0": "2026-12-05T00:03:23Z",
   "https://www.dhakapost.com/international/503067": "2026-12-05T00:03:29Z",
-  "https://timestodaybd.com/details/শনিবার-রাজধার-যেসব-মার্কেট-বন্ধ": "2026-12-05T00:03:31Z"
+  "https://timestodaybd.com/details/শনিবার-রাজধার-যেসব-মার্কেট-বন্ধ": "2026-12-05T00:03:31Z",
+  "https://timestodaybd.com/details/আজ-৪-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়": "2026-12-05T00:23:45Z"
  },
  "candidates": {
   "5a6581267e": {
@@ -12572,6 +12573,32 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "71821444c3": {
+   "id": "71821444c3",
+   "event": "গাজীপুর ও আশেপাশের এলাকায় সীমিত সময়ের বিদ্যুৎ বন্ধ",
+   "region": "খুলনা বিভাগ",
+   "category": "আঞ্চলিক",
+   "business": false,
+   "score": 6,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/আজ-৪-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়",
+     "title": "আজ ৪ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f9c418ec-91eb-44d3-bf34-29b19d4924f7-LarDCv.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-05T00:23:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -12678,8 +12705,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-05",
-   "req": 5,
-   "tok": 14111,
+   "req": 6,
+   "tok": 17299,
    "cool_until": null
   },
   "mistral-small": {
@@ -12701,7 +12728,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-05T00:03:20Z",
+ "last_scan": "2026-12-05T00:23:32Z",
  "last_global_post": "2026-12-04T23:58:08Z",
  "pending_msgs": {
   "151": {
@@ -12727,12 +12754,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-04T12:53:35Z",
-   "story": "c14ad0d848",
-   "what": "queued",
-   "why": "এদেশের মানুষ নতুন করে কোনো জালিম বা ফ্যাসিবাদকে মেনে নিবেনা: সেলিম উদ্দিন | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-04T12:53:35Z",
    "story": "43f8f6e8b5",
@@ -14226,6 +14247,12 @@
    "story": "02ceb4a5e8",
    "what": "queued",
    "why": "রাজধানীর কিছু মার্কেট শনি বন্ধ | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-05T00:23:51Z",
+   "story": "71821444c3",
+   "what": "queued",
+   "why": "গাজীপুর ও আশেপাশের এলাকায় সীমিত সময়ের বিদ্যুৎ বন্ধ | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
