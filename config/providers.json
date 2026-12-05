@@ -21,7 +21,7 @@
   "name": "gemini-flash",
   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
   "key_env": "GEMINI_API_KEY",
-  "model": "gemini-2.5-flash",
+  "model": "gemini-3.5-flash-lite",
   "tasks": [
    "write",
    "headline",
@@ -49,21 +49,6 @@
   "extra": {
    "reasoning_effort": "low"
   }
- },
- {
-  "name": "openrouter-gptoss-120b",
-  "base_url": "https://openrouter.ai/api/v1",
-  "key_env": "OPENROUTER_API_KEY",
-  "model": "openai/gpt-oss-120b:free",
-  "tasks": [
-   "write",
-   "headline",
-   "check",
-   "triage"
-  ],
-  "rpd": 45,
-  "tpd": 400000,
-  "tpm": 20000
  },
  {
   "name": "cloudflare-gptoss-120b",
@@ -112,6 +97,22 @@
   "rpd": 1500,
   "tpd": 3000000,
   "tpm": 150000
+ },
+ {
+  "name": "cloudflare-llama70b",
+  "base_url": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1",
+  "key_env": "CLOUDFLARE_API_TOKEN",
+  "needs_env": [
+   "CLOUDFLARE_ACCOUNT_ID"
+  ],
+  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "tasks": [
+   "triage",
+   "check"
+  ],
+  "rpd": 300,
+  "tpd": 120000,
+  "tpm": 20000
  },
  {
   "name": "groq-gptoss-20b",
@@ -176,7 +177,7 @@
   "name": "gemini-vision",
   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
   "key_env": "GEMINI_API_KEY",
-  "model": "gemini-2.5-flash",
+  "model": "gemini-3.5-flash-lite",
   "tasks": [
    "vision"
   ],
