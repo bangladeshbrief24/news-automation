@@ -12825,7 +12825,7 @@
     }
    ],
    "created": "2026-12-04T16:57:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12851,7 +12851,7 @@
     }
    ],
    "created": "2026-12-04T16:57:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12877,7 +12877,7 @@
     }
    ],
    "created": "2026-12-04T16:57:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12903,7 +12903,7 @@
     }
    ],
    "created": "2026-12-04T16:57:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12929,7 +12929,7 @@
     }
    ],
    "created": "2026-12-04T16:57:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12955,7 +12955,7 @@
     }
    ],
    "created": "2026-12-04T16:57:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12981,7 +12981,7 @@
     }
    ],
    "created": "2026-12-04T16:57:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -13007,7 +13007,7 @@
     }
    ],
    "created": "2026-12-04T16:57:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17064,7 +17064,7 @@
     }
    ],
    "created": "2026-12-05T05:49:05Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19030,10 +19030,15 @@
     }
    ],
    "created": "2026-12-05T08:51:10Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "planned_pages": [],
+   "held_at": "2026-12-05T09:00:00Z",
+   "review_msg": 239,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "1b55c5cc8a": {
    "id": "1b55c5cc8a",
@@ -19293,24 +19298,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-04T19:20:29Z",
-   "story": "c6c8b35057",
-   "what": "queued",
-   "why": "সড়ক দুর্ঘটনায় ব্রাজিলের সাবেক ফুটবলার পালিনহা নিহত হয়েছেন | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-04T19:22:15Z",
-   "story": "ba4b5ab25c",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
-  },
-  {
-   "t": "2026-12-04T19:22:56Z",
-   "story": "ba4b5ab25c",
-   "what": "অনুমোদন",
-   "why": "সম্পাদক"
-  },
   {
    "t": "2026-12-04T19:25:50Z",
    "story": "0901fb7862",
@@ -20792,6 +20779,24 @@
    "story": "900a861981",
    "what": "queued",
    "why": "বিজিবি সদস্যসহ তিনজনের মুক্তি দিতে কেএনএফের নতুন শর্ত | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-05T09:00:00Z",
+   "story": "3db2065f49",
+   "what": "ওয়েভ শুরু",
+   "why": "সীমান্ত হামলায় গোয়েন্দা ব্যর্থতা ছিল না, যথাযথ জবাব দেওয়া হবে: স্বরাষ্ট্রমন্ত্রী → main"
+  },
+  {
+   "t": "2026-12-05T09:00:00Z",
+   "story": "3db2065f49",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-05T09:02:02Z",
+   "story": "fd6d443819",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
@@ -20891,7 +20896,7 @@
   "post:main": "2026-12-02T23:06:58Z"
  },
  "waves": [],
- "next_wave_at": "2026-12-05T08:59:37Z",
+ "next_wave_at": "2026-12-05T09:45:00Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
