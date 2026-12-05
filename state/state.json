@@ -20148,7 +20148,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20174,7 +20174,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20200,7 +20200,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20226,7 +20226,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20252,7 +20252,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20278,7 +20278,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20304,7 +20304,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20330,7 +20330,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20356,7 +20356,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20382,7 +20382,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20408,7 +20408,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20434,7 +20434,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20460,7 +20460,7 @@
     }
    ],
    "created": "2026-12-05T05:07:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21842,7 +21842,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T21:03:16Z",
+   "wave_at": "2026-12-05T21:13:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26124,12 +26124,6 @@
  "decisions": [
   {
    "t": "2026-12-05T06:49:19Z",
-   "story": "323de93b6a",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): ফারহান‑ফারিনের অতীত সংসার নিয়ে আলোচনা"
-  },
-  {
-   "t": "2026-12-05T06:49:19Z",
    "story": "b1fed383d3",
    "what": "queued",
    "why": "সালমানের নতুন রূপে ‘মাতৃভূমি’ ট্রেলার প্রশংসা | সূত্র 1 | স্কোর 4"
@@ -27621,13 +27615,15 @@
    "story": "7694be6e81",
    "what": "মেইন পেজের পালা",
    "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T21:13:40Z",
+   "story": "7694be6e81",
+   "what": "মেইন পেজের পালা",
+   "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T18:34:18Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-05T18:44:52Z",
    "m": "AI: no provider with a key is configured"
@@ -27683,6 +27679,10 @@
   {
    "t": "2026-12-05T21:03:17Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T21:13:40Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -27718,7 +27718,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-02T23:06:58Z",
-  "llm": "2026-12-05T18:03:28Z"
+  "llm": "2026-12-05T21:13:40Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -27795,7 +27795,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T21:13:17Z",
+ "main_next_at": "2026-12-05T21:23:41Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
