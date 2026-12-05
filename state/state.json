@@ -21703,7 +21703,7 @@
     }
    ],
    "created": "2026-12-05T07:10:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21729,7 +21729,7 @@
     }
    ],
    "created": "2026-12-05T07:10:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21755,7 +21755,7 @@
     }
    ],
    "created": "2026-12-05T07:10:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21813,7 +21813,7 @@
     }
    ],
    "created": "2026-12-05T07:10:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21839,7 +21839,7 @@
     }
    ],
    "created": "2026-12-05T07:10:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21865,7 +21865,7 @@
     }
    ],
    "created": "2026-12-05T07:10:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21891,7 +21891,7 @@
     }
    ],
    "created": "2026-12-05T07:10:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21943,7 +21943,7 @@
     }
    ],
    "created": "2026-12-05T07:10:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21974,7 +21974,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T22:56:48Z",
+   "wave_at": "2026-12-05T23:07:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26262,12 +26262,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-05T07:10:01Z",
-   "story": "f8fa5907fb",
-   "what": "queued",
-   "why": "রাজকীয় বিয়ের পিঁড়িতে রিংকু‑প্রিয়া উপস্থিতি | সূত্র 1 | স্কোর 4"
-  },
-  {
    "t": "2026-12-05T07:29:02Z",
    "story": "62c1bd2886",
    "what": "ওয়েভ শুরু",
@@ -27760,13 +27754,15 @@
    "story": "7694be6e81",
    "what": "মেইন পেজের পালা",
    "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T23:07:19Z",
+   "story": "7694be6e81",
+   "what": "মেইন পেজের পালা",
+   "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T20:32:06Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-05T20:42:35Z",
    "m": "AI: no provider with a key is configured"
@@ -27822,6 +27818,10 @@
   {
    "t": "2026-12-05T22:56:48Z",
    "m": "AI: openrouter-gptoss-120b: HTTP 401 {\"error\":{\"message\":\"Missing Authentication header\",\"code\":401}}"
+  },
+  {
+   "t": "2026-12-05T23:07:20Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -27934,7 +27934,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T23:06:48Z",
+ "main_next_at": "2026-12-05T23:17:20Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
