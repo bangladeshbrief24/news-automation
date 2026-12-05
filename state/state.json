@@ -11958,7 +11958,7 @@
     }
    ],
    "created": "2026-12-04T15:56:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12016,7 +12016,7 @@
     }
    ],
    "created": "2026-12-04T15:56:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12042,7 +12042,7 @@
     }
    ],
    "created": "2026-12-04T15:56:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -12068,7 +12068,7 @@
     }
    ],
    "created": "2026-12-04T15:56:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16765,7 +16765,8 @@
    },
    "held_at": "2026-12-05T06:01:43Z",
    "review_msg": 230,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে উল্লেখিত নতুন ভরির দাম (২,৯২,৭২৭ টাকা) সূত্রের সঙ্গে মেলে না; সূত্রে দাম ২ লাখ ৯ হাজার ৪২৭ টাকা (২,৯০,৪২৭ টাকা) বলা হয়েছে।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে উল্লেখিত নতুন ভরির দাম (২,৯২,৭২৭ টাকা) সূত্রের সঙ্গে মেলে না; সূত্রে দাম ২ লাখ ৯ হাজার ৪২৭ টাকা (২,৯০,৪২৭ টাকা) বলা হয়েছে।",
+   "reminded": true
   },
   "34944032b1": {
    "id": "34944032b1",
