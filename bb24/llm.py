@@ -68,6 +68,16 @@ def _throttle(p, est_tokens):
             time.sleep(wait)
 
 
+def _content(user, images):
+    if not images:
+        return user
+    import base64
+    parts = [{"type": "text", "text": user}]
+    for im in images:
+        parts.append({"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(im).decode()}})
+    return parts
+
+
 def _clean(text):
     text = re.sub(r"<think>.*?</think>", "", text or "", flags=re.S).strip()
     return text
@@ -92,19 +102,19 @@ def parse_json(text):
     raise ValueError("no JSON in reply")
 
 
-def ask(st, task, system, user, max_tokens=2500, want_json=True, temperature=0.3):
+def ask(st, task, system, user, max_tokens=2500, want_json=True, temperature=0.3, images=None):
     """Return parsed JSON (or text). Tries providers in order; raises LLMError."""
     last_err = "no provider with a key is configured"
     for p in _providers(task):
         if not _can_use(st, p):
             continue
-        est = (len(system) + len(user)) // 2 + max_tokens
+        est = (len(system) + len(user)) // 2 + max_tokens + 1200 * len(images or [])
         if est > p.get("tpm", 10 ** 9):
             last_err = f"{p['name']}: request too large for its per-minute limit"
             continue
         _throttle(p, est)
         body = {"model": p["model"], "temperature": temperature, "max_tokens": max_tokens,
-                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": _content(user, images)}]}
         extra = dict(p.get("extra") or {})
         for attempt in range(2):
             b = dict(body)

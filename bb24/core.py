@@ -105,6 +105,13 @@ DEFAULT_STATE = {
     "waves": [],
     "posted_log": {},
     "next_wave_at": None,
+    "main_next_at": None,
+    "main_last_at": None,
+    "regional": [],
+    "regional_next_at": None,
+    "regional_stats": {"done": 0, "failed": 0, "expired": 0},
+    "events": {},
+    "editorial": {"decisions": [], "rules": [], "seq": 0},
     "source_feeds": {},
 }
 

@@ -2,7 +2,7 @@
 import json
 import re
 
-from . import core, llm, sources
+from . import core, editorial, events, llm, sources
 
 DIVISIONS = ["খুলনা বিভাগ", "ঢাকা বিভাগ", "চট্টগ্রাম বিভাগ", "রাজশাহী বিভাগ", "বরিশাল বিভাগ",
              "সিলেট বিভাগ", "রংপুর বিভাগ", "ময়মনসিংহ বিভাগ"]
@@ -86,6 +86,19 @@ def triage(st, settings, cids):
                      "sources": list(srcs.values()), "created": core.iso(core.now()), "status": "queued",
                      "posted_pages": [], "blog": None}
             story["n_sources"] = len(story["sources"])
+            verdict, eid, esim = events.match(st, story["event"], region)
+            if verdict == "duplicate":
+                events.attach(st, eid, [x["url"] for x in story["sources"]])
+                story["status"] = "dropped"
+                core.decide(st, sid, "বাদ", f"একই ঘটনা আগেই আছে (ঘটনা {eid}, মিল {esim:.2f}): {story['event']}")
+                if sid not in st["stories"]:
+                    st["stories"][sid] = story
+                published.append(story["event"])
+                continue
+            if verdict in ("update", "related"):
+                story["event_ref"] = eid
+                story["event_link"] = verdict
+                core.decide(st, sid, "ঘটনা-মিল", f"{verdict} (ঘটনা {eid}, মিল {esim:.2f}): {story['event']}")
             if g.get("skip") or g.get("rumor") or g.get("dup_published"):
                 why = "গুজব (ফ্যাক্ট-চেক)" if g.get("rumor") else ("আগেই প্রকাশিত" if g.get("dup_published") else g.get("skip_reason", "বাদ"))
                 story["status"] = "dropped"
@@ -100,15 +113,31 @@ def triage(st, settings, cids):
                 relaxed = st["controls"].get("approval_mode", "relaxed") == "relaxed"
                 single_ok = trusted and (story["routine"] or relaxed)
                 if story["sensitive"]:
-                    story["status"] = "needs_review"
                     story["review_reason"] = "সংবেদনশীল: " + story["sensitive_reason"]
-                elif story["n_sources"] < 2 and not single_ok:
                     story["status"] = "needs_review"
+                elif story["n_sources"] < 2 and not single_ok:
                     story["review_reason"] = "একটিমাত্র সূত্র"
+                    story["status"] = "needs_review"
+                if story["status"] == "needs_review":
+                    rule = editorial.applicable_rule(st, story, editorial.reason_kind(story["review_reason"]))
+                    if rule:
+                        rule["uses"] += 1
+                        story["rule_applied"] = rule["id"]
+                        story["status"] = "queued" if rule["decision"] == "approve" else "dropped"
+                        core.decide(st, sid, "নিয়ম প্রয়োগ", f"{rule['id']} ({rule['decision']}): {story['event']}")
+                        tg_note = ("🔁 আগের নির্দেশ অনুযায়ী " + ("অনুমোদন" if rule["decision"] == "approve" else "বাদ")
+                                   + f" (নিয়ম {rule['id']}): {story['event'][:80]} — বাতিল: /rule_off {rule['id']}")
+                        try:
+                            from . import tg
+                            tg.send(tg_note)
+                        except Exception:
+                            pass
                 core.decide(st, sid, story["status"], f"{story['event']} | সূত্র {story['n_sources']} | স্কোর {story['score']}")
             if sid not in st["stories"]:
                 st["stories"][sid] = story
                 created += 1
+                if story["status"] != "dropped":
+                    events.register(st, story, [x["url"] for x in story["sources"]])
             published.append(story["event"])
         for cid in batch:
             st["candidates"].pop(cid, None)
@@ -232,3 +261,49 @@ def apply_word_replace(text, st):
             continue
         text = text.replace(a, b)
     return text
+
+
+# ---------------------------------------------------------------- programmatic validation (no AI)
+_BN_DIG = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+_NUM_WORDS = {"এক": "1", "একজন": "1", "দুই": "2", "দুজন": "2", "তিন": "3", "তিনজন": "3", "চার": "4", "পাঁচ": "5",
+              "ছয়": "6", "সাত": "7", "আট": "8", "নয়": "9", "দশ": "10", "এগারো": "11", "বারো": "12", "তেরো": "13",
+              "চৌদ্দ": "14", "পনেরো": "15", "ষোলো": "16", "সতেরো": "17", "আঠারো": "18", "উনিশ": "19", "বিশ": "20",
+              "ত্রিশ": "30", "চল্লিশ": "40", "পঞ্চাশ": "50", "একশ": "100", "শত": "100", "হাজার": "1000", "লাখ": "100000"}
+
+
+def _numbers(text):
+    t = (text or "").translate(_BN_DIG)
+    nums = set(n.replace(",", "") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", t))
+    for w, d in _NUM_WORDS.items():
+        if w in (text or ""):
+            nums.add(d)
+    return nums
+
+
+def _norm_q(t):
+    return re.sub(r"[\s\u200c\u200d]+", " ", core.clean_text(t or "")).strip()
+
+
+def validate_draft(draft, texts):
+    """Deterministic checks on top of the AI sub-editor. Returns a list of problems (empty = fine)."""
+    problems = []
+    src_all = " ".join(t["title"] + " " + t["text"] for t in texts)
+    src_nums = _numbers(src_all)
+    head = draft["headline"]
+    n_words = len(head.split())
+    if n_words < 4 or n_words > 14:
+        problems.append(f"শিরোনাম {n_words} শব্দের (৪-১৪ হওয়া উচিত)")
+    if re.search(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", head) or "?" in head or "!" in head:
+        problems.append("শিরোনামে ইমোজি/প্রশ্নবোধক/বিস্ময়চিহ্ন")
+    body = head + " " + " ".join(draft["paragraphs"])
+    extra = sorted(n for n in _numbers(body) - src_nums if not (len(n) == 4 and n.startswith(("20", "19"))))
+    digits_in_draft = set(re.findall(r"\d[\d,]*", body.translate(_BN_DIG)))
+    extra = [n for n in extra if n in {d.replace(",", "") for d in digits_in_draft}]
+    if extra:
+        problems.append("সূত্রে নেই এমন সংখ্যা: " + ", ".join(extra[:5]))
+    srcq = _norm_q(src_all)
+    for q in re.findall(r"[“\"‘]([^”\"’]{12,200})[”\"’]", " ".join(draft["paragraphs"])):
+        if _norm_q(q) not in srcq:
+            problems.append("সূত্রে হুবহু নেই এমন উদ্ধৃতি: " + q[:50])
+            break
+    return problems

@@ -1,7 +1,7 @@
 """Telegram control panel: commands, buttons, approvals, photo replies."""
 import re
 
-from . import core, editor, llm, publish, scheduler, tg
+from . import editorial, core, editor, llm, publish, scheduler, tg
 
 BN = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
 
@@ -12,6 +12,7 @@ HELP = (
     "/plan — প্রতি পেজের দৈনিক পরিকল্পনা\n"
     "/set খুলনা 15 12 3 — পেজের দৈনিক সংখ্যা: মোট, আঞ্চলিক, জাতীয় (চাইলে চতুর্থ সংখ্যা ব্যবসা)\n"
     "   উদাহরণ: /set khulna total=20 regional=16 national=4   |   /set main 30   |   /set dhaka reset\n"
+    "/rules — শেখানো নিয়মের তালিকা   /rule_off r3 — একটি নিয়ম বাতিল\n"
     "/pause — সব পোস্ট বন্ধ   /resume — আবার চালু\n"
     "/live — সত্যিকারের পোস্ট চালু   /dry — শুধু পরীক্ষা (কিছু পোস্ট হবে না)\n"
     "/scan — এখনই নতুন খবর খোঁজা\n"
@@ -45,9 +46,16 @@ def status_text(st, settings):
     lines = [("⏸ বিরতিতে" if c["paused"] else "▶️ চালু") + " | " + ("🧪 ড্রাই-রান (কিছু পোস্ট হচ্ছে না)" if c["dry_run"] else "🔴 লাইভ")]
     lines.append("সপ্তাহ: " + ("১ম (কম সংখ্যা)" if scheduler.is_week1(st) else "২য় থেকে (পূর্ণ সংখ্যা)"))
     now = core.now()
-    nw = core.parse_iso(st.get("next_wave_at"))
-    lines.append("পরের নতুন খবরের ওয়েভ ≈ " + (nw.astimezone(core.TZ).strftime("%H:%M") if nw else "-")
-                 + f" | পেজ-ভিত্তিক অপেক্ষমাণ পোস্ট: {len(st['waves'])}")
+    hhmm = lambda k: (core.parse_iso(st.get(k)).astimezone(core.TZ).strftime("%H:%M") if core.parse_iso(st.get(k)) else "-")
+    lines.append(f"🅰️ মেইন পেজ: শেষ পোস্ট {hhmm('main_last_at')} | পরের পোস্ট ≈ {hhmm('main_next_at')}")
+    q = st["regional"]
+    cur = q[0] if q else None
+    lines.append(f"🅱️ আঞ্চলিক সারি: অপেক্ষমাণ কাজ {len(q)} | পরের আঞ্চলিক পোস্ট ≈ {hhmm('regional_next_at')}")
+    if cur:
+        lines.append(f"   এখন চলছে: {cur['headline'][:50]} — হয়েছে {len(cur['done'])}, বাকি {len(cur['pending'])}"
+                     + (f", ব্যর্থ {len(cur['failed'])}" if cur["failed"] else ""))
+    rs = st.get("regional_stats", {})
+    lines.append(f"   সম্পূর্ণ {rs.get('done', 0)} | ব্যর্থ {rs.get('failed', 0)} | সময়সীমা-পার {rs.get('expired', 0)}")
     for p in scheduler.pages():
         ps = scheduler.day_state(st, p)
         pl = scheduler.plan(st, p)
@@ -125,6 +133,9 @@ def go_live(st):
     st["controls"]["ramp_start"] = None
     st["waves"] = []
     st["next_wave_at"] = None
+    st["main_next_at"] = None
+    st["regional"] = []
+    st["regional_next_at"] = None
     for s in st["stories"].values():
         s["dry_pages"] = []
         s["wave"] = False
@@ -159,6 +170,11 @@ def command(st, settings, text):
                 [[("✅ হ্যাঁ, লাইভ", "live_yes"), ("❌ না", "live_no")]])
     elif cmd == "/pages":
         tg.send("📄 পেজ চালু/বন্ধ করতে নামে চাপুন:", pages_keyboard(st))
+    elif cmd == "/rules":
+        tg.send(editorial.rules_text(st))
+    elif cmd == "/rule_off":
+        r = editorial.revoke(st, args[0]) if args else None
+        tg.send(f"✅ নিয়ম {r['id']} বাতিল। এই ধরনের খবরে আবার আপনার কাছে জিজ্ঞেস করা হবে।" if r else "এই নম্বরের চালু নিয়ম পাইনি। /rules দেখুন।")
     elif cmd == "/plan":
         tg.send(plan_text(st))
     elif cmd == "/set":
@@ -300,6 +316,24 @@ def callback(st, settings, cq):
     if not story:
         tg.edit_text(mid, "এই খবরটি আর নেই (মেয়াদ শেষ হয়েছে)।")
         return
+    if kind in ("okr", "nor"):
+        reason = story.get("review_reason") or story.get("hold_reason") or ""
+        if kind == "okr" and not story.get("draft"):
+            tg.edit_text(mid, "খসড়া নেই, পোস্ট করা গেল না।")
+            return
+        rule = editorial.make_rule(st, story, "approve" if kind == "okr" else "reject", reason)
+        editorial.record(st, story, "approve" if kind == "okr" else "reject", reason)
+        if kind == "okr":
+            story["status"] = "approved"
+            story["labels"] = story.get("labels") or editor.build_labels(story, story["draft"])
+        else:
+            story["status"] = "dropped"
+        core.decide(st, sid, "অনুমোদন+নিয়ম" if kind == "okr" else "বাতিল+নিয়ম", rule["id"] if rule else "নিয়ম হয়নি")
+        txt = ("✅ অনুমোদিত" if kind == "okr" else "❌ বাতিল") + ": " + story["event"]
+        txt += (f"\n📚 নিয়ম {rule['id']} তৈরি (শুধু একই ধরন/বিভাগ/এলাকার অনুরূপ খবরে, ৩০ দিন)। বাতিল: /rule_off {rule['id']}"
+                if rule else "\nℹ️ এই ধরনের কারণে নিয়ম বানানো যায় না, শুধু এই খবরের সিদ্ধান্ত রাখা হলো।")
+        tg.edit_text(mid, txt)
+        return
     if kind == "ok":
         if not story.get("draft"):
             tg.edit_text(mid, "খসড়া নেই, পোস্ট করা গেল না।")
@@ -308,11 +342,13 @@ def callback(st, settings, cq):
         story["labels"] = story.get("labels") or editor.build_labels(story, story["draft"])
         tg.edit_text(mid, "✅ অনুমোদিত — পরের রানে পোস্ট হবে:\n" + story["draft"]["headline"])
         core.decide(st, sid, "অনুমোদন", "সম্পাদক")
+        editorial.record(st, story, "approve")
         core.remember(f"অনুমোদিত ({story['category']}, {story.get('review_reason') or story.get('hold_reason', '')[:60]})")
     elif kind == "no":
         story["status"] = "dropped"
         tg.edit_text(mid, "❌ বাতিল: " + story["event"])
         core.decide(st, sid, "বাতিল", "সম্পাদক")
+        editorial.record(st, story, "reject")
         core.remember(f"বাতিল ({story['category']}, {story.get('review_reason') or story.get('hold_reason', '')[:60]}): {story['event'][:60]}")
     elif kind == "ed":
         st["awaiting_edit"] = sid
