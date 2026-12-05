@@ -14,7 +14,7 @@
   "approval_mode": "relaxed",
   "photo_crops": {}
  },
- "tg_offset": 893663516,
+ "tg_offset": 893663517,
  "seen": {
   "https://khulnagazette.com/khulnanchal/bagerhat/505890/": "2026-12-02T21:50:02Z",
   "https://khulnagazette.com/khulnanchal/khulna/505886/": "2026-12-02T21:50:02Z",
@@ -21025,7 +21025,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21051,7 +21051,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21109,7 +21109,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21135,7 +21135,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21161,7 +21161,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21187,7 +21187,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21213,7 +21213,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21239,7 +21239,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21291,7 +21291,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21317,7 +21317,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21926,7 +21926,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T22:04:58Z",
+   "wave_at": "2026-12-05T22:15:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25642,7 +25642,8 @@
    "planned_pages": [],
    "held_at": "2026-12-05T20:18:22Z",
    "review_msg": 272,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "a209a851a9": {
    "id": "a209a851a9",
@@ -26206,12 +26207,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-05T07:10:01Z",
-   "story": "4fbc66bf18",
-   "what": "queued",
-   "why": "বাংলাদেশ‑পাকিস্তান সম্পর্কের মন্তব্য | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-05T07:10:01Z",
    "story": "9a1b48e147",
@@ -27705,13 +27700,15 @@
    "story": "7694be6e81",
    "what": "মেইন পেজের পালা",
    "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T22:15:11Z",
+   "story": "7694be6e81",
+   "what": "মেইন পেজের পালা",
+   "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T19:36:29Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-05T19:46:58Z",
    "m": "AI: no provider with a key is configured"
@@ -27766,6 +27763,10 @@
   },
   {
    "t": "2026-12-05T22:04:58Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T22:15:12Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27879,7 +27880,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T22:14:58Z",
+ "main_next_at": "2026-12-05T22:25:12Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
