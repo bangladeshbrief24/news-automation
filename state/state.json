@@ -14,7 +14,7 @@
   "approval_mode": "relaxed",
   "photo_crops": {}
  },
- "tg_offset": 893663495,
+ "tg_offset": 893663500,
  "seen": {
   "https://khulnagazette.com/khulnanchal/bagerhat/505890/": "2026-12-02T21:50:02Z",
   "https://khulnagazette.com/khulnanchal/khulna/505886/": "2026-12-02T21:50:02Z",
@@ -13324,7 +13324,7 @@
     }
    ],
    "created": "2026-12-04T17:38:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -13350,7 +13350,7 @@
     }
    ],
    "created": "2026-12-04T17:38:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -13376,7 +13376,7 @@
     }
    ],
    "created": "2026-12-04T17:38:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -13410,7 +13410,7 @@
     }
    ],
    "created": "2026-12-04T17:38:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2
@@ -13536,7 +13536,7 @@
     }
    ],
    "created": "2026-12-04T17:38:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -13815,7 +13815,7 @@
     }
    ],
    "created": "2026-12-04T18:19:47Z",
-   "status": "expired",
+   "status": "dropped",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17600,7 +17600,7 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "held",
+   "status": "dropped",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18256,7 +18256,7 @@
     }
    ],
    "created": "2026-12-05T07:10:01Z",
-   "status": "held",
+   "status": "dropped",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19060,7 +19060,7 @@
     }
    ],
    "created": "2026-12-05T08:51:10Z",
-   "status": "held",
+   "status": "dropped",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19117,10 +19117,15 @@
     }
    ],
    "created": "2026-12-05T08:51:10Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "planned_pages": [],
+   "held_at": "2026-12-05T09:45:08Z",
+   "review_msg": 243,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "c387973e5e": {
    "id": "c387973e5e",
@@ -19830,42 +19835,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-04T21:13:24Z",
-   "story": "f6f235cc77",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_846.html"
-  },
-  {
-   "t": "2026-12-04T21:14:06Z",
-   "story": "45bb18ae4a",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-04T22:05:39Z",
-   "story": "ea009db11c",
-   "what": "ওয়েভ শুরু",
-   "why": "বিএনপির ভুল নীতির সুযোগ নিচ্ছে আওয়ামী লীগ: আখতার হোসেন → main, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-04T22:06:05Z",
-   "story": "ea009db11c",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_572.html"
-  },
-  {
-   "t": "2026-12-04T22:11:09Z",
-   "story": "ea009db11c",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_572.html"
-  },
-  {
-   "t": "2026-12-04T22:57:01Z",
-   "story": "28e4091a88",
-   "what": "ওয়েভ শুরু",
-   "why": "স্বরাষ্ট্রমন্ত্রীর সার্বভৌমত্ব রক্ষায় শহীদ বীরদের স্মরণে বক্তব্য → main, bangladeshbrief"
-  },
   {
    "t": "2026-12-04T22:57:02Z",
    "story": "28e4091a88",
@@ -21329,6 +21298,42 @@
    "story": "a22b42c1ef",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-05T09:42:22Z",
+   "story": "28e4091a88",
+   "what": "বাতিল",
+   "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-05T09:42:23Z",
+   "story": "c8d3cee571",
+   "what": "বাতিল",
+   "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-05T09:42:24Z",
+   "story": "62c1bd2886",
+   "what": "বাতিল",
+   "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-05T09:43:06Z",
+   "story": "3db2065f49",
+   "what": "বাতিল",
+   "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-05T09:45:07Z",
+   "story": "088bb8c332",
+   "what": "ওয়েভ শুরু",
+   "why": "অন্য একটি এফ-১৬ বিমানের গুলিতেই ভূপাতিত হয়েছে মার্কিন যুদ্ধবিমান → main"
+  },
+  {
+   "t": "2026-12-05T09:45:08Z",
+   "story": "088bb8c332",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
  "errors": [
@@ -21428,7 +21433,7 @@
   "post:main": "2026-12-02T23:06:58Z"
  },
  "waves": [],
- "next_wave_at": "2026-12-05T09:45:00Z",
+ "next_wave_at": "2026-12-05T10:30:07Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
