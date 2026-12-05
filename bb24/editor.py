@@ -30,6 +30,19 @@ def triage(st, settings, cids):
     created = 0
     fact = sources.factcheck_titles(st, limit=12)
     published = [s["event"] for s in st["stories"].values() if s.get("status") in ("published", "queued", "held", "approved")][-15:]
+    kept = []
+    for cid in cids:  # free local pass first: a headline of an event we already know costs no AI tokens
+        c = st["candidates"].get(cid)
+        if not c:
+            continue
+        verdict, eid, sim = events.match(st, c["title"], c.get("hint_region") or "জাতীয়")
+        if verdict == "duplicate":
+            events.attach(st, eid, [c["url"]])
+            st["candidates"].pop(cid, None)
+            core.log("pre-dedupe", c["title"][:50], round(sim, 2))
+        else:
+            kept.append(cid)
+    cids = kept
     for i in range(0, len(cids), 25):
         batch = cids[i:i + 25]
         lines = []
@@ -165,7 +178,7 @@ def gather_texts(story, n=2):
         if len(a["text"]) < 120:
             continue
         s["image"] = a.get("image") or s.get("image")
-        texts.append({"source": s["name"], "title": a["title"] or s["title"], "text": a["text"][:2000]})
+        texts.append({"source": s["name"], "title": a["title"] or s["title"], "text": a["text"][:2200]})
     return texts
 
 
@@ -176,7 +189,7 @@ def write(st, story, texts, instruction=None):
         + (f"সম্পাদকের বিশেষ নির্দেশ: {instruction}\n\n" if instruction else "")
         + "উপরের সূত্র থেকে নিজের ভাষায় নতুন করে সংবাদ লেখো। শুধু JSON দাও:\n"
         '{"headline":"৭-১১ শব্দের পূর্ণাঙ্গ সংবাদ-শিরোনাম (শিরোনাম-নীতিমালা মেনে)","highlights":["শিরোনাম থেকে হুবহু ২-৩টি অংশ: ১) স্থান বা মূল বিষয় (১ শব্দ), ২) মূল ঘটনা/ফল/সংখ্যা (১-৩ শব্দ); শিরোনামের অর্ধেকের বেশি নয়"],'
-        '"paragraphs":["৪-৭টি অনুচ্ছেদ, প্রতিটি ২-৩ বাক্য"],'
+        '"paragraphs":["৭-১১টি অনুচ্ছেদ, প্রতিটি ২-৪ বাক্য; সূত্রের সব তথ্য নিয়ে মোট ২৫০-৪৫০ শব্দ (সূত্র ছোট হলে সূত্রে যতটুকু আছে ততটুকুই)"],'
         '"topic_labels":["' + "|".join(TOPICS) + ' থেকে ১-৩টি"],'
         '"hashtags":["ঘটনার সঙ্গে মেলে এমন ২টি হ্যাশট্যাগ (স্থান/প্রতিষ্ঠান/বিষয়), স্পেস ছাড়া"],'
         '"added_facts":["সূত্রে নেই অথচ লেখায় এসেছে এমন কিছু থাকলে এখানে, নইলে খালি"],'
@@ -184,9 +197,12 @@ def write(st, story, texts, instruction=None):
         '"image_has_logo_risk":false}\n'
         "সূত্রগুলোর বাক্য হুবহু নেবে না। সূত্রের সঙ্গে সংখ্যা, নাম, স্থান, সময় মিলিয়ে নিও। "
         "সূত্রে যা নেই তা লিখলে added_facts-এ অবশ্যই জানাবে। "
-        "শিরোনাম অবশ্যই ছাপা পত্রিকার মতো ব্যাকরণসম্মত পূর্ণাঙ্গ হবে (নিচের নীতিমালা দেখো), কথ্য বা ভাঙা বাক্য নয়।"
+        "শিরোনাম অবশ্যই ছাপা পত্রিকার মতো ব্যাকরণসম্মত পূর্ণাঙ্গ হবে (নিচের নীতিমালা দেখো), কথ্য বা ভাঙা বাক্য নয়। "
+        "সংবাদ লিখবে দৈনিক পত্রিকার মতো উল্টো পিরামিডে: ১ম অনুচ্ছেদে সবচেয়ে গুরুত্বপূর্ণ তথ্য (কী, কোথায়, কখন, কে, কেন), "
+        "তারপর বিস্তারিত বিবরণ, প্রত্যক্ষদর্শী/কর্মকর্তার বক্তব্য (সূত্রে যা আছে ও কার বক্তব্য উল্লেখসহ), পটভূমি, সর্বশেষ অবস্থা বা পরবর্তী পদক্ষেপ। "
+        "প্রতিটি সংখ্যা, নাম, পদবি, স্থান, সময় সূত্রের সঙ্গে হুবহু মিলবে। কোনো তথ্য নিজে যোগ করবে না, শুধু সূত্রের তথ্য সুন্দর করে সাজাবে।"
     )
-    res = llm.ask(st, "write", _system(), user, max_tokens=2000, temperature=0.4)
+    res = llm.ask(st, "write", _system(), user, max_tokens=2600, temperature=0.4)
     paras = [core.strip_tags(p) for p in res.get("paragraphs", []) if core.strip_tags(p)]
     if not res.get("headline") or not paras:
         raise llm.LLMError("write: empty draft")
@@ -224,7 +240,7 @@ def revise(st, story, draft, instruction):
         + "\n\nনির্দেশ অনুযায়ী বদলাও, কিন্তু নতুন কোনো তথ্য যোগ করবে না। শুধু JSON (আগের কাঠামোয়): "
         '{"headline":"","highlights":[],"paragraphs":[],"hashtags":[]}'
     )
-    res = llm.ask(st, "write", _system(), user, max_tokens=1800, temperature=0.2)
+    res = llm.ask(st, "write", _system(), user, max_tokens=2600, temperature=0.2)
     new = dict(draft)
     if res.get("headline"):
         new["headline"] = core.clean_text(core.strip_tags(res["headline"])).strip(" .।")
@@ -307,3 +323,43 @@ def validate_draft(draft, texts):
             problems.append("সূত্রে হুবহু নেই এমন উদ্ধৃতি: " + q[:50])
             break
     return problems
+
+
+HEAD_EXAMPLES = (
+    "গাইবান্ধায় পৌঁছেছেন প্রধানমন্ত্রী তারেক রহমান\n"
+    "ঢাকায় সিলিন্ডার বিস্ফোরণে দগ্ধ দুই নারীর মৃত্যু\n"
+    "রূপসার নৈহাটিতে মধ্যরাতে যুবককে গুলি করে হত্যা\n"
+    "রাজবাড়ীতে এক স্কুলে ৩২ জন পরীক্ষা দিয়ে পাস মাত্র ১ জন\n"
+    "যশোরে ট্রাকের ধাক্কায় মোটরসাইকেল আরোহী নিহত\n"
+    "খুলনায় নদীতে ডুবে দুই শিশুর মৃত্যু\n"
+    "সাতক্ষীরায় ১০ কেজি গাঁজাসহ দুজন গ্রেপ্তার\n"
+    "পার্বত্য চট্টগ্রাম শান্তিচুক্তি নিয়ে বৈঠকে বসছে সরকার\n"
+    "ডলারের দাম কমেছে, রিজার্ভ বেড়েছে\n"
+    "সিলেটে বন্যায় পানিবন্দী ৫০ হাজার মানুষ"
+)
+
+
+def polish_headline(st, draft, texts):
+    """Second, small pass by the strongest model only: fix word order/grammar so the headline reads like a
+    printed newspaper headline, and pick the yellow words. Never changes facts."""
+    user = (
+        "বর্তমান শিরোনাম: " + draft["headline"] + "\n\nসংবাদের শুরু:\n" + "\n".join(draft["paragraphs"][:2])[:700]
+        + "\n\nভালো বাংলা সংবাদ-শিরোনামের উদাহরণ:\n" + HEAD_EXAMPLES
+        + "\n\nকাজ: শিরোনামটি যাচাই করো। শব্দগঠন, ক্রম, বিভক্তি (-য়, -ে, -র) ও ক্রিয়ার রূপ ঠিক আছে কি না দেখো। "
+        "ঠিক থাকলে অপরিবর্তিত রাখো; ভুল বা অস্বাভাবিক হলে সংবাদের তথ্য না বদলে ৭-১১ শব্দে স্বাভাবিক পত্রিকার ভাষায় নতুন করে লেখো। "
+        "highlights: শিরোনাম থেকে হুবহু ২টি অংশ (১. স্থান/মূল বিষয় ১ শব্দ, ২. মূল ঘটনা/সংখ্যা ১-৩ শব্দ)। শুধু JSON: "
+        '{"headline":"","highlights":["",""],"was_ok":true}'
+    )
+    try:
+        res = llm.ask(st, "headline", _system(), user, max_tokens=400, temperature=0.2)
+    except llm.LLMError:
+        return draft
+    if not isinstance(res, dict):
+        return draft
+    h = core.clean_text(core.strip_tags(res.get("headline") or "")).strip(" .।")
+    if h and 4 <= len(h.split()) <= 14:
+        draft["headline"] = h
+    hl = [core.clean_text(x) for x in (res.get("highlights") or []) if isinstance(x, str) and x.strip()][:3]
+    if hl:
+        draft["highlights"] = hl
+    return draft

@@ -199,4 +199,37 @@ ok("verdict logic", imagecheck.verdict({"has_logo_or_watermark": True})[0] is Fa
 ok("hidden hyphen is normalised", core.clean_text("বাস‑থ্রি") == "বাস-থ্রি")
 png = photocard.make_card(jpg((10, 10, 10)), "জয়পুরহাটে বাস‑থ্রি হুইলারের সংঘর্ষে দুই নারী নিহত", ["জয়পুরহাটে", "নারী নিহত"], "৫ ডিসেম্বর ২০২৬", "২১ অগ্রহায়ণ ১৪৩৩")
 ok("card renders", len(png) > 1000)
+
+# ---------------------------------------------------------------- 8. banner crop (the Dhaka Post case) + providers + headline polish
+import numpy as np
+rng = np.random.default_rng(3)
+photo = rng.integers(0, 255, (600, 800, 3), dtype=np.uint8)
+banner = photo.copy(); banner[500:] = (29, 77, 99)          # solid teal strip with logo-like noise
+banner[520:570, 40:160] = 255; banner[520:570, 560:760] = 240
+b2 = io.BytesIO(); Image.fromarray(banner).save(b2, "JPEG")
+found = photocard.find_banner(b2.getvalue())
+ok("solid portal banner at the bottom is detected", "bottom" in found and 0.15 <= found["bottom"] <= 0.30, str(found))
+cropped = Image.open(io.BytesIO(photocard.crop_bytes(b2.getvalue(), found)))
+ok("banner is cropped away (picture still big enough)", cropped.size[1] < 510 and cropped.size[1] > 380, str(cropped.size))
+b3 = io.BytesIO(); Image.fromarray(photo).save(b3, "JPEG")
+ok("clean photo is left alone", photocard.find_banner(b3.getvalue()) == {})
+imgs["ub"] = b2.getvalue()
+imagecheck.inspect = lambda *a, **k: None
+story = {"id": "p4", "event": "e", "draft": {"headline": "h"}, "sources": [{"id": "dp", "name": "ঢাকা পোস্ট", "image": "ub"}]}
+d4, _ = run.pick_photo(st, story, settings)
+ok("pick_photo removes the banner automatically", Image.open(io.BytesIO(d4)).size[1] < 510)
+provs = core.conf("providers.json")
+good = [p["name"] for p in provs if "write" in p["tasks"]]
+ok("only strong models may write articles/headlines", set(good) == {"groq-gptoss-120b", "nvidia-gptoss-120b", "openrouter-gptoss-120b", "cloudflare-gptoss-120b", "cerebras", "mistral-small"}, str(good))
+ok("weak models are limited to triage/check", all("write" not in p["tasks"] and "headline" not in p["tasks"] for p in provs if p["name"] in ("groq-gptoss-20b", "groq-qwen", "zai-glm-flash")))
+os.environ["NVIDIA_API_KEY"] = "k"; os.environ.pop("CLOUDFLARE_API_TOKEN", None)
+names = [p["name"] for p in llm._providers("write")]
+ok("providers appear only when their secret exists", "nvidia-gptoss-120b" in names and "cloudflare-gptoss-120b" not in names, str(names))
+os.environ["CLOUDFLARE_API_TOKEN"] = "k"
+ok("cloudflare needs its account id too", "cloudflare-gptoss-120b" not in [p["name"] for p in llm._providers("write")])
+orig = llm.ask
+llm.ask = lambda st, task, system, user, **k: {"headline": "ঢাকায় সিলিন্ডার বিস্ফোরণে দগ্ধ দুই নারীর মৃত্যু", "highlights": ["ঢাকায়", "দুই নারীর মৃত্যু"]} if task == "headline" else orig(st, task, system, user, **k)
+dr = editor.polish_headline(st, {"headline": "ঢাকায় ফ্রিজ ... দগ্ধ দুই নারী মারা", "paragraphs": ["ক"], "highlights": []}, [])
+llm.ask = orig
+ok("headline polish replaces a broken headline and sets highlights", dr["headline"].endswith("মৃত্যু") and len(dr["highlights"]) == 2)
 print(f"\nALL {len(passed)} CHECKS PASSED")

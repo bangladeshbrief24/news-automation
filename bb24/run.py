@@ -65,6 +65,15 @@ def pick_photo(st, story, settings):
             why.append(f"{s['name']}: {reason}")
             continue
         if s["id"] != "owner":
+            if settings.get("auto_crop_banner", True):
+                try:
+                    bn = photocard.find_banner(data)
+                except Exception as e:
+                    bn = {}
+                    core.log("banner detect failed", e)
+                if bn:
+                    data = photocard.crop_bytes(data, bn)
+                    core.decide(st, story["id"], "ব্যানার ছাঁটা", f"{s['name']}: {bn}")
             if settings.get("vision_check", True):
                 rep = imagecheck.inspect(st, data, headline)
                 good, note = imagecheck.verdict(rep)
@@ -103,6 +112,18 @@ def prepare(st, story, settings):
             else:
                 story["draft"] = draft
                 raise Hold("review", "কড়া সম্পাদকের আপত্তি: " + "; ".join(issues))
+    words = sum(len(x.split()) for x in draft["paragraphs"])
+    src_words = max((len(t["text"].split()) for t in texts), default=0)
+    if words < settings.get("min_article_words", 180) and src_words >= 260:
+        try:  # too thin compared with what the source offers: ask once for the full newspaper-style report
+            draft = editor.revise(st, story, draft, "সংবাদটি খুব ছোট। সূত্রের সব তথ্য (নাম, সংখ্যা, বক্তব্য, পটভূমি, ঘটনার ধারাবাহিকতা) নিয়ে "
+                                  "৮-১০টি অনুচ্ছেদে দৈনিক পত্রিকার মতো বিস্তারিত করো। নতুন কোনো তথ্য যোগ করবে না।")
+        except llm.LLMError:
+            pass
+    try:
+        draft = editor.polish_headline(st, draft, texts)
+    except Exception as e:
+        core.log("polish failed", e)
     probs = editor.validate_draft(draft, texts)
     if probs:
         core.decide(st, story["id"], "স্বয়ংক্রিয় যাচাই আপত্তি", "; ".join(probs))

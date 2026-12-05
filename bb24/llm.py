@@ -19,7 +19,7 @@ class LLMError(Exception):
 def _providers(task):
     out = []
     for p in core.conf("providers.json"):
-        if task in p.get("tasks", []) and core.env(p["key_env"]):
+        if task in p.get("tasks", []) and core.env(p["key_env"]) and all(core.env(e) for e in p.get("needs_env", [])):
             out.append(p)
     return out
 
@@ -109,7 +109,7 @@ def ask(st, task, system, user, max_tokens=2500, want_json=True, temperature=0.3
         if not _can_use(st, p):
             continue
         est = (len(system) + len(user)) // 2 + max_tokens + 1200 * len(images or [])
-        if est > p.get("tpm", 10 ** 9):
+        if est > _usage(st, p["name"]).get("tpm_limit", p.get("tpm", 10 ** 9)):
             last_err = f"{p['name']}: request too large for its per-minute limit"
             continue
         _throttle(p, est)
@@ -121,7 +121,7 @@ def ask(st, task, system, user, max_tokens=2500, want_json=True, temperature=0.3
             if attempt == 0:
                 b.update(extra)
             try:
-                r = requests.post(p["base_url"].rstrip("/") + "/chat/completions", json=b, timeout=120,
+                r = requests.post(re.sub(r"\{(\w+)\}", lambda m: core.env(m.group(1)), p["base_url"]).rstrip("/") + "/chat/completions", json=b, timeout=120,
                                   headers={"Authorization": "Bearer " + core.env(p["key_env"]),
                                            "Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
             except Exception as e:
@@ -149,8 +149,13 @@ def ask(st, task, system, user, max_tokens=2500, want_json=True, temperature=0.3
                     break
             if r.status_code == 400 and attempt == 0 and extra:
                 continue  # retry without provider-specific extras
-            msg = r.text[:200]
-            last_err = f"{p['name']}: HTTP {r.status_code} {msg}"
+            msg = r.text[:600]
+            last_err = f"{p['name']}: HTTP {r.status_code} {msg[:200]}"
+            if r.status_code == 413 or (r.status_code == 429 and "too large" in msg.lower()):
+                m = re.search(r"Limit (\d+)", msg)
+                if m:  # the provider told us its real per-request ceiling: remember it, skip big requests
+                    u["tpm_limit"] = int(m.group(1)) - 200
+                    break
             core.log(last_err)
             if r.status_code in (402, 403, 401):
                 u["cool_until"] = core.iso(core.now() + core.dt.timedelta(hours=12))

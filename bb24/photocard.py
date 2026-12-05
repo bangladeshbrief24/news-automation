@@ -239,3 +239,56 @@ def crop_bytes(data, crop):
     out = io.BytesIO()
     im.save(out, "JPEG", quality=92, optimize=True)
     return out.getvalue()
+
+
+def find_banner(data):
+    """Detect a flat lower-third / top strip that news portals burn into pictures (logo + slogan on a solid band).
+    Returns crop fractions like {"bottom": 0.18} (empty dict = nothing found). Only solid horizontal bands with a
+    sharp edge, touching the picture's top or bottom, and with a real photo above them, are reported."""
+    import numpy as np
+    im = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert("RGB")
+    im.thumbnail((360, 360))
+    a = np.asarray(im).astype(int)
+    h, w, _ = a.shape
+    if h < 80 or w < 80:
+        return {}
+    med = np.median(a, axis=1)                                  # row median colour
+    frac = (np.abs(a - med[:, None, :]).sum(axis=2) < 36).mean(axis=1)   # share of pixels close to it
+
+    def scan(order):
+        """order: row indices walking from the edge inwards. Returns band size in rows."""
+        ref = None
+        n, gap = 0, 0
+        for i in order:
+            if n == 0:
+                if frac[i] < 0.45:
+                    return 0
+                ref = med[i]
+            if frac[i] >= 0.42 and np.abs(med[i] - ref).sum() < 45:
+                n += 1
+                gap = 0
+            else:
+                gap += 1
+                if gap > 2:
+                    n -= (gap - 1)
+                    break
+            if n > h * 0.38:
+                return 0
+        return max(n, 0)
+
+    out = {}
+    for name, order in (("bottom", range(h - 1, h // 2, -1)), ("top", range(0, h // 2))):
+        n = scan(order)
+        if n < max(6, h * 0.045):
+            continue
+        edge = (h - 1 - n) if name == "bottom" else n
+        inner = range(max(0, edge - 12), edge) if name == "bottom" else range(edge + 1, min(h, edge + 13))
+        inner = [i for i in inner if 0 <= i < h]
+        if not inner:
+            continue
+        ref_c = med[h - 1] if name == "bottom" else med[0]
+        textured = np.mean([frac[i] for i in inner]) < 0.40       # a real photo, not one more flat area
+        sharp = np.abs(med[inner[0] if name == "bottom" else inner[0]] - ref_c).sum() > 40
+        if textured and sharp:
+            out[name] = round(min(0.40, (n + max(3, 0.03 * h)) / h), 3)
+    return out

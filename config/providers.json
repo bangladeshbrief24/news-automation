@@ -6,6 +6,7 @@
   "model": "openai/gpt-oss-120b",
   "tasks": [
    "write",
+   "headline",
    "check",
    "triage"
   ],
@@ -17,18 +18,55 @@
   }
  },
  {
-  "name": "mistral-small",
-  "base_url": "https://api.mistral.ai/v1",
-  "key_env": "MISTRAL_API_KEY",
-  "model": "mistral-small-latest",
+  "name": "nvidia-gptoss-120b",
+  "base_url": "https://integrate.api.nvidia.com/v1",
+  "key_env": "NVIDIA_API_KEY",
+  "model": "openai/gpt-oss-120b",
   "tasks": [
    "write",
+   "headline",
    "check",
    "triage"
   ],
-  "rpd": 1500,
-  "tpd": 3000000,
-  "tpm": 150000
+  "rpd": 400,
+  "tpd": 500000,
+  "tpm": 30000,
+  "extra": {
+   "reasoning_effort": "low"
+  }
+ },
+ {
+  "name": "openrouter-gptoss-120b",
+  "base_url": "https://openrouter.ai/api/v1",
+  "key_env": "OPENROUTER_API_KEY",
+  "model": "openai/gpt-oss-120b:free",
+  "tasks": [
+   "write",
+   "headline",
+   "check",
+   "triage"
+  ],
+  "rpd": 45,
+  "tpd": 400000,
+  "tpm": 20000
+ },
+ {
+  "name": "cloudflare-gptoss-120b",
+  "base_url": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1",
+  "key_env": "CLOUDFLARE_API_TOKEN",
+  "needs_env": [
+   "CLOUDFLARE_ACCOUNT_ID"
+  ],
+  "model": "@cf/openai/gpt-oss-120b",
+  "tasks": [
+   "write",
+   "headline",
+   "check",
+   "triage"
+  ],
+  "rpd": 300,
+  "tpd": 120000,
+  "tpm": 20000
  },
  {
   "name": "cerebras",
@@ -37,6 +75,7 @@
   "model": "gpt-oss-120b",
   "tasks": [
    "write",
+   "headline",
    "check",
    "triage"
   ],
@@ -45,20 +84,52 @@
   "tpm": 50000
  },
  {
+  "name": "mistral-small",
+  "base_url": "https://api.mistral.ai/v1",
+  "key_env": "MISTRAL_API_KEY",
+  "model": "mistral-small-latest",
+  "tasks": [
+   "write",
+   "headline",
+   "check",
+   "triage"
+  ],
+  "rpd": 1500,
+  "tpd": 3000000,
+  "tpm": 150000
+ },
+ {
   "name": "groq-gptoss-20b",
   "base_url": "https://api.groq.com/openai/v1",
   "key_env": "GROQ_API_KEY",
   "model": "openai/gpt-oss-20b",
   "tasks": [
    "triage",
-   "check",
-   "write"
+   "check"
   ],
   "rpd": 900,
   "tpd": 185000,
   "tpm": 7000,
   "extra": {
    "reasoning_effort": "low"
+  }
+ },
+ {
+  "name": "zai-glm-flash",
+  "base_url": "https://api.z.ai/api/paas/v4",
+  "key_env": "ZAI_API_KEY",
+  "model": "glm-4.5-flash",
+  "tasks": [
+   "triage",
+   "check"
+  ],
+  "rpd": 900,
+  "tpd": 500000,
+  "tpm": 30000,
+  "extra": {
+   "thinking": {
+    "type": "disabled"
+   }
   }
  },
  {
@@ -68,26 +139,11 @@
   "model": "qwen/qwen3.8-27b",
   "tasks": [
    "triage",
-   "check",
-   "write"
+   "check"
   ],
   "rpd": 900,
   "tpd": 185000,
-  "tpm": 7000
- },
- {
-  "name": "openrouter",
-  "base_url": "https://openrouter.ai/api/v1",
-  "key_env": "OPENROUTER_API_KEY",
-  "model": "openai/gpt-oss-120b:free",
-  "tasks": [
-   "triage",
-   "check",
-   "write"
-  ],
-  "rpd": 45,
-  "tpd": 400000,
-  "tpm": 20000
+  "tpm": 6000
  },
  {
   "name": "groq-vision",

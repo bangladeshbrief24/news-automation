@@ -16,8 +16,8 @@
     1,
     6
   ],
-  "scan_interval_minutes": 20,
-  "max_new_candidates_per_scan": 45,
+  "scan_interval_minutes": 30,
+  "max_new_candidates_per_scan": 30,
   "story_max_age_hours": 16,
   "min_score_to_post": 4,
   "national_lead_min_score": 7,
@@ -47,5 +47,7 @@
   ],
   "regional_job_max_age_hours": 10,
   "image_policy": "strict",
-  "vision_check": true
+  "vision_check": true,
+  "auto_crop_banner": true,
+  "min_article_words": 180
 }
