@@ -18,6 +18,21 @@
   }
  },
  {
+  "name": "gemini-flash",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+  "key_env": "GEMINI_API_KEY",
+  "model": "gemini-2.5-flash",
+  "tasks": [
+   "write",
+   "headline",
+   "check",
+   "triage"
+  ],
+  "rpd": 200,
+  "tpd": 250000,
+  "tpm": 100000
+ },
+ {
   "name": "nvidia-gptoss-120b",
   "base_url": "https://integrate.api.nvidia.com/v1",
   "key_env": "NVIDIA_API_KEY",
@@ -156,5 +171,29 @@
   "rpd": 500,
   "tpd": 120000,
   "tpm": 6000
+ },
+ {
+  "name": "gemini-vision",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+  "key_env": "GEMINI_API_KEY",
+  "model": "gemini-2.5-flash",
+  "tasks": [
+   "vision"
+  ],
+  "rpd": 150,
+  "tpd": 150000,
+  "tpm": 100000
+ },
+ {
+  "name": "cohere-command",
+  "base_url": "https://api.cohere.ai/compatibility/v1",
+  "key_env": "COHERE_API_KEY",
+  "model": "command-a-03-2025",
+  "tasks": [
+   "triage"
+  ],
+  "rpd": 30,
+  "tpd": 100000,
+  "tpm": 20000
  }
 ]

@@ -220,8 +220,8 @@ d4, _ = run.pick_photo(st, story, settings)
 ok("pick_photo removes the banner automatically", Image.open(io.BytesIO(d4)).size[1] < 510)
 provs = core.conf("providers.json")
 good = [p["name"] for p in provs if "write" in p["tasks"]]
-ok("only strong models may write articles/headlines", set(good) == {"groq-gptoss-120b", "nvidia-gptoss-120b", "openrouter-gptoss-120b", "cloudflare-gptoss-120b", "cerebras", "mistral-small"}, str(good))
-ok("weak models are limited to triage/check", all("write" not in p["tasks"] and "headline" not in p["tasks"] for p in provs if p["name"] in ("groq-gptoss-20b", "groq-qwen", "zai-glm-flash")))
+ok("only strong models may write articles/headlines", set(good) == {"groq-gptoss-120b", "gemini-flash", "nvidia-gptoss-120b", "openrouter-gptoss-120b", "cloudflare-gptoss-120b", "cerebras", "mistral-small"}, str(good))
+ok("weak models are limited to triage/check", all("write" not in p["tasks"] and "headline" not in p["tasks"] for p in provs if p["name"] in ("groq-gptoss-20b", "groq-qwen", "zai-glm-flash", "cohere-command")))
 os.environ["NVIDIA_API_KEY"] = "k"; os.environ.pop("CLOUDFLARE_API_TOKEN", None)
 names = [p["name"] for p in llm._providers("write")]
 ok("providers appear only when their secret exists", "nvidia-gptoss-120b" in names and "cloudflare-gptoss-120b" not in names, str(names))
