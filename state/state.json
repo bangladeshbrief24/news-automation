@@ -22022,7 +22022,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-05T23:27:44Z",
+   "wave_at": "2026-12-05T23:38:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26311,12 +26311,6 @@
  "decisions": [
   {
    "t": "2026-12-05T08:10:33Z",
-   "story": "3bdc015d28",
-   "what": "queued",
-   "why": "মুখ্যমন্ত্রী ‘মেইড ইন বাংলাদেশ’ পরিচয়কে বিশ্বদরবারে প্রতিষ্ঠা করতে হবে | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-05T08:10:33Z",
    "story": "28df56ffaa",
    "what": "queued",
    "why": "ভোটের হিসাব পাল্টে দেওয়া হয়েছিল: শফিকুর রহমান | সূত্র 1 | স্কোর 7"
@@ -27808,13 +27802,15 @@
    "story": "7694be6e81",
    "what": "মেইন পেজের পালা",
    "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-05T23:38:19Z",
+   "story": "7694be6e81",
+   "what": "মেইন পেজের পালা",
+   "why": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T21:03:17Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-05T21:13:40Z",
    "m": "AI: no provider with a key is configured"
@@ -27869,6 +27865,10 @@
   },
   {
    "t": "2026-12-05T23:27:45Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-05T23:38:19Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27982,7 +27982,7 @@
    "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
   ]
  },
- "main_next_at": "2026-12-05T23:37:45Z",
+ "main_next_at": "2026-12-05T23:48:19Z",
  "main_last_at": "2026-12-05T17:12:49Z",
  "regional": [],
  "regional_next_at": "2026-12-05T17:08:23Z",
