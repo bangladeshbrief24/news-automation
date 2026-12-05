@@ -22019,7 +22019,8 @@
    "created": "2026-12-05T08:10:33Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_06.html",
    "n_sources": 1,
@@ -22068,7 +22069,8 @@
    "photo_source": "খুলনা গেজেট",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796514520/bb24/card-1796514520.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152358397085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152358397085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122131786676692424"
    },
    "ig": {
     "main": "ok"
@@ -26316,7 +26318,7 @@
    "day": "2026-12-05",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-05T23:53:34Z"
+   "cool_until": "2026-12-06T00:00:04Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -26350,13 +26352,13 @@
   },
   "gemini-vision": {
    "day": "2026-12-05",
-   "req": 1,
-   "tok": 1360,
+   "req": 2,
+   "tok": 2720,
    "cool_until": null
   }
  },
  "last_scan": "2026-12-05T23:34:31Z",
- "last_global_post": "2026-12-05T23:49:04Z",
+ "last_global_post": "2026-12-05T23:55:19Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -26385,18 +26387,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-05T08:10:33Z",
-   "story": "3a528ea3ba",
-   "what": "queued",
-   "why": "শেখ হাসিনার ফেরার ঘোষণা ঘিরে বাংলাদেশ-ভারত সীমান্তে কী পরিস্থিতি? | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-05T08:10:33Z",
-   "story": "2dcb7e7ded",
-   "what": "queued",
-   "why": "আমি মামদানির ‘নেপো মম’: মীরা নায়ার | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-05T08:10:33Z",
    "story": "317eb4506d",
@@ -27884,6 +27874,18 @@
    "story": "7694be6e81",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_06.html"
+  },
+  {
+   "t": "2026-12-05T23:55:05Z",
+   "story": "7694be6e81",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-05T23:55:18Z",
+   "story": "7694be6e81",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_06.html"
   }
  ],
  "errors": [
@@ -28020,7 +28022,8 @@
    "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
    "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট",
    "খুলনা বিভাগে ১০ জেলায় মোট ১৩১ প্লাটুন বিজিবি মোতায়েন",
-   "খুলনা শিক্ষক বাড়িতে ডাকাতি ও প্রাণনাশের হুমকি"
+   "খুলনা শিক্ষক বাড়িতে ডাকাতি ও প্রাণনাশের হুমকি",
+   "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -28069,24 +28072,22 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_06.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-05T23:49:04Z",
-   "last_at": null,
+   "last_at": "2026-12-05T23:55:19Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-05T23:54:57Z",
+ "regional_next_at": "2026-12-06T00:02:40Z",
  "regional_stats": {
   "done": 1,
   "failed": 0,
