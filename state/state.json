@@ -7103,7 +7103,7 @@
     }
    ],
    "created": "2026-12-04T10:09:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -7129,7 +7129,7 @@
     }
    ],
    "created": "2026-12-04T10:09:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -7155,7 +7155,7 @@
     }
    ],
    "created": "2026-12-04T10:09:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -7215,7 +7215,7 @@
     }
    ],
    "created": "2026-12-04T10:09:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -7241,7 +7241,7 @@
     }
    ],
    "created": "2026-12-04T10:09:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -7293,7 +7293,7 @@
     }
    ],
    "created": "2026-12-04T10:09:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -7345,7 +7345,7 @@
     }
    ],
    "created": "2026-12-04T10:09:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -13287,10 +13287,15 @@
     }
    ],
    "created": "2026-12-05T02:05:06Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "planned_pages": [],
+   "held_at": "2026-12-05T02:11:54Z",
+   "review_msg": 216,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "ae7217db88": {
    "id": "ae7217db88",
@@ -13524,18 +13529,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-04T13:57:38Z",
-   "story": "ce007544bc",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_838.html"
-  },
-  {
-   "t": "2026-12-04T14:14:31Z",
-   "story": "27ef25e23b",
-   "what": "queued",
-   "why": "উপজেলা নির্বাচনে বরাদ্দ কাটা হুমকি | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-04T14:14:31Z",
    "story": "e84ada39bd",
@@ -15023,6 +15016,18 @@
    "story": "5e1bc65748",
    "what": "queued",
    "why": "সরকারি দপ্তরে ‘কালেমা তাইয়্যেবা’ প্রদর্শনের নির্দেশ, বাসদের নিন্দা | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-05T02:11:54Z",
+   "story": "51a55f7e20",
+   "what": "ওয়েভ শুরু",
+   "why": "পাঁচ বছরে উৎপাদনশিল্পে চাকরি কমেছে ৮ লাখের বেশি → main, business"
+  },
+  {
+   "t": "2026-12-05T02:11:54Z",
+   "story": "51a55f7e20",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
  "errors": [
@@ -15122,7 +15127,7 @@
   "post:main": "2026-12-02T23:06:58Z"
  },
  "waves": [],
- "next_wave_at": "2026-12-05T02:11:47Z",
+ "next_wave_at": "2026-12-05T02:56:54Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
