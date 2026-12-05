@@ -10201,7 +10201,7 @@
     }
    ],
    "created": "2026-12-04T13:54:24Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -10815,7 +10815,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -10841,7 +10841,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -10867,7 +10867,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -10893,7 +10893,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -10973,7 +10973,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -10999,7 +10999,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -11025,7 +11025,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -11051,7 +11051,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -11077,7 +11077,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -11103,7 +11103,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -11129,7 +11129,7 @@
     }
    ],
    "created": "2026-12-04T14:34:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16818,10 +16818,15 @@
     }
    ],
    "created": "2026-12-05T06:09:07Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "planned_pages": [],
+   "held_at": "2026-12-05T06:43:33Z",
+   "review_msg": 231,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "faac8a09df": {
    "id": "faac8a09df",
@@ -17211,24 +17216,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-04T17:38:46Z",
-   "story": "a7efcf5a09",
-   "what": "needs_review",
-   "why": "সীমান্তে অস্ত্র হাতে উদ্ধার কার্যক্রম পর্যবেক্ষণে বিজিবি মহাপরিচালক উপস্থিত। | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-04T17:38:46Z",
-   "story": "edea6f9b30",
-   "what": "queued",
-   "why": "ওয়াশরুমে সাড়ে ১০ কোটি টাকার স্বর্ণ পাওয়া গেছে। | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-04T17:38:46Z",
-   "story": "5775347c24",
-   "what": "বাদ",
-   "why": "ধর্মীয় প্রচারমূলক/আলোচনা বিষয়ক, সাংবাদিকতার মানদণ্ডে প্রাসঙ্গিক নয়"
-  },
   {
    "t": "2026-12-04T17:40:34Z",
    "story": "a7efcf5a09",
@@ -18710,6 +18697,24 @@
    "story": "f334e1a50d",
    "what": "queued",
    "why": "পাহাড়ে প্রাণ হারানো তিন বিজিবি সদস্যের জানাজা পিলখানায় | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-05T06:43:32Z",
+   "story": "df7548bd94",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-05T06:43:33Z",
+   "story": "c8d3cee571",
+   "what": "ওয়েভ শুরু",
+   "why": "রিয়াদের দিকে ধেয়ে আসা ক্ষেপণাস্ত্র প্রতিহতের দাবি সৌদি জোটের → main"
+  },
+  {
+   "t": "2026-12-05T06:43:33Z",
+   "story": "c8d3cee571",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
  "errors": [
@@ -18809,7 +18814,7 @@
   "post:main": "2026-12-02T23:06:58Z"
  },
  "waves": [],
- "next_wave_at": "2026-12-05T06:43:33Z",
+ "next_wave_at": "2026-12-05T07:28:33Z",
  "posted_log": {
   "main": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
