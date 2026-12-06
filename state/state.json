@@ -22978,7 +22978,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23004,7 +23004,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23030,7 +23030,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23056,7 +23056,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23082,7 +23082,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23108,7 +23108,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23134,7 +23134,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23186,7 +23186,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23212,7 +23212,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23238,7 +23238,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23264,7 +23264,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23290,7 +23290,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23316,7 +23316,7 @@
     }
    ],
    "created": "2026-12-05T09:11:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -26521,7 +26521,8 @@
     "khulna",
     "dhaka",
     "rajshahi",
-    "sylhet"
+    "sylhet",
+    "barisal"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_329.html",
    "n_sources": 1,
@@ -26584,7 +26585,8 @@
     "khulna": "https://www.facebook.com/122131623278692424/posts/122131788866692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122140305128772872",
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122150196158737459",
-    "sylhet": "https://www.facebook.com/122135171912812234/posts/122135359184812234"
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122135359184812234",
+    "barisal": "https://www.facebook.com/122140620662736288/posts/122140867940736288"
    },
    "ig": {
     "main": "ok"
@@ -26799,7 +26801,7 @@
    "day": "2026-12-06",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-06T01:12:41Z"
+   "cool_until": "2026-12-06T01:19:27Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -26833,13 +26835,13 @@
   },
   "gemini-vision": {
    "day": "2026-12-06",
-   "req": 8,
-   "tok": 10825,
+   "req": 9,
+   "tok": 12187,
    "cool_until": null
   }
  },
  "last_scan": "2026-12-06T01:02:28Z",
- "last_global_post": "2026-12-06T01:08:46Z",
+ "last_global_post": "2026-12-06T01:15:40Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -26872,18 +26874,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-05T09:45:07Z",
-   "story": "088bb8c332",
-   "what": "ওয়েভ শুরু",
-   "why": "অন্য একটি এফ-১৬ বিমানের গুলিতেই ভূপাতিত হয়েছে মার্কিন যুদ্ধবিমান → main"
-  },
-  {
-   "t": "2026-12-05T09:45:08Z",
-   "story": "088bb8c332",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-05T10:30:10Z",
    "story": "c387973e5e",
@@ -28371,6 +28361,18 @@
    "story": "46b4cd8709",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_329.html"
+  },
+  {
+   "t": "2026-12-06T01:14:28Z",
+   "story": "46b4cd8709",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-06T01:14:36Z",
+   "story": "46b4cd8709",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_329.html"
   }
  ],
  "errors": [
@@ -28532,7 +28534,8 @@
   ],
   "barisal": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
-   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া"
+   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
+   "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত"
   ],
   "chattogram": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -28564,10 +28567,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_329.html",
    "pending": [
     {
-     "page": "barisal",
-     "kind": "national"
-    },
-    {
      "page": "chattogram",
      "kind": "national"
     },
@@ -28580,12 +28579,13 @@
     "khulna",
     "dhaka",
     "rajshahi",
-    "sylhet"
+    "sylhet",
+    "barisal"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-06T00:27:51Z",
-   "last_at": "2026-12-06T01:08:46Z",
+   "last_at": "2026-12-06T01:15:40Z",
    "status": "queued",
    "error": ""
   },
@@ -28613,7 +28613,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-06T01:14:03Z",
+ "regional_next_at": "2026-12-06T01:20:53Z",
  "regional_stats": {
   "done": 2,
   "failed": 0,
