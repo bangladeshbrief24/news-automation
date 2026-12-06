@@ -14,7 +14,7 @@
   "approval_mode": "relaxed",
   "photo_crops": {}
  },
- "tg_offset": 893663545,
+ "tg_offset": 893663547,
  "seen": {
   "https://khulnagazette.com/khulnanchal/bagerhat/505890/": "2026-12-02T21:50:02Z",
   "https://khulnagazette.com/khulnanchal/khulna/505886/": "2026-12-02T21:50:02Z",
@@ -23228,16 +23228,19 @@
     }
    ],
    "created": "2026-12-06T07:37:52Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-06T08:04:01Z",
+   "wave_at": "2026-12-06T22:07:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-06T22:07:46Z",
+   "review_msg": 434,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "6110791e83": {
    "id": "6110791e83",
@@ -23326,18 +23329,21 @@
     }
    ],
    "created": "2026-12-06T08:07:12Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "f34c6916c5",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T08:34:33Z",
+   "wave_at": "2026-12-06T22:05:49Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-06T22:06:14Z",
+   "review_msg": 433,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "fb5033f7fe": {
    "id": "fb5033f7fe",
@@ -23632,18 +23638,21 @@
     }
    ],
    "created": "2026-12-06T09:14:41Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "2d278a211a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T18:39:03Z",
+   "wave_at": "2026-12-06T22:04:15Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-06T22:04:40Z",
+   "review_msg": 432,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "c3747b41e5": {
    "id": "c3747b41e5",
@@ -24188,7 +24197,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "61080bcfc8",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-06T22:10:01Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "12af1a5dfe": {
    "id": "12af1a5dfe",
@@ -25488,16 +25503,19 @@
     }
    ],
    "created": "2026-12-06T18:46:08Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-06T21:52:36Z",
+   "wave_at": "2026-12-06T22:02:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-06T22:03:06Z",
+   "review_msg": 431,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "ec5b3be712": {
    "id": "ec5b3be712",
@@ -26321,10 +26339,19 @@
     }
    ],
    "created": "2026-12-06T21:16:42Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-06T22:08:53Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-06T22:08:54Z",
+   "review_msg": 435,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "5ea7be0f14": {
    "id": "5ea7be0f14",
@@ -26590,72 +26617,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T06:42:53Z",
-   "story": "3d7ffed2d7",
-   "what": "মেইন পেজের পালা",
-   "why": "মাধ্যমিক শিক্ষায় জোড়াতালি ও লক্ষ্য অর্জনে বিঘ্ন → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2026-12-06T06:53:04Z",
-   "story": "3d7ffed2d7",
-   "what": "মেইন পেজের পালা",
-   "why": "মাধ্যমিক শিক্ষায় জোড়াতালি ও লক্ষ্য অর্জনে বিঘ্ন → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2026-12-06T06:59:51Z",
-   "story": "730f10ce8e",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-06T07:00:58Z",
-   "story": "ccf5198379",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-06T07:02:03Z",
-   "story": "f27ec2a59c",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-06T07:03:11Z",
-   "story": "3d7ffed2d7",
-   "what": "মেইন পেজের পালা",
-   "why": "মাধ্যমিক শিক্ষায় জোড়াতালি ও লক্ষ্য অর্জনে বিঘ্ন → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2026-12-06T07:06:24Z",
-   "story": "620a63ed99",
-   "what": "queued",
-   "why": "স্থানীয় সরকার নির্বাচন | সূত্র 3 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-06T07:06:24Z",
-   "story": "a966b48b55",
-   "what": "queued",
-   "why": "কলারোয়া মুক্ত দিবস | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-06T07:06:24Z",
-   "story": "eca96c951b",
-   "what": "queued",
-   "why": "ক্রিপ্টোতে লেনদেন | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-06T07:06:24Z",
-   "story": "3d987dfbf6",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 620a63ed99, মিল 1.00): স্থানীয় সরকার নির্বাচনের দাবি"
-  },
-  {
-   "t": "2026-12-06T07:06:24Z",
-   "story": "05ead3db97",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d4380c9e61, মিল 0.58): মেট্রোরেল ও মনোরেল"
-  },
   {
    "t": "2026-12-06T07:06:24Z",
    "story": "05ead3db97",
@@ -28089,67 +28050,133 @@
    "story": "b75dcdc7bc",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T22:02:50Z",
+   "story": "b75dcdc7bc",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T22:03:06Z",
+   "story": "b75dcdc7bc",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-06T22:04:15Z",
+   "story": "d9f1a0ee93",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T22:04:40Z",
+   "story": "d9f1a0ee93",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-06T22:05:49Z",
+   "story": "2d278a211a",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজনৈতিক ও অর্থনৈতিক বিষয়ে বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T22:06:14Z",
+   "story": "2d278a211a",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-06T22:07:21Z",
+   "story": "1207865f1b",
+   "what": "মেইন পেজের পালা",
+   "why": "নির্বাচন ও সুরক্ষা প্রসঙ্গে ঘটনাবলী → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T22:07:46Z",
+   "story": "1207865f1b",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-06T22:08:53Z",
+   "story": "373a64c42e",
+   "what": "মেইন পেজের পালা",
+   "why": "সরকার গঠনের ঘোষণা গাদি আইজেনকোটের, বিদায় হচ্ছেন নেতানিয়াহু → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T22:08:54Z",
+   "story": "373a64c42e",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-06T22:10:01Z",
+   "story": "44ce2b87ae",
+   "what": "মেইন পেজের পালা",
+   "why": "ইসরায়েলি হামলায় হামাসের সামরিক শাখার প্রধান নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T21:57:50Z",
+   "t": "2026-12-06T22:08:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T21:58:07Z",
+   "t": "2026-12-06T22:08:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T21:58:23Z",
+   "t": "2026-12-06T22:09:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T21:58:40Z",
+   "t": "2026-12-06T22:09:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T21:58:57Z",
+   "t": "2026-12-06T22:09:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T21:59:13Z",
+   "t": "2026-12-06T22:10:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T21:59:30Z",
+   "t": "2026-12-06T22:10:02Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T22:10:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T21:59:46Z",
+   "t": "2026-12-06T22:10:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:00:03Z",
+   "t": "2026-12-06T22:10:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:00:19Z",
+   "t": "2026-12-06T22:11:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:00:35Z",
+   "t": "2026-12-06T22:11:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:00:52Z",
+   "t": "2026-12-06T22:11:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:01:09Z",
+   "t": "2026-12-06T22:11:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:01:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T22:01:42Z",
+   "t": "2026-12-06T22:12:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28297,7 +28324,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T22:02:37Z",
+ "main_next_at": "2026-12-06T22:20:02Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
