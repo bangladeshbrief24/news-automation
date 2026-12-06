@@ -28957,11 +28957,12 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-06T05:06:26Z",
+   "wave_at": "2026-12-06T05:20:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "main_tries": 1
   },
   "ea73d14fce": {
    "id": "ea73d14fce",
@@ -29618,8 +29619,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-06",
-   "req": 13,
-   "tok": 70425,
+   "req": 15,
+   "tok": 81935,
    "cool_until": null
   },
   "cloudflare-llama70b": {
@@ -29675,18 +29676,6 @@
   "n": 11
  },
  "decisions": [
-  {
-   "t": "2026-12-06T01:19:25Z",
-   "story": "b9c03a018c",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রে অমিল/অস্পষ্টতা: ইরানের রেভল্যুশনারি গার্ডসের বিবৃতিতে ট্যাংকারে বিস্ফোরণ ঘটার কথা উল্লেখ আছে, তবে একই ঘটনার সাথে তা মিলছে কিনা স্পষ্ট নয়।"
-  },
-  {
-   "t": "2026-12-06T01:20:28Z",
-   "story": "c819312960",
-   "what": "মেইন পেজের পালা",
-   "why": "গৃহযুদ্ধ এড়াতে নির্বাচনের ফল সাময়িকভাবে মেনে নিয়েছিলাম: জামায়াত আমির → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-06T01:20:29Z",
    "story": "c819312960",
@@ -31174,17 +31163,21 @@
    "story": "3d7ffed2d7",
    "what": "মেইন পেজের পালা",
    "why": "মাধ্যমিক শিক্ষায় জোড়াতালি ও লক্ষ্য অর্জনে বিঘ্ন → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T05:17:07Z",
+   "story": "3d7ffed2d7",
+   "what": "মেইন পেজের পালা",
+   "why": "মাধ্যমিক শিক্ষায় জোড়াতালি ও লক্ষ্য অর্জনে বিঘ্ন → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T05:20:37Z",
+   "story": "3d7ffed2d7",
+   "what": "মেইন পেজের পালা",
+   "why": "মাধ্যমিক শিক্ষায় জোড়াতালি ও লক্ষ্য অর্জনে বিঘ্ন → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T22:35:57Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-05T22:46:10Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-05T22:56:48Z",
    "m": "AI: openrouter-gptoss-120b: HTTP 401 {\"error\":{\"message\":\"Missing Authentication header\",\"code\":401}}"
@@ -31235,6 +31228,14 @@
   },
   {
    "t": "2026-12-06T05:06:54Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-06T05:17:29Z",
+   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2026-12-06T05:21:24Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
@@ -31380,7 +31381,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T05:16:54Z",
+ "main_next_at": "2026-12-06T05:31:24Z",
  "main_last_at": "2026-12-06T04:03:26Z",
  "regional": [],
  "regional_next_at": "2026-12-06T04:01:59Z",
