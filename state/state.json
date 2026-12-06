@@ -11167,40 +11167,6 @@
   }
  },
  "stories": {
-  "adc063adaf": {
-   "id": "adc063adaf",
-   "event": "কেএনএফের হামলা, বিজিবির গাড়িতে অসংখ্য গুলির চিহ্ন",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "অপরাধ-আদালত, সংবেদনশীল: বিজিবি সদস্য ও গুলিবর্ষণ সংবেদনশীল",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/keenepher-haamlaa-bijibir-gaarrite-asnkhy-gulir-cihn",
-     "title": "কেএনএফের হামলা, বিজিবির গাড়িতে অসংখ্য গুলির চিহ্ন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/pa07tdmm/BGB_1.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/824539/%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%93-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%95%E0%A7%87-%E0%A6%85%E0%A6%AA%E0%A6%B9%E0%A6%B0%E0%A6%A3",
-     "title": "নিখোঁজ বিজিবি সদস্য ও দুই বেসামরিক নাগরিককে অপহরণ করেছে কেএনএফ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T15:35:58Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "58adc16552": {
    "id": "58adc16552",
    "event": "অমিতাভ বচ্চনের বাড়িতে আবারও হামলার হুমকি",
@@ -25673,7 +25639,7 @@
    "event_ref": "2d278a211a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T15:24:48Z",
+   "wave_at": "2026-12-06T15:34:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26493,12 +26459,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T02:57:12Z",
-   "story": "60b5a831a4",
-   "what": "মেইন পেজের পালা",
-   "why": "যুক্তরাষ্ট্র, যুক্তরাজ্য ও অস্ট্রেলিয়ায় বাংলাদেশিদের শিক্ষার্থী ভিসা কেন কমেছে → মেইন: any | আঞ্চলিক সারি: "
-  },
   {
    "t": "2026-12-06T02:57:15Z",
    "story": "60b5a831a4",
@@ -27992,67 +27952,73 @@
    "story": "d9f1a0ee93",
    "what": "মেইন পেজের পালা",
    "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T15:34:57Z",
+   "story": "d9f1a0ee93",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T15:25:21Z",
+   "t": "2026-12-06T15:35:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:25:38Z",
+   "t": "2026-12-06T15:35:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:25:54Z",
+   "t": "2026-12-06T15:36:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:26:10Z",
+   "t": "2026-12-06T15:36:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:26:27Z",
+   "t": "2026-12-06T15:36:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:26:43Z",
+   "t": "2026-12-06T15:36:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:26:59Z",
+   "t": "2026-12-06T15:37:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:27:16Z",
+   "t": "2026-12-06T15:37:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:27:32Z",
+   "t": "2026-12-06T15:37:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:27:48Z",
+   "t": "2026-12-06T15:37:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:28:05Z",
+   "t": "2026-12-06T15:38:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:28:21Z",
+   "t": "2026-12-06T15:38:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:28:38Z",
+   "t": "2026-12-06T15:38:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:28:54Z",
+   "t": "2026-12-06T15:39:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T15:29:10Z",
+   "t": "2026-12-06T15:39:21Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28200,7 +28166,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T15:34:48Z",
+ "main_next_at": "2026-12-06T15:44:57Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
