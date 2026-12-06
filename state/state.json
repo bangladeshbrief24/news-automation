@@ -26845,7 +26845,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/opinion/column/uin07z0muf",
      "title": "আধিপত্যবাদের বলয় থেকে সার্বভৌম বাংলাদেশে উত্তরণ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-05/evx7dluf/prothomaloBictoryday2.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-05%2Fevx7dluf%2FprothomaloBictoryday2.jpg?rect=0%2C37%2C977%2C513&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -28522,7 +28522,7 @@
    "blog": null,
    "n_sources": 3,
    "wave": false,
-   "wave_at": "2026-12-06T07:13:12Z",
+   "wave_at": "2026-12-06T07:23:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -28764,11 +28764,14 @@
     }
    ],
    "created": "2026-12-06T07:06:24Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
-   "review_reason": "সংবেদনশীল: অস্ত্র"
+   "review_reason": "সংবেদনশীল: অস্ত্র",
+   "held_at": "2026-12-06T07:15:31Z",
+   "review_msg": 413,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "fb6e6c151d": {
    "id": "fb6e6c151d",
@@ -29116,18 +29119,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T01:54:12Z",
-   "story": "5befda979f",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: খুলনা গেজেট)"
-  },
-  {
-   "t": "2026-12-06T01:54:12Z",
-   "story": "5befda979f",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: খুলনা গেজেট: অন্য সংস্থার লোগো/ওয়াটারমার্ক: খুলনা গেজেট"
-  },
   {
    "t": "2026-12-06T01:55:02Z",
    "story": "ad4654e0f9",
@@ -30615,67 +30606,79 @@
    "story": "fb6e6c151d",
    "what": "অনুমতির জন্য আটকানো",
    "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-06T07:15:31Z",
+   "story": "a61d331273",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-06T07:23:26Z",
+   "story": "620a63ed99",
+   "what": "মেইন পেজের পালা",
+   "why": "স্থানীয় সরকার নির্বাচন → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T07:10:45Z",
+   "t": "2026-12-06T07:21:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:11:01Z",
+   "t": "2026-12-06T07:22:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:11:17Z",
+   "t": "2026-12-06T07:22:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:11:34Z",
+   "t": "2026-12-06T07:22:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:11:50Z",
+   "t": "2026-12-06T07:22:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:12:06Z",
+   "t": "2026-12-06T07:23:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:12:23Z",
+   "t": "2026-12-06T07:23:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:12:39Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T07:12:55Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T07:13:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T07:13:13Z",
+   "t": "2026-12-06T07:23:27Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:13:29Z",
+   "t": "2026-12-06T07:23:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:13:45Z",
+   "t": "2026-12-06T07:23:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:14:01Z",
+   "t": "2026-12-06T07:24:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T07:14:18Z",
+   "t": "2026-12-06T07:24:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T07:24:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T07:25:02Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T07:25:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -30823,7 +30826,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T07:23:13Z",
+ "main_next_at": "2026-12-06T07:33:27Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
