@@ -24192,7 +24192,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T22:20:17Z",
+   "wave_at": "2026-12-06T22:30:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26692,12 +26692,6 @@
  "decisions": [
   {
    "t": "2026-12-06T07:06:24Z",
-   "story": "a61d331273",
-   "what": "needs_review",
-   "why": "ককটেল ও পেট্রোল বোমা | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-06T07:06:24Z",
    "story": "fb6e6c151d",
    "what": "needs_review",
    "why": "চাঁদাবাজি | সূত্র 1 | স্কোর 7"
@@ -28189,67 +28183,73 @@
    "story": "44ce2b87ae",
    "what": "মেইন পেজের পালা",
    "why": "ইসরায়েলি হামলায় হামাসের সামরিক শাখার প্রধান নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T22:30:30Z",
+   "story": "44ce2b87ae",
+   "what": "মেইন পেজের পালা",
+   "why": "ইসরায়েলি হামলায় হামাসের সামরিক শাখার প্রধান নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T22:18:53Z",
+   "t": "2026-12-06T22:29:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:19:10Z",
+   "t": "2026-12-06T22:29:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:19:27Z",
+   "t": "2026-12-06T22:29:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:19:43Z",
+   "t": "2026-12-06T22:29:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:20:00Z",
+   "t": "2026-12-06T22:30:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:20:17Z",
+   "t": "2026-12-06T22:30:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:20:17Z",
+   "t": "2026-12-06T22:30:30Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:20:34Z",
+   "t": "2026-12-06T22:30:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:20:51Z",
+   "t": "2026-12-06T22:31:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:21:07Z",
+   "t": "2026-12-06T22:31:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:21:24Z",
+   "t": "2026-12-06T22:31:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:21:40Z",
+   "t": "2026-12-06T22:31:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:21:56Z",
+   "t": "2026-12-06T22:32:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:22:13Z",
+   "t": "2026-12-06T22:32:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:22:29Z",
+   "t": "2026-12-06T22:32:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28397,7 +28397,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T22:30:17Z",
+ "main_next_at": "2026-12-06T22:40:30Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
