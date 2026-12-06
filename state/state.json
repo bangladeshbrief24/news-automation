@@ -28280,7 +28280,7 @@
    "event_ref": "f34c6916c5",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T08:14:04Z",
+   "wave_at": "2026-12-06T08:24:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -28680,12 +28680,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T02:00:58Z",
-   "story": "ca69a15112",
-   "what": "মেইন পেজের পালা",
-   "why": "ক্রিস্টিয়ানো রোনালদো ইতিহাস গড়তে ১২ গোল দূরে → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-06T02:01:02Z",
    "story": "ca69a15112",
@@ -30179,67 +30173,73 @@
    "story": "2d278a211a",
    "what": "মেইন পেজের পালা",
    "why": "রাজনৈতিক ও অর্থনৈতিক বিষয়ে বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T08:24:20Z",
+   "story": "2d278a211a",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজনৈতিক ও অর্থনৈতিক বিষয়ে বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T08:11:52Z",
+   "t": "2026-12-06T08:22:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:12:09Z",
+   "t": "2026-12-06T08:22:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:12:25Z",
+   "t": "2026-12-06T08:22:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:12:41Z",
+   "t": "2026-12-06T08:22:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:12:58Z",
+   "t": "2026-12-06T08:23:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:13:15Z",
+   "t": "2026-12-06T08:23:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:13:31Z",
+   "t": "2026-12-06T08:23:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:13:48Z",
+   "t": "2026-12-06T08:24:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:14:04Z",
+   "t": "2026-12-06T08:24:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:14:05Z",
+   "t": "2026-12-06T08:24:21Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:14:22Z",
+   "t": "2026-12-06T08:24:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:14:38Z",
+   "t": "2026-12-06T08:24:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:14:54Z",
+   "t": "2026-12-06T08:25:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:15:11Z",
+   "t": "2026-12-06T08:25:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:15:27Z",
+   "t": "2026-12-06T08:25:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -30387,7 +30387,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T08:24:05Z",
+ "main_next_at": "2026-12-06T08:34:21Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
