@@ -23609,7 +23609,8 @@
    "planned_pages": [],
    "held_at": "2026-12-06T01:50:47Z",
    "review_msg": 337,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "9e56d069a0": {
    "id": "9e56d069a0",
@@ -23676,7 +23677,8 @@
    "planned_pages": [],
    "held_at": "2026-12-06T01:51:51Z",
    "review_msg": 338,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "c7c0280a40": {
    "id": "c7c0280a40",
@@ -24118,7 +24120,8 @@
    "planned_pages": [],
    "held_at": "2026-12-06T01:49:44Z",
    "review_msg": 336,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "170012fd87": {
    "id": "170012fd87",
@@ -24743,7 +24746,7 @@
     }
    ],
    "created": "2026-12-05T11:54:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24769,7 +24772,7 @@
     }
    ],
    "created": "2026-12-05T11:54:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24795,7 +24798,7 @@
     }
    ],
    "created": "2026-12-05T11:54:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -26910,7 +26913,7 @@
     }
    ],
    "created": "2026-12-05T13:55:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -26946,7 +26949,7 @@
     }
    ],
    "created": "2026-12-05T13:55:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -29053,7 +29056,8 @@
    "created": "2026-12-06T03:35:07Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "dhaka"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_456.html",
    "n_sources": 1,
@@ -29102,7 +29106,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796528745/bb24/card-1796528744.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152373403085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152373403085510",
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122140315436772872"
    },
    "ig": {
     "main": "ok"
@@ -29265,7 +29270,7 @@
    "day": "2026-12-06",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-06T03:50:39Z"
+   "cool_until": "2026-12-06T04:00:35Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -29299,13 +29304,13 @@
   },
   "gemini-vision": {
    "day": "2026-12-06",
-   "req": 33,
-   "tok": 44760,
+   "req": 34,
+   "tok": 46097,
    "cool_until": null
   }
  },
  "last_scan": "2026-12-06T03:34:51Z",
- "last_global_post": "2026-12-06T03:46:08Z",
+ "last_global_post": "2026-12-06T03:55:48Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -29338,30 +29343,6 @@
   "n": 10
  },
  "decisions": [
-  {
-   "t": "2026-12-06T00:26:13Z",
-   "story": "46b4cd8709",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় ঘটনার দিন 'শুক্রবার (৫ ডিসেম্বর)' বলা হয়েছে, তবে সূত্রে তা 'শনিবার (৫ ডিসেম্বর)' উল্লেখ আছে।; খসড়ার শিরোনাম সূত্রের হাইলাইটের সঙ্গে সঠিকভাবে মেলে না; শিরোনামে 'মাগুরা' ও 'মৃত্যু' আছে, তবে হাইলাইটের নিয়ম অনুসারে দু'টি অংশ যথাযথভাবে চিহ্নিত করা হয়নি।"
-  },
-  {
-   "t": "2026-12-06T00:26:46Z",
-   "story": "5ac8ba5cbe",
-   "what": "queued",
-   "why": "ঠাকুরগাঁওয়ে প্রতিবাদের মুখে বন্ধ হলো অশ্লীল যাত্রাপালা-লটারি | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-06T00:27:02Z",
-   "story": "46b4cd8709",
-   "what": "অনুমোদন",
-   "why": "সম্পাদক"
-  },
-  {
-   "t": "2026-12-06T00:27:03Z",
-   "story": "46b4cd8709",
-   "what": "অনুমোদন",
-   "why": "সম্পাদক"
-  },
   {
    "t": "2026-12-06T00:27:19Z",
    "story": "46b4cd8709",
@@ -30837,6 +30818,30 @@
    "story": "faf6ff3d8f",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_456.html"
+  },
+  {
+   "t": "2026-12-06T03:51:54Z",
+   "story": "38331b878f",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-06T03:52:57Z",
+   "story": "2a69571736",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-06T03:55:36Z",
+   "story": "faf6ff3d8f",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-06T03:55:47Z",
+   "story": "faf6ff3d8f",
+   "what": "পোস্ট",
+   "why": "Dhaka Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_456.html"
   }
  ],
  "errors": [
@@ -30991,7 +30996,8 @@
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
    "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
-   "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত"
+   "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত",
+   "টাঙ্গাইলে ট্রেন ও ট্রাক সংঘর্ষে লাইনচ্যুত পাঁচ বগি"
   ],
   "rajshahi": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -31049,22 +31055,19 @@
    "sid": "faf6ff3d8f",
    "headline": "টাঙ্গাইলে ট্রেন ও ট্রাক সংঘর্ষে লাইনচ্যুত পাঁচ বগি",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_456.html",
-   "pending": [
-    {
-     "page": "dhaka",
-     "kind": "regional"
-    }
+   "pending": [],
+   "done": [
+    "dhaka"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2026-12-06T03:46:08Z",
-   "last_at": null,
+   "last_at": "2026-12-06T03:55:48Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-06T03:55:28Z",
+ "regional_next_at": "2026-12-06T04:01:59Z",
  "regional_stats": {
   "done": 10,
   "failed": 0,
