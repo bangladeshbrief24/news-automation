@@ -22811,7 +22811,7 @@
     }
    ],
    "created": "2026-12-06T00:26:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25614,7 +25614,7 @@
    "event_ref": "2d278a211a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T16:16:16Z",
+   "wave_at": "2026-12-06T16:26:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26853,12 +26853,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T03:05:33Z",
-   "story": "9c5c90413b",
-   "what": "queued",
-   "why": "রবিবার রাজধানীর যেসব মার্কেট বন্ধ | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-06T03:05:33Z",
    "story": "ee320d8081",
@@ -28352,67 +28346,73 @@
    "story": "d9f1a0ee93",
    "what": "মেইন পেজের পালা",
    "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T16:26:29Z",
+   "story": "d9f1a0ee93",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T16:14:55Z",
+   "t": "2026-12-06T16:26:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:15:12Z",
+   "t": "2026-12-06T16:26:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:16:17Z",
+   "t": "2026-12-06T16:26:29Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:16:34Z",
+   "t": "2026-12-06T16:26:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:16:50Z",
+   "t": "2026-12-06T16:27:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:17:07Z",
+   "t": "2026-12-06T16:27:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:17:23Z",
+   "t": "2026-12-06T16:27:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:17:40Z",
+   "t": "2026-12-06T16:27:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:17:56Z",
+   "t": "2026-12-06T16:28:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:18:12Z",
+   "t": "2026-12-06T16:28:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:18:29Z",
+   "t": "2026-12-06T16:28:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:18:45Z",
+   "t": "2026-12-06T16:28:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:19:02Z",
+   "t": "2026-12-06T16:29:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:19:18Z",
+   "t": "2026-12-06T16:29:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:19:34Z",
+   "t": "2026-12-06T16:29:47Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28560,7 +28560,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T16:26:17Z",
+ "main_next_at": "2026-12-06T16:36:29Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
