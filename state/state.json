@@ -24961,7 +24961,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25086,7 +25086,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25236,7 +25236,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25288,7 +25288,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25349,7 +25349,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25375,7 +25375,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25401,7 +25401,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25427,7 +25427,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25453,7 +25453,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -26159,7 +26159,7 @@
     }
    ],
    "created": "2026-12-05T12:54:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -26389,7 +26389,7 @@
     }
    ],
    "created": "2026-12-05T12:54:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -29339,12 +29339,15 @@
    "event_ref": "1dcc2606c6",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T04:12:43Z",
+   "wave_at": "2026-12-06T04:20:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
    "planned_pages": [],
-   "main_tries": 1
+   "main_tries": 3,
+   "fail": {
+    "main": 3
+   }
   },
   "916a01757f": {
    "id": "916a01757f",
@@ -29558,8 +29561,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-06",
-   "req": 4,
-   "tok": 18727,
+   "req": 6,
+   "tok": 31243,
    "cool_until": null
   },
   "cloudflare-llama70b": {
@@ -29615,30 +29618,6 @@
   "n": 11
  },
  "decisions": [
-  {
-   "t": "2026-12-06T00:58:13Z",
-   "story": "1ab3935b0b",
-   "what": "মেইন পেজের পালা",
-   "why": "পাবনায় ইছামতী নদী পুনঃখনন প্রকল্পে ধীরগতি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-06T00:59:18Z",
-   "story": "1ab3935b0b",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় 'বাংলাদেশ পরিবেশ আন্দোলন (বাপা) পাবনার সম্পাদক আব্দুল হামিদ খান' এর মন্তব্য অন্তর্ভুক্ত আছে, যা সূত্রে উল্লেখ নেই"
-  },
-  {
-   "t": "2026-12-06T01:01:23Z",
-   "story": "1ab3935b0b",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম নিয়ম অনুসারে নয়: শিরোনামটি ৭-১১ শব্দের মধ্যে হলেও ক্রিয়াপদে শেষ হওয়া দরকার (যেমন ‘অগ্রগতি অর্জন করেছে’), বর্তমান শিরোনামটি নামবাচক রূপে শেষ হয়েছে।"
-  },
-  {
-   "t": "2026-12-06T01:01:24Z",
-   "story": "1ab3935b0b",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনাম নিয়ম অনুসারে নয়: শিরোনামটি ৭-১১ শব্দের মধ্যে হলেও ক্রিয়াপদে শেষ হওয়া দরকার (যেমন ‘অগ্রগতি অর্জন করেছে’), বর্তমান শিরোনামটি নামবাচক রূপে শেষ হয়েছে।"
-  },
   {
    "t": "2026-12-06T01:01:33Z",
    "story": "46b4cd8709",
@@ -31114,17 +31093,33 @@
    "story": "e4040a7bc9",
    "what": "মেইন পেজের পালা",
    "why": "হরমুজ প্রণালিতে তেলবাহী জাহাজে বিস্ফোরণ ও আগুন → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-06T04:16:29Z",
+   "story": "e4040a7bc9",
+   "what": "মেইন পেজের পালা",
+   "why": "হরমুজ প্রণালিতে তেলবাহী জাহাজে বিস্ফোরণ ও আগুন → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-06T04:19:25Z",
+   "story": "b9c03a018c",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-06T04:20:13Z",
+   "story": "e4040a7bc9",
+   "what": "মেইন পেজের পালা",
+   "why": "হরমুজ প্রণালিতে তেলবাহী জাহাজে বিস্ফোরণ ও আগুন → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-06T04:21:00Z",
+   "story": "c819312960",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-05T21:24:09Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-05T21:34:20Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-05T21:44:47Z",
    "m": "AI: no provider with a key is configured"
@@ -31176,6 +31171,14 @@
   {
    "t": "2026-12-06T04:13:20Z",
    "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2026-12-06T04:17:05Z",
+   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2026-12-06T04:20:44Z",
+   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
   }
  ],
  "source_feeds": {
@@ -31210,7 +31213,7 @@
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
-  "post:main": "2026-12-02T23:06:58Z",
+  "post:main": "2026-12-06T04:20:44Z",
   "llm": "2026-12-05T21:13:40Z"
  },
  "waves": [],
@@ -31320,7 +31323,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T04:16:20Z",
+ "main_next_at": "2026-12-06T04:23:44Z",
  "main_last_at": "2026-12-06T04:03:26Z",
  "regional": [],
  "regional_next_at": "2026-12-06T04:01:59Z",
