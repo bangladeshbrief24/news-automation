@@ -23532,10 +23532,19 @@
     }
    ],
    "created": "2026-12-05T10:32:30Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-06T01:50:47Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-06T01:50:47Z",
+   "review_msg": 337,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "9e56d069a0": {
    "id": "9e56d069a0",
@@ -23590,10 +23599,19 @@
     }
    ],
    "created": "2026-12-05T10:32:30Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-06T01:51:50Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-06T01:51:51Z",
+   "review_msg": 338,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "c7c0280a40": {
    "id": "c7c0280a40",
@@ -23973,10 +23991,19 @@
     }
    ],
    "created": "2026-12-05T10:53:11Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-06T01:49:43Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-06T01:49:44Z",
+   "review_msg": 336,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "170012fd87": {
    "id": "170012fd87",
@@ -27354,42 +27381,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-05T12:02:59Z",
-   "story": "c7c0280a40",
-   "what": "বাতিল",
-   "why": "সম্পাদক"
-  },
-  {
-   "t": "2026-12-05T12:05:10Z",
-   "story": "3d2a55383c",
-   "what": "পোস্ট",
-   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_522.html"
-  },
-  {
-   "t": "2026-12-05T12:14:26Z",
-   "story": "2c90ca72f5",
-   "what": "queued",
-   "why": "চীনে সুড়ঙ্গে ভয়াবহ আগুন, নিহত ২৬ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-05T12:14:26Z",
-   "story": "ebf08f8d08",
-   "what": "queued",
-   "why": "কালিগঞ্জে নাশকতা মামলায় সাবেক ইউপি চেয়ারম্যান আটক | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-05T12:14:26Z",
-   "story": "e1fa911746",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-05T12:14:26Z",
-   "story": "699a85e1fe",
-   "what": "queued",
-   "why": "ভিসা জটিলতায় অনিশ্চিত বাংলাদেশের বিশ্বকাপ | সূত্র 1 | স্কোর 4"
-  },
-  {
    "t": "2026-12-05T12:14:26Z",
    "story": "f5ac8f6c06",
    "what": "queued",
@@ -28852,6 +28843,42 @@
    "story": "1a960b2989",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_948.html"
+  },
+  {
+   "t": "2026-12-06T01:49:43Z",
+   "story": "dfc78d57f3",
+   "what": "মেইন পেজের পালা",
+   "why": "পাকিস্তানের বৃহত্তম খনিতে হামলা → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T01:49:44Z",
+   "story": "dfc78d57f3",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-06T01:50:47Z",
+   "story": "932c504772",
+   "what": "মেইন পেজের পালা",
+   "why": "যৌথ জমির খাজনা এবার আলাদাভাবে দিতে পারবেন শরিকেরা → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-06T01:50:47Z",
+   "story": "932c504772",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-06T01:51:50Z",
+   "story": "2e4a75a950",
+   "what": "মেইন পেজের পালা",
+   "why": "৭০ বছরের দাম্পত্য জীবনের ইতি হত্যাকাণ্ডে, ৯৩ বছর বয়সী স্বামীর কারাদণ্ড স্থগিত → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T01:51:51Z",
+   "story": "2e4a75a950",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
  "errors": [
@@ -29041,7 +29068,7 @@
    "শেরেবাংলা নগরে ববি হাজ্জাজের ঐক্যবদ্ধ থাকার আহ্বান"
   ]
  },
- "main_next_at": "2026-12-06T01:49:40Z",
+ "main_next_at": "2026-12-06T01:52:51Z",
  "main_last_at": "2026-12-06T01:40:02Z",
  "regional": [
   {
