@@ -22592,7 +22592,7 @@
     }
    ],
    "created": "2026-12-06T03:05:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -26038,7 +26038,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-06T18:59:21Z",
+   "wave_at": "2026-12-06T19:09:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26389,12 +26389,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T04:05:17Z",
-   "story": "916a01757f",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা faf6ff3d8f, মিল 0.59): টাঙ্গাইলে ট্রেনের ধাক্কায় ট্রাকচালক নিহত ও বগি লাইনচ্যুত"
-  },
   {
    "t": "2026-12-06T04:05:17Z",
    "story": "916a01757f",
@@ -27888,67 +27882,73 @@
    "story": "b75dcdc7bc",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T19:09:37Z",
+   "story": "b75dcdc7bc",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T18:57:27Z",
+   "t": "2026-12-06T19:07:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:57:43Z",
+   "t": "2026-12-06T19:07:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:58:00Z",
+   "t": "2026-12-06T19:07:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:58:16Z",
+   "t": "2026-12-06T19:08:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:58:32Z",
+   "t": "2026-12-06T19:08:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:58:49Z",
+   "t": "2026-12-06T19:08:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:59:05Z",
+   "t": "2026-12-06T19:09:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:59:21Z",
+   "t": "2026-12-06T19:09:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:59:22Z",
+   "t": "2026-12-06T19:09:37Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T19:09:38Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:59:39Z",
+   "t": "2026-12-06T19:09:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:59:55Z",
+   "t": "2026-12-06T19:10:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:00:12Z",
+   "t": "2026-12-06T19:10:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:00:28Z",
+   "t": "2026-12-06T19:10:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:00:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T19:01:01Z",
+   "t": "2026-12-06T19:11:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28096,7 +28096,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T19:09:22Z",
+ "main_next_at": "2026-12-06T19:19:38Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
