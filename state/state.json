@@ -2901,7 +2901,9 @@
   "https://pratidinkhulna.com/news/13661": "2026-12-06T22:16:44Z",
   "https://www.prothomalo.com/world/middle-east/7poe4m7xw9": "2026-12-06T22:16:44Z",
   "https://www.ittefaq.com.bd/824956/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A6%A8%E0%A6%BE%E0%A6%AB-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%87": "2026-12-06T22:16:46Z",
-  "https://timestodaybd.com/details/ব্যাংকে-টাকা-জমিয়ে-না-রেখে-হালাল-উপায়ে-৩-গুণ-বেশি-রিটার্ন-পাবেন-যেভাবে": "2026-12-06T22:16:52Z"
+  "https://timestodaybd.com/details/ব্যাংকে-টাকা-জমিয়ে-না-রেখে-হালাল-উপায়ে-৩-গুণ-বেশি-রিটার্ন-পাবেন-যেভাবে": "2026-12-06T22:16:52Z",
+  "https://www.ittefaq.com.bd/824955/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%B9%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A7%9F%E0%A6%A8-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A6%AC-%E0%A6%A8%E0%A7%9F": "2026-12-06T22:46:48Z",
+  "https://timestodaybd.com/details/বাংলাদেশে-মূল্য-নেই-অথচ-আমেরিকায়-চড়া-দামে-বিক্রি-হয়-যে-৫-বস্তু": "2026-12-06T22:46:57Z"
  },
  "candidates": {
   "a8e2814ecf": {
@@ -24170,7 +24172,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T22:40:41Z",
+   "wave_at": "2026-12-06T22:50:52Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26457,6 +26459,34 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "24768a6c69": {
+   "id": "24768a6c69",
+   "event": "বাংলাদেশে মূল্য নেই, অথচ আমেরিকায় চড়া দামে বিক্রি হয় যে ৫ বস্তু",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/বাংলাদেশে-মূল্য-নেই-অথচ-আমেরিকায়-চড়া-দামে-বিক্রি-হয়-যে-৫-বস্তু",
+     "title": "বাংলাদেশে মূল্য নেই, অথচ আমেরিকায় চড়া দামে বিক্রি হয় যে ৫ বস্তু",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a8930230-0427-4404-b058-82d4cc0f184e-IobPRZ.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-06T22:47:03Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "46d3286e53",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -26575,8 +26605,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-06",
-   "req": 34,
-   "tok": 161279,
+   "req": 35,
+   "tok": 164619,
    "cool_until": null
   },
   "groq-qwen": {
@@ -26634,7 +26664,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-06T22:16:42Z",
+ "last_scan": "2026-12-06T22:46:45Z",
  "last_global_post": "2026-12-06T06:08:19Z",
  "pending_msgs": {
   "151": {
@@ -26668,24 +26698,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T07:06:24Z",
-   "story": "f34c6916c5",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 3d7ffed2d7, মিল 0.39): অর্থনৈতিক খাতে রাজনৈতিক হস্তক্ষেপ"
-  },
-  {
-   "t": "2026-12-06T07:06:24Z",
-   "story": "f34c6916c5",
-   "what": "queued",
-   "why": "অর্থনৈতিক খাতে রাজনৈতিক হস্তক্ষেপ | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-06T07:06:24Z",
-   "story": "91c0b316a1",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা dae0bcee83, মিল 0.62): মুক্তিযুদ্ধে শহীদ সাংবাদিক"
-  },
   {
    "t": "2026-12-06T07:06:24Z",
    "story": "275b3f0f29",
@@ -28167,67 +28179,85 @@
    "story": "44ce2b87ae",
    "what": "মেইন পেজের পালা",
    "why": "ইসরায়েলি হামলায় হামাসের সামরিক শাখার প্রধান নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T22:47:03Z",
+   "story": "24768a6c69",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 46d3286e53, মিল 0.39): বাংলাদেশে মূল্য নেই, অথচ আমেরিকায় চড়া দামে বিক্রি হয় যে ৫ বস্তু"
+  },
+  {
+   "t": "2026-12-06T22:47:03Z",
+   "story": "24768a6c69",
+   "what": "queued",
+   "why": "বাংলাদেশে মূল্য নেই, অথচ আমেরিকায় চড়া দামে বিক্রি হয় যে ৫ বস্তু | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-06T22:50:52Z",
+   "story": "44ce2b87ae",
+   "what": "মেইন পেজের পালা",
+   "why": "ইসরায়েলি হামলায় হামাসের সামরিক শাখার প্রধান নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T22:39:19Z",
+   "t": "2026-12-06T22:48:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:39:35Z",
+   "t": "2026-12-06T22:48:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:39:51Z",
+   "t": "2026-12-06T22:49:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:40:08Z",
+   "t": "2026-12-06T22:49:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:40:24Z",
+   "t": "2026-12-06T22:49:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:40:41Z",
+   "t": "2026-12-06T22:50:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:40:41Z",
+   "t": "2026-12-06T22:50:19Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T22:50:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T22:50:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T22:50:53Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:40:58Z",
+   "t": "2026-12-06T22:51:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:41:14Z",
+   "t": "2026-12-06T22:51:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:41:31Z",
+   "t": "2026-12-06T22:51:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:41:47Z",
+   "t": "2026-12-06T22:51:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:42:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T22:42:20Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T22:42:36Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T22:42:53Z",
+   "t": "2026-12-06T22:52:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28264,7 +28294,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-06T04:20:44Z",
-  "llm": "2026-12-06T19:50:13Z"
+  "llm": "2026-12-06T22:50:53Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -28375,7 +28405,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T22:50:41Z",
+ "main_next_at": "2026-12-06T23:00:53Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
@@ -30638,7 +30668,8 @@
    "category": "অর্থনীতি",
    "created": "2026-12-06T20:46:24Z",
    "urls": [
-    "https://www.dhakapost.com/national/503523"
+    "https://www.dhakapost.com/national/503523",
+    "https://www.ittefaq.com.bd/824955/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%B9%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A7%9F%E0%A6%A8-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A6%AC-%E0%A6%A8%E0%A7%9F"
    ],
    "updates": [],
    "status": "seen"
@@ -30788,6 +30819,24 @@
    "created": "2026-12-06T22:16:58Z",
    "urls": [
     "https://timestodaybd.com/details/ব্যাংকে-টাকা-জমিয়ে-না-রেখে-হালাল-উপায়ে-৩-গুণ-বেশি-রিটার্ন-পাবেন-যেভাবে"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "24768a6c69": {
+   "tokens": [
+    "অথচ",
+    "আম",
+    "চড়",
+    "বস",
+    "হয়"
+   ],
+   "headline": "বাংলাদেশে মূল্য নেই, অথচ আমেরিকায় চড়া দামে বিক্রি হয় যে ৫ বস্তু",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-06T22:47:03Z",
+   "urls": [
+    "https://timestodaybd.com/details/বাংলাদেশে-মূল্য-নেই-অথচ-আমেরিকায়-চড়া-দামে-বিক্রি-হয়-যে-৫-বস্তু"
    ],
    "updates": [],
    "status": "seen"
