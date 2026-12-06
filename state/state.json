@@ -24353,7 +24353,7 @@
     }
    ],
    "created": "2026-12-05T11:13:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24379,7 +24379,7 @@
     }
    ],
    "created": "2026-12-05T11:13:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24405,7 +24405,7 @@
     }
    ],
    "created": "2026-12-05T11:13:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25843,7 +25843,7 @@
     }
    ],
    "created": "2026-12-05T12:34:27Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "business"
@@ -30582,27 +30582,10 @@
  },
  "main_next_at": "2026-12-06T03:24:48Z",
  "main_last_at": "2026-12-06T03:06:10Z",
- "regional": [
-  {
-   "id": "j9",
-   "sid": "573282742c",
-   "headline": "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_839.html",
-   "pending": [],
-   "done": [
-    "business"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-06T03:06:10Z",
-   "last_at": "2026-12-06T03:06:40Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-06T03:16:12Z",
  "regional_stats": {
-  "done": 8,
+  "done": 9,
   "failed": 0,
   "expired": 0
  },
@@ -31345,6 +31328,16 @@
    ],
    "failed": [],
    "t": "2026-12-06T03:06:10Z"
+  },
+  {
+   "id": "j9",
+   "sid": "573282742c",
+   "status": "complete",
+   "done": [
+    "business"
+   ],
+   "failed": [],
+   "t": "2026-12-06T03:16:18Z"
   }
  ]
 }
