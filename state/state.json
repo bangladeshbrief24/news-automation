@@ -10130,284 +10130,6 @@
   }
  },
  "stories": {
-  "4edcc76741": {
-   "id": "4edcc76741",
-   "event": "বান্দরবানে কেএনএফের হামলা: ৩ বিজিবি সদস্যের কার বাড়ি কোথায়?",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/zqlw5qhs3z",
-     "title": "বান্দরবানে কেএনএফের হামলা: ৩ বিজিবি সদস্যের কার বাড়ি কোথায়?",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/elnaaxo2/BGB-3-web.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T12:33:18Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "9a3955d25b": {
-   "id": "9a3955d25b",
-   "event": "মুস্তাফিজের বিধ্বংসী বোলিং, ৬ বলে ৩ উইকেটে চাপে দক্ষিণ আফ্রিকা",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khela/506203/",
-     "title": "মুস্তাফিজের বিধ্বংসী বোলিং, ৬ বলে বিনা রানে ৩ উইকেটে চাপে দক্ষিণ আফ্রিকা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/sports/502983",
-     "title": "মুস্তাফিজের বিধ্বংসী বোলিং, ৬ বলে ৩ উইকেট হারিয়ে চাপে দক্ষিণ আফ্রিকা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T12:33:18Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "81666b8971": {
-   "id": "81666b8971",
-   "event": "রাশিয়ার প্রধান পারমাণবিক গবেষণা কেন্দ্রে ‘গুরুতর দুর্ঘটনা’",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/europe/raashiyyaar-prdhaan-paarmaannbik-gbessnnaa-kendre-gurutr-durghttnaa",
-     "title": "রাশিয়ার প্রধান পারমাণবিক গবেষণা কেন্দ্রে ‘গুরুতর দুর্ঘটনা’",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/zslmr4wu/russia_nuclear.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/international/news-3987311",
-     "title": "রাশিয়ায় পারমাণবিক অস্ত্র গবেষণাকেন্দ্রে আগুন, নিহত ৫",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T12:33:18Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "49ad46715d": {
-   "id": "49ad46715d",
-   "event": "সিলেটে শপিংমলে আগুন: অগ্নিদগ্ধ আরেকজনের মরদেহ উদ্ধার",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3987316",
-     "title": "সিলেটে শপিংমলে আগুন: অগ্নিদগ্ধ আরেকজনের মরদেহ উদ্ধার",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/২৪-ঘণ্টায়-ডেঙ্গুতে-হাসপাতালে-ভর্তি-৫৩০",
-     "title": "ডেঙ্গুতে মৃত্যুহীন দিন দেখল দেশ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/225f0797-a822-4c58-8371-63bfde2e1941-zBJikh.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T12:33:18Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "6dc8b0e207": {
-   "id": "6dc8b0e207",
-   "event": "কেএনএফ প্রধান নাথান বম ছিলেন ঢাবির চারুকলার শিক্ষার্থী, যুক্ত ছিলেন বাম রাজনীতিতে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/কেএনএফ-প্রধান-নাথান-বম-ছিলেন-ঢাবির-চারুকলার-শিক্ষার্থী-যুক্ত-ছিলেন-বাম-রাজনীতিতে",
-     "title": "কেএনএফ প্রধান নাথান বম ছিলেন ঢাবির চারুকলার শিক্ষার্থী, যুক্ত ছিলেন বাম রাজনীতিতে",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/943ea6b2-08d6-4891-85d5-fa28764dacdd-Ohkqkn.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T12:34:22Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "bfbb7c8622": {
-   "id": "bfbb7c8622",
-   "event": "চাকরি দেবে পল্লী কর্ম-সহায়ক ফাউন্ডেশন, আবেদন অনলাইনে",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/চাকরি-দেবে-পল্লী-কর্ম-সহায়ক-ফাউন্ডেশন-আবেদন-অনলাইনে",
-     "title": "চাকরি দেবে পল্লী কর্ম-সহায়ক ফাউন্ডেশন, আবেদন অনলাইনে",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/d330bd4a-5944-47cf-af5c-3aef7d5ce2de-6fa0ik.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T12:34:22Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "3914b56509": {
-   "id": "3914b56509",
-   "event": "বাংলাদেশের পানির অধিকার ও বর্তমান প্রেক্ষিত",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://npbnews.com/opinion/63933",
-     "title": "বাংলাদেশের পানির অধিকার ও বর্তমান প্রেক্ষিত",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T12:34:22Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "ce007544bc": {
-   "id": "ce007544bc",
-   "event": "শিবিরের প্রশ্ন / সেনাবাহিনী-বিজিবির ওপর হামলায় ব্যবহৃত ভারী অস্ত্রের জোগানদাতা কারা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "বিজিবি সদস্য ও গুলিবর্ষণ সংবেদনশীল",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://npbnews.com/political-news/others/63932",
-     "title": "শিবিরের প্রশ্ন / সেনাবাহিনী-বিজিবির ওপর হামলায় ব্যবহৃত ভারী অস্ত্রের জোগানদাতা কারা",
-     "image": "https://img.npbnews.com/resize/1200x630x2/assets/news_photos/2026/12/04/image-63932-1796386584.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T12:34:22Z",
-   "status": "published",
-   "posted_pages": [
-    "main"
-   ],
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_838.html",
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: বিজিবি সদস্য ও গুলিবর্ষণ সংবেদনশীল",
-   "draft": {
-    "headline": "বান্দরবানে সেনাবাহিনী-বিজিবি হামলায় ১ করপোরাল ও ৩ সদস্যের মৃত্যু",
-    "highlights": [
-     "বান্দরবানে",
-     "১ করপোরাল ও ৩ সদস্যের মৃত্যু"
-    ],
-    "paragraphs": [
-     "৪ ডিসেম্বর বান্দরবানের হাতিছড়া সীমান্তে কেএনএফের পরিকল্পিত হামলায় সেনাবাহিনীর করপোরাল মো. ফিরোজ ও তিনজন বিজিবি সদস্য নিহত, শিবিরের কেন্দ্রীয় সভাপতি নূরুল ইসলাম উদ্বেগ প্রকাশ করেছেন।",
-     "শিবিরের যৌথ বিবৃতিতে বলা হয়েছে, কেএনএফের সদস্যরা বৃহস্পতিবার বিকেলে সীমান্ত সড়ক নির্মাণকাজে জ্বালানি সরবরাহের সময় নিরাপত্তা বাহিনীর ওপর আক্রমণ চালায়, যার ফলে করপোরাল ফিরোজের মৃত্যু এবং তিনজন বিজিবি সদস্যের মরদেহ উদ্ধার করা হয়েছে।",
-     "শিবিরের দাবি অনুসারে, পার্বত্য চট্টগ্রামের সশস্ত্র গোষ্ঠীগুলোর দীর্ঘমেয়াদী সহিংসতা ও প্রাণহানি দেশের নিরাপত্তা পরিস্থিতি অবনতির কারণ, এবং গত পাঁচ বছরে ৩১৬ জন বেসামরিক ও নিরাপত্তা কর্মী নিহত হয়েছে।",
-     "নেতারা জোর দিয়ে বলেন, সরকারকে অবিলম্বে অস্ত্রের সরবরাহকারী ও রুট শনাক্ত করে তদন্ত করতে হবে, যাতে সশস্ত্র গোষ্ঠীগুলোর আধুনিক ও ভারী অস্ত্রের জোগান বন্ধ করা যায়।",
-     "ঘটনাস্থলে এখনও এক বিজিবি সদস্য ও দুজন বেসামরিক গাড়িচালক নিখোঁজ, যা নিরাপত্তা বাহিনীর অতিরিক্ত সতর্কতা ও তদারকি দাবি করে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#বান্দরবান",
-     "#শিবির"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "labels": [
-    "সর্বশেষ",
-    "আজকের খবর",
-    "জাতীয়",
-    "রাজনীতি",
-    "বাংলাদেশ"
-   ],
-   "held_at": "2026-12-04T12:38:15Z",
-   "review_msg": 157,
-   "hold_reason": "সংবেদনশীল: বিজিবি সদস্য ও গুলিবর্ষণ সংবেদনশীল",
-   "wave": true,
-   "planned_pages": [
-    "main"
-   ],
-   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796392634/bb24/card-1796392633.jpg",
-   "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152235757085510"
-   }
-  },
   "4ea6132c63": {
    "id": "4ea6132c63",
    "event": "হরমুজে মাইন বিস্ফোরণে ৩ ট্যাংকার জাহাজে আগুন",
@@ -26950,7 +26672,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-06T12:18:41Z",
+   "wave_at": "2026-12-06T12:28:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27781,12 +27503,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T02:35:02Z",
-   "story": "46d9802915",
-   "what": "queued",
-   "why": "দাম বাড়ার পর আজ যে দামে বিক্রি হচ্ছে স্বর্ণ | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-06T02:35:02Z",
    "story": "d4380c9e61",
@@ -29280,67 +28996,73 @@
    "story": "bcea984afb",
    "what": "মেইন পেজের পালা",
    "why": "নিষিদ্ধ ছাত্রলীগ নেতার দাওয়াতে হরিণ ভোজ; ১১ পুলিশ সদস্য ক্লোজড → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T12:28:54Z",
+   "story": "bcea984afb",
+   "what": "মেইন পেজের পালা",
+   "why": "নিষিদ্ধ ছাত্রলীগ নেতার দাওয়াতে হরিণ ভোজ; ১১ পুলিশ সদস্য ক্লোজড → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T12:24:11Z",
+   "t": "2026-12-06T12:34:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:24:27Z",
+   "t": "2026-12-06T12:34:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:24:44Z",
+   "t": "2026-12-06T12:34:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:25:00Z",
+   "t": "2026-12-06T12:35:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:25:17Z",
+   "t": "2026-12-06T12:35:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:25:33Z",
+   "t": "2026-12-06T12:35:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:25:50Z",
+   "t": "2026-12-06T12:36:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:26:07Z",
+   "t": "2026-12-06T12:36:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:26:23Z",
+   "t": "2026-12-06T12:36:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:26:40Z",
+   "t": "2026-12-06T12:36:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:26:56Z",
+   "t": "2026-12-06T12:37:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:27:13Z",
+   "t": "2026-12-06T12:37:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:27:29Z",
+   "t": "2026-12-06T12:37:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:27:46Z",
+   "t": "2026-12-06T12:37:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T12:28:02Z",
+   "t": "2026-12-06T12:38:14Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -29488,7 +29210,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T12:28:41Z",
+ "main_next_at": "2026-12-06T12:38:54Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
