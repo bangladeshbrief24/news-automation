@@ -24986,7 +24986,7 @@
     }
    ],
    "created": "2026-12-05T12:14:26Z",
-   "status": "approved",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -29549,28 +29549,10 @@
  },
  "main_next_at": "2026-12-06T02:23:30Z",
  "main_last_at": "2026-12-06T02:03:49Z",
- "regional": [
-  {
-   "id": "j6",
-   "sid": "f5ac8f6c06",
-   "headline": "গোবিন্দগঞ্জে সমাবেশে ফ্যামিলি কার্ড দেওয়ার কথা বললেন তারেক রহমান",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_183.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-06T02:03:49Z",
-   "last_at": "2026-12-06T02:09:50Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-06T02:16:25Z",
  "regional_stats": {
-  "done": 5,
+  "done": 6,
   "failed": 0,
   "expired": 0
  },
@@ -30123,6 +30105,17 @@
    ],
    "failed": [],
    "t": "2026-12-06T02:03:49Z"
+  },
+  {
+   "id": "j6",
+   "sid": "f5ac8f6c06",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-06T02:16:37Z"
   }
  ]
 }
