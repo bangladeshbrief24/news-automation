@@ -22020,7 +22020,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_06.html",
    "n_sources": 1,
@@ -22070,7 +22071,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796514520/bb24/card-1796514520.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122152358397085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122131786676692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122131786676692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138108498883930"
    },
    "ig": {
     "main": "ok"
@@ -26315,10 +26317,10 @@
    "cool_until": "2026-12-05T16:30:57Z"
   },
   "groq-vision": {
-   "day": "2026-12-05",
+   "day": "2026-12-06",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-06T00:00:04Z"
+   "cool_until": "2026-12-06T00:07:51Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -26351,14 +26353,14 @@
    "cool_until": null
   },
   "gemini-vision": {
-   "day": "2026-12-05",
-   "req": 2,
-   "tok": 2720,
+   "day": "2026-12-06",
+   "req": 1,
+   "tok": 1360,
    "cool_until": null
   }
  },
  "last_scan": "2026-12-05T23:34:31Z",
- "last_global_post": "2026-12-05T23:55:19Z",
+ "last_global_post": "2026-12-06T00:03:05Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -26387,18 +26389,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-05T08:10:33Z",
-   "story": "317eb4506d",
-   "what": "queued",
-   "why": "নতুন করে আরও এক লাখ স্বেচ্ছাসেবক তৈরি করবে সরকার: স্বরাষ্ট্রমন্ত্রী | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-05T08:10:33Z",
-   "story": "be4bbac1e3",
-   "what": "queued",
-   "why": "গণতন্ত্রের মানসপুত্র শহীদ সোহরাওয়ার্দীর ৬৩তম মৃত্যুবার্ষিকী আজ | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-05T08:10:33Z",
    "story": "33781c2a67",
@@ -27886,6 +27876,18 @@
    "story": "7694be6e81",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_06.html"
+  },
+  {
+   "t": "2026-12-06T00:02:52Z",
+   "story": "7694be6e81",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-06T00:03:04Z",
+   "story": "7694be6e81",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_06.html"
   }
  ],
  "errors": [
@@ -28059,7 +28061,8 @@
    "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক",
    "স্পিকারের ভারতীয় বয়ান দাফনকে সমর্থন হেফাজতে ইসলাম",
    "বিএনপির ভুল নীতির সুযোগ নিচ্ছে আওয়ামী লীগ: মাহমুদা আলম মিতু",
-   "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক"
+   "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক",
+   "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই"
   ]
  },
  "main_next_at": "2026-12-06T00:23:01Z",
@@ -28070,24 +28073,20 @@
    "sid": "7694be6e81",
    "headline": "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_06.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-05T23:49:04Z",
-   "last_at": "2026-12-05T23:55:19Z",
+   "last_at": "2026-12-06T00:03:05Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-06T00:02:40Z",
+ "regional_next_at": "2026-12-06T00:09:33Z",
  "regional_stats": {
   "done": 1,
   "failed": 0,
