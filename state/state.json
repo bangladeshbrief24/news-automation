@@ -27670,7 +27670,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-06T09:15:17Z",
+   "wave_at": "2026-12-06T09:25:31Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -28183,12 +28183,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T02:04:57Z",
-   "story": "307db451a9",
-   "what": "বাদ",
-   "why": "বিজ্ঞাপন বা বিনোদনমূলক ছোট গ্যালারি"
-  },
   {
    "t": "2026-12-06T02:04:57Z",
    "story": "60b5a831a4",
@@ -29682,68 +29676,74 @@
    "story": "bcea984afb",
    "what": "মেইন পেজের পালা",
    "why": "নিষিদ্ধ ছাত্রলীগ নেতার দাওয়াতে হরিণ ভোজ; ১১ পুলিশ সদস্য ক্লোজড → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T09:25:31Z",
+   "story": "bcea984afb",
+   "what": "মেইন পেজের পালা",
+   "why": "নিষিদ্ধ ছাত্রলীগ নেতার দাওয়াতে হরিণ ভোজ; ১১ পুলিশ সদস্য ক্লোজড → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T09:11:17Z",
+   "t": "2026-12-06T09:21:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:11:33Z",
+   "t": "2026-12-06T09:22:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:11:50Z",
+   "t": "2026-12-06T09:22:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:12:07Z",
+   "t": "2026-12-06T09:22:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:12:23Z",
+   "t": "2026-12-06T09:23:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:12:39Z",
+   "t": "2026-12-06T09:23:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:12:56Z",
+   "t": "2026-12-06T09:23:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:13:12Z",
+   "t": "2026-12-06T09:23:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:14:59Z",
+   "t": "2026-12-06T09:24:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:15:17Z",
+   "t": "2026-12-06T09:24:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T09:15:17Z",
+   "t": "2026-12-06T09:24:42Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T09:24:58Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T09:25:15Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T09:25:31Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T09:25:34Z",
    "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T09:15:35Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T09:15:51Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T09:16:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T09:16:24Z",
-   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -29890,7 +29890,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T09:25:17Z",
+ "main_next_at": "2026-12-06T09:35:34Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
