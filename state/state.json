@@ -9715,430 +9715,6 @@
   }
  },
  "stories": {
-  "beb723db96": {
-   "id": "beb723db96",
-   "event": "রাজনৈতিক সংলাপ হওয়া উচিত",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/506161/",
-     "title": "দেশকে এগিয়ে নিতে রাজনৈতিক সংলাপ হওয়া উচিত : রাষ্ট্রপতি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "7cdf392041": {
-   "id": "7cdf392041",
-   "event": "বান্দরবানে গোলাগুলি: নিহত সেনা ও তিন বিজিবি সদস্য",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/506158/",
-     "title": "বান্দরবানে গোলাগুলি : নিহত সেনা ও তিন বিজিবি সদস্যের পরিচয় মিলেছে",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বান্দরবান-সীমান্তে-নিহত-তিন-বিজিবি-সদস্যের-পরিচয়-প্রকাশ",
-     "title": "বান্দরবান সীমান্তে নিহত তিন বিজিবি সদস্যের পরিচয় প্রকাশ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/3dca8f10-c898-4910-923c-8e6ebcc4b271-h0xLd4.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "f14f6ad427": {
-   "id": "f14f6ad427",
-   "event": "কুমিল্লা বিশ্ববিদ্যালয়ে ইংরেজিতে উইকেন্ড এমএ প্রোগ্রাম",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/education/admission/yjhl4wmx54",
-     "title": "কুমিল্লা বিশ্ববিদ্যালয়ে ইংরেজিতে উইকেন্ড এমএ প্রোগ্রাম, পড়াশোনায় বিরতিতেও আবেদন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-05-12/yhgs7dh2/%E0%A7%A7%E0%A7%AC%E0%A7%A7.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "48b5a19576": {
-   "id": "48b5a19576",
-   "event": "বিশ্বকাপে আবার মুখোমুখি আর্জেন্টিনা–স্পেন",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/football/0gsnnoa7qy",
-     "title": "বিশ্বকাপে আবার মুখোমুখি আর্জেন্টিনা–স্পেন, এবার কোয়ার্টার ফাইনালে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/jvc2t8em/2306357015.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "1ab7f322eb": {
-   "id": "1ab7f322eb",
-   "event": "আমেরিকায় পায়ে পায়ে আইন",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://nagorik.prothomalo.com/durporobash/0uapk7061g",
-     "title": "আমেরিকায় পায়ে পায়ে আইন, স্বপ্নের দেশে মানুষের অদৃশ্য লড়াই",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-03/6b7c709d-3c05-4bb5-8e01-688a5d4db2a7/1f042f65-96fb-4139-a392-3ab7b8e81529.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "db955c7002": {
-   "id": "db955c7002",
-   "event": "নাম হারিয়ে সবাই শুধুই ‘বিবি’!",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/asia/yw05cz62me",
-     "title": "নাম হারিয়ে সবাই শুধুই ‘বিবি’! আফগানিস্তানের ভাইরাল খবরের পেছনের অজানা সত্য",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/gfugrhwo/afghanistan-taleban.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "57c3a0ec29": {
-   "id": "57c3a0ec29",
-   "event": "রাজধানীতে বাড়ছে শীতের আমেজ",
-   "region": "ঢাকা বিভাগ",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/hxyxcf89xz",
-     "title": "রাজধানীতে বাড়ছে শীতের আমেজ, সারা দেশে কমতে পারে দিনের তাপমাত্রা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/b3d6u0pl/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "a3535cf51a": {
-   "id": "a3535cf51a",
-   "event": "মিথিলার মতো কনে সাজে সাজতে পারেন আপনিও",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/lifestyle/fashion/csr0x86zmq",
-     "title": "মিথিলার মতো কনে সাজে সাজতে পারেন আপনিও, দেখুন ৮টি ছবি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "3b695bd869": {
-   "id": "3b695bd869",
-   "event": "একই ঘটনা, দুই ভাষ্য",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/mlffqjgxdu",
-     "title": "একই ঘটনা, দুই ভাষ্য",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/q945gvrm/2858be75-50bb-4883-8d22-9f93ca1795ea.jfif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "a7b7c6f775": {
-   "id": "a7b7c6f775",
-   "event": "সাইবার হামলা চালিয়ে দূর থেকে কি সত্যিই গাড়ি নিয়ন্ত্রণ করা যায়",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/technology/automobiles/9mhblfbcuu",
-     "title": "সাইবার হামলা চালিয়ে দূর থেকে কি সত্যিই গাড়ি নিয়ন্ত্রণ করা যায়",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-01-23/jg89zpi0/Car-Dashboard.reuters.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "aa1211e97f": {
-   "id": "aa1211e97f",
-   "event": "‘কোহলির টেস্ট ক্যারিয়ার ধ্বংস করেছেন গম্ভীর’",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/824468/%E2%80%98%E0%A6%95%E0%A7%8B%E0%A6%B9%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%9F%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%82%E0%A6%B8-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%97%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%80%E0%A6%B0%E2%80%99",
-     "title": "‘কোহলির টেস্ট ক্যারিয়ার ধ্বংস করেছেন গম্ভীর’, দাবি বিশ্বকাপজয়ী ভারতীয় ক্রিকেটারের",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "bb326e360d": {
-   "id": "bb326e360d",
-   "event": "পদত্যাগের ঘোষণা দিলেন আলোচিত ‘ফকির কমিটির’ সেই সভাপতি",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/824467/%E0%A6%AA%E0%A6%A6%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E2%80%98%E0%A6%AB%E0%A6%95%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B0%E2%80%99-%E0%A6%B8%E0%A7%87%E0%A6%87",
-     "title": "পদত্যাগের ঘোষণা দিলেন আলোচিত ‘ফকির কমিটির’ সেই সভাপতি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "f2bddc3286": {
-   "id": "f2bddc3286",
-   "event": "ডিএনসিসি কাপের উদ্বোধনীতে বেলুন বিস্ফোরণ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/824466/%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%BF-%E0%A6%95%E0%A6%BE%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%8B%E0%A6%A7%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
-     "title": "ডিএনসিসি কাপের উদ্বোধনীতে বেলুন বিস্ফোরণ, দুর্ঘটনার কবলে প্রশাসক মিল্টন ও জামাল ভূঁইয়া",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "19782a6110": {
-   "id": "19782a6110",
-   "event": "নতুন ৬ দেশের সাথে গোপন সামরিক সম্পর্ক গড়েছে ইসরায়েল",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নতুন-৬-দেশের-সাথে-গোপন-সামরিক-সম্পর্ক-গড়েছে-ইসরায়েল",
-     "title": "নতুন ৬ দেশের সাথে গোপন সামরিক সম্পর্ক গড়েছে ইসরায়েল",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/808449bc-23b8-4f0a-ae57-282788a91fc8-oxhMM1.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "231ed5ec4a": {
-   "id": "231ed5ec4a",
-   "event": "বাংলাদেশ ও বাফুফেকে নিয়ে ফিফা সভাপতি ইনফান্তিনোর পোস্ট",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বাংলাদেশ-ও-বাফুফেকে-নিয়ে-ফিফা-সভাপতি-ইনফান্তিনোর-পোস্ট",
-     "title": "বাংলাদেশ ও বাফুফেকে নিয়ে ফিফা সভাপতি ইনফান্তিনোর পোস্ট",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/10c09f5a-592a-433b-9411-bd1815badb79-MW2jmL.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "852c8cc8b4": {
-   "id": "852c8cc8b4",
-   "event": "হাজারো মানুষ হত্যার পর ফুলের মালা নিয়ে দেশে ফেরার চেষ্টা মেনে নেবে না জনগণ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://npbnews.com/political-news/bnp/63890",
-     "title": "হাজারো মানুষ হত্যার পর ফুলের মালা নিয়ে দেশে ফেরার চেষ্টা মেনে নেবে না জনগণ: রিজভী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-04T08:27:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "3504b53cfa": {
    "id": "3504b53cfa",
    "event": "সারাদেশে ১১৬ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জে ৫৯",
@@ -28280,7 +27856,7 @@
    "event_ref": "f34c6916c5",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T08:24:20Z",
+   "wave_at": "2026-12-06T08:34:33Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -28680,12 +28256,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T02:01:02Z",
-   "story": "ca69a15112",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি মানসম্মত ও ব্যাকরণসম্মত নয় (জাতীয় ক্রিস্টিয়ানো রোনালদো ১ হাজার গোলের পথে ১২ গোল দূরে), যেখানে স্থান ও ঘটনার সঠিক মেলবন্ধন নেই। মানদণ্ড অনুযায়ী শিরোনামের কাঠামো 'স্থান + কে/কী + ঘটনা + ফলাফল' হওয়া উচিত এবং ক্রিয়ার রূপ নির্দিষ্ট নিয়মে থাকা দরকার।"
-  },
   {
    "t": "2026-12-06T02:01:04Z",
    "story": "ca69a15112",
@@ -30179,67 +29749,73 @@
    "story": "2d278a211a",
    "what": "মেইন পেজের পালা",
    "why": "রাজনৈতিক ও অর্থনৈতিক বিষয়ে বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T08:34:33Z",
+   "story": "2d278a211a",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজনৈতিক ও অর্থনৈতিক বিষয়ে বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T08:22:08Z",
+   "t": "2026-12-06T08:31:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:22:25Z",
+   "t": "2026-12-06T08:31:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:22:41Z",
+   "t": "2026-12-06T08:32:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:22:58Z",
+   "t": "2026-12-06T08:32:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:23:14Z",
+   "t": "2026-12-06T08:32:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:23:31Z",
+   "t": "2026-12-06T08:32:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:23:47Z",
+   "t": "2026-12-06T08:33:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:24:03Z",
+   "t": "2026-12-06T08:33:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:24:20Z",
+   "t": "2026-12-06T08:33:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:24:21Z",
+   "t": "2026-12-06T08:34:00Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T08:34:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T08:34:33Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T08:34:33Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:24:37Z",
+   "t": "2026-12-06T08:34:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T08:24:53Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T08:25:10Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T08:25:26Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T08:25:42Z",
+   "t": "2026-12-06T08:35:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -30387,7 +29963,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T08:34:21Z",
+ "main_next_at": "2026-12-06T08:44:33Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
