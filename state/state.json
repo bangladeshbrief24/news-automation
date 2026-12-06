@@ -23266,7 +23266,7 @@
     }
    ],
    "created": "2026-12-06T07:37:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 6
@@ -26506,7 +26506,7 @@
    "event_ref": "373a64c42e",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T23:31:37Z",
+   "wave_at": "2026-12-06T23:41:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26722,12 +26722,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T07:15:31Z",
-   "story": "a61d331273",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-06T07:23:26Z",
    "story": "620a63ed99",
@@ -28221,67 +28215,73 @@
    "story": "df0950283b",
    "what": "মেইন পেজের পালা",
    "why": "ইসরায়েলে সরকার গঠনের ঘোষণা আইজেনকটের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T23:41:44Z",
+   "story": "df0950283b",
+   "what": "মেইন পেজের পালা",
+   "why": "ইসরায়েলে সরকার গঠনের ঘোষণা আইজেনকটের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T23:29:56Z",
+   "t": "2026-12-06T23:38:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:30:13Z",
+   "t": "2026-12-06T23:39:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:30:29Z",
+   "t": "2026-12-06T23:39:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:30:46Z",
+   "t": "2026-12-06T23:39:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:31:04Z",
+   "t": "2026-12-06T23:40:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:31:20Z",
+   "t": "2026-12-06T23:40:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:31:37Z",
+   "t": "2026-12-06T23:40:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:31:37Z",
+   "t": "2026-12-06T23:40:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T23:41:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T23:41:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T23:41:44Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T23:41:45Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:31:54Z",
+   "t": "2026-12-06T23:42:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:32:11Z",
+   "t": "2026-12-06T23:42:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:32:27Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T23:32:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T23:33:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T23:33:19Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T23:33:36Z",
+   "t": "2026-12-06T23:42:34Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28429,7 +28429,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T23:41:37Z",
+ "main_next_at": "2026-12-06T23:51:45Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
