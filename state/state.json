@@ -22774,7 +22774,7 @@
     }
    ],
    "created": "2026-12-06T07:06:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 3,
@@ -22806,7 +22806,7 @@
     }
    ],
    "created": "2026-12-06T07:06:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22832,7 +22832,7 @@
     }
    ],
    "created": "2026-12-06T07:06:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22884,7 +22884,7 @@
     }
    ],
    "created": "2026-12-06T07:06:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22912,7 +22912,7 @@
     }
    ],
    "created": "2026-12-06T07:06:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22995,7 +22995,7 @@
     }
    ],
    "created": "2026-12-06T07:06:24Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23084,7 +23084,7 @@
     }
    ],
    "created": "2026-12-06T07:06:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24161,7 +24161,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T23:01:05Z",
+   "wave_at": "2026-12-06T23:11:06Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26688,12 +26688,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-06T07:06:24Z",
-   "story": "1d9ec46eec",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 0f97d5034f, মিল 0.62): বিভিন্ন ঘটনা"
-  },
-  {
    "t": "2026-12-06T07:13:12Z",
    "story": "620a63ed99",
    "what": "মেইন পেজের পালা",
@@ -28186,67 +28180,73 @@
    "story": "44ce2b87ae",
    "what": "মেইন পেজের পালা",
    "why": "ইসরায়েলি হামলায় হামাসের সামরিক শাখার প্রধান নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T23:11:06Z",
+   "story": "44ce2b87ae",
+   "what": "মেইন পেজের পালা",
+   "why": "ইসরায়েলি হামলায় হামাসের সামরিক শাখার প্রধান নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T22:59:26Z",
+   "t": "2026-12-06T23:09:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:59:42Z",
+   "t": "2026-12-06T23:10:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T22:59:59Z",
+   "t": "2026-12-06T23:10:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:00:16Z",
+   "t": "2026-12-06T23:10:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:00:32Z",
+   "t": "2026-12-06T23:10:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:00:49Z",
+   "t": "2026-12-06T23:11:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:01:05Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T23:01:06Z",
+   "t": "2026-12-06T23:11:07Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:01:22Z",
+   "t": "2026-12-06T23:11:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:01:39Z",
+   "t": "2026-12-06T23:11:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:01:55Z",
+   "t": "2026-12-06T23:11:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:02:12Z",
+   "t": "2026-12-06T23:12:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:02:28Z",
+   "t": "2026-12-06T23:12:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:02:45Z",
+   "t": "2026-12-06T23:12:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T23:03:01Z",
+   "t": "2026-12-06T23:13:02Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T23:13:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28394,7 +28394,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T23:11:06Z",
+ "main_next_at": "2026-12-06T23:21:07Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
