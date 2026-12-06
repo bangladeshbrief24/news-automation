@@ -22804,7 +22804,7 @@
     }
    ],
    "created": "2026-12-06T04:05:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 3,
@@ -25695,7 +25695,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-06T20:00:27Z",
+   "wave_at": "2026-12-06T20:10:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26440,12 +26440,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T05:06:26Z",
-   "story": "3d7ffed2d7",
-   "what": "মেইন পেজের পালা",
-   "why": "মাধ্যমিক শিক্ষায় জোড়াতালি ও লক্ষ্য অর্জনে বিঘ্ন → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
   {
    "t": "2026-12-06T05:17:07Z",
    "story": "3d7ffed2d7",
@@ -27939,67 +27933,73 @@
    "story": "b75dcdc7bc",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-06T20:10:28Z",
+   "story": "b75dcdc7bc",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T19:57:58Z",
+   "t": "2026-12-06T20:08:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:58:14Z",
+   "t": "2026-12-06T20:08:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:58:31Z",
+   "t": "2026-12-06T20:08:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:58:47Z",
+   "t": "2026-12-06T20:09:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:59:04Z",
+   "t": "2026-12-06T20:09:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:59:21Z",
+   "t": "2026-12-06T20:09:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:59:37Z",
+   "t": "2026-12-06T20:09:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T19:59:54Z",
+   "t": "2026-12-06T20:10:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T20:00:10Z",
+   "t": "2026-12-06T20:10:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T20:00:27Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T20:00:28Z",
+   "t": "2026-12-06T20:10:29Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T20:00:44Z",
+   "t": "2026-12-06T20:10:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T20:01:01Z",
+   "t": "2026-12-06T20:11:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T20:01:18Z",
+   "t": "2026-12-06T20:11:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T20:01:34Z",
+   "t": "2026-12-06T20:11:35Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T20:11:51Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28147,7 +28147,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T20:10:28Z",
+ "main_next_at": "2026-12-06T20:20:29Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
