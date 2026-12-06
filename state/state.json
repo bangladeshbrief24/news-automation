@@ -26586,7 +26586,7 @@
    "event_ref": "a61d331273",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T13:51:47Z",
+   "wave_at": "2026-12-06T14:02:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27092,12 +27092,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T02:45:39Z",
-   "story": "c37ec183bc",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক অস্থিরতা ও উত্তেজনার মতো কারণ সূত্রটিতে সুনির্দিষ্টভাবে নেই, যা খসড়ায় অনুমান করে যোগ করা হয়েছে।"
-  },
   {
    "t": "2026-12-06T02:46:41Z",
    "story": "dae0bcee83",
@@ -28591,67 +28585,73 @@
    "story": "02533c39cb",
    "what": "মেইন পেজের পালা",
    "why": "বাঘারপাড়ায় বিএনপি নেতার বাড়িতে ককটেল নিক্ষেপ → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T14:02:04Z",
+   "story": "02533c39cb",
+   "what": "মেইন পেজের পালা",
+   "why": "বাঘারপাড়ায় বিএনপি নেতার বাড়িতে ককটেল নিক্ষেপ → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T13:54:52Z",
+   "t": "2026-12-06T14:05:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:55:09Z",
+   "t": "2026-12-06T14:05:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:55:25Z",
+   "t": "2026-12-06T14:05:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:55:42Z",
+   "t": "2026-12-06T14:05:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:55:58Z",
+   "t": "2026-12-06T14:06:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:56:15Z",
+   "t": "2026-12-06T14:06:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:56:31Z",
+   "t": "2026-12-06T14:06:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:56:48Z",
+   "t": "2026-12-06T14:07:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:57:04Z",
+   "t": "2026-12-06T14:07:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:57:21Z",
+   "t": "2026-12-06T14:07:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:57:37Z",
+   "t": "2026-12-06T14:07:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:57:54Z",
+   "t": "2026-12-06T14:08:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:58:10Z",
+   "t": "2026-12-06T14:08:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:58:27Z",
+   "t": "2026-12-06T14:08:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T13:58:43Z",
+   "t": "2026-12-06T14:08:58Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28799,7 +28799,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T14:01:50Z",
+ "main_next_at": "2026-12-06T14:12:05Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
