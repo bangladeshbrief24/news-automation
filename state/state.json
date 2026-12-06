@@ -22637,7 +22637,7 @@
     }
    ],
    "created": "2026-12-06T01:03:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25378,7 +25378,7 @@
    "event_ref": "2d278a211a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T16:56:54Z",
+   "wave_at": "2026-12-06T17:07:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26618,12 +26618,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T03:06:08Z",
-   "story": "573282742c",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_839.html"
-  },
   {
    "t": "2026-12-06T03:06:30Z",
    "story": "573282742c",
@@ -28117,67 +28111,73 @@
    "story": "d9f1a0ee93",
    "what": "মেইন পেজের পালা",
    "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T17:07:11Z",
+   "story": "d9f1a0ee93",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T16:55:48Z",
+   "t": "2026-12-06T17:06:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:56:05Z",
+   "t": "2026-12-06T17:06:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:56:21Z",
+   "t": "2026-12-06T17:06:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:56:38Z",
+   "t": "2026-12-06T17:07:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:56:54Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T16:56:55Z",
+   "t": "2026-12-06T17:07:11Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:57:11Z",
+   "t": "2026-12-06T17:07:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:57:28Z",
+   "t": "2026-12-06T17:07:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:57:45Z",
+   "t": "2026-12-06T17:08:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:58:01Z",
+   "t": "2026-12-06T17:08:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:58:18Z",
+   "t": "2026-12-06T17:08:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:58:34Z",
+   "t": "2026-12-06T17:08:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:58:50Z",
+   "t": "2026-12-06T17:09:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:59:07Z",
+   "t": "2026-12-06T17:09:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T16:59:23Z",
+   "t": "2026-12-06T17:09:40Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T17:09:56Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28325,7 +28325,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T17:06:55Z",
+ "main_next_at": "2026-12-06T17:17:11Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
