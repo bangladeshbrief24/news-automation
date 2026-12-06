@@ -27202,7 +27202,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-06T10:06:18Z",
+   "wave_at": "2026-12-06T10:26:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27919,18 +27919,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T02:34:20Z",
-   "story": "2891c3cd53",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_546.html"
-  },
-  {
-   "t": "2026-12-06T02:35:02Z",
-   "story": "2110495445",
-   "what": "needs_review",
-   "why": "খুলনায় ফায়ারিং স্কোয়াডে কার্যকর করা হলো নিদাল হাসানের মৃত্যুদণ্ড | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-06T02:35:02Z",
    "story": "01f370f91e",
@@ -29418,68 +29406,80 @@
    "story": "a61d331273",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-06T10:16:37Z",
+   "story": "bcea984afb",
+   "what": "মেইন পেজের পালা",
+   "why": "নিষিদ্ধ ছাত্রলীগ নেতার দাওয়াতে হরিণ ভোজ; ১১ পুলিশ সদস্য ক্লোজড → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T10:26:50Z",
+   "story": "bcea984afb",
+   "what": "মেইন পেজের পালা",
+   "why": "নিষিদ্ধ ছাত্রলীগ নেতার দাওয়াতে হরিণ ভোজ; ১১ পুলিশ সদস্য ক্লোজড → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T10:10:46Z",
+   "t": "2026-12-06T10:23:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:11:02Z",
+   "t": "2026-12-06T10:23:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:11:18Z",
+   "t": "2026-12-06T10:23:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:11:35Z",
+   "t": "2026-12-06T10:24:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:11:52Z",
+   "t": "2026-12-06T10:24:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:12:08Z",
+   "t": "2026-12-06T10:24:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:12:25Z",
+   "t": "2026-12-06T10:24:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:12:41Z",
+   "t": "2026-12-06T10:25:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:12:58Z",
+   "t": "2026-12-06T10:25:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:13:14Z",
+   "t": "2026-12-06T10:25:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:13:31Z",
+   "t": "2026-12-06T10:26:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:15:15Z",
+   "t": "2026-12-06T10:26:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:15:32Z",
+   "t": "2026-12-06T10:26:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:15:49Z",
+   "t": "2026-12-06T10:26:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T10:16:05Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-06T10:26:50Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -29626,7 +29626,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T10:16:20Z",
+ "main_next_at": "2026-12-06T10:36:50Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
