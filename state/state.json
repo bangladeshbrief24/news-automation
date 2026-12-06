@@ -25857,7 +25857,7 @@
    "event_ref": "2d278a211a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T14:54:15Z",
+   "wave_at": "2026-12-06T15:04:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26520,7 +26520,7 @@
    "day": "2026-12-06",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-06T15:05:28Z"
+   "cool_until": "2026-12-07T03:05:36Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-06",
@@ -26617,12 +26617,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T02:49:00Z",
-   "story": "5bbe317f1b",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় এমন কিছু তথ্য রয়েছে যা প্রদত্ত সূত্রে নেই (যেমন কুনিয়া ও ব্রায়ান এমবিউমোর প্রত্যাবর্তন... ম্যাচের দ্বিতীয় মিনিটেই এমবিউমোর শট...)।"
-  },
   {
    "t": "2026-12-06T02:49:00Z",
    "story": "5bbe317f1b",
@@ -28116,67 +28110,73 @@
    "story": "d9f1a0ee93",
    "what": "মেইন পেজের পালা",
    "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T15:04:29Z",
+   "story": "d9f1a0ee93",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T14:55:22Z",
+   "t": "2026-12-06T15:05:36Z",
+   "m": "review-draft: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
+  },
+  {
+   "t": "2026-12-06T15:05:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:55:38Z",
+   "t": "2026-12-06T15:06:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:55:55Z",
+   "t": "2026-12-06T15:06:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:56:11Z",
+   "t": "2026-12-06T15:06:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:56:28Z",
+   "t": "2026-12-06T15:06:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:56:44Z",
+   "t": "2026-12-06T15:07:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:57:01Z",
+   "t": "2026-12-06T15:07:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:57:17Z",
+   "t": "2026-12-06T15:07:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:57:34Z",
+   "t": "2026-12-06T15:08:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:57:50Z",
+   "t": "2026-12-06T15:08:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:58:07Z",
+   "t": "2026-12-06T15:08:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:58:23Z",
+   "t": "2026-12-06T15:08:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:58:40Z",
+   "t": "2026-12-06T15:09:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T14:58:56Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T14:59:13Z",
+   "t": "2026-12-06T15:09:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28324,7 +28324,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T15:04:15Z",
+ "main_next_at": "2026-12-06T15:14:29Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
