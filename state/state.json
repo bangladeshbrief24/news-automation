@@ -22161,7 +22161,7 @@
     }
    ],
    "created": "2026-12-06T02:04:57Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22312,7 +22312,7 @@
     }
    ],
    "created": "2026-12-06T02:04:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24656,7 +24656,7 @@
    "event_ref": "2d278a211a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-06T17:58:04Z",
+   "wave_at": "2026-12-06T18:08:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26145,100 +26145,100 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "posted": {
-    "total": 12,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 2,
-    "any": 10
+    "business": 0,
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "posted": {
-    "total": 4,
-    "regional": 2,
-    "national": 2,
+    "total": 0,
+    "regional": 0,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "posted": {
-    "total": 3,
-    "regional": 2,
-    "national": 1,
+    "total": 0,
+    "regional": 0,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "posted": {
-    "total": 2,
-    "regional": 1,
-    "national": 1,
+    "total": 0,
+    "regional": 0,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "posted": {
-    "total": 6,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 6
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 2,
+    "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:18:13Z"
@@ -26352,12 +26352,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T03:35:07Z",
-   "story": "0f97d5034f",
-   "what": "queued",
-   "why": "বেলুচিস্তানে স্বর্ণখনিতে জিম্মি ও সেনা নিহতের ঘটনা | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-06T03:35:10Z",
    "story": "111b14127c",
@@ -27851,67 +27845,73 @@
    "story": "d9f1a0ee93",
    "what": "মেইন পেজের পালা",
    "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T18:08:16Z",
+   "story": "d9f1a0ee93",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজনৈতিক বক্তব্য ও নির্বাচন নিয়ে ঘোষণা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T17:56:59Z",
+   "t": "2026-12-06T18:07:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:57:15Z",
+   "t": "2026-12-06T18:07:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:57:32Z",
+   "t": "2026-12-06T18:07:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:57:48Z",
+   "t": "2026-12-06T18:07:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:58:04Z",
+   "t": "2026-12-06T18:08:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:58:05Z",
+   "t": "2026-12-06T18:08:16Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:58:22Z",
+   "t": "2026-12-06T18:08:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:58:38Z",
+   "t": "2026-12-06T18:08:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:58:54Z",
+   "t": "2026-12-06T18:09:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:59:11Z",
+   "t": "2026-12-06T18:09:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:59:27Z",
+   "t": "2026-12-06T18:09:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T17:59:43Z",
+   "t": "2026-12-06T18:09:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:00:00Z",
+   "t": "2026-12-06T18:10:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:00:16Z",
+   "t": "2026-12-06T18:10:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T18:00:32Z",
+   "t": "2026-12-06T18:10:43Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28059,7 +28059,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T18:08:05Z",
+ "main_next_at": "2026-12-06T18:18:16Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
