@@ -27811,7 +27811,7 @@
     }
    ],
    "created": "2026-12-06T03:35:07Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -27879,7 +27879,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-06T06:53:04Z",
+   "wave_at": "2026-12-06T07:03:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27933,7 +27933,7 @@
     }
    ],
    "created": "2026-12-06T03:35:07Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -28081,7 +28081,7 @@
     }
    ],
    "created": "2026-12-06T03:35:07Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -28697,30 +28697,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2026-12-06T01:34:44Z",
-   "story": "25142e6406",
-   "what": "বাদ",
-   "why": "মতামতমূলক প্রবন্ধ, নির্দিষ্ট ঘটনা নেই"
-  },
-  {
-   "t": "2026-12-06T01:34:44Z",
-   "story": "8fecd41bde",
-   "what": "queued",
-   "why": "৬ ডিসেম্বরের ঐতিহাসিক গুরুত্বের সংক্ষিপ্তসার | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-06T01:35:16Z",
-   "story": "ad4654e0f9",
-   "what": "মেইন পেজের পালা",
-   "why": "হাসিনার ফেরার ঘোষণা ঘিরে সীমান্তে যেসব পদক্ষেপ নেওয়া হচ্ছে → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2026-12-06T01:36:21Z",
-   "story": "ad4654e0f9",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় 'বিজিবি দালাল ও মানব পাচারকারীদের বিরুদ্ধেও অভিযান চালিয়ে সীমান্ত পারাপার নিয়ন্ত্রণকে দৃঢ় করার পরিকল্পনা চালু রয়েছে' বাক্যটি সূত্রে উল্লেখ নেই; খসড়ায় 'সৌন্দর্যবন' শব্দটি ব্যবহার করা হয়েছে, যা সূত্রে 'সুন্দরবন' হিসেবে আছে; যদিও অর্থ একই, তবে বানান পার্থক্য সূত্রের সঙ্গে সঠিকভাবে মেলে ন"
-  },
   {
    "t": "2026-12-06T01:39:31Z",
    "story": "ad4654e0f9",
@@ -30196,67 +30172,91 @@
    "story": "3d7ffed2d7",
    "what": "মেইন পেজের পালা",
    "why": "মাধ্যমিক শিক্ষায় জোড়াতালি ও লক্ষ্য অর্জনে বিঘ্ন → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2026-12-06T06:59:51Z",
+   "story": "730f10ce8e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-06T07:00:58Z",
+   "story": "ccf5198379",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-06T07:02:03Z",
+   "story": "f27ec2a59c",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-06T07:03:11Z",
+   "story": "3d7ffed2d7",
+   "what": "মেইন পেজের পালা",
+   "why": "মাধ্যমিক শিক্ষায় জোড়াতালি ও লক্ষ্য অর্জনে বিঘ্ন → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-06T06:50:53Z",
+   "t": "2026-12-06T07:01:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:51:10Z",
+   "t": "2026-12-06T07:01:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:51:26Z",
+   "t": "2026-12-06T07:02:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:51:42Z",
+   "t": "2026-12-06T07:02:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:51:58Z",
+   "t": "2026-12-06T07:02:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:52:15Z",
+   "t": "2026-12-06T07:02:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:52:31Z",
+   "t": "2026-12-06T07:03:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:52:47Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T06:53:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-06T06:53:04Z",
+   "t": "2026-12-06T07:03:12Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:53:21Z",
+   "t": "2026-12-06T07:03:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:53:37Z",
+   "t": "2026-12-06T07:03:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:53:53Z",
+   "t": "2026-12-06T07:04:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:54:10Z",
+   "t": "2026-12-06T07:04:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-06T06:54:26Z",
+   "t": "2026-12-06T07:04:33Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T07:04:49Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-06T07:05:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -30404,7 +30404,7 @@
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
   ]
  },
- "main_next_at": "2026-12-06T07:03:04Z",
+ "main_next_at": "2026-12-06T07:13:12Z",
  "main_last_at": "2026-12-06T05:59:42Z",
  "regional": [],
  "regional_next_at": "2026-12-06T06:14:45Z",
