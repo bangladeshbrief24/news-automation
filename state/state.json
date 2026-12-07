@@ -24169,7 +24169,8 @@
    "created": "2026-12-06T15:15:14Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_07.html",
    "n_sources": 1,
@@ -24221,7 +24222,8 @@
    "photo_source": "দৈনিক পূর্বাঞ্চল",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796603705/bb24/card-1796603705.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152452243085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152452243085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122131893482692424"
    },
    "ig": {
     "main": "ok"
@@ -26931,7 +26933,7 @@
    "day": "2026-12-07",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-07T00:39:56Z"
+   "cool_until": "2026-12-07T00:47:06Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -26965,8 +26967,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-07",
-   "req": 2,
-   "tok": 2688,
+   "req": 3,
+   "tok": 4008,
    "cool_until": null
   },
   "cohere-command": {
@@ -26977,7 +26979,7 @@
   }
  },
  "last_scan": "2026-12-07T00:17:08Z",
- "last_global_post": "2026-12-07T00:35:36Z",
+ "last_global_post": "2026-12-07T00:42:17Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -27010,18 +27012,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-06T10:14:55Z",
-   "story": "02533c39cb",
-   "what": "queued",
-   "why": "বাঘারপাড়ায় বিএনপি নেতার বাড়িতে ককটেল নিক্ষেপ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-06T10:14:55Z",
-   "story": "7f7edd214d",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা d9f1a0ee93, মিল 0.90): রাজনৈতিক বক্তব্য ও ঘোষণা"
-  },
   {
    "t": "2026-12-06T10:14:55Z",
    "story": "39410d5cdc",
@@ -28509,6 +28499,18 @@
    "story": "12af1a5dfe",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_07.html"
+  },
+  {
+   "t": "2026-12-07T00:42:07Z",
+   "story": "12af1a5dfe",
+   "what": "ছবি-যাচাই",
+   "why": "দৈনিক পূর্বাঞ্চল: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-07T00:42:16Z",
+   "story": "12af1a5dfe",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_07.html"
   }
  ],
  "errors": [
@@ -28661,7 +28663,8 @@
    "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই",
    "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত",
    "শেরেবাংলা নগরে ববি হাজ্জাজের ঐক্যবদ্ধ থাকার আহ্বান",
-   "গোবিন্দগঞ্জে সমাবেশে ফ্যামিলি কার্ড দেওয়ার কথা বললেন তারেক রহমান"
+   "গোবিন্দগঞ্জে সমাবেশে ফ্যামিলি কার্ড দেওয়ার কথা বললেন তারেক রহমান",
+   "খুলনা রেলস্টেশনে গালিগালাজের পর দোকান পুনরায় খোলা"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -28728,24 +28731,22 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_07.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-07T00:35:36Z",
-   "last_at": null,
+   "last_at": "2026-12-07T00:42:17Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-07T00:41:56Z",
+ "regional_next_at": "2026-12-07T00:51:13Z",
  "regional_stats": {
   "done": 12,
   "failed": 0,
