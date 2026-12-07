@@ -26328,7 +26328,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-07T05:31:39Z",
+   "wave_at": "2026-12-07T05:41:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27083,12 +27083,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T00:32:50Z",
-   "story": "12af1a5dfe",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় ঘটনার দিন 'শুক্রবার সন্ধ্যা' বলা হয়েছে, তবে সূত্রে এটি 'শনিবার সন্ধ্যা' হিসেবে উল্লেখ আছে।; শিরোনামে ফলাফল বা মূল ঘটনার উল্লেখ যথাযথভাবে নেই; শিরোনামটি 'খুলনা রেলস্টেশনে ১৬ ঘণ্টা পর দোকান পুনরায় খোলা' বাক্য গঠন ও ব্যাকরণগতভাবে অসম্পূর্ণ।"
-  },
   {
    "t": "2026-12-07T00:34:58Z",
    "story": "12af1a5dfe",
@@ -28582,67 +28576,73 @@
    "story": "9cd4a4a789",
    "what": "মেইন পেজের পালা",
    "why": "যশোর ও সিলেট মুক্ত, ঢাকার পথে যৌথ বাহিনী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T05:41:45Z",
+   "story": "9cd4a4a789",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোর ও সিলেট মুক্ত, ঢাকার পথে যৌথ বাহিনী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T05:34:19Z",
+   "t": "2026-12-07T05:45:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:34:35Z",
+   "t": "2026-12-07T05:45:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:34:51Z",
+   "t": "2026-12-07T05:45:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:35:07Z",
+   "t": "2026-12-07T05:45:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:35:23Z",
+   "t": "2026-12-07T05:46:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:35:39Z",
+   "t": "2026-12-07T05:46:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:35:55Z",
+   "t": "2026-12-07T05:46:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:36:11Z",
+   "t": "2026-12-07T05:46:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:36:27Z",
+   "t": "2026-12-07T05:47:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:36:43Z",
+   "t": "2026-12-07T05:47:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:36:59Z",
+   "t": "2026-12-07T05:47:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:37:14Z",
+   "t": "2026-12-07T05:47:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:37:30Z",
+   "t": "2026-12-07T05:48:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:37:46Z",
+   "t": "2026-12-07T05:48:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:38:02Z",
+   "t": "2026-12-07T05:48:46Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28795,7 +28795,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T05:41:40Z",
+ "main_next_at": "2026-12-07T05:51:46Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
