@@ -3733,7 +3733,9 @@
   "https://timestodaybd.com/details/তালাকের-পর-সাবেক-স্বামীর-সাথে-যোগাযোগ-রাখা-যাবে-ইসলাম-যা-বলছে": "2026-12-07T21:45:24Z",
   "https://www.ittefaq.com.bd/825141/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B9%E0%A7%81-%E0%A6%AC%E0%A6%BE%E0%A6%A6-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%C2%A0%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%A0%E0%A6%A8%E0%A7%87%E0%A6%B0": "2026-12-07T22:15:26Z",
   "https://timestodaybd.com/details/১৭-দেশের-প্রবাসী-কমিটি-বিলুপ্ত-করল-এনসিপি": "2026-12-07T22:15:35Z",
-  "https://timestodaybd.com/details/নেপালে-বাংলাদেশিসহ-বিদেশিদের-গ্রেফতার-করছে-পুলিশ-কারণ-কী": "2026-12-07T22:15:35Z"
+  "https://timestodaybd.com/details/নেপালে-বাংলাদেশিসহ-বিদেশিদের-গ্রেফতার-করছে-পুলিশ-কারণ-কী": "2026-12-07T22:15:35Z",
+  "https://timestodaybd.com/details/প্রাণঘাতী-ভাইরাসে-ভারতে-২-জনের-মৃত্যু-সতর্কতা-জারি": "2026-12-07T22:45:39Z",
+  "https://timestodaybd.com/details/লক্ষণ-ছাড়াই-নষ্ট-হতে-পারে-কিডনি-শনাক্তে-জরুরি-৩-পরীক্ষা": "2026-12-07T22:45:39Z"
  },
  "candidates": {
   "6987426473": {
@@ -23650,7 +23652,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-07T22:29:52Z",
+   "wave_at": "2026-12-07T22:39:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23897,6 +23899,60 @@
    "n_sources": 1,
    "event_ref": "ac9bbc748f",
    "event_link": "update"
+  },
+  "ac11bed910": {
+   "id": "ac11bed910",
+   "event": "ভারতে প্রাণঘাতী ভাইরাসে দুই জনের মৃত্যু এবং সতর্কতা জারি",
+   "region": "আন্তর্জাতিক",
+   "category": "স্বাস্থ্য",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/প্রাণঘাতী-ভাইরাসে-ভারতে-২-জনের-মৃত্যু-সতর্কতা-জারি",
+     "title": "প্রাণঘাতী ভাইরাসে ভারতে ২ জনের মৃত্যু, সতর্কতা জারি",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/57d056a0-b1fd-4d5a-adf5-19d478906bd5-rFQLhk.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-07T22:46:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "70c52bd854",
+   "event_link": "related"
+  },
+  "9a93118666": {
+   "id": "9a93118666",
+   "event": "কিডনি রোগের লক্ষণহীন ক্ষতি এবং শনাক্তকরণে জরুরি তিনটি পরীক্ষার তথ্য",
+   "region": "জাতীয়",
+   "category": "স্বাস্থ্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/লক্ষণ-ছাড়াই-নষ্ট-হতে-পারে-কিডনি-শনাক্তে-জরুরি-৩-পরীক্ষা",
+     "title": "লক্ষণ ছাড়াই নষ্ট হতে পারে কিডনি, শনাক্তে জরুরি ৩ পরীক্ষা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/eb5fda41-4569-4daa-98a3-63ea0646133e-zI6j2o.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-07T22:46:51Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -24021,8 +24077,8 @@
   },
   "groq-qwen": {
    "day": "2026-12-07",
-   "req": 4,
-   "tok": 21707,
+   "req": 5,
+   "tok": 26084,
    "cool_until": null
   },
   "groq-vision": {
@@ -24057,8 +24113,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-07",
-   "req": 24,
-   "tok": 281799,
+   "req": 25,
+   "tok": 292255,
    "cool_until": null
   },
   "gemini-vision": {
@@ -24074,7 +24130,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-07T22:15:23Z",
+ "last_scan": "2026-12-07T22:45:27Z",
  "last_global_post": "2026-12-07T01:34:14Z",
  "pending_msgs": {
   "151": {
@@ -24108,30 +24164,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T07:55:29Z",
-   "story": "ee47cef5b9",
-   "what": "মেইন পেজের পালা",
-   "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-07T08:05:36Z",
-   "story": "ee47cef5b9",
-   "what": "মেইন পেজের পালা",
-   "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-07T08:15:45Z",
-   "story": "ee47cef5b9",
-   "what": "মেইন পেজের পালা",
-   "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-07T08:25:52Z",
-   "story": "ee47cef5b9",
-   "what": "মেইন পেজের পালা",
-   "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-07T08:36:03Z",
    "story": "ee47cef5b9",
@@ -25607,67 +25639,91 @@
    "story": "d9b7e53fc3",
    "what": "মেইন পেজের পালা",
    "why": "দ্রুত ছড়িয়ে এশিয়ার দিকে এগোচ্ছে করোনার নতুন ধরন, উপসর্গগুলো কী কী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T22:39:56Z",
+   "story": "d9b7e53fc3",
+   "what": "মেইন পেজের পালা",
+   "why": "দ্রুত ছড়িয়ে এশিয়ার দিকে এগোচ্ছে করোনার নতুন ধরন, উপসর্গগুলো কী কী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T22:46:51Z",
+   "story": "ac11bed910",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 70c52bd854, মিল 0.56): ভারতে প্রাণঘাতী ভাইরাসে দুই জনের মৃত্যু এবং সতর্কতা জারি"
+  },
+  {
+   "t": "2026-12-07T22:46:51Z",
+   "story": "ac11bed910",
+   "what": "queued",
+   "why": "ভারতে প্রাণঘাতী ভাইরাসে দুই জনের মৃত্যু এবং সতর্কতা জারি | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-07T22:46:51Z",
+   "story": "9a93118666",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): কিডনি রোগের লক্ষণহীন ক্ষতি এবং শনাক্তকরণে জরুরি তিনটি পরীক্ষার তথ্য"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T22:33:49Z",
+   "t": "2026-12-07T22:42:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:34:05Z",
+   "t": "2026-12-07T22:42:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:34:21Z",
+   "t": "2026-12-07T22:43:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:34:37Z",
+   "t": "2026-12-07T22:43:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:34:52Z",
+   "t": "2026-12-07T22:43:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:35:08Z",
+   "t": "2026-12-07T22:43:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:35:24Z",
+   "t": "2026-12-07T22:44:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:35:40Z",
+   "t": "2026-12-07T22:44:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:35:56Z",
+   "t": "2026-12-07T22:44:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:36:11Z",
+   "t": "2026-12-07T22:44:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:36:27Z",
+   "t": "2026-12-07T22:45:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:36:43Z",
+   "t": "2026-12-07T22:45:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:36:59Z",
+   "t": "2026-12-07T22:47:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:37:15Z",
+   "t": "2026-12-07T22:47:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T22:37:32Z",
+   "t": "2026-12-07T22:47:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25820,7 +25876,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T22:39:53Z",
+ "main_next_at": "2026-12-07T22:49:57Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
@@ -30767,6 +30823,26 @@
    "created": "2026-12-07T22:16:41Z",
    "urls": [
     "https://timestodaybd.com/details/নেপালে-বাংলাদেশিসহ-বিদেশিদের-গ্রেফতার-করছে-পুলিশ-কারণ-কী"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "ac11bed910": {
+   "tokens": [
+    "ইর",
+    "এব",
+    "কত",
+    "জন",
+    "ণঘ",
+    "রত",
+    "সত"
+   ],
+   "headline": "ভারতে প্রাণঘাতী ভাইরাসে দুই জনের মৃত্যু এবং সতর্কতা জারি",
+   "region": "আন্তর্জাতিক",
+   "category": "স্বাস্থ্য",
+   "created": "2026-12-07T22:46:51Z",
+   "urls": [
+    "https://timestodaybd.com/details/প্রাণঘাতী-ভাইরাসে-ভারতে-২-জনের-মৃত্যু-সতর্কতা-জারি"
    ],
    "updates": [],
    "status": "seen"
