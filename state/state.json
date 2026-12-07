@@ -22685,7 +22685,7 @@
     }
    ],
    "created": "2026-12-07T10:54:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22822,7 +22822,7 @@
     }
    ],
    "created": "2026-12-07T10:54:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22915,7 +22915,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-07T14:01:43Z",
+   "wave_at": "2026-12-07T14:11:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23367,24 +23367,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T01:53:59Z",
-   "story": "83e6b2a45a",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শেষের অংশে জান্নাত বেগমের বক্তব্য ও নাম যুক্ত করা হয়েছে যা মূল সূত্রে ছিল না"
-  },
-  {
-   "t": "2026-12-07T01:54:00Z",
-   "story": "83e6b2a45a",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শেষের অংশে জান্নাত বেগমের বক্তব্য ও নাম যুক্ত করা হয়েছে যা মূল সূত্রে ছিল না"
-  },
-  {
-   "t": "2026-12-07T01:55:04Z",
-   "story": "5e67d1d018",
-   "what": "মেইন পেজের পালা",
-   "why": "বান্দরবানে সীমান্তে সশস্ত্র হামলার নিন্দা উদীচীর, নিহত চারজনের প্রতি শোক → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-07T01:55:07Z",
    "story": "5e67d1d018",
@@ -24866,67 +24848,85 @@
    "story": "c869f95514",
    "what": "মেইন পেজের পালা",
    "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T14:10:38Z",
+   "story": "8e7b0d3822",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-07T14:10:54Z",
+   "story": "e13a928389",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-07T14:11:58Z",
+   "story": "c869f95514",
+   "what": "মেইন পেজের পালা",
+   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T13:58:33Z",
+   "t": "2026-12-07T14:09:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:58:49Z",
+   "t": "2026-12-07T14:09:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:59:04Z",
+   "t": "2026-12-07T14:09:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:59:20Z",
+   "t": "2026-12-07T14:09:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:59:36Z",
+   "t": "2026-12-07T14:10:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:59:52Z",
+   "t": "2026-12-07T14:10:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T14:00:08Z",
+   "t": "2026-12-07T14:10:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T14:00:24Z",
+   "t": "2026-12-07T14:10:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T14:00:40Z",
+   "t": "2026-12-07T14:11:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T14:00:55Z",
+   "t": "2026-12-07T14:11:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T14:01:11Z",
+   "t": "2026-12-07T14:11:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T14:01:27Z",
+   "t": "2026-12-07T14:11:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T14:01:43Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-07T14:01:43Z",
+   "t": "2026-12-07T14:11:58Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T14:01:59Z",
+   "t": "2026-12-07T14:12:15Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T14:12:30Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24963,7 +24963,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-06T04:20:44Z",
-  "llm": "2026-12-07T11:09:48Z"
+  "llm": "2026-12-07T14:11:58Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -25079,7 +25079,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T14:11:43Z",
+ "main_next_at": "2026-12-07T14:21:59Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
