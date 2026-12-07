@@ -23465,7 +23465,8 @@
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
    "held_at": "2026-12-07T11:10:32Z",
    "review_msg": 549,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "d1c7a5486a": {
    "id": "d1c7a5486a",
@@ -23601,7 +23602,8 @@
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
    "held_at": "2026-12-07T11:10:49Z",
    "review_msg": 550,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "45d73b2bb4": {
    "id": "45d73b2bb4",
@@ -23684,7 +23686,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-07T13:00:56Z",
+   "wave_at": "2026-12-07T13:11:03Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24005,7 +24007,7 @@
    "day": "2026-12-07",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-07T13:07:00Z"
+   "cool_until": "2026-12-08T01:07:04Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-07",
@@ -24102,12 +24104,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T01:51:43Z",
-   "story": "720aca6194",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-07T01:52:45Z",
    "story": "5af0230c85",
@@ -25601,67 +25597,73 @@
    "story": "c869f95514",
    "what": "মেইন পেজের পালা",
    "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T13:11:03Z",
+   "story": "c869f95514",
+   "what": "মেইন পেজের পালা",
+   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T12:58:49Z",
+   "t": "2026-12-07T13:08:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:59:05Z",
+   "t": "2026-12-07T13:08:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:59:21Z",
+   "t": "2026-12-07T13:08:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:59:37Z",
+   "t": "2026-12-07T13:08:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:59:52Z",
+   "t": "2026-12-07T13:09:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:00:08Z",
+   "t": "2026-12-07T13:09:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:00:24Z",
+   "t": "2026-12-07T13:09:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:00:40Z",
+   "t": "2026-12-07T13:09:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:00:56Z",
+   "t": "2026-12-07T13:10:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:00:56Z",
+   "t": "2026-12-07T13:10:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T13:10:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T13:11:03Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T13:11:04Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:01:12Z",
+   "t": "2026-12-07T13:11:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T13:01:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-07T13:01:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-07T13:02:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-07T13:02:17Z",
+   "t": "2026-12-07T13:11:36Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25814,7 +25816,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T13:10:56Z",
+ "main_next_at": "2026-12-07T13:21:04Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
