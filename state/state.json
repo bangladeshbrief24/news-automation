@@ -24836,13 +24836,16 @@
     }
    ],
    "created": "2026-12-07T10:54:48Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "ab2518b077",
    "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "held_at": "2026-12-07T11:10:32Z",
+   "review_msg": 549,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "d1c7a5486a": {
    "id": "d1c7a5486a",
@@ -24969,13 +24972,16 @@
     }
    ],
    "created": "2026-12-07T10:54:48Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "c224a08a6a",
    "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "held_at": "2026-12-07T11:10:49Z",
+   "review_msg": 550,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "45d73b2bb4": {
    "id": "45d73b2bb4",
@@ -24993,7 +24999,7 @@
      "name": "দ্য ডেইলি স্টার বাংলা",
      "url": "https://bangla.thedailystar.net/news/bangladesh/news-3988116",
      "title": "গঙ্গা চুক্তি নিয়ে ঢাকার চিঠির জবাবে যা জানাল নয়াদিল্লি",
-     "image": null,
+     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/ganga%20treaty.jpg",
      "kind": "news"
     }
    ],
@@ -25058,7 +25064,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-07T10:59:45Z",
+   "wave_at": "2026-12-07T11:09:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25328,24 +25334,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T01:47:11Z",
-   "story": "ee179b3796",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দ সীমার মধ্যে নেই এবং সূত্রের বাইরে থেকে 'আইনশৃঙ্খলা রক্ষাকারী বাহিনী' ও 'নাশকতার অভিযোগে' অতিরিক্ত তথ্য যোগ করা হয়েছে।"
-  },
-  {
-   "t": "2026-12-07T01:47:12Z",
-   "story": "ee179b3796",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দ সীমার মধ্যে নেই এবং সূত্রের বাইরে থেকে 'আইনশৃঙ্খলা রক্ষাকারী বাহিনী' ও 'নাশকতার অভিযোগে' অতিরিক্ত তথ্য যোগ করা হয়েছে।"
-  },
-  {
-   "t": "2026-12-07T01:48:14Z",
-   "story": "5d8f3f236b",
-   "what": "মেইন পেজের পালা",
-   "why": "ঢাকা বিশ্ববিদ্যালয়ের সব অফিসে ‘কালেমা তাইয়্যেবা’ সংরক্ষণ ও প্রদর্শনের নির্দেশ → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
   {
    "t": "2026-12-07T01:48:18Z",
    "story": "5d8f3f236b",
@@ -26827,67 +26815,85 @@
    "story": "c869f95514",
    "what": "মেইন পেজের পালা",
    "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T11:09:47Z",
+   "story": "c869f95514",
+   "what": "মেইন পেজের পালা",
+   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T11:10:32Z",
+   "story": "8e7b0d3822",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-07T11:10:49Z",
+   "story": "e13a928389",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T10:57:31Z",
+   "t": "2026-12-07T11:06:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T10:57:47Z",
+   "t": "2026-12-07T11:07:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T10:58:06Z",
+   "t": "2026-12-07T11:07:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T10:58:23Z",
+   "t": "2026-12-07T11:07:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T10:58:39Z",
+   "t": "2026-12-07T11:07:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T10:58:56Z",
+   "t": "2026-12-07T11:08:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T10:59:12Z",
+   "t": "2026-12-07T11:08:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T10:59:29Z",
+   "t": "2026-12-07T11:08:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T10:59:45Z",
+   "t": "2026-12-07T11:09:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T10:59:46Z",
+   "t": "2026-12-07T11:09:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T11:09:47Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T11:09:48Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T11:00:03Z",
+   "t": "2026-12-07T11:10:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T11:00:19Z",
+   "t": "2026-12-07T11:11:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T11:00:35Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-07T11:00:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-07T11:01:08Z",
+   "t": "2026-12-07T11:11:21Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26924,7 +26930,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-06T04:20:44Z",
-  "llm": "2026-12-07T08:05:38Z"
+  "llm": "2026-12-07T11:09:48Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -27040,7 +27046,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T11:09:46Z",
+ "main_next_at": "2026-12-07T11:19:48Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
