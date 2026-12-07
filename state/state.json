@@ -22786,7 +22786,8 @@
    "planned_pages": [],
    "held_at": "2026-12-07T00:30:39Z",
    "review_msg": 451,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "d9f1a0ee93": {
    "id": "d9f1a0ee93",
@@ -23417,7 +23418,8 @@
    },
    "held_at": "2026-12-07T00:29:36Z",
    "review_msg": 450,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে হুবহু নেই এমন উদ্ধৃতি: এবারও শিক্ষার্থীদের জেগে উঠতে হবে; সরকারের বিরুদ্ধ"
+   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে হুবহু নেই এমন উদ্ধৃতি: এবারও শিক্ষার্থীদের জেগে উঠতে হবে; সরকারের বিরুদ্ধ",
+   "reminded": true
   },
   "44ce2b87ae": {
    "id": "44ce2b87ae",
@@ -25427,7 +25429,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-07T02:26:43Z",
+   "wave_at": "2026-12-07T02:36:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27831,12 +27833,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-06T20:20:41Z",
-   "story": "b75dcdc7bc",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
    "t": "2026-12-06T20:30:52Z",
    "story": "b75dcdc7bc",
    "what": "মেইন পেজের পালা",
@@ -29329,13 +29325,15 @@
    "story": "8ebf265fb2",
    "what": "মেইন পেজের পালা",
    "why": "গাবতলী টার্মিনালে বাসে আগুন → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T02:36:45Z",
+   "story": "8ebf265fb2",
+   "what": "মেইন পেজের পালা",
+   "why": "গাবতলী টার্মিনালে বাসে আগুন → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-06T23:57:26Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-06T23:57:43Z",
    "m": "review-draft: no provider with a key is configured"
@@ -29390,6 +29388,10 @@
   },
   {
    "t": "2026-12-07T02:26:44Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T02:36:46Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -29542,7 +29544,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T02:36:44Z",
+ "main_next_at": "2026-12-07T02:46:46Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
