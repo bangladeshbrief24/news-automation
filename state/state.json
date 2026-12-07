@@ -26261,7 +26261,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-07T07:55:29Z",
+   "wave_at": "2026-12-07T08:05:36Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26652,12 +26652,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T01:18:35Z",
-   "story": "a94fd48851",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: সংবাদটিতে রাজনৈতিক সংঘর্ষ ও রাজনৈতিক দলের নাম ও সংশ্লিষ্টতা রয়েছে, যা স্বয়ংক্রিয় প্রকাশ নীতিমালার আওতায় সংবেদনশীল হিসেবে নিষিদ্ধ।"
-  },
   {
    "t": "2026-12-07T01:19:26Z",
    "story": "c30f8ce915",
@@ -28151,13 +28145,15 @@
    "story": "ee47cef5b9",
    "what": "মেইন পেজের পালা",
    "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T08:05:36Z",
+   "story": "ee47cef5b9",
+   "what": "মেইন পেজের পালা",
+   "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-07T07:10:53Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
-  },
   {
    "t": "2026-12-07T07:11:42Z",
    "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
@@ -28213,6 +28209,10 @@
   {
    "t": "2026-12-07T07:55:29Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T08:05:38Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -28248,7 +28248,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-06T04:20:44Z",
-  "llm": "2026-12-07T05:01:23Z"
+  "llm": "2026-12-07T08:05:38Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -28364,7 +28364,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T08:05:29Z",
+ "main_next_at": "2026-12-07T08:15:38Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
