@@ -22864,7 +22864,7 @@
    "event_ref": "a61d331273",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-07T17:16:19Z",
+   "wave_at": "2026-12-07T17:26:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23488,12 +23488,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T04:21:07Z",
-   "story": "a6dee1b1cb",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-07T04:22:10Z",
    "story": "a7d0b622a8",
@@ -24987,67 +24981,73 @@
    "story": "a884757200",
    "what": "মেইন পেজের পালা",
    "why": "রাজধানীতে এসআরবি-৩ সদর দপ্তরে ককটেল বিস্ফোরণ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T17:26:21Z",
+   "story": "a884757200",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজধানীতে এসআরবি-৩ সদর দপ্তরে ককটেল বিস্ফোরণ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T17:20:15Z",
+   "t": "2026-12-07T17:30:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:20:31Z",
+   "t": "2026-12-07T17:31:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:20:47Z",
+   "t": "2026-12-07T17:31:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:21:03Z",
+   "t": "2026-12-07T17:31:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:21:18Z",
+   "t": "2026-12-07T17:31:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:21:34Z",
+   "t": "2026-12-07T17:32:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:21:50Z",
+   "t": "2026-12-07T17:32:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:22:06Z",
+   "t": "2026-12-07T17:32:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:22:21Z",
+   "t": "2026-12-07T17:32:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:22:37Z",
+   "t": "2026-12-07T17:33:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:22:53Z",
+   "t": "2026-12-07T17:33:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:23:08Z",
+   "t": "2026-12-07T17:33:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:23:24Z",
+   "t": "2026-12-07T17:34:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:23:40Z",
+   "t": "2026-12-07T17:34:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T17:23:56Z",
+   "t": "2026-12-07T17:34:33Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25200,7 +25200,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T17:26:20Z",
+ "main_next_at": "2026-12-07T17:36:21Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
