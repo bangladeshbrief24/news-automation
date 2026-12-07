@@ -23644,7 +23644,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-07T23:10:30Z",
+   "wave_at": "2026-12-07T23:20:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24242,12 +24242,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T08:55:04Z",
-   "story": "f403bd1331",
-   "what": "queued",
-   "why": "খেলাধুলা, স্বর্ণের দাম ও শিক্ষা বিষয়ক ঘোষণা | সূত্র 2 | স্কোর 6"
-  },
   {
    "t": "2026-12-07T08:55:04Z",
    "story": "370c776f19",
@@ -25741,67 +25735,73 @@
    "story": "06ea71fccb",
    "what": "queued",
    "why": "নিদার হাফিজের মৃত্যুদণ্ড নিয়ে নতুন বিতর্ক সৃষ্টি হয়েছে এবং এ বিষয়ে মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের মন্তব্য জানা গেছে। | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-07T23:20:38Z",
+   "story": "d9b7e53fc3",
+   "what": "মেইন পেজের পালা",
+   "why": "দ্রুত ছড়িয়ে এশিয়ার দিকে এগোচ্ছে করোনার নতুন ধরন, উপসর্গগুলো কী কী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T23:12:21Z",
+   "t": "2026-12-07T23:24:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:12:37Z",
+   "t": "2026-12-07T23:24:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:12:53Z",
+   "t": "2026-12-07T23:25:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:13:09Z",
+   "t": "2026-12-07T23:25:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:13:25Z",
+   "t": "2026-12-07T23:25:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:13:41Z",
+   "t": "2026-12-07T23:25:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:13:56Z",
+   "t": "2026-12-07T23:26:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:14:12Z",
+   "t": "2026-12-07T23:26:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:14:28Z",
+   "t": "2026-12-07T23:26:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:14:43Z",
+   "t": "2026-12-07T23:26:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:14:59Z",
+   "t": "2026-12-07T23:27:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:15:15Z",
+   "t": "2026-12-07T23:27:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:15:30Z",
+   "t": "2026-12-07T23:27:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:17:06Z",
+   "t": "2026-12-07T23:27:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:17:22Z",
+   "t": "2026-12-07T23:28:11Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25838,7 +25838,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-06T04:20:44Z",
-  "llm": "2026-12-07T20:18:44Z"
+  "llm": "2026-12-07T23:20:39Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -25954,7 +25954,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T23:20:31Z",
+ "main_next_at": "2026-12-07T23:30:40Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
