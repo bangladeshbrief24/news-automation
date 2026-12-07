@@ -19722,7 +19722,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19748,7 +19748,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19776,7 +19776,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19802,7 +19802,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19828,7 +19828,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19860,7 +19860,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19886,7 +19886,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19912,7 +19912,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19938,7 +19938,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19966,7 +19966,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19992,7 +19992,7 @@
     }
    ],
    "created": "2026-12-07T02:49:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22618,7 +22618,7 @@
    "event_ref": "a61d331273",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-07T18:37:10Z",
+   "wave_at": "2026-12-07T18:47:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23916,12 +23916,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T05:50:34Z",
-   "story": "50ae835c68",
-   "what": "queued",
-   "why": "এসি মিলানের হল অব ফেমে যুক্ত হচ্ছেন ব্রাজিল কোচ আনচেলত্তি | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-07T05:50:34Z",
    "story": "9f41e5f108",
@@ -25415,67 +25409,73 @@
    "story": "cbf6194cb8",
    "what": "queued",
    "why": "সৌদির মক্কায় ‘রেড এলার্ট’ জারি, ৪৩ এলাকায় জরুরি সতর্কতা | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-07T18:47:19Z",
+   "story": "a884757200",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজধানীতে এসআরবি-৩ সদর দপ্তরে ককটেল বিস্ফোরণ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T18:41:30Z",
+   "t": "2026-12-07T18:52:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:41:46Z",
+   "t": "2026-12-07T18:52:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:42:02Z",
+   "t": "2026-12-07T18:52:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:42:19Z",
+   "t": "2026-12-07T18:52:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:42:35Z",
+   "t": "2026-12-07T18:53:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:42:51Z",
+   "t": "2026-12-07T18:53:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:43:07Z",
+   "t": "2026-12-07T18:53:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:43:23Z",
+   "t": "2026-12-07T18:54:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:43:39Z",
+   "t": "2026-12-07T18:54:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:43:56Z",
+   "t": "2026-12-07T18:54:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:44:12Z",
+   "t": "2026-12-07T18:54:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:44:28Z",
+   "t": "2026-12-07T18:55:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:45:07Z",
+   "t": "2026-12-07T18:55:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:45:24Z",
+   "t": "2026-12-07T18:55:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T18:45:40Z",
+   "t": "2026-12-07T18:55:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25628,7 +25628,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T18:47:11Z",
+ "main_next_at": "2026-12-07T18:57:19Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
