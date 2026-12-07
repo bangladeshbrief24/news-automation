@@ -26809,7 +26809,8 @@
    "created": "2026-12-06T22:47:03Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "business"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_139.html",
    "n_sources": 1,
@@ -26859,7 +26860,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796606794/bb24/card-1796606794.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152455585085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152455585085510",
+    "business": "https://www.facebook.com/122150702703343368/posts/122150889063343368"
    },
    "ig": {
     "main": "ok"
@@ -27497,7 +27499,7 @@
    "day": "2026-12-07",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-07T01:31:28Z"
+   "cool_until": "2026-12-07T01:39:02Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -27531,8 +27533,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-07",
-   "req": 6,
-   "tok": 8052,
+   "req": 7,
+   "tok": 9407,
    "cool_until": null
   },
   "cohere-command": {
@@ -27543,7 +27545,7 @@
   }
  },
  "last_scan": "2026-12-07T01:19:06Z",
- "last_global_post": "2026-12-07T01:26:57Z",
+ "last_global_post": "2026-12-07T01:34:14Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -27576,18 +27578,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-06T17:15:45Z",
-   "story": "e02ef87b94",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-06T17:15:45Z",
-   "story": "b4bf294300",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-06T17:15:45Z",
    "story": "b684c5d33b",
@@ -29075,6 +29065,18 @@
    "story": "24768a6c69",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_139.html"
+  },
+  {
+   "t": "2026-12-07T01:34:03Z",
+   "story": "24768a6c69",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-07T01:34:13Z",
+   "story": "24768a6c69",
+   "what": "পোস্ট",
+   "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_139.html"
   }
  ],
  "errors": [
@@ -29284,7 +29286,8 @@
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
-   "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে"
+   "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে",
+   "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
  "main_next_at": "2026-12-07T01:35:42Z",
@@ -29295,22 +29298,19 @@
    "sid": "24768a6c69",
    "headline": "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_139.html",
-   "pending": [
-    {
-     "page": "business",
-     "kind": "business"
-    }
+   "pending": [],
+   "done": [
+    "business"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2026-12-07T01:26:57Z",
-   "last_at": null,
+   "last_at": "2026-12-07T01:34:14Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-07T01:33:57Z",
+ "regional_next_at": "2026-12-07T01:40:19Z",
  "regional_stats": {
   "done": 13,
   "failed": 0,
