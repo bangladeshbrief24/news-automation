@@ -23771,7 +23771,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-07T20:38:55Z",
+   "wave_at": "2026-12-07T20:49:02Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24015,12 +24015,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T06:51:55Z",
-   "story": "a620e3b2b3",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 5738038492, মিল 0.42): প্রধানমন্ত্রী শান্তি বিনষ্টের সুযোগ না দেওয়ার প্রতিশ্রুতি"
-  },
   {
    "t": "2026-12-07T06:51:55Z",
    "story": "a620e3b2b3",
@@ -25514,68 +25508,74 @@
    "story": "d9b7e53fc3",
    "what": "মেইন পেজের পালা",
    "why": "দ্রুত ছড়িয়ে এশিয়ার দিকে এগোচ্ছে করোনার নতুন ধরন, উপসর্গগুলো কী কী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T20:49:02Z",
+   "story": "d9b7e53fc3",
+   "what": "মেইন পেজের পালা",
+   "why": "দ্রুত ছড়িয়ে এশিয়ার দিকে এগোচ্ছে করোনার নতুন ধরন, উপসর্গগুলো কী কী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T20:41:34Z",
+   "t": "2026-12-07T20:53:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:41:50Z",
+   "t": "2026-12-07T20:53:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:42:06Z",
+   "t": "2026-12-07T20:53:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:42:21Z",
+   "t": "2026-12-07T20:53:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:42:37Z",
+   "t": "2026-12-07T20:54:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:42:53Z",
+   "t": "2026-12-07T20:54:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:43:09Z",
+   "t": "2026-12-07T20:54:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:43:25Z",
+   "t": "2026-12-07T20:54:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:43:41Z",
+   "t": "2026-12-07T20:55:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:43:57Z",
+   "t": "2026-12-07T20:55:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:44:12Z",
+   "t": "2026-12-07T20:55:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:44:28Z",
+   "t": "2026-12-07T20:55:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:44:44Z",
+   "t": "2026-12-07T20:56:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:45:00Z",
+   "t": "2026-12-07T20:56:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T20:46:04Z",
-   "m": "scan: 'list' object has no attribute 'get'"
+   "t": "2026-12-07T20:56:42Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25727,7 +25727,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T20:48:56Z",
+ "main_next_at": "2026-12-07T20:59:03Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
