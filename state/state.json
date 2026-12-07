@@ -24971,7 +24971,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-07T12:00:25Z",
+   "wave_at": "2026-12-07T12:10:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25241,12 +25241,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T01:49:26Z",
-   "story": "60a6b8ef1a",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা b172ada2a0, মিল 0.42): অসুস্থতার কারণ দেখিয়ে স্থানীয় আওয়ামী লীগ নেতাকে ছেড়ে দেওয়ায় এক পুলিশ পরিদর্শককে প্রত্যাহার করা হয়েছে"
-  },
   {
    "t": "2026-12-07T01:49:26Z",
    "story": "60a6b8ef1a",
@@ -26740,67 +26734,73 @@
    "story": "c869f95514",
    "what": "মেইন পেজের পালা",
    "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T12:10:26Z",
+   "story": "c869f95514",
+   "what": "মেইন পেজের পালা",
+   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T11:58:20Z",
+   "t": "2026-12-07T12:08:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T11:58:35Z",
+   "t": "2026-12-07T12:08:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T11:58:51Z",
+   "t": "2026-12-07T12:09:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T11:59:07Z",
+   "t": "2026-12-07T12:09:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T11:59:22Z",
+   "t": "2026-12-07T12:09:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T11:59:38Z",
+   "t": "2026-12-07T12:09:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T11:59:53Z",
+   "t": "2026-12-07T12:10:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:00:09Z",
+   "t": "2026-12-07T12:10:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:00:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-07T12:00:26Z",
+   "t": "2026-12-07T12:10:26Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:00:41Z",
+   "t": "2026-12-07T12:10:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:00:57Z",
+   "t": "2026-12-07T12:10:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:01:13Z",
+   "t": "2026-12-07T12:11:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:01:28Z",
+   "t": "2026-12-07T12:11:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T12:01:44Z",
+   "t": "2026-12-07T12:11:45Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T12:12:00Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26953,7 +26953,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T12:10:26Z",
+ "main_next_at": "2026-12-07T12:20:26Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
