@@ -27090,7 +27090,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-07T03:57:52Z",
+   "wave_at": "2026-12-07T04:08:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27600,12 +27600,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-06T23:47:23Z",
-   "story": "5b547a7655",
-   "what": "queued",
-   "why": "একসময় ছিলেন গণিতের শিক্ষক, কাবার ইমাম হিসেবে পূর্ণ করলেন দুই দশক | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-06T23:51:51Z",
    "story": "df0950283b",
@@ -29099,13 +29093,15 @@
    "story": "659cfc96df",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-07T04:08:05Z",
+   "story": "96a3914db1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে চার দল মিলিয়ে সরকার গঠন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-06T23:59:56Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-07T01:08:19Z",
    "m": "AI: no provider with a key is configured"
@@ -29160,6 +29156,10 @@
   },
   {
    "t": "2026-12-07T03:57:53Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T04:08:06Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -29312,7 +29312,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T04:07:53Z",
+ "main_next_at": "2026-12-07T04:18:06Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
