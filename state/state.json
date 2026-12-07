@@ -26751,7 +26751,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-07T05:54:03Z",
+   "wave_at": "2026-12-07T06:04:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27019,12 +27019,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T01:02:19Z",
-   "story": "14277dd907",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে 'ঢাকায়' উল্লেখ আছে, যা সূত্রে উল্লেখ নেই; শিরোনামে 'দৃষ্টান্তমূলক শাস্তি দাবি' ব্যবহার করা হয়েছে, যেখানে সূত্রে শাস্তি 'দৃষ্টান্তমূলক' শব্দটি নেই"
-  },
   {
    "t": "2026-12-07T01:02:19Z",
    "story": "14277dd907",
@@ -28518,67 +28512,73 @@
    "story": "ee47cef5b9",
    "what": "মেইন পেজের পালা",
    "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T06:04:13Z",
+   "story": "ee47cef5b9",
+   "what": "মেইন পেজের পালা",
+   "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T05:55:08Z",
+   "t": "2026-12-07T06:05:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:55:24Z",
+   "t": "2026-12-07T06:05:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:55:40Z",
+   "t": "2026-12-07T06:05:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:55:56Z",
+   "t": "2026-12-07T06:06:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:56:12Z",
+   "t": "2026-12-07T06:06:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:56:28Z",
+   "t": "2026-12-07T06:06:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:56:44Z",
+   "t": "2026-12-07T06:06:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:57:00Z",
+   "t": "2026-12-07T06:07:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:57:16Z",
+   "t": "2026-12-07T06:07:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:57:32Z",
+   "t": "2026-12-07T06:07:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:57:48Z",
+   "t": "2026-12-07T06:07:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:58:03Z",
+   "t": "2026-12-07T06:08:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:58:20Z",
+   "t": "2026-12-07T06:08:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:58:35Z",
+   "t": "2026-12-07T06:08:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T05:58:51Z",
+   "t": "2026-12-07T06:09:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28731,7 +28731,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T06:04:04Z",
+ "main_next_at": "2026-12-07T06:14:14Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
