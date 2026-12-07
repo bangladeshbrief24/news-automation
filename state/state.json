@@ -21013,7 +21013,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21039,7 +21039,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21065,7 +21065,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21091,7 +21091,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21117,7 +21117,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21143,7 +21143,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21169,7 +21169,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21195,7 +21195,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21288,7 +21288,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21316,7 +21316,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21368,7 +21368,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21394,7 +21394,7 @@
     }
    ],
    "created": "2026-12-06T15:45:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -26086,7 +26086,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-07T07:35:16Z",
+   "wave_at": "2026-12-07T07:45:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26477,12 +26477,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T01:18:32Z",
-   "story": "a94fd48851",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংঘর্ষ ও রাজনৈতিক দলের নামযুক্ত সংবেদনশীল বিষয় থাকায় সংবাদটি স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়।"
-  },
   {
    "t": "2026-12-07T01:18:34Z",
    "story": "a94fd48851",
@@ -27976,13 +27970,15 @@
    "story": "ac9bbc748f",
    "what": "অনুমতির জন্য আটকানো",
    "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-07T07:45:24Z",
+   "story": "ee47cef5b9",
+   "what": "মেইন পেজের পালা",
+   "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-07T07:06:51Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-07T07:10:18Z",
    "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
@@ -28037,6 +28033,10 @@
   },
   {
    "t": "2026-12-07T07:35:17Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T07:45:24Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -28189,7 +28189,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T07:45:17Z",
+ "main_next_at": "2026-12-07T07:55:24Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
