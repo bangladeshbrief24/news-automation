@@ -25712,7 +25712,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-07T08:36:03Z",
+   "wave_at": "2026-12-07T08:46:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26103,12 +26103,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T01:19:26Z",
-   "story": "54d05086c1",
-   "what": "queued",
-   "why": "ঢাকার বাতাসে মিশে থাকা ক্ষতিকর উপাদানের বিশ্লেষণ | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-07T01:19:26Z",
    "story": "adec9c2667",
@@ -27602,13 +27596,15 @@
    "story": "ee47cef5b9",
    "what": "মেইন পেজের পালা",
    "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T08:46:13Z",
+   "story": "ee47cef5b9",
+   "what": "মেইন পেজের পালা",
+   "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-07T07:15:06Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
-  },
   {
    "t": "2026-12-07T07:16:10Z",
    "m": "reviews: 'list' object has no attribute 'get'"
@@ -27663,6 +27659,10 @@
   },
   {
    "t": "2026-12-07T08:36:03Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T08:46:14Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27815,7 +27815,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T08:46:03Z",
+ "main_next_at": "2026-12-07T08:56:14Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
