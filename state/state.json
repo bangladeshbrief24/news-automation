@@ -19673,7 +19673,7 @@
     }
    ],
    "created": "2026-12-07T00:49:14Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23054,7 +23054,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/national/503744",
      "title": "রাজধানীতে এসআরবি-৩ সদর দপ্তরে ককটেল বিস্ফোরণ",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/srb-20261207224149.jpg?cid=503744",
      "kind": "news"
     }
    ],
@@ -23064,7 +23064,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "a61d331273",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-07T16:45:58Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "7ba1d352e3": {
    "id": "7ba1d352e3",
@@ -23332,12 +23338,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T03:49:59Z",
-   "story": "c84a8498a7",
-   "what": "queued",
-   "why": "ডলারের বিকল্প চীনের এমব্রিজে বিশ্ব আর্থিক ব্যবস্থা বদল | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-07T03:49:59Z",
    "story": "ffef84c318",
@@ -24831,67 +24831,73 @@
    "story": "425bcfa41b",
    "what": "queued",
    "why": "‘ভারত কি শেখ হাসিনাকেই বাংলাদেশ মনে করে’- প্রশ্ন রিজভীর | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-07T16:45:58Z",
+   "story": "a884757200",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজধানীতে এসআরবি-৩ সদর দপ্তরে ককটেল বিস্ফোরণ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T16:40:21Z",
+   "t": "2026-12-07T16:50:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:40:36Z",
+   "t": "2026-12-07T16:51:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:40:52Z",
+   "t": "2026-12-07T16:51:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:41:08Z",
+   "t": "2026-12-07T16:51:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:41:23Z",
+   "t": "2026-12-07T16:51:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:41:39Z",
+   "t": "2026-12-07T16:52:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:41:55Z",
+   "t": "2026-12-07T16:52:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:42:10Z",
+   "t": "2026-12-07T16:52:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:42:26Z",
+   "t": "2026-12-07T16:53:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:42:42Z",
+   "t": "2026-12-07T16:53:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:42:58Z",
+   "t": "2026-12-07T16:53:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:43:13Z",
+   "t": "2026-12-07T16:53:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:43:29Z",
+   "t": "2026-12-07T16:54:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:43:45Z",
+   "t": "2026-12-07T16:54:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T16:44:00Z",
+   "t": "2026-12-07T16:54:36Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25044,7 +25050,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T16:45:53Z",
+ "main_next_at": "2026-12-07T16:55:58Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
