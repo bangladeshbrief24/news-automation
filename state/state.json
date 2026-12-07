@@ -23603,7 +23603,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-07T23:41:00Z",
+   "wave_at": "2026-12-07T23:51:12Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24263,12 +24263,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T08:56:47Z",
-   "story": "5f48dd2746",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-07T08:57:50Z",
    "story": "ee47cef5b9",
@@ -25762,67 +25756,73 @@
    "story": "129c23a998",
    "what": "queued",
    "why": "ব্যাংকে চাকরি ও টাকা রাখা বিষয়ে আহমাদুল্লাহর মতামত | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-07T23:51:12Z",
+   "story": "d9b7e53fc3",
+   "what": "মেইন পেজের পালা",
+   "why": "দ্রুত ছড়িয়ে এশিয়ার দিকে এগোচ্ছে করোনার নতুন ধরন, উপসর্গগুলো কী কী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-07T23:43:20Z",
+   "t": "2026-12-07T23:55:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:43:36Z",
+   "t": "2026-12-07T23:55:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:43:51Z",
+   "t": "2026-12-07T23:55:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:44:07Z",
+   "t": "2026-12-07T23:55:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:44:23Z",
+   "t": "2026-12-07T23:56:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:44:38Z",
+   "t": "2026-12-07T23:56:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:44:54Z",
+   "t": "2026-12-07T23:56:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:45:09Z",
+   "t": "2026-12-07T23:56:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:45:25Z",
+   "t": "2026-12-07T23:57:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:45:40Z",
+   "t": "2026-12-07T23:57:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:47:32Z",
+   "t": "2026-12-07T23:57:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:47:48Z",
+   "t": "2026-12-07T23:57:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:48:04Z",
+   "t": "2026-12-07T23:58:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:48:19Z",
+   "t": "2026-12-07T23:58:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-07T23:48:35Z",
+   "t": "2026-12-07T23:58:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25975,7 +25975,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T23:51:00Z",
+ "main_next_at": "2026-12-08T00:01:13Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
