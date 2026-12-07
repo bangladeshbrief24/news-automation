@@ -20926,7 +20926,7 @@
     }
    ],
    "created": "2026-12-06T18:46:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20952,7 +20952,7 @@
     }
    ],
    "created": "2026-12-06T18:46:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24449,7 +24449,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-07T10:39:32Z",
+   "wave_at": "2026-12-07T10:49:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25453,12 +25453,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T01:42:37Z",
-   "story": "04c9257fdf",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি সেনসেটিভ ক্যাটাগরির (নিরাপত্তা বাহিনী ও সীমান্ত এলাকা সংক্রান্ত নিখোঁজ ঘটনা) হওয়ায় স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়।"
-  },
   {
    "t": "2026-12-07T01:42:38Z",
    "story": "04c9257fdf",
@@ -26952,13 +26946,15 @@
    "story": "ee47cef5b9",
    "what": "মেইন পেজের পালা",
    "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-07T10:49:37Z",
+   "story": "ee47cef5b9",
+   "what": "মেইন পেজের পালা",
+   "why": "ইরানের হামলা নয়, নিজেদের ভুল নিশানাতেই ভূপাতিত মার্কিন এফ-১৬ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-07T08:15:45Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-07T08:25:54Z",
    "m": "AI: no provider with a key is configured"
@@ -27013,6 +27009,10 @@
   },
   {
    "t": "2026-12-07T10:39:33Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-07T10:49:38Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27165,7 +27165,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-07T10:49:33Z",
+ "main_next_at": "2026-12-07T10:59:38Z",
  "main_last_at": "2026-12-07T01:26:57Z",
  "regional": [],
  "regional_next_at": "2026-12-07T01:40:19Z",
