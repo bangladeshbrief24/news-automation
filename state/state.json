@@ -11039,108 +11039,6 @@
   }
  },
  "stories": {
-  "1207865f1b": {
-   "id": "1207865f1b",
-   "event": "নির্বাচন ও সুরক্ষা প্রসঙ্গে ঘটনাবলী",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/506472/",
-     "title": "নির্দলীয় নির্বাচন নিশ্চিত করতে সবার সহযোগিতা চাইলেন সিইসি",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/CEC.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-06T07:37:52Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-06T22:07:21Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-06T22:07:46Z",
-   "review_msg": 434,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "6110791e83": {
-   "id": "6110791e83",
-   "event": "বিভিন্ন বিষয়ে জাতীয় ও আন্তর্জাতিক ঘটনা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/e4jut2uitw",
-     "title": "জিম্মি তিনজনকে মুক্তি দিতে কেএনএফের ‘শর্ত’, খতিয়ে দেখছে বিজিবি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-06/gc9rt1bv/WEB.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/824825/%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E2%80%98%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%A3%E0%A6%AD%E0%A7%8B%E0%A6%9C%E2%80%99-%E0%A6%95%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE%E0%A6%B0",
-     "title": "নিষিদ্ধ ছাত্রলীগ নেতার বাড়িতে ‘হরিণভোজ’, কয়রার ১১ পুলিশ সদস্য ক্লোজড",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/business/news-3987771",
-     "title": "বিদেশি বিনিয়োগে ১.২৫ শতাংশ প্রণোদনা স্কিমের পোর্টাল চালু, কারা পাবেন, কীভাবে পাবেন",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/politics/503342",
-     "title": "ভোটকেন্দ্রে সেনা মোতায়েনসহ ইসিতে ২৯ প্রস্তাব ১১ দলীয় জোটের আসন্ন ইউনিয়ন পরিষদসহ (ইউপি) সব স্থানীয় সরকার নির্বাচন অবাধ, সুষ্ঠু ও গ্রহণযোগ্য করার লক্ষ্যে নির্বাচন কমিশনের (ইসি) কাছে ২৯...",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/‘জঙ্গি-নাটক’-সাজিয়ে-হত্যার-অভিযোগ-হাসিনাসহ-১০-জনের-শুনানি-আজ",
-     "title": "‘জঙ্গি নাটক’ সাজিয়ে হত্যার অভিযোগ, হাসিনাসহ ১০ জনের শুনানি আজ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/6f73d724-30b8-4f5c-97d3-056993a4f9bf-eqowMB.webp",
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://npbnews.com/political-news/bnp/64214",
-     "title": "নানাদিক থেকে দেশের ভেতরে অরাজকতা তৈরির প্রচেষ্টা চলছে: রিজভী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-06T07:37:52Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 6
-  },
   "2d278a211a": {
    "id": "2d278a211a",
    "event": "রাজনৈতিক ও অর্থনৈতিক বিষয়ে বক্তব্য",
@@ -25650,7 +25548,7 @@
    "event_ref": "0f97d5034f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-08T07:33:27Z",
+   "wave_at": "2026-12-08T07:43:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25950,12 +25848,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-08T02:21:00Z",
-   "story": "0f39f8d00e",
-   "what": "বাদ",
-   "why": "বিজ্ঞাপনী বা হালকা বিষয়"
-  },
   {
    "t": "2026-12-08T02:21:00Z",
    "story": "974d499715",
@@ -27449,67 +27341,73 @@
    "story": "5f285fae47",
    "what": "মেইন পেজের পালা",
    "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-08T07:43:30Z",
+   "story": "5f285fae47",
+   "what": "মেইন পেজের পালা",
+   "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
   {
-   "t": "2026-12-08T07:31:16Z",
+   "t": "2026-12-08T07:40:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:31:33Z",
+   "t": "2026-12-08T07:41:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:31:49Z",
+   "t": "2026-12-08T07:41:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:32:05Z",
+   "t": "2026-12-08T07:41:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:32:22Z",
+   "t": "2026-12-08T07:41:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:32:38Z",
+   "t": "2026-12-08T07:42:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:32:54Z",
+   "t": "2026-12-08T07:42:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:33:10Z",
+   "t": "2026-12-08T07:42:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:33:27Z",
+   "t": "2026-12-08T07:42:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:33:27Z",
+   "t": "2026-12-08T07:43:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T07:43:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T07:43:31Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:33:43Z",
+   "t": "2026-12-08T07:43:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:33:59Z",
+   "t": "2026-12-08T07:44:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T07:34:15Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T07:34:32Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T07:34:48Z",
+   "t": "2026-12-08T07:44:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27685,7 +27583,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T07:43:27Z",
+ "main_next_at": "2026-12-08T07:53:31Z",
  "main_last_at": "2026-12-08T04:03:30Z",
  "regional": [],
  "regional_next_at": "2026-12-08T04:20:57Z",
