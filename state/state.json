@@ -25494,7 +25494,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-08T04:29:27Z",
+   "wave_at": "2026-12-08T04:39:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26094,12 +26094,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-08T01:20:54Z",
-   "story": "28098776f1",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 46d9802915, মিল 0.58): দেশে আজ যে দামে বিক্রি হবে স্বর্ণ"
-  },
   {
    "t": "2026-12-08T01:20:54Z",
    "story": "28098776f1",
@@ -27593,13 +27587,15 @@
    "story": "425bcfa41b",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T04:39:40Z",
+   "story": "32e9429b2c",
+   "what": "মেইন পেজের পালা",
+   "why": "কেএনএফের হাতে জিম্মিদের উদ্ধারে সর্বোচ্চ প্রস্তুতি → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-07T23:57:58Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-07T23:58:13Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27654,6 +27650,10 @@
   },
   {
    "t": "2026-12-08T04:29:37Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T04:39:41Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27829,7 +27829,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T04:39:37Z",
+ "main_next_at": "2026-12-08T04:49:41Z",
  "main_last_at": "2026-12-08T04:03:30Z",
  "regional": [],
  "regional_next_at": "2026-12-08T04:20:57Z",
