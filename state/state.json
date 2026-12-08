@@ -19942,7 +19942,8 @@
    "planned_pages": [],
    "held_at": "2026-12-08T04:01:43Z",
    "review_msg": 649,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "5c42c16b10": {
    "id": "5c42c16b10",
@@ -21826,7 +21827,7 @@
     }
    ],
    "created": "2026-12-07T18:14:35Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22053,7 +22054,7 @@
     }
    ],
    "created": "2026-12-07T18:14:35Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24703,7 +24704,7 @@
     }
    ],
    "created": "2026-12-08T02:51:14Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24875,7 +24876,7 @@
     }
    ],
    "created": "2026-12-08T02:51:14Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24947,7 +24948,7 @@
     }
    ],
    "created": "2026-12-08T02:51:14Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -25661,7 +25662,8 @@
    "planned_pages": [],
    "held_at": "2026-12-08T04:00:39Z",
    "review_msg": 648,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "32e9429b2c": {
    "id": "32e9429b2c",
@@ -26684,7 +26686,7 @@
    "event_ref": "0f97d5034f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-08T05:50:52Z",
+   "wave_at": "2026-12-08T06:01:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26984,42 +26986,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-08T01:43:45Z",
-   "story": "5a2958e5b5",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-08T01:43:56Z",
-   "story": "5a2958e5b5",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_189.html"
-  },
-  {
-   "t": "2026-12-08T01:50:19Z",
-   "story": "a76181a5ef",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 28098776f1, মিল 0.50): আজ টিভিতে বিভিন্ন চ্যানেলে প্রচার করা হবে নির্দিষ্ট কিছু অনুষ্ঠান ও খেলাধুলা"
-  },
-  {
-   "t": "2026-12-08T01:50:19Z",
-   "story": "a76181a5ef",
-   "what": "বাদ",
-   "why": "বিজ্ঞাপনী বা রুটিন টিভি তালিকা"
-  },
-  {
-   "t": "2026-12-08T01:50:19Z",
-   "story": "cc7b81e2d2",
-   "what": "queued",
-   "why": "সোমালিয়ায় মিলিশিয়া বাহিনীর সঙ্গে সংঘর্ষে নিহত হয়েছেন চল্লিশ জন | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-08T01:53:24Z",
-   "story": "cc7b81e2d2",
-   "what": "মেইন পেজের পালা",
-   "why": "সোমালিয়ায় মিলিশিয়া বাহিনীর সঙ্গে সংঘর্ষে নিহত হয়েছেন চল্লিশ জন → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-08T01:53:25Z",
    "story": "cc7b81e2d2",
@@ -28483,13 +28449,45 @@
    "story": "5f285fae47",
    "what": "মেইন পেজের পালা",
    "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-08T05:57:38Z",
+   "story": "36abf9e07f",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T05:58:41Z",
+   "story": "1902ab6138",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T05:59:59Z",
+   "story": "55c211aa7b",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T06:01:03Z",
+   "story": "eb239839e7",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T06:01:04Z",
+   "story": "5f285fae47",
+   "what": "মেইন পেজের পালা",
+   "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-08T06:02:06Z",
+   "story": "3d14e74734",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-08T01:54:30Z",
-   "m": "AI: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
-  },
   {
    "t": "2026-12-08T02:25:44Z",
    "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
@@ -28544,6 +28542,10 @@
   },
   {
    "t": "2026-12-08T05:50:52Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:01:04Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -28719,7 +28721,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T06:00:52Z",
+ "main_next_at": "2026-12-08T06:11:04Z",
  "main_last_at": "2026-12-08T04:03:30Z",
  "regional": [],
  "regional_next_at": "2026-12-08T04:20:57Z",
