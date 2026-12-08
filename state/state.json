@@ -20930,7 +20930,7 @@
     }
    ],
    "created": "2026-12-07T10:55:02Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "bangladeshbrief"
@@ -21232,7 +21232,8 @@
    "created": "2026-12-07T15:44:37Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_189.html",
    "n_sources": 4,
@@ -21285,7 +21286,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796693663/bb24/card-1796693663.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152534275085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152534275085510",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138302604883930"
    },
    "ig": {
     "main": "ok"
@@ -24808,7 +24810,7 @@
    "day": "2026-12-08",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-08T01:40:54Z"
+   "cool_until": "2026-12-08T01:48:44Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24842,8 +24844,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-08",
-   "req": 18,
-   "tok": 24436,
+   "req": 19,
+   "tok": 25793,
    "cool_until": null
   },
   "cohere-command": {
@@ -24854,7 +24856,7 @@
   }
  },
  "last_scan": "2026-12-08T01:19:47Z",
- "last_global_post": "2026-12-08T01:36:07Z",
+ "last_global_post": "2026-12-08T01:43:57Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24891,18 +24893,6 @@
   "n": 5
  },
  "decisions": [
-  {
-   "t": "2026-12-07T17:14:26Z",
-   "story": "afa07b6181",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 2110495445, মিল 0.39): খুলনা বিভাগের দু’জন ক্রীড়াবিদের কার্যক্রম"
-  },
-  {
-   "t": "2026-12-07T17:14:26Z",
-   "story": "afa07b6181",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-07T17:14:26Z",
    "story": "42fbb168cd",
@@ -26390,6 +26380,18 @@
    "story": "3aa3419257",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_467.html"
+  },
+  {
+   "t": "2026-12-08T01:43:45Z",
+   "story": "5a2958e5b5",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-08T01:43:56Z",
+   "story": "5a2958e5b5",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_189.html"
   }
  ],
  "errors": [
@@ -26606,7 +26608,8 @@
    "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
    "নয়াদিল্লিতে ভারত কেএনএফ অভিযোগ প্রত্যাখ্যান, বান্দরবানে হামলা ঘটেছে",
    "মোহাম্মদপুরে সাবেক এমপি আজিজুল ইসলামের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ড",
-   "দিল্লি গঙ্গা চুক্তি নবায়ন চিঠির জবাব দিল"
+   "দিল্লি গঙ্গা চুক্তি নবায়ন চিঠির জবাব দিল",
+   "কেপটাউনে আন্তর্জাতিক ম্যাচে বাংলাদেশের পুঁজি ২৭১ রান"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26618,44 +26621,25 @@
  "main_last_at": "2026-12-08T01:34:47Z",
  "regional": [
   {
-   "id": "j18",
-   "sid": "3aa3419257",
-   "headline": "দিল্লি গঙ্গা চুক্তি নবায়ন চিঠির জবাব দিল",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_467.html",
+   "id": "j19",
+   "sid": "5a2958e5b5",
+   "headline": "কেপটাউনে আন্তর্জাতিক ম্যাচে বাংলাদেশের পুঁজি ২৭১ রান",
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_189.html",
    "pending": [],
    "done": [
     "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
-   "created": "2026-12-08T01:04:56Z",
-   "last_at": "2026-12-08T01:36:07Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
-   "id": "j19",
-   "sid": "5a2958e5b5",
-   "headline": "কেপটাউনে আন্তর্জাতিক ম্যাচে বাংলাদেশের পুঁজি ২৭১ রান",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_189.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
-   "done": [],
-   "failed": [],
-   "tries": {},
    "created": "2026-12-08T01:34:47Z",
-   "last_at": null,
+   "last_at": "2026-12-08T01:43:57Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-08T01:43:17Z",
+ "regional_next_at": "2026-12-08T01:52:44Z",
  "regional_stats": {
-  "done": 17,
+  "done": 18,
   "failed": 0,
   "expired": 0
  },
@@ -32086,22 +32070,6 @@
  "seq_job": 19,
  "regional_recent": [
   {
-   "id": "j3",
-   "sid": "46b4cd8709",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-06T01:40:02Z"
-  },
-  {
    "id": "j4",
    "sid": "1a960b2989",
    "status": "complete",
@@ -32250,6 +32218,16 @@
    ],
    "failed": [],
    "t": "2026-12-08T01:35:36Z"
+  },
+  {
+   "id": "j18",
+   "sid": "3aa3419257",
+   "status": "complete",
+   "done": [
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-08T01:43:25Z"
   }
  ]
 }
