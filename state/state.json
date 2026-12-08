@@ -20545,7 +20545,7 @@
     }
    ],
    "created": "2026-12-07T09:54:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20571,7 +20571,7 @@
     }
    ],
    "created": "2026-12-07T09:54:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21232,7 +21232,7 @@
     }
    ],
    "created": "2026-12-07T15:44:37Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "bangladeshbrief"
@@ -24208,7 +24208,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "05ead3db97",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-08T01:54:27Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "a45dc176c5": {
    "id": "a45dc176c5",
@@ -24730,10 +24736,19 @@
     }
    ],
    "created": "2026-12-08T01:50:19Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-08T01:53:24Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-08T01:53:25Z",
+   "review_msg": 598,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   }
  },
  "pages": {
@@ -24848,7 +24863,7 @@
    "day": "2026-12-08",
    "req": 0,
    "tok": 0,
-   "cool_until": null
+   "cool_until": "2026-12-08T13:54:30Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-08",
@@ -24878,13 +24893,13 @@
    "day": "2026-12-08",
    "req": 29,
    "tok": 72415,
-   "cool_until": null
+   "cool_until": "2026-12-08T01:59:30Z"
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-08",
    "req": 0,
    "tok": 0,
-   "cool_until": null
+   "cool_until": "2026-12-08T07:54:30Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-08",
@@ -24949,24 +24964,6 @@
   "n": 5
  },
  "decisions": [
-  {
-   "t": "2026-12-07T17:14:26Z",
-   "story": "4a1df551fd",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): সুজান ভাইজের নারীর অবস্থান সমালোচনা"
-  },
-  {
-   "t": "2026-12-07T17:14:26Z",
-   "story": "36ed17f39f",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা b75dcdc7bc, মিল 0.50): মাদারীপুর জেলার প্রচার সম্পাদক গ্রেপ্তার"
-  },
-  {
-   "t": "2026-12-07T17:14:26Z",
-   "story": "36ed17f39f",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): মাদারীপুর জেলার প্রচার সম্পাদক গ্রেপ্তার"
-  },
   {
    "t": "2026-12-07T17:14:26Z",
    "story": "0a0544995e",
@@ -26448,13 +26445,27 @@
    "story": "cc7b81e2d2",
    "what": "queued",
    "why": "সোমালিয়ায় মিলিশিয়া বাহিনীর সঙ্গে সংঘর্ষে নিহত হয়েছেন চল্লিশ জন | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-08T01:53:24Z",
+   "story": "cc7b81e2d2",
+   "what": "মেইন পেজের পালা",
+   "why": "সোমালিয়ায় মিলিশিয়া বাহিনীর সঙ্গে সংঘর্ষে নিহত হয়েছেন চল্লিশ জন → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-08T01:53:25Z",
+   "story": "cc7b81e2d2",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-08T01:54:27Z",
+   "story": "06ea71fccb",
+   "what": "মেইন পেজের পালা",
+   "why": "নিদার হাফিজের মৃত্যুদণ্ড নিয়ে নতুন বিতর্ক সৃষ্টি হয়েছে এবং এ বিষয়ে মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের মন্তব্য জানা গেছে। → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-07T23:56:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-07T23:56:24Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26510,6 +26521,10 @@
   {
    "t": "2026-12-07T23:59:48Z",
    "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T01:54:30Z",
+   "m": "AI: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
   }
  ],
  "source_feeds": {
@@ -26678,29 +26693,12 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T01:53:14Z",
+ "main_next_at": "2026-12-08T02:04:30Z",
  "main_last_at": "2026-12-08T01:34:47Z",
- "regional": [
-  {
-   "id": "j19",
-   "sid": "5a2958e5b5",
-   "headline": "কেপটাউনে আন্তর্জাতিক ম্যাচে বাংলাদেশের পুঁজি ২৭১ রান",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_189.html",
-   "pending": [],
-   "done": [
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-08T01:34:47Z",
-   "last_at": "2026-12-08T01:43:57Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-08T01:52:44Z",
  "regional_stats": {
-  "done": 18,
+  "done": 19,
   "failed": 0,
   "expired": 0
  },
@@ -32150,17 +32148,6 @@
  "seq_job": 19,
  "regional_recent": [
   {
-   "id": "j4",
-   "sid": "1a960b2989",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-06T01:54:43Z"
-  },
-  {
    "id": "j5",
    "sid": "ad4654e0f9",
    "status": "complete",
@@ -32308,6 +32295,16 @@
    ],
    "failed": [],
    "t": "2026-12-08T01:43:25Z"
+  },
+  {
+   "id": "j19",
+   "sid": "5a2958e5b5",
+   "status": "complete",
+   "done": [
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-08T01:52:53Z"
   }
  ]
 }
