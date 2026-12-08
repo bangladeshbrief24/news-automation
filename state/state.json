@@ -24881,7 +24881,7 @@
    "event_ref": "5f285fae47",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-08T13:18:55Z",
+   "wave_at": "2026-12-08T13:28:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25947,12 +25947,6 @@
   "n": 10
  },
  "decisions": [
-  {
-   "t": "2026-12-08T03:23:00Z",
-   "story": "55766df25b",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-08T03:26:43Z",
    "story": "62e0bb3fc0",
@@ -27446,67 +27440,73 @@
    "story": "4dd1110bcb",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T13:28:56Z",
+   "story": "78c7d09834",
+   "what": "মেইন পেজের পালা",
+   "why": "ফরিদপুরে সড়ক দুর্ঘটনায় ৫ জন নিহত → মেইন: any | আঞ্চলিক সারি: dhaka"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-08T13:22:08Z",
+   "t": "2026-12-08T13:33:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:22:39Z",
+   "t": "2026-12-08T13:33:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:24:31Z",
+   "t": "2026-12-08T13:33:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:24:49Z",
+   "t": "2026-12-08T13:34:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:25:07Z",
+   "t": "2026-12-08T13:34:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:25:24Z",
+   "t": "2026-12-08T13:34:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:25:42Z",
+   "t": "2026-12-08T13:34:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:26:00Z",
+   "t": "2026-12-08T13:35:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:26:17Z",
+   "t": "2026-12-08T13:35:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:26:34Z",
+   "t": "2026-12-08T13:35:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:26:52Z",
+   "t": "2026-12-08T13:36:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:27:09Z",
+   "t": "2026-12-08T13:36:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:27:26Z",
+   "t": "2026-12-08T13:36:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:27:43Z",
+   "t": "2026-12-08T13:37:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T13:28:02Z",
+   "t": "2026-12-08T13:37:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27683,7 +27683,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T13:28:55Z",
+ "main_next_at": "2026-12-08T13:38:56Z",
  "main_last_at": "2026-12-08T08:15:03Z",
  "regional": [],
  "regional_next_at": "2026-12-08T04:20:57Z",
