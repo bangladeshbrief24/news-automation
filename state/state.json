@@ -20757,7 +20757,7 @@
     }
    ],
    "created": "2026-12-07T16:44:22Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25310,7 +25310,7 @@
     }
    ],
    "created": "2026-12-08T03:21:38Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25346,7 +25346,7 @@
     }
    ],
    "created": "2026-12-08T03:21:38Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25382,7 +25382,7 @@
     }
    ],
    "created": "2026-12-08T03:21:38Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25420,7 +25420,7 @@
     }
    ],
    "created": "2026-12-08T03:21:38Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25456,7 +25456,7 @@
     }
    ],
    "created": "2026-12-08T03:21:38Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -26712,7 +26712,7 @@
    "event_ref": "0f97d5034f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-08T06:23:02Z",
+   "wave_at": "2026-12-08T06:33:02Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27012,48 +27012,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-08T02:04:56Z",
-   "story": "06ea71fccb",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-08T02:05:25Z",
-   "story": "06ea71fccb",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_3208.html"
-  },
-  {
-   "t": "2026-12-08T02:14:40Z",
-   "story": "06ea71fccb",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-08T02:14:52Z",
-   "story": "06ea71fccb",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_3208.html"
-  },
-  {
-   "t": "2026-12-08T02:18:35Z",
-   "story": "e05ef741f4",
-   "what": "মেইন পেজের পালা",
-   "why": "দারিদ্র্যের বিস্তার নিয়ে প্রবৃদ্ধির আড়ালে প্রশ্ন → মেইন: any | আঞ্চলিক সারি: "
-  },
-  {
-   "t": "2026-12-08T02:18:36Z",
-   "story": "e05ef741f4",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-08T02:19:38Z",
-   "story": "9a7595f6c5",
-   "what": "মেইন পেজের পালা",
-   "why": "দেশে প্রকৃত দারিদ্র্যের হার ২৩ শতাংশের কাছাকাছি → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-08T02:19:39Z",
    "story": "9a7595f6c5",
@@ -28511,49 +28469,51 @@
    "story": "5f285fae47",
    "what": "মেইন পেজের পালা",
    "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-08T06:26:49Z",
+   "story": "62e0bb3fc0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T06:29:10Z",
+   "story": "5ef79af037",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T06:30:13Z",
+   "story": "5a39aab5aa",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T06:31:23Z",
+   "story": "37b071cea1",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T06:32:28Z",
+   "story": "cfad17a9f7",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T06:33:02Z",
+   "story": "5f285fae47",
+   "what": "মেইন পেজের পালা",
+   "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-08T06:33:34Z",
+   "story": "ccbd4cf5bb",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-08T03:16:30Z",
-   "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
-  },
-  {
-   "t": "2026-12-08T03:37:14Z",
-   "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
-  },
-  {
-   "t": "2026-12-08T04:19:22Z",
-   "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
-  },
-  {
-   "t": "2026-12-08T04:29:37Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T04:39:41Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T04:49:56Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T05:00:08Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T05:10:11Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T05:20:19Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T05:30:32Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-08T05:40:44Z",
    "m": "AI: no provider with a key is configured"
@@ -28573,6 +28533,46 @@
   {
    "t": "2026-12-08T06:23:02Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:32:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:32:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:33:02Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:33:02Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:33:18Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:33:35Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:33:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:34:08Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:34:24Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T06:34:41Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -28747,7 +28747,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T06:33:02Z",
+ "main_next_at": "2026-12-08T06:43:02Z",
  "main_last_at": "2026-12-08T04:03:30Z",
  "regional": [],
  "regional_next_at": "2026-12-08T04:20:57Z",
