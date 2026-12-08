@@ -21469,7 +21469,8 @@
    "planned_pages": [],
    "held_at": "2026-12-08T03:04:11Z",
    "review_msg": 622,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "7d5b77cd38": {
    "id": "7d5b77cd38",
@@ -25519,7 +25520,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-08T05:00:08Z",
+   "wave_at": "2026-12-08T05:10:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26346,12 +26347,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-08T01:24:13Z",
-   "story": "7e90bf9c4d",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-08T01:25:15Z",
    "story": "70c52bd854",
@@ -27845,13 +27840,15 @@
    "story": "32e9429b2c",
    "what": "মেইন পেজের পালা",
    "why": "কেএনএফের হাতে জিম্মিদের উদ্ধারে সর্বোচ্চ প্রস্তুতি → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-08T05:10:11Z",
+   "story": "32e9429b2c",
+   "what": "মেইন পেজের পালা",
+   "why": "কেএনএফের হাতে জিম্মিদের উদ্ধারে সর্বোচ্চ প্রস্তুতি → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-07T23:58:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-07T23:59:02Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27906,6 +27903,10 @@
   },
   {
    "t": "2026-12-08T05:00:08Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T05:10:11Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -28077,7 +28078,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T05:10:08Z",
+ "main_next_at": "2026-12-08T05:20:11Z",
  "main_last_at": "2026-12-08T04:03:30Z",
  "regional": [],
  "regional_next_at": "2026-12-08T04:20:57Z",
