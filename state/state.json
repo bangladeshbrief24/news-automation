@@ -23400,7 +23400,8 @@
     "main",
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_08.html",
    "n_sources": 1,
@@ -23458,7 +23459,8 @@
     "main": "https://www.facebook.com/122152202895085510/posts/122152529559085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122132004206692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122140528496772872",
-    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122150471102737459"
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122150471102737459",
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122135573600812234"
    },
    "ig": {
     "main": "ok"
@@ -24251,7 +24253,7 @@
    "day": "2026-12-08",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-08T00:36:21Z"
+   "cool_until": "2026-12-08T00:44:00Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24285,8 +24287,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-08",
-   "req": 6,
-   "tok": 8155,
+   "req": 7,
+   "tok": 9510,
    "cool_until": null
   },
   "cohere-command": {
@@ -24297,7 +24299,7 @@
   }
  },
  "last_scan": "2026-12-08T00:17:53Z",
- "last_global_post": "2026-12-08T00:32:09Z",
+ "last_global_post": "2026-12-08T00:39:13Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24334,18 +24336,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-07T10:54:48Z",
-   "story": "8e7b0d3822",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা ab2518b077, মিল 0.53): সরকারি বক্তব্য নিয়ে বিভিন্ন বিবৃতি"
-  },
-  {
-   "t": "2026-12-07T10:54:48Z",
-   "story": "8e7b0d3822",
-   "what": "needs_review",
-   "why": "সরকারি বক্তব্য নিয়ে বিভিন্ন বিবৃতি | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-07T10:54:48Z",
    "story": "d1c7a5486a",
@@ -25833,6 +25823,18 @@
    "story": "d9b7e53fc3",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_08.html"
+  },
+  {
+   "t": "2026-12-08T00:39:01Z",
+   "story": "d9b7e53fc3",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-08T00:39:12Z",
+   "story": "d9b7e53fc3",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_08.html"
   }
  ],
  "errors": [
@@ -26010,7 +26012,8 @@
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
    "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু",
    "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
-   "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত"
+   "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত",
+   "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি"
   ],
   "barisal": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26060,10 +26063,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_08.html",
    "pending": [
     {
-     "page": "sylhet",
-     "kind": "national"
-    },
-    {
      "page": "barisal",
      "kind": "national"
     },
@@ -26079,12 +26078,13 @@
    "done": [
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-08T00:05:53Z",
-   "last_at": "2026-12-08T00:32:09Z",
+   "last_at": "2026-12-08T00:39:13Z",
    "status": "queued",
    "error": ""
   },
@@ -26112,7 +26112,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-08T00:38:58Z",
+ "regional_next_at": "2026-12-08T00:45:29Z",
  "regional_stats": {
   "done": 14,
   "failed": 0,
