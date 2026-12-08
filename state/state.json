@@ -21291,10 +21291,19 @@
     }
    ],
    "created": "2026-12-07T12:54:37Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-08T01:14:17Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-08T01:14:43Z",
+   "review_msg": 580,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "302bfe59f4": {
    "id": "302bfe59f4",
@@ -23295,17 +23304,55 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/crime/egu8nz3hbi",
      "title": "কেরানীগঞ্জে ‘দুই বস্তায় ৭৬টি ককটেল’ উদ্ধার: নিষিদ্ধ ছাত্রলীগের ৩ নেতা রিমান্ডে, কারাগারে ৪",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/qk34p42i/BSL-arrest.jpeg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-07%2Fqk34p42i%2FBSL-arrest.jpeg?rect=96%2C0%2C1408%2C739&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
    "created": "2026-12-07T19:45:03Z",
-   "status": "queued",
+   "status": "dropped",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "a61d331273",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-08T01:16:48Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "draft": {
+    "headline": "কেরানীগঞ্জে দুই বস্তায় ৭৬টি ককটেল উদ্ধার, তিনজন রিমান্ডে, চারজন কারাগারে",
+    "highlights": [
+     "কেরানীগঞ্জে",
+     "৭৬টি ককটেল"
+    ],
+    "paragraphs": [
+     "ঢাকার কেরানীগঞ্জে রোববার ভোরে পুলিশ দুই বস্তায় ৭৬টি ককটেল ও সংশ্লিষ্ট বিস্ফোরক সরঞ্জাম উদ্ধার করেছে এবং নিষিদ্ধ ছাত্রলীগের সাত কর্মীকে গ্রেপ্তার করেছে।",
+     "গ্রেপ্তারকৃত সাতজনের মধ্যে তিনজনকে পাঁচ দিনের রিমান্ডে পাঠানোর আদেশ আদালত দিয়েছে, আর বাকি চারজনকে কারাগারে পাঠানো হয়েছে।",
+     "সিনিয়র জুডিশিয়াল ম্যাজিস্ট্রেট আয়েশা সিদ্দিকার আদালত সোমবার পৃথক দুই আবেদনের পর এই রিমান্ড ও কারাবাসের আদেশ দেন।",
+     "কেরানীগঞ্জ মডেল থানা উপপরিদর্শক রাকিবুল ইসলাম জানান, রোববার ভোরে স্থানীয় বিএনপি কর্মীরা নিষিদ্ধ ছাত্রলীগের নেতাদের আটক করে পুলিশে জানায়, ফলে হেফাজতে নেওয়া হয়।",
+     "পুলিশের প্রাথমিক জিজ্ঞাসাবাদে পাওয়া তথ্যের ভিত্তিতে মালঞ্চ-নবীনগর এলাকায় একটি ভাড়া বাসায় অভিযান চালানো হয়, যেখানে দুইটি বস্তায় ককটেল ও তৈরির সরঞ্জাম পাওয়া যায়।",
+     "বস্তাগুলো থেকে ককটেল, বিস্ফোরক উপকরণ, মুঠোফোন, নিষিদ্ধ সংগঠনের লিফলেট ও ব্যানারের ছেঁড়া অংশও উদ্ধার করা হয়েছে।",
+     "রাকিবুল ইসলাম উল্লেখ করেন, এই পদক্ষেপে নিষিদ্ধ ছাত্রলীগের অবৈধ কার্যকলাপ দমন করা এবং জননিরাপত্তা নিশ্চিত করা লক্ষ্য।",
+     "অধিক তদন্ত চলমান, সংশ্লিষ্টদের বিরুদ্ধে আইনি প্রক্রিয়া অব্যাহত থাকবে বলে থানা কর্মকর্তারা জানিয়েছেন।"
+    ],
+    "topic_labels": [
+     "জাতীয়"
+    ],
+    "hashtags": [
+     "#কেরানীগঞ্জ",
+     "#ককটেল"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "labels": [
+    "সর্বশেষ",
+    "আজকের খবর",
+    "জাতীয়",
+    "বাংলাদেশ"
+   ]
   },
   "6716a81fe6": {
    "id": "6716a81fe6",
@@ -23417,10 +23464,19 @@
     }
    ],
    "created": "2026-12-07T19:45:03Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-08T01:18:57Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-08T01:18:58Z",
+   "review_msg": 582,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "18fae76bcd": {
    "id": "18fae76bcd",
@@ -23622,7 +23678,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_957.html",
    "n_sources": 1,
@@ -23678,7 +23735,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796689889/bb24/card-1796689889.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122152531149085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122132007728692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122132007728692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138300702883930"
    },
    "ig": {
     "main": "ok"
@@ -24251,10 +24309,19 @@
     }
    ],
    "created": "2026-12-08T00:18:39Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-08T01:15:45Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-08T01:15:46Z",
+   "review_msg": 581,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "58fb1e3ea6": {
    "id": "58fb1e3ea6",
@@ -24389,8 +24456,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-08",
-   "req": 50,
-   "tok": 169534,
+   "req": 53,
+   "tok": 178781,
    "cool_until": null
   },
   "mistral-small": {
@@ -24415,7 +24482,7 @@
    "day": "2026-12-08",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-08T01:15:43Z"
+   "cool_until": "2026-12-08T01:22:54Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24449,8 +24516,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-08",
-   "req": 13,
-   "tok": 17649,
+   "req": 15,
+   "tok": 20366,
    "cool_until": null
   },
   "cohere-command": {
@@ -24461,7 +24528,7 @@
   }
  },
  "last_scan": "2026-12-08T00:49:33Z",
- "last_global_post": "2026-12-08T01:10:58Z",
+ "last_global_post": "2026-12-08T01:19:29Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24498,72 +24565,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-07T12:40:44Z",
-   "story": "c869f95514",
-   "what": "মেইন পেজের পালা",
-   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-07T12:50:49Z",
-   "story": "c869f95514",
-   "what": "মেইন পেজের পালা",
-   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-07T12:54:37Z",
-   "story": "3c5be63216",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-07T12:54:37Z",
-   "story": "001a2cf003",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা c869f95514, মিল 0.59): যশোরের সাবেক সংসদ সদস্য আজিজুল বিস্ফোরক মামলায় রিমান্ডে"
-  },
-  {
-   "t": "2026-12-07T12:54:37Z",
-   "story": "001a2cf003",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-07T12:54:37Z",
-   "story": "c8648653e5",
-   "what": "queued",
-   "why": "কোটচাঁদপুরে ধান ওড়ানোর মেশিনে শিশুর মৃত্যু | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-07T12:54:37Z",
-   "story": "302bfe59f4",
-   "what": "queued",
-   "why": "বগুড়ার আবাসিক মোটেলে পুলিশের অভিযান, নারীসহ আটক ১৯ | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-07T12:55:39Z",
-   "story": "83244b7a7b",
-   "what": "queued",
-   "why": "ভারত বিতাড়িত শক্তির আড্ডাখানায় পরিণত হয়েছে: ডেপুটি স্পিকার | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-07T13:00:56Z",
-   "story": "c869f95514",
-   "what": "মেইন পেজের পালা",
-   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-07T13:11:03Z",
-   "story": "c869f95514",
-   "what": "মেইন পেজের পালা",
-   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-07T13:21:15Z",
-   "story": "c869f95514",
-   "what": "মেইন পেজের পালা",
-   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-07T13:31:20Z",
    "story": "c869f95514",
@@ -25997,6 +25998,72 @@
    "story": "2b45a4b3a4",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_957.html"
+  },
+  {
+   "t": "2026-12-08T01:14:17Z",
+   "story": "c8648653e5",
+   "what": "মেইন পেজের পালা",
+   "why": "কোটচাঁদপুরে ধান ওড়ানোর মেশিনে শিশুর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-08T01:14:43Z",
+   "story": "c8648653e5",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-08T01:15:45Z",
+   "story": "5732b19994",
+   "what": "মেইন পেজের পালা",
+   "why": "রিয়াদের সর্বোচ্চ ভবনে হুথি ড্রোনের আক্রমণ → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-08T01:15:46Z",
+   "story": "5732b19994",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-08T01:16:48Z",
+   "story": "818ae65b68",
+   "what": "মেইন পেজের পালা",
+   "why": "কেরানীগঞ্জে দুই বস্তায় ৭৬টি ককটেল উদ্ধার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-08T01:17:55Z",
+   "story": "818ae65b68",
+   "what": "ছবি-যাচাই",
+   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
+  },
+  {
+   "t": "2026-12-08T01:17:55Z",
+   "story": "818ae65b68",
+   "what": "বাদ",
+   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: প্রথম আলো: অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com"
+  },
+  {
+   "t": "2026-12-08T01:18:57Z",
+   "story": "f7b4ab3dfe",
+   "what": "মেইন পেজের পালা",
+   "why": "মাদকাসক্ত সন্তানের হাত থেকে মাকে উদ্ধার করতে গিয়ে আহত এসআই → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-08T01:18:58Z",
+   "story": "f7b4ab3dfe",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-08T01:19:16Z",
+   "story": "2b45a4b3a4",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-08T01:19:28Z",
+   "story": "2b45a4b3a4",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_957.html"
   }
  ],
  "errors": [
@@ -26214,7 +26281,8 @@
    "গোবিন্দগঞ্জে সমাবেশে ফ্যামিলি কার্ড দেওয়ার কথা বললেন তারেক রহমান",
    "স্পেনে সেল্তা ভিগোকে হারিয়ে বার্সেলোনার চার গোল জয়",
    "খুলনা রেলস্টেশনে গালিগালাজের পর দোকান পুনরায় খোলা",
-   "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি"
+   "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
+   "নয়াদিল্লিতে ভারত কেএনএফ অভিযোগ প্রত্যাখ্যান, বান্দরবানে হামলা ঘটেছে"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26222,7 +26290,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T01:14:03Z",
+ "main_next_at": "2026-12-08T01:19:58Z",
  "main_last_at": "2026-12-08T01:04:56Z",
  "regional": [
   {
@@ -26230,19 +26298,15 @@
    "sid": "2b45a4b3a4",
    "headline": "নয়াদিল্লিতে ভারত কেএনএফ অভিযোগ প্রত্যাখ্যান, বান্দরবানে হামলা ঘটেছে",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_957.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-08T00:31:54Z",
-   "last_at": "2026-12-08T01:10:58Z",
+   "last_at": "2026-12-08T01:19:29Z",
    "status": "queued",
    "error": ""
   },
@@ -26285,7 +26349,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-08T01:19:11Z",
+ "regional_next_at": "2026-12-08T01:29:04Z",
  "regional_stats": {
   "done": 15,
   "failed": 0,
