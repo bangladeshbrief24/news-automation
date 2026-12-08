@@ -23521,7 +23521,7 @@
     }
    ],
    "created": "2026-12-07T19:45:03Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -23621,7 +23621,8 @@
    "created": "2026-12-07T19:45:03Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_957.html",
    "n_sources": 1,
@@ -23676,7 +23677,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796689889/bb24/card-1796689889.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152531149085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152531149085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122132007728692424"
    },
    "ig": {
     "main": "ok"
@@ -24413,7 +24415,7 @@
    "day": "2026-12-08",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-08T01:06:43Z"
+   "cool_until": "2026-12-08T01:15:43Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24447,8 +24449,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-08",
-   "req": 12,
-   "tok": 16288,
+   "req": 13,
+   "tok": 17649,
    "cool_until": null
   },
   "cohere-command": {
@@ -24459,7 +24461,7 @@
   }
  },
  "last_scan": "2026-12-08T00:49:33Z",
- "last_global_post": "2026-12-08T01:04:56Z",
+ "last_global_post": "2026-12-08T01:10:58Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24496,18 +24498,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-07T12:20:26Z",
-   "story": "c869f95514",
-   "what": "মেইন পেজের পালা",
-   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-07T12:30:39Z",
-   "story": "c869f95514",
-   "what": "মেইন পেজের পালা",
-   "why": "সাবেক এমপি আজিজুলের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-07T12:40:44Z",
    "story": "c869f95514",
@@ -25995,6 +25985,18 @@
    "story": "3aa3419257",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_467.html"
+  },
+  {
+   "t": "2026-12-08T01:10:44Z",
+   "story": "2b45a4b3a4",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-08T01:10:57Z",
+   "story": "2b45a4b3a4",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_957.html"
   }
  ],
  "errors": [
@@ -26154,7 +26156,8 @@
    "শেরেবাংলা নগরে ববি হাজ্জাজের ঐক্যবদ্ধ থাকার আহ্বান",
    "গোবিন্দগঞ্জে সমাবেশে ফ্যামিলি কার্ড দেওয়ার কথা বললেন তারেক রহমান",
    "খুলনা রেলস্টেশনে গালিগালাজের পর দোকান পুনরায় খোলা",
-   "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি"
+   "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
+   "নয়াদিল্লিতে ভারত কেএনএফ অভিযোগ প্রত্যাখ্যান, বান্দরবানে হামলা ঘটেছে"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26223,47 +26226,23 @@
  "main_last_at": "2026-12-08T01:04:56Z",
  "regional": [
   {
-   "id": "j15",
-   "sid": "d9b7e53fc3",
-   "headline": "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_08.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-08T00:05:53Z",
-   "last_at": "2026-12-08T01:01:57Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j16",
    "sid": "2b45a4b3a4",
    "headline": "নয়াদিল্লিতে ভারত কেএনএফ অভিযোগ প্রত্যাখ্যান, বান্দরবানে হামলা ঘটেছে",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_957.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "national"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-08T00:31:54Z",
-   "last_at": null,
+   "last_at": "2026-12-08T01:10:58Z",
    "status": "queued",
    "error": ""
   },
@@ -26306,9 +26285,9 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-08T01:10:11Z",
+ "regional_next_at": "2026-12-08T01:19:11Z",
  "regional_stats": {
-  "done": 14,
+  "done": 15,
   "failed": 0,
   "expired": 0
  },
@@ -31801,6 +31780,22 @@
    ],
    "failed": [],
    "t": "2026-12-07T01:40:28Z"
+  },
+  {
+   "id": "j15",
+   "sid": "d9b7e53fc3",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "dhaka",
+    "rajshahi",
+    "sylhet",
+    "barisal",
+    "chattogram",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-08T01:10:25Z"
   }
  ]
 }
