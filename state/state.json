@@ -19998,7 +19998,7 @@
     }
    ],
    "created": "2026-12-07T12:55:39Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25718,7 +25718,7 @@
     }
    ],
    "created": "2026-12-08T03:50:51Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -26754,7 +26754,7 @@
    "event_ref": "0f97d5034f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-08T06:53:15Z",
+   "wave_at": "2026-12-08T07:03:18Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -27054,24 +27054,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-08T02:21:00Z",
-   "story": "d2e5a7db31",
-   "what": "বাদ",
-   "why": "বিনোদনমূলক ফটোসাংবাদিকতা"
-  },
-  {
-   "t": "2026-12-08T02:21:00Z",
-   "story": "f2ca28161c",
-   "what": "queued",
-   "why": "আর্সেনিক দূষণে স্বজন হারানোদের নিরাপদ পানির অপেক্ষা | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-08T02:21:00Z",
-   "story": "2f1cb68e9d",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা d02ca59c67, মিল 0.67): হোয়াটসঅ্যাপের ছবি গ্যালারিতে জমা হওয়া বন্ধের উপায়"
-  },
   {
    "t": "2026-12-08T02:21:00Z",
    "story": "f18428e0b9",
@@ -28553,67 +28535,85 @@
    "story": "5f285fae47",
    "what": "মেইন পেজের পালা",
    "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2026-12-08T07:00:50Z",
+   "story": "2a110dff4c",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T07:01:55Z",
+   "story": "83244b7a7b",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-08T07:03:18Z",
+   "story": "5f285fae47",
+   "what": "মেইন পেজের পালা",
+   "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
   {
-   "t": "2026-12-08T06:48:23Z",
+   "t": "2026-12-08T07:01:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:48:39Z",
+   "t": "2026-12-08T07:01:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:48:55Z",
+   "t": "2026-12-08T07:01:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:49:12Z",
+   "t": "2026-12-08T07:01:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:49:28Z",
+   "t": "2026-12-08T07:02:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:49:44Z",
+   "t": "2026-12-08T07:02:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:50:00Z",
+   "t": "2026-12-08T07:02:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:50:17Z",
+   "t": "2026-12-08T07:03:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:50:33Z",
+   "t": "2026-12-08T07:03:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:50:49Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T06:51:05Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T06:53:15Z",
+   "t": "2026-12-08T07:03:18Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:53:32Z",
+   "t": "2026-12-08T07:03:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:53:48Z",
+   "t": "2026-12-08T07:03:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T06:54:04Z",
+   "t": "2026-12-08T07:04:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T07:04:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T07:04:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28789,7 +28789,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T07:03:15Z",
+ "main_next_at": "2026-12-08T07:13:18Z",
  "main_last_at": "2026-12-08T04:03:30Z",
  "regional": [],
  "regional_next_at": "2026-12-08T04:20:57Z",
