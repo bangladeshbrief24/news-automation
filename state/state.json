@@ -20818,7 +20818,7 @@
     }
    ],
    "created": "2026-12-07T10:55:02Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "bangladeshbrief"
@@ -20932,7 +20932,8 @@
    "created": "2026-12-07T10:55:02Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_467.html",
    "n_sources": 1,
@@ -20986,7 +20987,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796691871/bb24/card-1796691871.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152532685085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152532685085510",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138301674883930"
    },
    "ig": {
     "main": "ok"
@@ -24806,7 +24808,7 @@
    "day": "2026-12-08",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-08T01:34:45Z"
+   "cool_until": "2026-12-08T01:40:54Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24840,8 +24842,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-08",
-   "req": 17,
-   "tok": 23082,
+   "req": 18,
+   "tok": 24436,
    "cool_until": null
   },
   "cohere-command": {
@@ -24852,7 +24854,7 @@
   }
  },
  "last_scan": "2026-12-08T01:19:47Z",
- "last_global_post": "2026-12-08T01:34:47Z",
+ "last_global_post": "2026-12-08T01:36:07Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24889,18 +24891,6 @@
   "n": 5
  },
  "decisions": [
-  {
-   "t": "2026-12-07T16:56:13Z",
-   "story": "a884757200",
-   "what": "মেইন পেজের পালা",
-   "why": "রাজধানীতে এসআরবি-৩ সদর দপ্তরে ককটেল বিস্ফোরণ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-07T17:06:15Z",
-   "story": "a884757200",
-   "what": "মেইন পেজের পালা",
-   "why": "রাজধানীতে এসআরবি-৩ সদর দপ্তরে ককটেল বিস্ফোরণ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-07T17:14:26Z",
    "story": "afa07b6181",
@@ -26388,6 +26378,18 @@
    "story": "5a2958e5b5",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_189.html"
+  },
+  {
+   "t": "2026-12-08T01:35:54Z",
+   "story": "3aa3419257",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-08T01:36:06Z",
+   "story": "3aa3419257",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_467.html"
   }
  ],
  "errors": [
@@ -26603,7 +26605,8 @@
    "খুলনা রেলস্টেশনে গালিগালাজের পর দোকান পুনরায় খোলা",
    "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
    "নয়াদিল্লিতে ভারত কেএনএফ অভিযোগ প্রত্যাখ্যান, বান্দরবানে হামলা ঘটেছে",
-   "মোহাম্মদপুরে সাবেক এমপি আজিজুল ইসলামের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ড"
+   "মোহাম্মদপুরে সাবেক এমপি আজিজুল ইসলামের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ড",
+   "দিল্লি গঙ্গা চুক্তি নবায়ন চিঠির জবাব দিল"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26615,37 +26618,18 @@
  "main_last_at": "2026-12-08T01:34:47Z",
  "regional": [
   {
-   "id": "j17",
-   "sid": "c869f95514",
-   "headline": "মোহাম্মদপুরে সাবেক এমপি আজিজুল ইসলামের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ড",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_804.html",
+   "id": "j18",
+   "sid": "3aa3419257",
+   "headline": "দিল্লি গঙ্গা চুক্তি নবায়ন চিঠির জবাব দিল",
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_467.html",
    "pending": [],
    "done": [
     "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
-   "created": "2026-12-08T00:52:04Z",
-   "last_at": "2026-12-08T01:30:00Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
-   "id": "j18",
-   "sid": "3aa3419257",
-   "headline": "দিল্লি গঙ্গা চুক্তি নবায়ন চিঠির জবাব দিল",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_467.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
-   "done": [],
-   "failed": [],
-   "tries": {},
    "created": "2026-12-08T01:04:56Z",
-   "last_at": null,
+   "last_at": "2026-12-08T01:36:07Z",
    "status": "queued",
    "error": ""
   },
@@ -26669,9 +26653,9 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-08T01:35:26Z",
+ "regional_next_at": "2026-12-08T01:43:17Z",
  "regional_stats": {
-  "done": 16,
+  "done": 17,
   "failed": 0,
   "expired": 0
  },
@@ -32102,17 +32086,6 @@
  "seq_job": 19,
  "regional_recent": [
   {
-   "id": "j2",
-   "sid": "7694be6e81",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-06T00:11:54Z"
-  },
-  {
    "id": "j3",
    "sid": "46b4cd8709",
    "status": "complete",
@@ -32267,6 +32240,16 @@
    ],
    "failed": [],
    "t": "2026-12-08T01:29:15Z"
+  },
+  {
+   "id": "j17",
+   "sid": "c869f95514",
+   "status": "complete",
+   "done": [
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-08T01:35:36Z"
   }
  ]
 }
