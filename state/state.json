@@ -24586,7 +24586,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-09T05:26:25Z",
+   "wave_at": "2026-12-09T05:36:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25922,12 +25922,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:18:23Z",
-   "story": "ff85d48d5a",
-   "what": "queued",
-   "why": "ইরানের জন্য ক্রিপ্টোকারেন্সি বিনিময়ে পাঁচ ইসরায়েলি সেনা সহ গুপ্তচরবৃত্তি অভিযুক্ত | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-09T01:18:23Z",
    "story": "f7ba6df173",
@@ -27421,13 +27415,15 @@
    "story": "60582c5d9d",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-09T05:36:30Z",
+   "story": "de807372fa",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় বিএনপির ৬৬ গায়েবি মামলা, তদন্তে নেমেছে অপরাধ ট্রাইব্যুনাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T03:04:06Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T03:14:11Z",
    "m": "AI: no provider with a key is configured"
@@ -27482,6 +27478,10 @@
   },
   {
    "t": "2026-12-09T05:26:26Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T05:36:30Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27667,7 +27667,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T05:36:26Z",
+ "main_next_at": "2026-12-09T05:46:30Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
