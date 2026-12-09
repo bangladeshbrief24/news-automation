@@ -25111,7 +25111,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-09T06:55:32Z",
+   "wave_at": "2026-12-09T07:05:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25935,12 +25935,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:36:26Z",
-   "story": "bcdd54caf2",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মে নেই এবং এর বাক্যগঠন পত্রিকার মানের নয়।; খসড়ায় এমন কিছু তথ্য (যেমন: ২০২৪ সালের আগস্ট ও ডিসেম্বরের তথ্য) যোগ করা হয়েছে যা প্রদত্ত সূত্রে ছিল না।; খসড়ার অনুচ্ছেদ সংখ্যা এবং উল্টো পিরামিড কাঠামোর নিয়ম যথাযথভাবে অনুসরণ করা হয়নি।"
-  },
   {
    "t": "2026-12-09T01:36:27Z",
    "story": "bcdd54caf2",
@@ -27434,13 +27428,15 @@
    "story": "017d62c685",
    "what": "মেইন পেজের পালা",
    "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T07:05:34Z",
+   "story": "017d62c685",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T04:25:16Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T04:35:30Z",
    "m": "AI: no provider with a key is configured"
@@ -27495,6 +27491,10 @@
   },
   {
    "t": "2026-12-09T06:55:33Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T07:05:34Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27680,7 +27680,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T07:05:33Z",
+ "main_next_at": "2026-12-09T07:15:34Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
