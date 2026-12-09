@@ -24237,7 +24237,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-09T05:46:38Z",
+   "wave_at": "2026-12-09T05:56:51Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25665,12 +25665,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:23:13Z",
-   "story": "6701b0ed07",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-09T01:23:22Z",
    "story": "6701b0ed07",
@@ -27164,13 +27158,15 @@
    "story": "0f72eb158f",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-09T05:56:51Z",
+   "story": "de807372fa",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় বিএনপির ৬৬ গায়েবি মামলা, তদন্তে নেমেছে অপরাধ ট্রাইব্যুনাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T03:24:12Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T03:34:21Z",
    "m": "AI: no provider with a key is configured"
@@ -27226,6 +27222,10 @@
   {
    "t": "2026-12-09T05:46:39Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T05:56:51Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -27261,7 +27261,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-06T04:20:44Z",
-  "llm": "2026-12-09T02:54:04Z"
+  "llm": "2026-12-09T05:56:51Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -27410,7 +27410,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T05:56:39Z",
+ "main_next_at": "2026-12-09T06:06:52Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
