@@ -24859,7 +24859,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-09T08:36:48Z",
+   "wave_at": "2026-12-09T08:46:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25723,12 +25723,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:40:57Z",
-   "story": "b176bd80bf",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে হাইলাইট করা শব্দ বা সুনির্দিষ্ট নিয়ম মানা হয়নি। নিয়ম অনুযায়ী শিরোনাম ৭-১১ শব্দের হতে হবে এবং ক্রিয়ার জায়গায় সংবাদের স্বাভাবিক শেষ-পদ থাকতে হবে (যেমন: গ্রেপ্তার, কারাগারে প্রেরণ ইত্যাদি)।; খসড়ার প্রথম অনুচ্ছেদ ১৯-২৫ শব্দের ইন্ট্রো এবং ৫W১H কাঠামো মেনে লেখা হয়নি।; খসড়ায় কিছু অতির"
-  },
   {
    "t": "2026-12-09T01:40:58Z",
    "story": "b176bd80bf",
@@ -27222,13 +27216,15 @@
    "story": "017d62c685",
    "what": "মেইন পেজের পালা",
    "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T08:46:55Z",
+   "story": "017d62c685",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T06:07:01Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T06:23:43Z",
    "m": "AI: no provider with a key is configured"
@@ -27283,6 +27279,10 @@
   },
   {
    "t": "2026-12-09T08:36:49Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T08:46:56Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27468,7 +27468,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T08:46:49Z",
+ "main_next_at": "2026-12-09T08:56:56Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
