@@ -24258,7 +24258,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-09T15:22:58Z",
+   "wave_at": "2026-12-09T15:33:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24884,12 +24884,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T02:48:50Z",
-   "story": "bc0d20b4c2",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-09T02:48:50Z",
    "story": "de807372fa",
@@ -26383,67 +26377,73 @@
    "story": "c93be876be",
    "what": "মেইন পেজের পালা",
    "why": "১৩০ কিমি বেগে ধেয়ে আসছে ঘূর্ণিঝড় ‘কানি’, আছড়ে পড়বে যেসব অঞ্চলে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T15:33:08Z",
+   "story": "c93be876be",
+   "what": "মেইন পেজের পালা",
+   "why": "১৩০ কিমি বেগে ধেয়ে আসছে ঘূর্ণিঝড় ‘কানি’, আছড়ে পড়বে যেসব অঞ্চলে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T15:29:05Z",
+   "t": "2026-12-09T15:38:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:29:21Z",
+   "t": "2026-12-09T15:38:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:29:37Z",
+   "t": "2026-12-09T15:38:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:29:52Z",
+   "t": "2026-12-09T15:39:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:30:08Z",
+   "t": "2026-12-09T15:39:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:30:24Z",
+   "t": "2026-12-09T15:39:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:30:40Z",
+   "t": "2026-12-09T15:39:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:30:56Z",
+   "t": "2026-12-09T15:40:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:31:12Z",
+   "t": "2026-12-09T15:40:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:31:28Z",
+   "t": "2026-12-09T15:40:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:31:44Z",
+   "t": "2026-12-09T15:40:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:32:00Z",
+   "t": "2026-12-09T15:41:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:32:16Z",
+   "t": "2026-12-09T15:41:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:32:32Z",
+   "t": "2026-12-09T15:41:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:32:48Z",
+   "t": "2026-12-09T15:42:00Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26629,7 +26629,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T15:32:58Z",
+ "main_next_at": "2026-12-09T15:43:09Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
