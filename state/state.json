@@ -22961,7 +22961,7 @@
     }
    ],
    "created": "2026-12-08T17:53:47Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25182,7 +25182,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-09T03:04:05Z",
+   "wave_at": "2026-12-09T03:14:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25646,18 +25646,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-08T19:54:27Z",
-   "story": "60c9abfbad",
-   "what": "queued",
-   "why": "আরাকান আর্মির জমি দখল রোহিঙ্গাদের মিয়ানমারে ফেরাকে চ্যালেঞ্জিং করে তুলছে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-08T19:54:27Z",
-   "story": "e91d856231",
-   "what": "queued",
-   "why": "মাদ্রাসায় যোগ দিয়েই ছাত্রের সঙ্গে অপকর্মের অভিযোগ, শিক্ষক গ্রেপ্তার | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-08T19:54:27Z",
    "story": "0708c53565",
@@ -27145,13 +27133,21 @@
    "story": "de807372fa",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় বিএনপির ৬৬ গায়েবি মামলা, তদন্তে নেমেছে অপরাধ ট্রাইব্যুনাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T03:12:52Z",
+   "story": "05cda77e12",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-09T03:14:11Z",
+   "story": "de807372fa",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় বিএনপির ৬৬ গায়েবি মামলা, তদন্তে নেমেছে অপরাধ ট্রাইব্যুনাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-08T23:55:42Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-08T23:56:23Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27206,6 +27202,10 @@
   },
   {
    "t": "2026-12-09T03:04:06Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T03:14:11Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27391,7 +27391,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T03:14:06Z",
+ "main_next_at": "2026-12-09T03:24:11Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
