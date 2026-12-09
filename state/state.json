@@ -10778,61 +10778,6 @@
   }
  },
  "stories": {
-  "9aa6c1b45e": {
-   "id": "9aa6c1b45e",
-   "event": "এনসিপি ১৭ দেশের প্রবাসী কমিটি বিলুপ্ত করেছে",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/১৭-দেশের-প্রবাসী-কমিটি-বিলুপ্ত-করল-এনসিপি",
-     "title": "১৭ দেশের প্রবাসী কমিটি বিলুপ্ত করল এনসিপি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f1670a10-d42c-4791-8061-3e20f4a9ec5f-Ayxx51.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-07T22:16:41Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
-  "06dbfabbc0": {
-   "id": "06dbfabbc0",
-   "event": "নেপালে বাংলাদেশিসহ বিদেশিদের গ্রেপ্তার করছে পুলিশ",
-   "region": "আন্তর্জাতিক",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নেপালে-বাংলাদেশিসহ-বিদেশিদের-গ্রেফতার-করছে-পুলিশ-কারণ-কী",
-     "title": "নেপালে বাংলাদেশিসহ বিদেশিদের গ্রেফতার করছে পুলিশ, কারণ কী",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/12fc8154-d0d3-4d9e-8f6a-30ef1871c0a4-pwyFml.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-07T22:16:41Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "ac9bbc748f",
-   "event_link": "update"
-  },
   "ac11bed910": {
    "id": "ac11bed910",
    "event": "ভারতে প্রাণঘাতী ভাইরাসে দুই জনের মৃত্যু এবং সতর্কতা জারি",
@@ -21269,7 +21214,7 @@
    "blog": null,
    "n_sources": 2,
    "wave": false,
-   "wave_at": "2026-12-09T22:01:19Z",
+   "wave_at": "2026-12-09T22:11:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23641,12 +23586,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-09T07:35:59Z",
-   "story": "017d62c685",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
    "t": "2026-12-09T07:46:13Z",
    "story": "017d62c685",
    "what": "মেইন পেজের পালা",
@@ -25139,67 +25078,73 @@
    "story": "b7326cea5e",
    "what": "মেইন পেজের পালা",
    "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-09T22:11:30Z",
+   "story": "b7326cea5e",
+   "what": "মেইন পেজের পালা",
+   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T22:02:43Z",
+   "t": "2026-12-09T22:12:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:03:00Z",
+   "t": "2026-12-09T22:13:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:03:16Z",
+   "t": "2026-12-09T22:13:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:03:33Z",
+   "t": "2026-12-09T22:13:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:03:49Z",
+   "t": "2026-12-09T22:13:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:04:05Z",
+   "t": "2026-12-09T22:14:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:04:22Z",
+   "t": "2026-12-09T22:14:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:04:38Z",
+   "t": "2026-12-09T22:14:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:04:55Z",
+   "t": "2026-12-09T22:15:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:05:11Z",
+   "t": "2026-12-09T22:15:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:05:27Z",
+   "t": "2026-12-09T22:15:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:05:44Z",
+   "t": "2026-12-09T22:15:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:06:00Z",
+   "t": "2026-12-09T22:16:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:06:16Z",
+   "t": "2026-12-09T22:16:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:06:33Z",
+   "t": "2026-12-09T22:16:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25385,7 +25330,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T22:11:20Z",
+ "main_next_at": "2026-12-09T22:21:31Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
