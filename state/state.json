@@ -24894,7 +24894,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-09T06:35:25Z",
+   "wave_at": "2026-12-09T06:45:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25718,12 +25718,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:35:03Z",
-   "story": "bcdd54caf2",
-   "what": "মেইন পেজের পালা",
-   "why": "হাসিনার ফেরার পরিকল্পনার বিষয়ে কিছুই জানে না নয়াদিল্লি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-09T01:36:08Z",
    "story": "bcdd54caf2",
@@ -27217,13 +27211,15 @@
    "story": "017d62c685",
    "what": "মেইন পেজের পালা",
    "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T06:45:26Z",
+   "story": "017d62c685",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T04:04:55Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T04:15:07Z",
    "m": "AI: no provider with a key is configured"
@@ -27278,6 +27274,10 @@
   },
   {
    "t": "2026-12-09T06:35:26Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T06:45:27Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27462,7 +27462,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T06:45:26Z",
+ "main_next_at": "2026-12-09T06:55:27Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
