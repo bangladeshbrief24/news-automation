@@ -23658,7 +23658,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/bangladesh/507284/",
      "title": "পোশাক খাতে ন্যূনতম ১৭ হাজার টাকা মজুরি সুপারিশের গেজেট প্রকাশ",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/03/মন্ত্রিপরিষদ-বিভাগ-2026-711x400.png",
      "kind": "news"
     }
    ],
@@ -23666,7 +23666,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-09T17:25:31Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "221c346d5d": {
    "id": "221c346d5d",
@@ -24158,12 +24164,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T03:49:00Z",
-   "story": "237ea103e2",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 4887285bdc, মিল 0.40): খাগড়াছড়িতে বসতঘরে আগুন, স্ত্রীসহ সাবেক ইউপি চেয়ারম্যানের মৃত্যু"
-  },
   {
    "t": "2026-12-09T03:49:00Z",
    "story": "237ea103e2",
@@ -25657,67 +25657,73 @@
    "story": "a77ba3cd59",
    "what": "queued",
    "why": "৩৪ বছর বয়সে ফুটবলকে বিদায় জানালেন এরিকসেন | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-09T17:25:31Z",
+   "story": "7ecf11a6f0",
+   "what": "মেইন পেজের পালা",
+   "why": "পোশাক খাতে ন্যূনতম ১৭ হাজার টাকা মজুরি সুপারিশ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T17:18:54Z",
+   "t": "2026-12-09T17:29:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:19:10Z",
+   "t": "2026-12-09T17:29:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:19:26Z",
+   "t": "2026-12-09T17:30:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:19:42Z",
+   "t": "2026-12-09T17:30:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:19:58Z",
+   "t": "2026-12-09T17:30:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:20:15Z",
+   "t": "2026-12-09T17:31:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:20:31Z",
+   "t": "2026-12-09T17:31:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:20:47Z",
+   "t": "2026-12-09T17:31:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:21:03Z",
+   "t": "2026-12-09T17:32:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:21:20Z",
+   "t": "2026-12-09T17:32:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:21:36Z",
+   "t": "2026-12-09T17:32:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:21:53Z",
+   "t": "2026-12-09T17:32:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:22:30Z",
+   "t": "2026-12-09T17:33:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:22:47Z",
+   "t": "2026-12-09T17:33:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:23:03Z",
+   "t": "2026-12-09T17:33:40Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25903,7 +25909,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T17:25:17Z",
+ "main_next_at": "2026-12-09T17:35:32Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
