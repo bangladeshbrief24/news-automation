@@ -22641,7 +22641,7 @@
     }
    ],
    "created": "2026-12-09T11:51:12Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23383,7 +23383,7 @@
    "blog": null,
    "n_sources": 2,
    "wave": false,
-   "wave_at": "2026-12-09T16:54:45Z",
+   "wave_at": "2026-12-09T17:04:59Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24196,18 +24196,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T03:18:59Z",
-   "story": "670d35a475",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 05ead3db97, মিল 0.57): মেসির সামনে ৫০ শিরোপার হাতছানি, নতুন বছরে বড় লক্ষ্য"
-  },
-  {
-   "t": "2026-12-09T03:18:59Z",
-   "story": "670d35a475",
-   "what": "queued",
-   "why": "মেসির সামনে ৫০ শিরোপার হাতছানি, নতুন বছরে বড় লক্ষ্য | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-09T03:18:59Z",
    "story": "15d47522aa",
@@ -25695,67 +25683,79 @@
    "story": "b7326cea5e",
    "what": "মেইন পেজের পালা",
    "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-09T17:04:59Z",
+   "story": "b7326cea5e",
+   "what": "মেইন পেজের পালা",
+   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-09T17:06:58Z",
+   "story": "d84ddb8be8",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T17:00:16Z",
+   "t": "2026-12-09T17:10:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:00:32Z",
+   "t": "2026-12-09T17:10:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:00:48Z",
+   "t": "2026-12-09T17:11:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:01:04Z",
+   "t": "2026-12-09T17:11:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:01:22Z",
+   "t": "2026-12-09T17:11:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:01:39Z",
+   "t": "2026-12-09T17:11:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:01:55Z",
+   "t": "2026-12-09T17:12:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:02:12Z",
+   "t": "2026-12-09T17:12:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:02:29Z",
+   "t": "2026-12-09T17:12:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:02:46Z",
+   "t": "2026-12-09T17:13:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:03:02Z",
+   "t": "2026-12-09T17:13:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:03:19Z",
+   "t": "2026-12-09T17:13:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:03:35Z",
+   "t": "2026-12-09T17:13:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:03:51Z",
+   "t": "2026-12-09T17:14:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T17:04:08Z",
+   "t": "2026-12-09T17:14:24Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25941,7 +25941,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T17:04:46Z",
+ "main_next_at": "2026-12-09T17:15:00Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
