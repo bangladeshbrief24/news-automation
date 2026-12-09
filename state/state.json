@@ -22980,7 +22980,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_218.html",
    "n_sources": 1,
@@ -23037,7 +23038,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796776885/bb24/card-1796776885.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122152619871085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122132097410692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122132097410692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138385674883930"
    },
    "ig": {
     "main": "ok"
@@ -24575,8 +24577,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-09",
-   "req": 7,
-   "tok": 9507,
+   "req": 8,
+   "tok": 10847,
    "cool_until": null
   },
   "cohere-command": {
@@ -24587,7 +24589,7 @@
   }
  },
  "last_scan": "2026-12-09T00:47:45Z",
- "last_global_post": "2026-12-09T01:04:29Z",
+ "last_global_post": "2026-12-09T01:05:37Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24628,18 +24630,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-08T09:54:18Z",
-   "story": "e8afb96180",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d9b7e53fc3, মিল 0.56): হাম উপসর্গে আরও ৭ মৃত্যু"
-  },
-  {
-   "t": "2026-12-08T09:54:18Z",
-   "story": "e8afb96180",
-   "what": "queued",
-   "why": "হাম উপসর্গে আরও ৭ মৃত্যু | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-08T09:54:18Z",
    "story": "1e97b01538",
@@ -26127,6 +26117,18 @@
    "story": "6701b0ed07",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_750.html"
+  },
+  {
+   "t": "2026-12-09T01:05:20Z",
+   "story": "dded4e4e25",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-09T01:05:36Z",
+   "story": "dded4e4e25",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_218.html"
   }
  ],
  "errors": [
@@ -26362,7 +26364,8 @@
    "দিল্লি গঙ্গা চুক্তি নবায়ন চিঠির জবাব দিল",
    "কেপটাউনে আন্তর্জাতিক ম্যাচে বাংলাদেশের পুঁজি ২৭১ রান",
    "যুক্তরাষ্ট্রের ফোর্ট হুড ঘাঁটিতে নিদাল হাসানের মৃত্যুদণ্ড কার্যকর",
-   "যশোরে বিএনপি ঘোষণা করেছে সাতটি নতুন ইউনিয়ন পরিষদ প্রার্থী"
+   "যশোরে বিএনপি ঘোষণা করেছে সাতটি নতুন ইউনিয়ন পরিষদ প্রার্থী",
+   "খুলনায় মীর শাহে আলমকে বর্জ্য-বিদ্যুৎ কমিটির আহ্বান"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26378,19 +26381,15 @@
    "sid": "dded4e4e25",
    "headline": "খুলনায় মীর শাহে আলমকে বর্জ্য-বিদ্যুৎ কমিটির আহ্বান",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_218.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-09T00:41:47Z",
-   "last_at": "2026-12-09T00:58:05Z",
+   "last_at": "2026-12-09T01:05:37Z",
    "status": "queued",
    "error": ""
   },
@@ -26418,7 +26417,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-09T01:05:08Z",
+ "regional_next_at": "2026-12-09T01:12:37Z",
  "regional_stats": {
   "done": 22,
   "failed": 0,
