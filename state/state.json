@@ -24216,7 +24216,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-09T14:32:14Z",
+   "wave_at": "2026-12-09T14:42:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24773,12 +24773,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T02:29:32Z",
-   "story": "60582c5d9d",
-   "what": "সম্পাদক আপত্তি",
-   "why": "ধর্ষণ মামলা ও নারী নির্যাতন ট্রাইব্যুনাল সম্পর্কিত তথ্য থাকায় এবং সংবেদনশীল নীতিমালার আওতায় সংবাদটি স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়।"
-  },
   {
    "t": "2026-12-09T02:32:40Z",
    "story": "60582c5d9d",
@@ -26272,13 +26266,15 @@
    "story": "c93be876be",
    "what": "মেইন পেজের পালা",
    "why": "১৩০ কিমি বেগে ধেয়ে আসছে ঘূর্ণিঝড় ‘কানি’, আছড়ে পড়বে যেসব অঞ্চলে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T14:42:21Z",
+   "story": "c93be876be",
+   "what": "মেইন পেজের পালা",
+   "why": "১৩০ কিমি বেগে ধেয়ে আসছে ঘূর্ণিঝড় ‘কানি’, আছড়ে পড়বে যেসব অঞ্চলে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T13:45:49Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T13:46:07Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26333,6 +26329,10 @@
   },
   {
    "t": "2026-12-09T14:32:15Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T14:42:22Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26518,7 +26518,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T14:42:15Z",
+ "main_next_at": "2026-12-09T14:52:22Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
