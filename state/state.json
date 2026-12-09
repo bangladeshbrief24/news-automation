@@ -24423,16 +24423,19 @@
     }
    ],
    "created": "2026-12-09T09:20:15Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-09T10:28:16Z",
+   "wave_at": "2026-12-09T10:38:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-09T10:38:50Z",
+   "review_msg": 799,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "f3807dda04": {
    "id": "f3807dda04",
@@ -24484,7 +24487,7 @@
      "name": "দ্য ডেইলি স্টার বাংলা",
      "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3988716",
      "title": "চট্টগ্রামে মোটরসাইকেলে এসে ব্যবসা প্রতিষ্ঠানে গুলি, ভাঙচুর",
-     "image": null,
+     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%20%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A7%80%20%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%20%E0%A6%AD%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%93%202.png",
      "kind": "news"
     }
    ],
@@ -24494,7 +24497,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "236807a5c6",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-09T10:39:54Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "c55edfb0bd": {
    "id": "c55edfb0bd",
@@ -24769,24 +24778,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:58:14Z",
-   "story": "a8b78eb0ef",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে বেগম রোকেয়ার মৃত্যু উল্লেখ করা হয়েছে, অথচ সূত্রে তাঁর জন্মদিনের কথা বলা হয়েছে এবং এতে কিছু বাড়তি তথ্যও যোগ করা হয়েছে যা সূত্রে নেই।"
-  },
-  {
-   "t": "2026-12-09T01:58:17Z",
-   "story": "a8b78eb0ef",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শেষ অনুচ্ছেদে জন্ম নেওয়া বিশিষ্টজনদের তালিকা এবং ১৯২৭ সালে চীনের সেনা কর্মকর্তার যুক্তরাষ্ট্র সফরের তথ্য মূল সূত্রে অনুপস্থিত।"
-  },
-  {
-   "t": "2026-12-09T01:58:17Z",
-   "story": "a8b78eb0ef",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শেষ অনুচ্ছেদে জন্ম নেওয়া বিশিষ্টজনদের তালিকা এবং ১৯২৭ সালে চীনের সেনা কর্মকর্তার যুক্তরাষ্ট্র সফরের তথ্য মূল সূত্রে অনুপস্থিত।"
-  },
   {
    "t": "2026-12-09T01:59:20Z",
    "story": "cea20343a6",
@@ -26268,67 +26259,85 @@
    "story": "6f19dfb60e",
    "what": "মেইন পেজের পালা",
    "why": "দুর্নীতিবাজদের সামাজিকভাবে বয়কট করতে হবে: খুলনায় বিভাগীয় কমিশনার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T10:38:24Z",
+   "story": "6f19dfb60e",
+   "what": "মেইন পেজের পালা",
+   "why": "দুর্নীতিবাজদের সামাজিকভাবে বয়কট করতে হবে: খুলনায় বিভাগীয় কমিশনার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T10:38:50Z",
+   "story": "6f19dfb60e",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-09T10:39:54Z",
+   "story": "68eb532ab7",
+   "what": "মেইন পেজের পালা",
+   "why": "চট্টগ্রামে মোটরসাইকেলে এসে ব্যবসা প্রতিষ্ঠানে গুলি, ভাঙচুর → মেইন: any | আঞ্চলিক সারি: chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T10:34:03Z",
+   "t": "2026-12-09T10:44:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:34:20Z",
+   "t": "2026-12-09T10:45:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:34:36Z",
+   "t": "2026-12-09T10:45:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:34:52Z",
+   "t": "2026-12-09T10:45:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:35:10Z",
+   "t": "2026-12-09T10:45:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:35:26Z",
+   "t": "2026-12-09T10:46:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:35:42Z",
+   "t": "2026-12-09T10:46:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:35:58Z",
+   "t": "2026-12-09T10:46:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:36:15Z",
+   "t": "2026-12-09T10:46:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:36:31Z",
+   "t": "2026-12-09T10:47:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:36:47Z",
+   "t": "2026-12-09T10:47:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:37:04Z",
+   "t": "2026-12-09T10:47:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:37:20Z",
+   "t": "2026-12-09T10:48:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:37:36Z",
+   "t": "2026-12-09T10:48:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T10:37:52Z",
+   "t": "2026-12-09T10:48:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26514,7 +26523,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T10:38:16Z",
+ "main_next_at": "2026-12-09T10:49:55Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
