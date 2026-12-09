@@ -25138,7 +25138,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-09T07:35:59Z",
+   "wave_at": "2026-12-09T07:46:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25893,7 +25893,7 @@
    "day": "2026-12-09",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-09T07:44:40Z"
+   "cool_until": "2026-12-09T13:46:14Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-09",
@@ -25962,12 +25962,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:37:36Z",
-   "story": "9ef4b8f620",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: খুলনা গেজেট: ডাউনলোড হয়নি"
-  },
   {
    "t": "2026-12-09T01:38:38Z",
    "story": "4ee978c087",
@@ -27461,13 +27455,15 @@
    "story": "017d62c685",
    "what": "মেইন পেজের পালা",
    "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T07:46:13Z",
+   "story": "017d62c685",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T05:06:01Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T05:16:17Z",
    "m": "AI: no provider with a key is configured"
@@ -27523,6 +27519,10 @@
   {
    "t": "2026-12-09T07:36:00Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T07:46:14Z",
+   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
   }
  ],
  "source_feeds": {
@@ -27707,7 +27707,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T07:46:00Z",
+ "main_next_at": "2026-12-09T07:56:14Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
