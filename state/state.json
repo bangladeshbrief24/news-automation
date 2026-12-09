@@ -21269,7 +21269,7 @@
    "blog": null,
    "n_sources": 2,
    "wave": false,
-   "wave_at": "2026-12-09T21:51:09Z",
+   "wave_at": "2026-12-09T22:01:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21885,7 +21885,7 @@
     }
    ],
    "created": "2026-12-09T17:22:14Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23641,18 +23641,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-09T07:15:36Z",
-   "story": "017d62c685",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-09T07:25:45Z",
-   "story": "017d62c685",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
    "t": "2026-12-09T07:35:59Z",
    "story": "017d62c685",
    "what": "মেইন পেজের পালা",
@@ -25139,67 +25127,79 @@
    "story": "b7326cea5e",
    "what": "মেইন পেজের পালা",
    "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-09T21:57:29Z",
+   "story": "7ecf11a6f0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-09T22:01:19Z",
+   "story": "b7326cea5e",
+   "what": "মেইন পেজের পালা",
+   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T21:52:00Z",
+   "t": "2026-12-09T22:02:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:52:17Z",
+   "t": "2026-12-09T22:03:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:52:33Z",
+   "t": "2026-12-09T22:03:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:52:49Z",
+   "t": "2026-12-09T22:03:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:53:38Z",
-   "m": "scan: 'list' object has no attribute 'get'"
-  },
-  {
-   "t": "2026-12-09T21:53:55Z",
+   "t": "2026-12-09T22:03:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:54:11Z",
+   "t": "2026-12-09T22:04:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:54:27Z",
+   "t": "2026-12-09T22:04:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:54:43Z",
+   "t": "2026-12-09T22:04:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:55:00Z",
+   "t": "2026-12-09T22:04:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:55:16Z",
+   "t": "2026-12-09T22:05:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:55:32Z",
+   "t": "2026-12-09T22:05:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:55:49Z",
+   "t": "2026-12-09T22:05:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:56:05Z",
+   "t": "2026-12-09T22:06:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T21:56:21Z",
+   "t": "2026-12-09T22:06:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T22:06:33Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25385,7 +25385,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T22:01:10Z",
+ "main_next_at": "2026-12-09T22:11:20Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
