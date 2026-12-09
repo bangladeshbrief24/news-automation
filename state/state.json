@@ -22977,7 +22977,7 @@
     }
    ],
    "created": "2026-12-08T16:53:29Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -24031,7 +24031,8 @@
    "created": "2026-12-08T18:54:10Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "chattogram"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_750.html",
    "n_sources": 1,
@@ -24085,7 +24086,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1796778246/bb24/card-1796778246.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152621845085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152621845085510",
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122141223128789099"
    },
    "ig": {
     "main": "ok"
@@ -24543,7 +24545,7 @@
    "day": "2026-12-09",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-09T01:08:58Z"
+   "cool_until": "2026-12-09T01:17:58Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24577,8 +24579,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-09",
-   "req": 8,
-   "tok": 10847,
+   "req": 9,
+   "tok": 12202,
    "cool_until": null
   },
   "cohere-command": {
@@ -24589,7 +24591,7 @@
   }
  },
  "last_scan": "2026-12-09T00:47:45Z",
- "last_global_post": "2026-12-09T01:05:37Z",
+ "last_global_post": "2026-12-09T01:14:49Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24630,18 +24632,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-08T09:54:18Z",
-   "story": "1e97b01538",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 2a4967c004, মিল 0.58): দেশের ক্রিকেটের বাজে অবস্থা"
-  },
-  {
-   "t": "2026-12-08T09:54:18Z",
-   "story": "1e97b01538",
-   "what": "queued",
-   "why": "দেশের ক্রিকেটের বাজে অবস্থা | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-08T09:54:18Z",
    "story": "62f340ed6a",
@@ -26129,6 +26119,18 @@
    "story": "dded4e4e25",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_218.html"
+  },
+  {
+   "t": "2026-12-09T01:12:59Z",
+   "story": "6701b0ed07",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-09T01:13:08Z",
+   "story": "6701b0ed07",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Chattogram (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_750.html"
   }
  ],
  "errors": [
@@ -26338,7 +26340,8 @@
    "প্রতিরক্ষা উপদেষ্টা: পার্বত্য চট্টগ্রাম শান্তিচুক্তি ছিল প্রতারণা",
    "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত",
    "খবর স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়",
-   "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি"
+   "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
+   "চট্টগ্রামে আউটার স্টেডিয়াম প্রধানমন্ত্রীর সফরের জন্য প্রস্তুত"
   ],
   "bangladeshbrief": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26377,49 +26380,30 @@
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [
   {
-   "id": "j23",
-   "sid": "dded4e4e25",
-   "headline": "খুলনায় মীর শাহে আলমকে বর্জ্য-বিদ্যুৎ কমিটির আহ্বান",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_218.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-09T00:41:47Z",
-   "last_at": "2026-12-09T01:05:37Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j24",
    "sid": "6701b0ed07",
    "headline": "চট্টগ্রামে আউটার স্টেডিয়াম প্রধানমন্ত্রীর সফরের জন্য প্রস্তুত",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_750.html",
    "pending": [
     {
-     "page": "chattogram",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "chattogram"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-09T01:04:29Z",
-   "last_at": null,
+   "last_at": "2026-12-09T01:14:49Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-09T01:12:37Z",
+ "regional_next_at": "2026-12-09T01:22:09Z",
  "regional_stats": {
-  "done": 22,
+  "done": 23,
   "failed": 0,
   "expired": 0
  },
@@ -34159,16 +34143,6 @@
  "seq_job": 24,
  "regional_recent": [
   {
-   "id": "j8",
-   "sid": "46d9802915",
-   "status": "complete",
-   "done": [
-    "business"
-   ],
-   "failed": [],
-   "t": "2026-12-06T03:06:10Z"
-  },
-  {
    "id": "j9",
    "sid": "573282742c",
    "status": "complete",
@@ -34316,6 +34290,17 @@
    ],
    "failed": [],
    "t": "2026-12-09T00:57:36Z"
+  },
+  {
+   "id": "j23",
+   "sid": "dded4e4e25",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-09T01:12:41Z"
   }
  ]
 }
