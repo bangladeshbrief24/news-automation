@@ -20983,7 +20983,7 @@
    "blog": null,
    "n_sources": 2,
    "wave": false,
-   "wave_at": "2026-12-09T23:33:14Z",
+   "wave_at": "2026-12-09T23:43:18Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23461,12 +23461,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-09T09:17:50Z",
-   "story": "de807372fa",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
    "t": "2026-12-09T09:18:39Z",
    "story": "237ea103e2",
    "what": "মেয়াদ শেষ",
@@ -24959,67 +24953,73 @@
    "story": "b7326cea5e",
    "what": "মেইন পেজের পালা",
    "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-09T23:43:18Z",
+   "story": "b7326cea5e",
+   "what": "মেইন পেজের পালা",
+   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T23:33:15Z",
+   "t": "2026-12-09T23:43:19Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:33:31Z",
+   "t": "2026-12-09T23:43:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:33:47Z",
+   "t": "2026-12-09T23:43:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:34:03Z",
+   "t": "2026-12-09T23:44:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:34:19Z",
+   "t": "2026-12-09T23:44:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:34:36Z",
+   "t": "2026-12-09T23:44:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:34:52Z",
+   "t": "2026-12-09T23:44:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:35:08Z",
+   "t": "2026-12-09T23:45:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:35:24Z",
+   "t": "2026-12-09T23:45:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:35:41Z",
+   "t": "2026-12-09T23:45:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:35:57Z",
+   "t": "2026-12-09T23:46:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:36:14Z",
+   "t": "2026-12-09T23:46:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:36:30Z",
+   "t": "2026-12-09T23:46:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:36:46Z",
+   "t": "2026-12-09T23:46:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T23:37:02Z",
+   "t": "2026-12-09T23:47:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25205,7 +25205,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T23:43:15Z",
+ "main_next_at": "2026-12-09T23:53:19Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
