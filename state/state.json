@@ -21785,7 +21785,7 @@
     }
    ],
    "created": "2026-12-08T07:52:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21811,7 +21811,7 @@
     }
    ],
    "created": "2026-12-08T07:52:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21839,7 +21839,7 @@
     }
    ],
    "created": "2026-12-08T07:52:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21971,11 +21971,14 @@
     }
    ],
    "created": "2026-12-08T09:54:18Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
-   "review_reason": "সংবেদনশীল: আত্মহত্যা"
+   "review_reason": "সংবেদনশীল: আত্মহত্যা",
+   "held_at": "2026-12-09T00:02:40Z",
+   "review_msg": 693,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "c195a0235e": {
    "id": "c195a0235e",
@@ -22190,13 +22193,42 @@
     }
    ],
    "created": "2026-12-08T10:52:45Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 4,
    "event_ref": "64771d4fd7",
    "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
+   "draft": {
+    "headline": "বান্দরবানে জিম্মি উদ্ধারে যৌথ বাহিনীর চিরুনি অভিযান",
+    "highlights": [
+     "বান্দরবানে",
+     "উদ্ধারে"
+    ],
+    "paragraphs": [
+     "শুক্রবার (৫ ডিসেম্বর) বান্দরবানের রুমা উপজেলার দুর্গম পাহাড়ে তিনজন জিম্মি উদ্ধার করতে যৌথ বাহিনী চিরুনি অভিযান চালু করেছে।",
+     "অভিযানটি কেএনএফের সম্ভাব্য অবস্থান ও আস্তানাগুলোকে ঘিরে তল্লাশি চালানোর জন্য গৃহীত, যেখানে জিম্মিদের অক্ষত ও নিরাপদে ফিরিয়ে আনা সর্বোচ্চ অগ্রাধিকার।",
+     "এই তল্লাশির জন্য সেনা সদস্যের সংখ্যা উল্লেখযোগ্যভাবে বৃদ্ধি করা হয়েছে এবং সীমান্তবর্তী এলাকায় নিরাপত্তা জোরদার করা হয়েছে।",
+     "কেএনএফের অবস্থান শনাক্তে আধুনিক প্রযুক্তি ব্যবহার করা হচ্ছে এবং গোয়েন্দা ও নিরাপত্তা কৌশল হিসেবে কমান্ডো অভিযানসহ বিভিন্ন পরিকল্পনা গৃহীত হয়েছে।",
+     "সামরিক সূত্রের মতে, পাহাড়ের সশস্ত্র সন্ত্রাসীরা কঠিন অবস্থায় পড়েছে এবং তাদের পালানোর সুযোগ সীমিত।",
+     "সরকারের পক্ষ থেকে জিম্মি উদ্ধারের পাশাপাশি আলোচনার প্রক্রিয়াও চালু রয়েছে, যা শেষ পর্যন্ত জিম্মিদের নিরাপদে মুক্তি নিশ্চিত করবে বলে আশা প্রকাশ করা হয়েছে।",
+     "স্থানীয় বাসিন্দারা এই নিবিড় অভিযানকে নজিরবিহীন বলে উল্লেখ করেছেন এবং আশা করছেন যে সন্ত্রাসী তৎপরতা স্থায়ীভাবে বন্ধ হবে।",
+     "প্রশাসনের বহুমুখী পদক্ষেপের ফলে আইন শৃঙ্খলা পুনঃস্থাপিত হবে এবং দ্রুত ইতিবাচক ফলাফল আসবে বলে সংশ্লিষ্ট কর্তৃপক্ষ আশাবাদী।"
+    ],
+    "topic_labels": [
+     "বাংলাদেশ"
+    ],
+    "hashtags": [
+     "#বান্দরবান",
+     "#জিম্মি_উদ্ধার"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "held_at": "2026-12-09T00:02:24Z",
+   "review_msg": 692,
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং ফলাফল (উদ্ধার) অন্তর্ভুক্ত নয়; শিরোনাম নীতি অনুসারে না"
   },
   "f5b797e223": {
    "id": "f5b797e223",
@@ -23248,7 +23280,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/khulnanchal/jashore/507073/",
      "title": "যশোরের সাংবাদিক সুনীল ঘোষ পুলিশ হেফাজতে",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/8.12.26-13.jpg",
      "kind": "news"
     }
    ],
@@ -23258,7 +23290,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "9cd4a4a789",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-08T23:59:10Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "94f06caab5": {
    "id": "94f06caab5",
@@ -24231,29 +24269,28 @@
  },
  "usage": {
   "groq-gptoss-120b": {
-   "day": "2026-12-08",
-   "req": 55,
-   "tok": 186839,
+   "day": "2026-12-09",
+   "req": 3,
+   "tok": 11201,
    "cool_until": null
   },
   "mistral-small": {
-   "day": "2026-12-08",
+   "day": "2026-12-09",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-09T01:54:46Z"
+   "cool_until": null
   },
   "groq-gptoss-20b": {
-   "day": "2026-12-08",
-   "req": 40,
-   "tok": 188161,
+   "day": "2026-12-09",
+   "req": 0,
+   "tok": 0,
    "cool_until": null
   },
   "groq-qwen": {
-   "day": "2026-12-08",
-   "req": 6,
-   "tok": 32704,
-   "cool_until": null,
-   "tpm_limit": 800
+   "day": "2026-12-09",
+   "req": 0,
+   "tok": 0,
+   "cool_until": null
   },
   "groq-vision": {
    "day": "2026-12-08",
@@ -24268,28 +24305,28 @@
    "cool_until": "2026-12-06T10:56:48Z"
   },
   "gemini-flash": {
-   "day": "2026-12-08",
-   "req": 99,
-   "tok": 251962,
-   "cool_until": "2026-12-08T04:24:22Z"
+   "day": "2026-12-09",
+   "req": 1,
+   "tok": 3096,
+   "cool_until": null
   },
   "cloudflare-gptoss-120b": {
-   "day": "2026-12-08",
-   "req": 25,
-   "tok": 121552,
-   "cool_until": "2026-12-08T07:54:30Z"
+   "day": "2026-12-09",
+   "req": 0,
+   "tok": 0,
+   "cool_until": null
   },
   "cloudflare-llama70b": {
-   "day": "2026-12-08",
-   "req": 11,
-   "tok": 122707,
-   "cool_until": "2026-12-08T09:50:49Z"
+   "day": "2026-12-09",
+   "req": 0,
+   "tok": 0,
+   "cool_until": null
   },
   "zai-glm-flash": {
-   "day": "2026-12-08",
-   "req": 22,
-   "tok": 253145,
-   "cool_until": "2026-12-08T15:25:19Z"
+   "day": "2026-12-09",
+   "req": 0,
+   "tok": 0,
+   "cool_until": null
   },
   "gemini-vision": {
    "day": "2026-12-08",
@@ -24346,36 +24383,6 @@
   "n": 10
  },
  "decisions": [
-  {
-   "t": "2026-12-08T06:47:49Z",
-   "story": "bd71bc7183",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-08T06:53:15Z",
-   "story": "5f285fae47",
-   "what": "মেইন পেজের পালা",
-   "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
-  },
-  {
-   "t": "2026-12-08T07:00:50Z",
-   "story": "2a110dff4c",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-08T07:01:55Z",
-   "story": "83244b7a7b",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-08T07:03:18Z",
-   "story": "5f285fae47",
-   "what": "মেইন পেজের পালা",
-   "why": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ নিহত → মেইন: any | আঞ্চলিক সারি: "
-  },
   {
    "t": "2026-12-08T07:13:21Z",
    "story": "5f285fae47",
@@ -25845,67 +25852,97 @@
    "story": "78c7d09834",
    "what": "মেইন পেজের পালা",
    "why": "ফরিদপুরে সড়ক দুর্ঘটনায় ৫ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-08T23:59:10Z",
+   "story": "05cda77e12",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরের সাংবাদিক সুনীল ঘোষ পুলিশ হেফাজতে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T00:00:19Z",
+   "story": "2901e00f6a",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনাম ৭-১১ শব্দের মধ্যে নেই এবং ফলাফল (যেমন ‘উদ্ধার’, ‘মুক্তি’) অন্তর্ভুক্ত করে না; তাই শিরোনাম নীতিমালা লঙ্ঘন করেছে"
+  },
+  {
+   "t": "2026-12-09T00:02:24Z",
+   "story": "2901e00f6a",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং ফলাফল (উদ্ধার) অন্তর্ভুক্ত নয়; শিরোনাম নীতি অনুসারে না"
+  },
+  {
+   "t": "2026-12-09T00:02:24Z",
+   "story": "2901e00f6a",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং ফলাফল (উদ্ধার) অন্তর্ভুক্ত নয়; শিরোনাম নীতি অনুসারে না"
+  },
+  {
+   "t": "2026-12-09T00:02:40Z",
+   "story": "d57571f8b0",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-08T23:48:51Z",
+   "t": "2026-12-08T23:53:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T23:49:08Z",
+   "t": "2026-12-08T23:53:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T23:49:09Z",
+   "t": "2026-12-08T23:54:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:54:22Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:54:39Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:54:56Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:55:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:55:42Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:56:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:57:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:57:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:58:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:59:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-08T23:59:36Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-08T23:49:26Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:49:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:50:01Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:50:18Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:50:35Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:50:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:51:10Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:51:27Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:51:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:52:01Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:52:18Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-08T23:52:36Z",
+   "t": "2026-12-08T23:59:57Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26082,7 +26119,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-08T23:59:09Z",
+ "main_next_at": "2026-12-09T00:09:36Z",
  "main_last_at": "2026-12-08T08:15:03Z",
  "regional": [],
  "regional_next_at": "2026-12-08T04:20:57Z",
