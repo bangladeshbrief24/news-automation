@@ -21164,7 +21164,7 @@
    "blog": null,
    "n_sources": 2,
    "wave": false,
-   "wave_at": "2026-12-09T22:52:22Z",
+   "wave_at": "2026-12-09T23:02:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23616,12 +23616,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-09T08:46:55Z",
-   "story": "017d62c685",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
    "t": "2026-12-09T08:50:03Z",
    "story": "77315eec47",
    "what": "বাদ",
@@ -25114,67 +25108,73 @@
    "story": "1c5918292c",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা 4dd1110bcb, মিল 0.70): মাদক স্পট পরিচালনা ও সরবরাহে যুক্ত 'ভাবি গ্রুপ'র বিরুদ্ধে অভিযোগ"
+  },
+  {
+   "t": "2026-12-09T23:02:37Z",
+   "story": "b7326cea5e",
+   "what": "মেইন পেজের পালা",
+   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T22:52:06Z",
+   "t": "2026-12-09T23:03:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:52:22Z",
+   "t": "2026-12-09T23:03:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:52:23Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-09T22:52:40Z",
+   "t": "2026-12-09T23:03:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:52:56Z",
+   "t": "2026-12-09T23:04:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:53:12Z",
+   "t": "2026-12-09T23:04:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:54:42Z",
+   "t": "2026-12-09T23:04:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:54:58Z",
+   "t": "2026-12-09T23:04:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:55:15Z",
+   "t": "2026-12-09T23:05:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:55:31Z",
+   "t": "2026-12-09T23:05:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:55:47Z",
+   "t": "2026-12-09T23:05:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:56:03Z",
+   "t": "2026-12-09T23:05:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:56:20Z",
+   "t": "2026-12-09T23:06:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:56:36Z",
+   "t": "2026-12-09T23:06:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T22:56:52Z",
+   "t": "2026-12-09T23:06:44Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T23:07:00Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25360,7 +25360,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T23:02:23Z",
+ "main_next_at": "2026-12-09T23:12:38Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
