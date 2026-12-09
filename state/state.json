@@ -24160,7 +24160,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/bangladesh/507263/",
      "title": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী, একটি ইটও বসেনি: রাষ্ট্রপতি",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/21.11.26-2026-12-09T094710.900.jpg",
      "kind": "news"
     },
     {
@@ -24176,7 +24176,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 2
+   "n_sources": 2,
+   "wave": false,
+   "wave_at": "2026-12-09T15:53:39Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "d39dd4f162": {
    "id": "d39dd4f162",
@@ -24572,12 +24578,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T02:48:51Z",
-   "story": "298967eda9",
-   "what": "queued",
-   "why": "ভারতে বিয়ের অনুষ্ঠানে যাওয়ার পথে নৌকাডুবে ৯ জনের মৃত্যু | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-09T02:48:51Z",
    "story": "5129e8e892",
@@ -26071,67 +26071,73 @@
    "story": "4bcdf9fe54",
    "what": "বাদ",
    "why": "স্কোর কম (3): চলচ্চিত্রের পুরোনো ২ গান নতুন করে গাইলেন সাবিনা ইয়াসমিন"
+  },
+  {
+   "t": "2026-12-09T15:53:39Z",
+   "story": "b7326cea5e",
+   "what": "মেইন পেজের পালা",
+   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T15:48:14Z",
+   "t": "2026-12-09T15:58:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:48:31Z",
+   "t": "2026-12-09T15:59:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:48:48Z",
+   "t": "2026-12-09T15:59:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:49:04Z",
+   "t": "2026-12-09T15:59:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:49:20Z",
+   "t": "2026-12-09T16:00:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:49:36Z",
+   "t": "2026-12-09T16:00:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:49:52Z",
+   "t": "2026-12-09T16:00:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:50:09Z",
+   "t": "2026-12-09T16:00:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:50:25Z",
+   "t": "2026-12-09T16:01:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:50:41Z",
+   "t": "2026-12-09T16:01:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:50:57Z",
+   "t": "2026-12-09T16:01:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:51:13Z",
+   "t": "2026-12-09T16:02:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:51:29Z",
+   "t": "2026-12-09T16:02:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:52:30Z",
+   "t": "2026-12-09T16:02:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T15:52:47Z",
+   "t": "2026-12-09T16:02:52Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26317,7 +26323,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T15:53:24Z",
+ "main_next_at": "2026-12-09T16:03:40Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
