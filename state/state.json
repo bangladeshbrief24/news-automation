@@ -24892,7 +24892,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "61080bcfc8",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-09T06:35:25Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "5fb7b34f19": {
    "id": "5fb7b34f19",
@@ -25244,16 +25250,19 @@
     }
    ],
    "created": "2026-12-09T03:49:00Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-09T06:23:41Z",
+   "wave_at": "2026-12-09T06:33:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-09T06:34:22Z",
+   "review_msg": 792,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "ab528a7f7c": {
    "id": "ab528a7f7c",
@@ -25709,24 +25718,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:32:55Z",
-   "story": "198d8adb3b",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: দ্য ডেইলি স্টার বাংলা: ছবি ছোট (754x425); ঢাকা পোস্ট: অন্য সংস্থার লোগো/ওয়াটারমার্ক: DHAKA POST"
-  },
-  {
-   "t": "2026-12-09T01:33:58Z",
-   "story": "b5f87f6bcb",
-   "what": "মেইন পেজের পালা",
-   "why": "ভারতীয় পণ্য বর্জন ও আধিপত্যবাদের প্রতিবাদে ব্রাহ্মণবাড়িয়ায় সমাবেশ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-09T01:33:58Z",
-   "story": "b5f87f6bcb",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-09T01:35:03Z",
    "story": "bcdd54caf2",
@@ -27208,13 +27199,27 @@
    "story": "f231d74875",
    "what": "মেইন পেজের পালা",
    "why": "বায়ার্নের ৪০ ম্যাচের অপরাজেয় যাত্রা থামাল স্লাভিয়া → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T06:33:57Z",
+   "story": "f231d74875",
+   "what": "মেইন পেজের পালা",
+   "why": "বায়ার্নের ৪০ ম্যাচের অপরাজেয় যাত্রা থামাল স্লাভিয়া → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T06:34:22Z",
+   "story": "f231d74875",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-09T06:35:25Z",
+   "story": "017d62c685",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T03:54:55Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T04:04:55Z",
    "m": "AI: no provider with a key is configured"
@@ -27269,6 +27274,10 @@
   },
   {
    "t": "2026-12-09T06:23:43Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T06:35:26Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27453,7 +27462,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T06:33:43Z",
+ "main_next_at": "2026-12-09T06:45:26Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
