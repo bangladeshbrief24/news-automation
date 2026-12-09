@@ -24042,7 +24042,7 @@
     }
    ],
    "created": "2026-12-09T02:48:50Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24699,7 +24699,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-09T09:07:08Z",
+   "wave_at": "2026-12-09T09:17:18Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25605,18 +25605,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:42:05Z",
-   "story": "e8090a65de",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক বক্তব্য সম্পর্কিত হওয়ায় খবরটি স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়"
-  },
-  {
-   "t": "2026-12-09T01:42:05Z",
-   "story": "e8090a65de",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক বক্তব্য সম্পর্কিত হওয়ায় খবরটি স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়"
-  },
   {
    "t": "2026-12-09T01:43:07Z",
    "story": "b44b7c3210",
@@ -27104,13 +27092,21 @@
    "story": "017d62c685",
    "what": "মেইন পেজের পালা",
    "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T09:17:18Z",
+   "story": "017d62c685",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T09:17:50Z",
+   "story": "de807372fa",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T06:45:27Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T06:55:33Z",
    "m": "AI: no provider with a key is configured"
@@ -27165,6 +27161,10 @@
   },
   {
    "t": "2026-12-09T09:07:09Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T09:17:19Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27350,7 +27350,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T09:17:09Z",
+ "main_next_at": "2026-12-09T09:27:19Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
