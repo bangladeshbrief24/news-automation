@@ -24738,7 +24738,7 @@
     }
    ],
    "created": "2026-12-09T03:49:00Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25127,7 +25127,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-09T09:27:21Z",
+   "wave_at": "2026-12-09T09:37:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25468,18 +25468,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:55:01Z",
-   "story": "1a66d8db25",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদের সূত্রটিতে সেনা/বিজিবি বা জাতীয় নিরাপত্তা সংক্রান্ত দাবি এবং সশস্ত্র গোষ্ঠী সংশ্লিষ্ট বিষয় রয়েছে, যা স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয় (sensitive=true)। এছাড়া খসড়ার শিরোনাম ৭-১১ শব্দের নিয়মের বাইরে এবং মূল ঘটনার ফলাফল বা নির্দিষ্ট সংখ্যা প্রকাশ করেনি।"
-  },
-  {
-   "t": "2026-12-09T01:55:01Z",
-   "story": "1a66d8db25",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: সংবাদের সূত্রটিতে সেনা/বিজিবি বা জাতীয় নিরাপত্তা সংক্রান্ত দাবি এবং সশস্ত্র গোষ্ঠী সংশ্লিষ্ট বিষয় রয়েছে, যা স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয় (sensitive=true)। এছাড়া খসড়ার শিরোনাম ৭-১১ শব্দের নিয়মের বাইরে এবং মূল ঘটনার ফলাফল বা নির্দিষ্ট সংখ্যা প্রকাশ করেনি।"
-  },
   {
    "t": "2026-12-09T01:56:04Z",
    "story": "fdfd759364",
@@ -26967,67 +26955,79 @@
    "story": "6f19dfb60e",
    "what": "মেইন পেজের পালা",
    "why": "দুর্নীতিবাজদের সামাজিকভাবে বয়কট করতে হবে: খুলনায় বিভাগীয় কমিশনার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T09:34:26Z",
+   "story": "f231d74875",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-09T09:37:25Z",
+   "story": "6f19dfb60e",
+   "what": "মেইন পেজের পালা",
+   "why": "দুর্নীতিবাজদের সামাজিকভাবে বয়কট করতে হবে: খুলনায় বিভাগীয় কমিশনার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T09:24:22Z",
+   "t": "2026-12-09T09:34:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:24:38Z",
+   "t": "2026-12-09T09:34:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:24:54Z",
+   "t": "2026-12-09T09:34:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:25:10Z",
+   "t": "2026-12-09T09:35:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:25:27Z",
+   "t": "2026-12-09T09:35:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:25:43Z",
+   "t": "2026-12-09T09:35:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:25:59Z",
+   "t": "2026-12-09T09:36:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:26:15Z",
+   "t": "2026-12-09T09:36:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:26:32Z",
+   "t": "2026-12-09T09:36:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:26:48Z",
+   "t": "2026-12-09T09:36:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:27:04Z",
+   "t": "2026-12-09T09:37:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:27:21Z",
+   "t": "2026-12-09T09:37:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:27:21Z",
+   "t": "2026-12-09T09:37:26Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:27:38Z",
+   "t": "2026-12-09T09:37:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T09:27:54Z",
+   "t": "2026-12-09T09:37:59Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27213,7 +27213,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T09:37:21Z",
+ "main_next_at": "2026-12-09T09:47:26Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
