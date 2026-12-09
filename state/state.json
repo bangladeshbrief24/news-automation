@@ -24699,7 +24699,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-09T08:57:01Z",
+   "wave_at": "2026-12-09T09:07:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25605,12 +25605,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:42:03Z",
-   "story": "e8090a65de",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি রাজনীতি সম্পর্কিত এবং রাজনৈতিক বক্তব্য বা দৃষ্টিভঙ্গি তুলে ধরেছে যা স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয় (sensitive=true নিয়ম অনুযায়ী রাজনৈতিক বিষয় সতর্কতার সঙ্গে এড়িয়ে চলতে হবে)।"
-  },
   {
    "t": "2026-12-09T01:42:05Z",
    "story": "e8090a65de",
@@ -27104,13 +27098,15 @@
    "story": "017d62c685",
    "what": "মেইন পেজের পালা",
    "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T09:07:08Z",
+   "story": "017d62c685",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদির আইকনিক কিংডম টাওয়ারে হুথিদের হামলা, আহত ১৩ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T06:35:26Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T06:45:27Z",
    "m": "AI: no provider with a key is configured"
@@ -27165,6 +27161,10 @@
   },
   {
    "t": "2026-12-09T08:57:02Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T09:07:09Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27350,7 +27350,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T09:07:02Z",
+ "main_next_at": "2026-12-09T09:17:09Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
