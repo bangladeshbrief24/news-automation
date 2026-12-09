@@ -21468,7 +21468,7 @@
    "blog": null,
    "n_sources": 2,
    "wave": false,
-   "wave_at": "2026-12-09T20:50:09Z",
+   "wave_at": "2026-12-09T21:00:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22096,7 +22096,8 @@
    "planned_pages": [],
    "held_at": "2026-12-09T18:57:27Z",
    "review_msg": 810,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "221c346d5d": {
    "id": "221c346d5d",
@@ -23751,12 +23752,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-09T06:21:35Z",
-   "story": "b9931143c7",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
    "t": "2026-12-09T06:22:37Z",
    "story": "f7e1473a94",
    "what": "মেইন পেজের পালা",
@@ -25249,67 +25244,73 @@
    "story": "75714aa08b",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-09T21:00:16Z",
+   "story": "b7326cea5e",
+   "what": "মেইন পেজের পালা",
+   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T20:50:44Z",
+   "t": "2026-12-09T21:01:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:51:00Z",
+   "t": "2026-12-09T21:02:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:51:16Z",
+   "t": "2026-12-09T21:02:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:51:33Z",
+   "t": "2026-12-09T21:02:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:51:49Z",
+   "t": "2026-12-09T21:03:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:52:05Z",
+   "t": "2026-12-09T21:03:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:52:22Z",
+   "t": "2026-12-09T21:03:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:52:38Z",
+   "t": "2026-12-09T21:03:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:53:57Z",
+   "t": "2026-12-09T21:04:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:54:13Z",
+   "t": "2026-12-09T21:04:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:54:29Z",
+   "t": "2026-12-09T21:04:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:54:46Z",
+   "t": "2026-12-09T21:04:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:55:02Z",
+   "t": "2026-12-09T21:05:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:55:19Z",
+   "t": "2026-12-09T21:05:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T20:55:35Z",
+   "t": "2026-12-09T21:05:46Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25495,7 +25496,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T21:00:10Z",
+ "main_next_at": "2026-12-09T21:10:17Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
