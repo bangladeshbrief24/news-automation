@@ -24237,7 +24237,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-09T05:56:51Z",
+   "wave_at": "2026-12-09T06:07:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25665,12 +25665,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T01:23:22Z",
-   "story": "6701b0ed07",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_750.html"
-  },
   {
    "t": "2026-12-09T01:24:23Z",
    "story": "c9aa6d3a9b",
@@ -27164,13 +27158,15 @@
    "story": "de807372fa",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় বিএনপির ৬৬ গায়েবি মামলা, তদন্তে নেমেছে অপরাধ ট্রাইব্যুনাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T06:07:00Z",
+   "story": "de807372fa",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় বিএনপির ৬৬ গায়েবি মামলা, তদন্তে নেমেছে অপরাধ ট্রাইব্যুনাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T03:34:21Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T03:44:31Z",
    "m": "AI: no provider with a key is configured"
@@ -27225,6 +27221,10 @@
   },
   {
    "t": "2026-12-09T05:56:51Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T06:07:01Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27410,7 +27410,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T06:06:52Z",
+ "main_next_at": "2026-12-09T06:17:01Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
