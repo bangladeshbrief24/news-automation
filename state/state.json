@@ -21374,7 +21374,7 @@
     }
    ],
    "created": "2026-12-08T13:24:14Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24805,7 +24805,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-09T04:55:48Z",
+   "wave_at": "2026-12-09T05:05:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26079,18 +26079,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T00:57:54Z",
-   "story": "dded4e4e25",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-09T00:58:05Z",
-   "story": "dded4e4e25",
-   "what": "পোস্ট",
-   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_218.html"
-  },
   {
    "t": "2026-12-09T00:58:39Z",
    "story": "8064622e90",
@@ -27578,13 +27566,21 @@
    "story": "d40096e645",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-09T05:05:57Z",
+   "story": "de807372fa",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় বিএনপির ৬৬ গায়েবি মামলা, তদন্তে নেমেছে অপরাধ ট্রাইব্যুনাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T05:14:39Z",
+   "story": "156e2a4fed",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T02:33:49Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T02:44:01Z",
    "m": "AI: no provider with a key is configured"
@@ -27639,6 +27635,10 @@
   },
   {
    "t": "2026-12-09T04:55:52Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T05:06:01Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27824,7 +27824,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T05:05:52Z",
+ "main_next_at": "2026-12-09T05:16:01Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
