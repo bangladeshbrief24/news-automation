@@ -21089,7 +21089,7 @@
     }
    ],
    "created": "2026-12-08T09:54:18Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21312,7 +21312,7 @@
     }
    ],
    "created": "2026-12-08T10:52:45Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 4,
@@ -23243,7 +23243,7 @@
     }
    ],
    "created": "2026-12-08T17:53:47Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23904,7 +23904,8 @@
    "planned_pages": [],
    "held_at": "2026-12-09T00:58:39Z",
    "review_msg": 709,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "10d768de76": {
    "id": "10d768de76",
@@ -23941,7 +23942,8 @@
    "planned_pages": [],
    "held_at": "2026-12-09T00:59:42Z",
    "review_msg": 710,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "a6b892452a": {
    "id": "a6b892452a",
@@ -24362,7 +24364,8 @@
    },
    "held_at": "2026-12-09T00:57:36Z",
    "review_msg": 707,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় 'গ্রেফতারটি গোপন তথ্যের ভিত্তিতে করা হয়েছে বলে পুলিশ জানায়' এবং 'কোনো আনুষ্ঠানিক অভিযোগপত্র বা রেজিস্ট্রেশন করা হয়নি' বাক্যগুলো সূত্রে উল্লেখ নেই; অতিরিক্ত তথ্য যোগ করা হয়েছে।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় 'গ্রেফতারটি গোপন তথ্যের ভিত্তিতে করা হয়েছে বলে পুলিশ জানায়' এবং 'কোনো আনুষ্ঠানিক অভিযোগপত্র বা রেজিস্ট্রেশন করা হয়নি' বাক্যগুলো সূত্রে উল্লেখ নেই; অতিরিক্ত তথ্য যোগ করা হয়েছে।",
+   "reminded": true
   },
   "efe2306ce5": {
    "id": "efe2306ce5",
@@ -25179,7 +25182,7 @@
    "event_ref": "61080bcfc8",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-09T02:54:04Z",
+   "wave_at": "2026-12-09T03:04:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25643,30 +25646,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-08T19:24:57Z",
-   "story": "78c7d09834",
-   "what": "মেইন পেজের পালা",
-   "why": "ফরিদপুরে সড়ক দুর্ঘটনায় ৫ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-08T19:35:04Z",
-   "story": "78c7d09834",
-   "what": "মেইন পেজের পালা",
-   "why": "ফরিদপুরে সড়ক দুর্ঘটনায় ৫ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-08T19:45:11Z",
-   "story": "78c7d09834",
-   "what": "মেইন পেজের পালা",
-   "why": "ফরিদপুরে সড়ক দুর্ঘটনায় ৫ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-08T19:54:27Z",
-   "story": "e8090a65de",
-   "what": "queued",
-   "why": "মাহদী আমিনের মতে দেশের স্বার্থে ঐক্যবদ্ধ থাকা উচিত | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-08T19:54:27Z",
    "story": "60c9abfbad",
@@ -27142,13 +27121,33 @@
    "story": "de807372fa",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় বিএনপির ৬৬ গায়েবি মামলা, তদন্তে নেমেছে অপরাধ ট্রাইব্যুনাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-09T03:02:29Z",
+   "story": "2901e00f6a",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-09T03:02:45Z",
+   "story": "d57571f8b0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-09T03:03:01Z",
+   "story": "e9c8b57d48",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-09T03:04:05Z",
+   "story": "de807372fa",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় বিএনপির ৬৬ গায়েবি মামলা, তদন্তে নেমেছে অপরাধ ট্রাইব্যুনাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-08T23:55:14Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-08T23:55:42Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27203,6 +27202,10 @@
   },
   {
    "t": "2026-12-09T02:54:04Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-09T03:04:06Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27388,7 +27391,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T03:04:05Z",
+ "main_next_at": "2026-12-09T03:14:06Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
