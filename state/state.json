@@ -22132,7 +22132,7 @@
    "blog": null,
    "n_sources": 2,
    "wave": false,
-   "wave_at": "2026-12-09T17:15:16Z",
+   "wave_at": "2026-12-09T18:58:33Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22748,16 +22748,19 @@
     }
    ],
    "created": "2026-12-09T17:22:14Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-09T18:46:54Z",
+   "wave_at": "2026-12-09T18:57:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-09T18:57:27Z",
+   "review_msg": 810,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "221c346d5d": {
    "id": "221c346d5d",
@@ -23906,24 +23909,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T04:57:12Z",
-   "story": "6336690593",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-09T04:58:31Z",
-   "story": "a8b78eb0ef",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-09T04:59:35Z",
-   "story": "cea20343a6",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-09T05:01:57Z",
    "story": "47ed9eddfd",
@@ -25405,67 +25390,85 @@
    "story": "74c38e290b",
    "what": "queued",
    "why": "তিনজনের মুক্তির আলোচনা শেষ পর্যায়ে, নতুন শর্ত কেএনএফের | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-09T18:57:04Z",
+   "story": "7ecf11a6f0",
+   "what": "মেইন পেজের পালা",
+   "why": "পোশাক খাতে ন্যূনতম ১৭ হাজার টাকা মজুরি সুপারিশ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-09T18:57:27Z",
+   "story": "7ecf11a6f0",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-09T18:58:33Z",
+   "story": "b7326cea5e",
+   "what": "মেইন পেজের পালা",
+   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-09T18:50:44Z",
+   "t": "2026-12-09T18:59:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:51:00Z",
+   "t": "2026-12-09T19:00:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:51:18Z",
+   "t": "2026-12-09T19:00:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:51:34Z",
+   "t": "2026-12-09T19:00:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:51:50Z",
+   "t": "2026-12-09T19:00:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:52:07Z",
+   "t": "2026-12-09T19:01:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:52:41Z",
+   "t": "2026-12-09T19:01:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:52:57Z",
+   "t": "2026-12-09T19:01:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:53:13Z",
+   "t": "2026-12-09T19:02:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:53:30Z",
+   "t": "2026-12-09T19:02:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:53:46Z",
+   "t": "2026-12-09T19:02:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:54:02Z",
+   "t": "2026-12-09T19:03:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:54:19Z",
+   "t": "2026-12-09T19:03:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:54:35Z",
+   "t": "2026-12-09T19:03:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-09T18:54:51Z",
+   "t": "2026-12-09T19:04:05Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25651,7 +25654,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-09T18:56:54Z",
+ "main_next_at": "2026-12-09T19:08:42Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
