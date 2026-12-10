@@ -3255,17 +3255,6 @@
   "https://www.npbnews.com/political-news/65042": "2026-12-10T22:11:58Z"
  },
  "candidates": {
-  "ac40b92903": {
-   "id": "ac40b92903",
-   "url": "https://www.ittefaq.com.bd/825337/%E0%A6%AE%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%AD%E0%A6%BE%E0%A6%B2-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B9%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%9F%E0%A6%BF",
-   "title": "মায়ের দেখভাল না করায় মেয়েদের উপহার দেওয়া তিনটি ফ্ল্যাট বাতিল",
-   "source": "ittefaq",
-   "source_name": "ইত্তেফাক",
-   "hint_region": null,
-   "kind": "news",
-   "image": null,
-   "added": "2026-12-08T22:24:55Z"
-  },
   "bccbb64651": {
    "id": "bccbb64651",
    "url": "https://timestodaybd.com/details/অভাবের-আসল-জন্ম-পকেটে-হয়-না-হয়-মনের-একটা-ভুল-ধারণায়",
@@ -19495,7 +19484,7 @@
     }
    ],
    "created": "2026-12-10T06:28:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 6
@@ -19599,7 +19588,7 @@
     }
    ],
    "created": "2026-12-10T06:28:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21503,7 +21492,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-10T22:18:44Z",
+   "wave_at": "2026-12-10T22:28:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22408,12 +22397,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-10T05:38:40Z",
-   "story": "a8d74b29f3",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-10T05:39:43Z",
    "story": "1ff89bacb9",
@@ -23907,67 +23890,73 @@
    "story": "0442bc552f",
    "what": "মেইন পেজের পালা",
    "why": "যুদ্ধ থামানো → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T22:28:48Z",
+   "story": "0442bc552f",
+   "what": "মেইন পেজের পালা",
+   "why": "যুদ্ধ থামানো → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-10T22:17:09Z",
+   "t": "2026-12-10T22:27:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:17:25Z",
+   "t": "2026-12-10T22:27:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:17:41Z",
+   "t": "2026-12-10T22:27:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:17:57Z",
+   "t": "2026-12-10T22:28:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:18:12Z",
+   "t": "2026-12-10T22:28:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:18:28Z",
+   "t": "2026-12-10T22:28:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:18:44Z",
+   "t": "2026-12-10T22:28:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:18:44Z",
+   "t": "2026-12-10T22:28:48Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:19:00Z",
+   "t": "2026-12-10T22:29:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:19:16Z",
+   "t": "2026-12-10T22:29:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:19:32Z",
+   "t": "2026-12-10T22:29:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:19:48Z",
+   "t": "2026-12-10T22:29:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:20:03Z",
+   "t": "2026-12-10T22:30:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:20:19Z",
+   "t": "2026-12-10T22:30:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:20:35Z",
+   "t": "2026-12-10T22:30:41Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24161,7 +24150,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T22:28:44Z",
+ "main_next_at": "2026-12-10T22:38:48Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
