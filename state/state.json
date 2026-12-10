@@ -20469,7 +20469,7 @@
    "event_ref": "df0950283b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-10T03:23:55Z",
+   "wave_at": "2026-12-10T03:34:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21647,7 +21647,8 @@
     "rajshahi",
     "sylhet",
     "barisal",
-    "chattogram"
+    "chattogram",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html",
    "n_sources": 1,
@@ -21708,7 +21709,8 @@
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122150785610737459",
     "sylhet": "https://www.facebook.com/122135171912812234/posts/122135785634812234",
     "barisal": "https://www.facebook.com/122140620662736288/posts/122141459822736288",
-    "chattogram": "https://www.facebook.com/122140608776789099/posts/122141358602789099"
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122141358602789099",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138485100883930"
    },
    "ig": {
     "main": "ok"
@@ -23856,7 +23858,7 @@
    "day": "2026-12-10",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-10T03:37:51Z"
+   "cool_until": "2026-12-10T03:45:11Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -23890,8 +23892,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-10",
-   "req": 8,
-   "tok": 10815,
+   "req": 9,
+   "tok": 12171,
    "cool_until": null
   },
   "cohere-command": {
@@ -23902,7 +23904,7 @@
   }
  },
  "last_scan": "2026-12-10T03:24:27Z",
- "last_global_post": "2026-12-10T03:33:03Z",
+ "last_global_post": "2026-12-10T03:40:25Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -23943,24 +23945,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-09T21:10:28Z",
-   "story": "b7326cea5e",
-   "what": "মেইন পেজের পালা",
-   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-09T21:20:43Z",
-   "story": "b7326cea5e",
-   "what": "মেইন পেজের পালা",
-   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-09T21:23:54Z",
-   "story": "c19b482095",
-   "what": "queued",
-   "why": "গ্যাস সংকট ও ফ্লু প্রাদুর্ভাবে ইরানে শাটডাউন ঘোষণা | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-09T21:23:54Z",
    "story": "e002fdc7ab",
@@ -25442,13 +25426,27 @@
    "story": "1a361615ba",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html"
+  },
+  {
+   "t": "2026-12-10T03:34:08Z",
+   "story": "0c27f7755a",
+   "what": "মেইন পেজের পালা",
+   "why": "নেতানিয়াহু হাত ছেড়ে আইজেনকটের পাশে ইউটিজে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T03:40:12Z",
+   "story": "1a361615ba",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-10T03:40:24Z",
+   "story": "1a361615ba",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T23:59:51Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-10T00:18:07Z",
    "m": "AI: write: empty draft"
@@ -25503,6 +25501,10 @@
   },
   {
    "t": "2026-12-10T03:23:56Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-10T03:34:09Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25687,7 +25689,8 @@
    "যুক্তরাষ্ট্রের ফোর্ট হুড ঘাঁটিতে নিদাল হাসানের মৃত্যুদণ্ড কার্যকর",
    "যশোরে বিএনপি ঘোষণা করেছে সাতটি নতুন ইউনিয়ন পরিষদ প্রার্থী",
    "খুলনায় মীর শাহে আলমকে বর্জ্য-বিদ্যুৎ কমিটির আহ্বান",
-   "চট্টগ্রামে আউটার স্টেডিয়াম প্রধানমন্ত্রীর সফরের জন্য প্রস্তুত"
+   "চট্টগ্রামে আউটার স্টেডিয়াম প্রধানমন্ত্রীর সফরের জন্য প্রস্তুত",
+   "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -25695,7 +25698,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T03:33:56Z",
+ "main_next_at": "2026-12-10T03:44:09Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [
   {
@@ -25703,29 +25706,25 @@
    "sid": "1a361615ba",
    "headline": "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
     "khulna",
     "dhaka",
     "rajshahi",
     "sylhet",
     "barisal",
-    "chattogram"
+    "chattogram",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-10T02:50:26Z",
-   "last_at": "2026-12-10T03:33:03Z",
+   "last_at": "2026-12-10T03:40:25Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-10T03:40:10Z",
+ "regional_next_at": "2026-12-10T03:48:04Z",
  "regional_stats": {
   "done": 24,
   "failed": 0,
