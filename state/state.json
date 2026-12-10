@@ -11259,42 +11259,6 @@
   }
  },
  "stories": {
-  "6b5cb70791": {
-   "id": "6b5cb70791",
-   "event": "ড্রোন ওড়েনি, পরিযায়ী পাখি হতে পারে",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/europe/dpuwdqec0v",
-     "title": "ড্রোনের কাজে কবুতর, তুলবে ছবি, করবে তথ্য সংগ্রহ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/yhgb9lua/drone.jfif",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3988526",
-     "title": "ড্রোন ওড়েনি, পরিযায়ী পাখি হতে পারে: রণধীর জয়সওয়াল",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-08T16:23:24Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "ec5b3be712",
-   "event_link": "related"
-  },
   "dd25c68f76": {
    "id": "dd25c68f76",
    "event": "ইসলামী বিশ্ববিদ্যালয়ের সমাবর্তনের ফি কমল",
@@ -19968,7 +19932,7 @@
     }
    ],
    "created": "2026-12-10T00:23:56Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19994,7 +19958,7 @@
     }
    ],
    "created": "2026-12-10T00:23:56Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20022,7 +19986,7 @@
     }
    ],
    "created": "2026-12-10T00:23:56Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20048,7 +20012,7 @@
     }
    ],
    "created": "2026-12-10T00:23:56Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21501,7 +21465,7 @@
    "event_ref": "3faec97ae3",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-10T16:13:55Z",
+   "wave_at": "2026-12-10T16:24:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22842,12 +22806,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-10T02:45:18Z",
-   "story": "a786f00021",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সূত্রবহির্ভূত তথ্য সংযোজন: খসড়ায় লা লিগার ব্যবধান ও বিগত ম্যাচগুলোর পরিসংখ্যান (যেমন হাল সিটির বিপক্ষে জয় ইত্যাদি) এবং কিছু বাড়তি মূল্যায়ন যোগ করা হয়েছে যা মূল সূত্রে নেই।"
-  },
   {
    "t": "2026-12-10T02:45:21Z",
    "story": "a786f00021",
@@ -24341,67 +24299,73 @@
    "story": "490d6128e8",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রীর উপস্থিতিতে ৬৪০ তরুণ উদ্যোক্তা সনদ পেলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T16:24:01Z",
+   "story": "490d6128e8",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রীর উপস্থিতিতে ৬৪০ তরুণ উদ্যোক্তা সনদ পেলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-10T16:13:55Z",
+   "t": "2026-12-10T16:24:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:13:56Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-10T16:14:12Z",
+   "t": "2026-12-10T16:24:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:14:28Z",
+   "t": "2026-12-10T16:24:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:14:44Z",
+   "t": "2026-12-10T16:25:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:15:00Z",
+   "t": "2026-12-10T16:25:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:15:16Z",
+   "t": "2026-12-10T16:25:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:15:32Z",
+   "t": "2026-12-10T16:25:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:15:48Z",
+   "t": "2026-12-10T16:26:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:16:04Z",
+   "t": "2026-12-10T16:26:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:16:20Z",
+   "t": "2026-12-10T16:26:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:16:36Z",
+   "t": "2026-12-10T16:26:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:16:52Z",
+   "t": "2026-12-10T16:27:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:17:08Z",
+   "t": "2026-12-10T16:27:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:17:24Z",
+   "t": "2026-12-10T16:27:42Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-10T16:27:58Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24595,7 +24559,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T16:23:56Z",
+ "main_next_at": "2026-12-10T16:34:02Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
