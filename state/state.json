@@ -22204,11 +22204,12 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-10T14:47:29Z",
+   "wave_at": "2026-12-10T15:07:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "main_tries": 1
   },
   "1a54f4d585": {
    "id": "1a54f4d585",
@@ -22635,7 +22636,7 @@
    "day": "2026-12-10",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-10T15:03:36Z"
+   "cool_until": "2026-12-11T03:05:06Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-10",
@@ -22669,8 +22670,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-10",
-   "req": 0,
-   "tok": 0,
+   "req": 8,
+   "tok": 38591,
    "cool_until": "2026-12-10T15:03:37Z"
   },
   "cloudflare-llama70b": {
@@ -22740,30 +22741,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-10T02:35:05Z",
-   "story": "e741c9e829",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দ সীমার মধ্যে নেই (শিরোনামটি ১২ শব্দের)।; খসড়ার শিরোনামে 'ব্যাপক', 'ভয়াবহ', 'ডজনখানেক' ইত্যাদি অতিরিক্ত ও অনুমাননির্ভর শব্দ ব্যবহার করা হয়েছে যা সূত্রে নেই।; খসড়ার প্রথম অনুচ্ছেদে 'ভয়াবহ আগুন' এবং চতুর্থ অনুচ্ছেদে 'পুরোপুরি বন্ধ হয়ে যাবে না'"
-  },
-  {
-   "t": "2026-12-10T02:36:08Z",
-   "story": "f46e11ee48",
-   "what": "মেইন পেজের পালা",
-   "why": "হরমুজ প্রণালির নিয়ন্ত্রণ কখনো ছাড়বে না ইরান: আইআরজিসি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-10T02:36:08Z",
-   "story": "f46e11ee48",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-10T02:37:11Z",
-   "story": "b0c68bfc51",
-   "what": "মেইন পেজের পালা",
-   "why": "ঝুলন্ত লাশ উদ্ধার ৪৮ দিন পর আত্মহত্যা নয় জানা গেল → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-10T02:37:15Z",
    "story": "b0c68bfc51",
@@ -24239,68 +24216,92 @@
    "story": "3f6a646d90",
    "what": "মেইন পেজের পালা",
    "why": "Attempted entry into Lithuania via covered van, 120 Bangladeshis detained → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T14:57:32Z",
+   "story": "3f6a646d90",
+   "what": "মেইন পেজের পালা",
+   "why": "Attempted entry into Lithuania via covered van, 120 Bangladeshis detained → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T15:04:21Z",
+   "story": "a1b9e1d45b",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনামে 'সন্ত্রাসী সাজ্জাদের অনুসারী' ও 'এক মাসে দুইজনের মৃত্যু' উল্লেখ আছে, যা সূত্রে নেই; খসড়ায় এক মাসে দুইজনের মৃত্যু, পূর্বের গুলিবিদ্ধ ঘটনা, সন্দেহভাজন গ্রেফতার ইত্যাদি অতিরিক্ত তথ্য যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই; খসড়ায় 'সন্ত্রাসী সাজ্জাদের অনুসারী' হিসেবে অভিযুক্ত করা হয়েছে, যা সূ"
+  },
+  {
+   "t": "2026-12-10T15:07:02Z",
+   "story": "a1b9e1d45b",
+   "what": "সম্পাদক আপত্তি",
+   "why": "খসড়া ভুক্তভোগীকে \"সন্ত্রাসী সাজ্জাদের অনুসারী\" বলে লেবেল করেছে, যা সূত্রে উল্লেখ নেই; খসড়া \"এক মাসে দুই ঘটনা\" বলে অতিরিক্ত তথ্য যোগ করেছে, যা সূত্রে নেই; খসড়া পুলিশকে \"ঘটনাস্থল তদন্ত ও সন্দেহভাজনদের গ্রেপ্তার\" করার কথা যোগ করেছে, যা সূত্রে উল্লেখ নেই; খসড়া ভবিষ্যৎ আইনি ব্যবস্থা ও তদন্তের পরিকল্প"
+  },
+  {
+   "t": "2026-12-10T15:07:37Z",
+   "story": "3f6a646d90",
+   "what": "মেইন পেজের পালা",
+   "why": "Attempted entry into Lithuania via covered van, 120 Bangladeshis detained → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-10T14:53:33Z",
+   "t": "2026-12-10T15:00:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:53:49Z",
+   "t": "2026-12-10T15:00:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:54:05Z",
+   "t": "2026-12-10T15:01:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:54:21Z",
+   "t": "2026-12-10T15:01:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:54:37Z",
+   "t": "2026-12-10T15:01:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:54:52Z",
+   "t": "2026-12-10T15:02:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:55:08Z",
+   "t": "2026-12-10T15:02:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:55:24Z",
+   "t": "2026-12-10T15:02:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:55:40Z",
+   "t": "2026-12-10T15:02:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:55:56Z",
+   "t": "2026-12-10T15:03:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:56:12Z",
+   "t": "2026-12-10T15:03:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T14:56:27Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-10T15:05:06Z",
+   "m": "review-draft: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
   },
   {
-   "t": "2026-12-10T14:56:43Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-10T15:05:54Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-10T14:56:59Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-10T15:07:37Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-10T14:57:15Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-10T15:08:42Z",
+   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
   }
  ],
  "source_feeds": {
@@ -24493,7 +24494,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T14:57:30Z",
+ "main_next_at": "2026-12-10T15:11:42Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
