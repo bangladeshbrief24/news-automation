@@ -20469,7 +20469,7 @@
    "event_ref": "df0950283b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-10T03:34:08Z",
+   "wave_at": "2026-12-10T03:44:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21639,7 +21639,7 @@
     }
    ],
    "created": "2026-12-09T19:22:32Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -23948,12 +23948,6 @@
   {
    "t": "2026-12-09T21:23:54Z",
    "story": "e002fdc7ab",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা d7540bf70f, মিল 0.73): কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক এমপি সোহেল হাজারীকে রাজধানী থেকে গ্রেপ্তার"
-  },
-  {
-   "t": "2026-12-09T21:23:54Z",
-   "story": "e002fdc7ab",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
   },
@@ -25444,13 +25438,15 @@
    "story": "1a361615ba",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html"
+  },
+  {
+   "t": "2026-12-10T03:44:23Z",
+   "story": "0c27f7755a",
+   "what": "মেইন পেজের পালা",
+   "why": "নেতানিয়াহু হাত ছেড়ে আইজেনকটের পাশে ইউটিজে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-10T00:18:07Z",
-   "m": "AI: write: empty draft"
-  },
   {
    "t": "2026-12-10T00:28:21Z",
    "m": "AI: write: empty draft"
@@ -25505,6 +25501,10 @@
   },
   {
    "t": "2026-12-10T03:34:09Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-10T03:44:23Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25698,35 +25698,12 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T03:44:09Z",
+ "main_next_at": "2026-12-10T03:54:23Z",
  "main_last_at": "2026-12-10T02:50:26Z",
- "regional": [
-  {
-   "id": "j25",
-   "sid": "1a361615ba",
-   "headline": "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-10T02:50:26Z",
-   "last_at": "2026-12-10T03:40:25Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
  "regional_stats": {
-  "done": 24,
+  "done": 25,
   "failed": 0,
   "expired": 0
  },
@@ -33764,16 +33741,6 @@
  "seq_job": 25,
  "regional_recent": [
   {
-   "id": "j10",
-   "sid": "111b14127c",
-   "status": "complete",
-   "done": [
-    "chattogram"
-   ],
-   "failed": [],
-   "t": "2026-12-06T03:44:30Z"
-  },
-  {
    "id": "j11",
    "sid": "faf6ff3d8f",
    "status": "complete",
@@ -33923,6 +33890,22 @@
    ],
    "failed": [],
    "t": "2026-12-09T01:32:55Z"
+  },
+  {
+   "id": "j25",
+   "sid": "1a361615ba",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "dhaka",
+    "rajshahi",
+    "sylhet",
+    "barisal",
+    "chattogram",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-10T03:48:04Z"
   }
  ]
 }
