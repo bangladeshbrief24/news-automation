@@ -19536,7 +19536,7 @@
     }
    ],
    "created": "2026-12-09T14:51:43Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -22054,7 +22054,8 @@
     "main",
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html",
    "n_sources": 1,
@@ -22112,7 +22113,8 @@
     "main": "https://www.facebook.com/122152202895085510/posts/122152710813085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122132227712692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122140774538772872",
-    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122150785610737459"
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122150785610737459",
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122135785634812234"
    },
    "ig": {
     "main": "ok"
@@ -24138,7 +24140,7 @@
    "day": "2026-12-10",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-10T03:18:49Z"
+   "cool_until": "2026-12-10T03:24:17Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24172,8 +24174,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-10",
-   "req": 5,
-   "tok": 6767,
+   "req": 6,
+   "tok": 8123,
    "cool_until": null
   },
   "cohere-command": {
@@ -24184,7 +24186,7 @@
   }
  },
  "last_scan": "2026-12-10T02:54:21Z",
- "last_global_post": "2026-12-10T03:14:01Z",
+ "last_global_post": "2026-12-10T03:19:28Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24225,24 +24227,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-09T19:59:28Z",
-   "story": "b7326cea5e",
-   "what": "মেইন পেজের পালা",
-   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-09T20:09:42Z",
-   "story": "b7326cea5e",
-   "what": "মেইন পেজের পালা",
-   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-09T20:19:45Z",
-   "story": "b7326cea5e",
-   "what": "মেইন পেজের পালা",
-   "why": "৩৫০০ কোটি টাকা নিয়ে গেছে ঠিকাদার-প্রকৌশলী → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
   {
    "t": "2026-12-09T20:22:56Z",
    "story": "aa35647168",
@@ -25724,6 +25708,24 @@
    "story": "1a361615ba",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html"
+  },
+  {
+   "t": "2026-12-10T03:17:10Z",
+   "story": "812af0e1db",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-10T03:19:17Z",
+   "story": "1a361615ba",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-10T03:19:27Z",
+   "story": "1a361615ba",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html"
   }
  ],
  "errors": [
@@ -25922,7 +25924,8 @@
    "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু",
    "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
    "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত",
-   "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি"
+   "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
+   "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার"
   ],
   "barisal": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -25984,10 +25987,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html",
    "pending": [
     {
-     "page": "sylhet",
-     "kind": "national"
-    },
-    {
      "page": "barisal",
      "kind": "national"
     },
@@ -26003,17 +26002,18 @@
    "done": [
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-10T02:50:26Z",
-   "last_at": "2026-12-10T03:14:01Z",
+   "last_at": "2026-12-10T03:19:28Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-10T03:19:02Z",
+ "regional_next_at": "2026-12-10T03:26:47Z",
  "regional_stats": {
   "done": 24,
   "failed": 0,
