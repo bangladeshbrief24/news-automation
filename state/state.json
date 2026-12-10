@@ -22540,18 +22540,21 @@
     }
    ],
    "created": "2026-12-10T05:26:55Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "3d2b53ffe9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-10T13:00:43Z",
+   "wave_at": "2026-12-10T13:10:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-10T13:11:22Z",
+   "review_msg": 906,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "c35e0c2d3a": {
    "id": "c35e0c2d3a",
@@ -22574,12 +22577,21 @@
     }
    ],
    "created": "2026-12-10T05:26:55Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "201194993c",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-10T13:12:25Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-10T13:12:51Z",
+   "review_msg": 907,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "ccf4b1bf40": {
    "id": "ccf4b1bf40",
@@ -23276,7 +23288,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/international/507439/",
      "title": "কাভার্ড ভ্যানে করে লিথুয়ানিয়ায় প্রবেশের চেষ্টা, বাংলাদেশিসহ ১২০ জন আটক",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/10.12.26-11.jpg",
      "kind": "news"
     }
    ],
@@ -23284,7 +23296,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-10T13:13:55Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "1a54f4d585": {
    "id": "1a54f4d585",
@@ -23816,36 +23834,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-10T02:30:30Z",
-   "story": "1430fc025e",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামে ও বক্তব্যে ৬ সুবিধা পাওয়ার যে দাবি করা হয়েছে তা মূল সূত্রের সঙ্গে মেলে না; মূল সূত্রে 'ছয়টি সুবিধা' সংক্রান্ত কোনো নির্দিষ্ট সংখ্যা বা তথ্য নেই"
-  },
-  {
-   "t": "2026-12-10T02:31:33Z",
-   "story": "06223060e0",
-   "what": "মেইন পেজের পালা",
-   "why": "দেশের সার্বভৌমত্ব ও সীমান্তের নিরাপত্তা রক্ষায় জনগণকে ঐক্যবদ্ধ হতে হবে: নাহিদ ইসলাম → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-10T02:31:36Z",
-   "story": "06223060e0",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি রাজনীতি এবং রাজনৈতিক দলের সঙ্গে সম্পর্কিত হওয়ায় নিয়ম ৮ অনুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয় (sensitive=true)।; খসড়ায় এমন অনেক তথ্য, বক্তব্য ও বাক্য যোগ করা হয়েছে যা মূল সূত্রে ছিল না (যেমন দ্বিতীয়, চতুর্থ, পঞ্চম, ষষ্ঠ ও সপ্তম অনুচ্ছেদ এবং শিরোনামের অতিরিক্ত অংশ)।"
-  },
-  {
-   "t": "2026-12-10T02:31:38Z",
-   "story": "06223060e0",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় এমন বহু তথ্য, বাক্য ও উদ্ধৃতি যোগ করা হয়েছে যা মূল সূত্রে নেই।"
-  },
-  {
-   "t": "2026-12-10T02:31:41Z",
-   "story": "06223060e0",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় এমন বহু তথ্য, বাক্য ও উদ্ধৃতি যোগ করা হয়েছে যা মূল সূত্রে নেই।"
-  },
   {
    "t": "2026-12-10T02:32:44Z",
    "story": "eee7cd7138",
@@ -25315,67 +25303,97 @@
    "story": "8e5b111420",
    "what": "queued",
    "why": "New rope purchased for execution of Obyadul Kader | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-10T13:10:56Z",
+   "story": "3faec97ae3",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রী তরুণ উদ্যোক্তাদের সনদ প্রদান ও সহযোগিতার প্রতিশ্রুতি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T13:11:22Z",
+   "story": "3faec97ae3",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-10T13:12:25Z",
+   "story": "c35e0c2d3a",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রাক-মোটরসাইকেল সংঘর্ষে কিশোর নিহত, ৩ আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T13:12:51Z",
+   "story": "c35e0c2d3a",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-10T13:13:55Z",
+   "story": "3f6a646d90",
+   "what": "মেইন পেজের পালা",
+   "why": "Attempted entry into Lithuania via covered van, 120 Bangladeshis detained → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-10T13:04:45Z",
+   "t": "2026-12-10T13:15:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:05:01Z",
+   "t": "2026-12-10T13:16:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:05:17Z",
+   "t": "2026-12-10T13:16:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:05:33Z",
+   "t": "2026-12-10T13:16:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:05:49Z",
+   "t": "2026-12-10T13:16:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:06:05Z",
+   "t": "2026-12-10T13:17:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:06:21Z",
+   "t": "2026-12-10T13:17:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:06:37Z",
+   "t": "2026-12-10T13:17:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:06:52Z",
+   "t": "2026-12-10T13:18:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:07:08Z",
+   "t": "2026-12-10T13:18:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:07:24Z",
+   "t": "2026-12-10T13:18:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:07:40Z",
+   "t": "2026-12-10T13:18:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:07:56Z",
+   "t": "2026-12-10T13:19:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:08:12Z",
+   "t": "2026-12-10T13:19:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T13:08:28Z",
+   "t": "2026-12-10T13:19:38Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25568,7 +25586,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T13:10:43Z",
+ "main_next_at": "2026-12-10T13:24:19Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
