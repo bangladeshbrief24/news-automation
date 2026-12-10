@@ -10789,34 +10789,6 @@
   }
  },
  "stories": {
-  "58fb1e3ea6": {
-   "id": "58fb1e3ea6",
-   "event": "স্বর্ণের দামে পতন",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/সর্বোচ্চে-উঠেই-স্বর্ণের-দামে-পতন",
-     "title": "সর্বোচ্চে উঠেই স্বর্ণের দামে পতন",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/09ab863d-c253-4fb8-82d5-619937a6b56d-XDvhhY.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-08T00:49:54Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "ee8c0aeab5",
-   "event_link": "related"
-  },
   "cb9d58ffd1": {
    "id": "cb9d58ffd1",
    "event": "বেস্টসেলার অ্যাওয়ার্ড শো",
@@ -22417,7 +22389,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-10T00:38:30Z",
+   "wave_at": "2026-12-10T00:48:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23519,8 +23491,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-10",
-   "req": 25,
-   "tok": 84347,
+   "req": 26,
+   "tok": 87069,
    "cool_until": null
   },
   "mistral-small": {
@@ -23555,8 +23527,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-10",
-   "req": 3,
-   "tok": 6326,
+   "req": 4,
+   "tok": 8479,
    "cool_until": null
   },
   "cloudflare-gptoss-120b": {
@@ -23632,12 +23604,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T11:31:50Z",
-   "story": "68eb532ab7",
-   "what": "মেইন পেজের পালা",
-   "why": "চট্টগ্রামে মোটরসাইকেলে এসে ব্যবসা প্রতিষ্ঠানে গুলি, ভাঙচুর → মেইন: any | আঞ্চলিক সারি: chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-09T11:41:57Z",
    "story": "68eb532ab7",
@@ -25131,13 +25097,15 @@
    "story": "594e210c5c",
    "what": "মেইন পেজের পালা",
    "why": "ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী অন্তঃসত্ত্বা, অজ্ঞাতনামা আসামি করে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T00:48:39Z",
+   "story": "594e210c5c",
+   "what": "মেইন পেজের পালা",
+   "why": "ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী অন্তঃসত্ত্বা, অজ্ঞাতনামা আসামি করে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T23:56:50Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T23:57:06Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25192,6 +25160,10 @@
   },
   {
    "t": "2026-12-10T00:38:32Z",
+   "m": "AI: write: empty draft"
+  },
+  {
+   "t": "2026-12-10T00:48:40Z",
    "m": "AI: write: empty draft"
   }
  ],
@@ -25377,7 +25349,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T00:48:32Z",
+ "main_next_at": "2026-12-10T00:58:40Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
