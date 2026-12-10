@@ -11446,74 +11446,6 @@
   }
  },
  "stories": {
-  "c4bf9c48e9": {
-   "id": "c4bf9c48e9",
-   "event": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন অনুপ্রবেশ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/506939/",
-     "title": "আকাশসীমায় ভারতীয় ড্রোন : ভারপ্রাপ্ত হাইকমিশনারকে তলব করে ব্যাখ্যা চাইল ঢাকা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825221/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0",
-     "title": "বাংলাদেশের আকাশসীমায় ড্রোন অনুপ্রবেশ, ভারতের ভারপ্রাপ্ত হাইকমিশনারকে তলব",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/503855",
-     "title": "ঢাকায় ভারতের ভারপ্রাপ্ত হাইকমিশনারকে তলব বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন প্রবেশের ঘটনায় ঢাকায় নিযুক্ত ভারতের ভারপ্রাপ্ত হাইকমিশনার পবন বাধেকে মঙ্গলবার (৮ ডি‌সেম্বর) পররাষ্ট্র মন্ত্রণালয়ে তলব করা...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-08T08:21:53Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3
-  },
-  "91ddd97640": {
-   "id": "91ddd97640",
-   "event": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন অনুপ্রবেশ",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ফের-ড্রোন-অনুপ্রবেশ-ঘটলে-‘অনেক-কিছুই-হতে-পারে’-তথ্য-উপদেষ্টা",
-     "title": "ফের ড্রোন অনুপ্রবেশ ঘটলে ‘অনেক কিছুই হতে পারে’: তথ্য উপদেষ্টা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/868cbc61-e65c-464c-a510-4f5cd3ab1986-s7XA7W.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-08T08:22:55Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "4dd1110bcb": {
    "id": "4dd1110bcb",
    "event": "খুলনায় জিম্মিদের বিরুদ্ধে সেনাবাহিনীর অভিযান",
@@ -22675,7 +22607,8 @@
    "review_reason": "সংবেদনশীল: নির্বাচন-বিতর্ক বা রাজনীতি সম্প্রসীর্ণ নিয়ন্ত্রণ",
    "held_at": "2026-12-10T06:22:24Z",
    "review_msg": 891,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "48a90dba05": {
    "id": "48a90dba05",
@@ -22863,7 +22796,7 @@
    "event_ref": "3d2b53ffe9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-10T08:10:50Z",
+   "wave_at": "2026-12-10T08:21:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23562,12 +23495,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-10T01:54:08Z",
-   "story": "25d0840439",
-   "what": "queued",
-   "why": "বিশ্ব মানবাধিকার দিবস আজ | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-10T01:54:08Z",
    "story": "87d6287166",
@@ -25061,67 +24988,73 @@
    "story": "3faec97ae3",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রী তরুণ উদ্যোক্তাদের সনদ প্রদান ও সহযোগিতার প্রতিশ্রুতি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T08:21:01Z",
+   "story": "3faec97ae3",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রী তরুণ উদ্যোক্তাদের সনদ প্রদান ও সহযোগিতার প্রতিশ্রুতি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-10T08:11:06Z",
+   "t": "2026-12-10T08:21:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:11:22Z",
+   "t": "2026-12-10T08:21:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:11:37Z",
+   "t": "2026-12-10T08:21:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:11:53Z",
+   "t": "2026-12-10T08:22:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:12:09Z",
+   "t": "2026-12-10T08:22:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:12:24Z",
+   "t": "2026-12-10T08:22:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:12:40Z",
+   "t": "2026-12-10T08:22:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:12:55Z",
+   "t": "2026-12-10T08:23:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:13:11Z",
+   "t": "2026-12-10T08:23:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:13:27Z",
+   "t": "2026-12-10T08:23:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:13:42Z",
+   "t": "2026-12-10T08:23:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:13:58Z",
+   "t": "2026-12-10T08:24:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:14:14Z",
+   "t": "2026-12-10T08:24:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:14:29Z",
+   "t": "2026-12-10T08:24:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T08:14:45Z",
+   "t": "2026-12-10T08:24:56Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25315,7 +25248,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T08:20:51Z",
+ "main_next_at": "2026-12-10T08:31:02Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
