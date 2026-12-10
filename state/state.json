@@ -22669,7 +22669,7 @@
    "event_ref": "3d2b53ffe9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-10T11:59:40Z",
+   "wave_at": "2026-12-10T12:09:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23241,13 +23241,16 @@
     }
    ],
    "created": "2026-12-10T12:08:23Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "594e210c5c",
    "event_link": "related",
-   "review_reason": "সংবেদনশীল: ধর্ষণ"
+   "review_reason": "সংবেদনশীল: ধর্ষণ",
+   "held_at": "2026-12-10T12:09:44Z",
+   "review_msg": 904,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "a96c1b6a34": {
    "id": "a96c1b6a34",
@@ -23521,18 +23524,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-10T02:24:29Z",
-   "story": "d79190c8f8",
-   "what": "queued",
-   "why": "কিছু মডেলের বহনযোগ্য হার্ডডিস্কের দাম বাড়ার তথ্য জানিয়েছে প্রথম আলো | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-10T02:24:29Z",
-   "story": "9db820a823",
-   "what": "queued",
-   "why": "এমএইচ৩৭০ রহস্য উদ্ঘাটনে নতুন অভিযান শুরু হয়েছে বলে জানিয়েছে প্রথম আলো | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-10T02:24:29Z",
    "story": "db9285d123",
@@ -25020,67 +25011,79 @@
    "story": "44205bc320",
    "what": "queued",
    "why": "ভারতীয় আগ্রাসনের প্রতিবাদে ইনকিলাব মঞ্চের মানববন্ধন | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-10T12:09:44Z",
+   "story": "520bd60226",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-10T12:09:44Z",
+   "story": "3faec97ae3",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রী তরুণ উদ্যোক্তাদের সনদ প্রদান ও সহযোগিতার প্রতিশ্রুতি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-10T12:04:26Z",
+   "t": "2026-12-10T12:15:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:04:42Z",
+   "t": "2026-12-10T12:16:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:04:57Z",
+   "t": "2026-12-10T12:16:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:05:13Z",
+   "t": "2026-12-10T12:16:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:05:29Z",
+   "t": "2026-12-10T12:16:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:05:45Z",
+   "t": "2026-12-10T12:17:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:06:00Z",
+   "t": "2026-12-10T12:17:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:06:16Z",
+   "t": "2026-12-10T12:17:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:06:32Z",
+   "t": "2026-12-10T12:17:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:06:48Z",
+   "t": "2026-12-10T12:18:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:07:03Z",
+   "t": "2026-12-10T12:18:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:07:19Z",
+   "t": "2026-12-10T12:18:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:07:36Z",
+   "t": "2026-12-10T12:19:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:07:52Z",
+   "t": "2026-12-10T12:19:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T12:08:08Z",
+   "t": "2026-12-10T12:19:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25274,7 +25277,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T12:09:41Z",
+ "main_next_at": "2026-12-10T12:19:44Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
