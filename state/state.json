@@ -22394,7 +22394,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-10T00:58:50Z",
+   "wave_at": "2026-12-10T01:09:02Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23604,8 +23604,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-10",
-   "req": 28,
-   "tok": 93696,
+   "req": 29,
+   "tok": 96410,
    "cool_until": null
   },
   "mistral-small": {
@@ -23640,8 +23640,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-10",
-   "req": 5,
-   "tok": 10549,
+   "req": 6,
+   "tok": 12617,
    "cool_until": null
   },
   "cloudflare-gptoss-120b": {
@@ -23717,12 +23717,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T11:51:12Z",
-   "story": "542e32faae",
-   "what": "queued",
-   "why": "কে দেশে ঢুকবে, তা নিয়ে মাথাব্যথা নেই নির্বাচন কমিশনের: সিইসি | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-09T11:51:12Z",
    "story": "de8e4f8c97",
@@ -25216,13 +25210,15 @@
    "story": "594e210c5c",
    "what": "মেইন পেজের পালা",
    "why": "ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী অন্তঃসত্ত্বা, অজ্ঞাতনামা আসামি করে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T01:09:02Z",
+   "story": "594e210c5c",
+   "what": "মেইন পেজের পালা",
+   "why": "ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী অন্তঃসত্ত্বা, অজ্ঞাতনামা আসামি করে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T23:57:23Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T23:57:41Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25277,6 +25273,10 @@
   },
   {
    "t": "2026-12-10T00:58:52Z",
+   "m": "AI: write: empty draft"
+  },
+  {
+   "t": "2026-12-10T01:09:03Z",
    "m": "AI: write: empty draft"
   }
  ],
@@ -25462,7 +25462,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T01:08:52Z",
+ "main_next_at": "2026-12-10T01:19:03Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
