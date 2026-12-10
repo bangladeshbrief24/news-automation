@@ -21465,7 +21465,7 @@
    "event_ref": "3faec97ae3",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-10T16:24:01Z",
+   "wave_at": "2026-12-10T16:34:02Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22806,12 +22806,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-10T02:45:21Z",
-   "story": "a786f00021",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সূত্র অনুযায়ী কোচ জোসে মরিনহোর দল বলা হয়েছে, কিন্তু রিয়াল মাদ্রিদের বর্তমান কোচ কার্লো আনচেলত্তি; সূত্র ও খসড়ায় এই ভুল তথ্য বা অসঙ্গতি রয়েছে।"
-  },
   {
    "t": "2026-12-10T02:45:22Z",
    "story": "a786f00021",
@@ -24305,67 +24299,73 @@
    "story": "490d6128e8",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রীর উপস্থিতিতে ৬৪০ তরুণ উদ্যোক্তা সনদ পেলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T16:34:02Z",
+   "story": "490d6128e8",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রীর উপস্থিতিতে ৬৪০ তরুণ উদ্যোক্তা সনদ পেলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-10T16:24:17Z",
+   "t": "2026-12-10T16:34:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:24:33Z",
+   "t": "2026-12-10T16:34:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:24:49Z",
+   "t": "2026-12-10T16:35:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:25:05Z",
+   "t": "2026-12-10T16:35:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:25:20Z",
+   "t": "2026-12-10T16:35:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:25:36Z",
+   "t": "2026-12-10T16:35:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:25:52Z",
+   "t": "2026-12-10T16:36:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:26:08Z",
+   "t": "2026-12-10T16:36:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:26:23Z",
+   "t": "2026-12-10T16:36:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:26:39Z",
+   "t": "2026-12-10T16:36:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:26:55Z",
+   "t": "2026-12-10T16:37:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:27:11Z",
+   "t": "2026-12-10T16:37:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:27:26Z",
+   "t": "2026-12-10T16:37:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:27:42Z",
+   "t": "2026-12-10T16:37:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T16:27:58Z",
+   "t": "2026-12-10T16:38:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24559,7 +24559,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T16:34:02Z",
+ "main_next_at": "2026-12-10T16:44:03Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
