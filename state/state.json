@@ -22417,7 +22417,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-10T00:28:20Z",
+   "wave_at": "2026-12-10T00:38:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23519,8 +23519,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-10",
-   "req": 24,
-   "tok": 81632,
+   "req": 25,
+   "tok": 84347,
    "cool_until": null
   },
   "mistral-small": {
@@ -23555,8 +23555,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-10",
-   "req": 2,
-   "tok": 4225,
+   "req": 3,
+   "tok": 6326,
    "cool_until": null
   },
   "cloudflare-gptoss-120b": {
@@ -23632,12 +23632,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T11:21:34Z",
-   "story": "68eb532ab7",
-   "what": "মেইন পেজের পালা",
-   "why": "চট্টগ্রামে মোটরসাইকেলে এসে ব্যবসা প্রতিষ্ঠানে গুলি, ভাঙচুর → মেইন: any | আঞ্চলিক সারি: chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-09T11:31:50Z",
    "story": "68eb532ab7",
@@ -25131,13 +25125,15 @@
    "story": "594e210c5c",
    "what": "মেইন পেজের পালা",
    "why": "ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী অন্তঃসত্ত্বা, অজ্ঞাতনামা আসামি করে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T00:38:30Z",
+   "story": "594e210c5c",
+   "what": "মেইন পেজের পালা",
+   "why": "ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী অন্তঃসত্ত্বা, অজ্ঞাতনামা আসামি করে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T23:56:32Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T23:56:50Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25192,6 +25188,10 @@
   },
   {
    "t": "2026-12-10T00:28:21Z",
+   "m": "AI: write: empty draft"
+  },
+  {
+   "t": "2026-12-10T00:38:32Z",
    "m": "AI: write: empty draft"
   }
  ],
@@ -25377,7 +25377,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T00:38:21Z",
+ "main_next_at": "2026-12-10T00:48:32Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
