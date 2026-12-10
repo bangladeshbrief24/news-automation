@@ -21847,7 +21847,7 @@
    "event_ref": "66e84a2cf7",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-10T17:55:06Z",
+   "wave_at": "2026-12-10T18:05:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21934,95 +21934,95 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -22149,12 +22149,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-10T02:57:57Z",
-   "story": "201194993c",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে হাইলাইট করা অংশ বা নিয়ম মানা হয়নি; খসড়ায় এমন কিছু বাক্য বা শব্দ ব্যবহার করা হয়েছে যা সূত্রের সঙ্গে হুবহু মিলে যায় বা গঠন খুব কাছাকাছি"
-  },
   {
    "t": "2026-12-10T02:57:58Z",
    "story": "201194993c",
@@ -23648,67 +23642,73 @@
    "story": "88e4f3631f",
    "what": "মেইন পেজের পালা",
    "why": "বাংলাদেশ অশান্ত হলে ভারত টুকরো টুকরো হয়ে যাবে: হাসনাত আবদুল্লাহ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T18:05:16Z",
+   "story": "88e4f3631f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশ অশান্ত হলে ভারত টুকরো টুকরো হয়ে যাবে: হাসনাত আবদুল্লাহ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-10T17:54:34Z",
+   "t": "2026-12-10T18:05:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:54:50Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-10T17:55:06Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-10T17:55:07Z",
+   "t": "2026-12-10T18:05:17Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:55:22Z",
+   "t": "2026-12-10T18:05:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:55:38Z",
+   "t": "2026-12-10T18:05:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:55:54Z",
+   "t": "2026-12-10T18:06:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:56:10Z",
+   "t": "2026-12-10T18:06:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:56:26Z",
+   "t": "2026-12-10T18:06:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:56:42Z",
+   "t": "2026-12-10T18:06:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:56:58Z",
+   "t": "2026-12-10T18:07:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:57:13Z",
+   "t": "2026-12-10T18:07:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:57:29Z",
+   "t": "2026-12-10T18:07:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:57:45Z",
+   "t": "2026-12-10T18:07:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T17:58:01Z",
+   "t": "2026-12-10T18:08:13Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-10T18:08:29Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-10T18:08:45Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23902,7 +23902,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T18:05:07Z",
+ "main_next_at": "2026-12-10T18:15:17Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
