@@ -19636,7 +19636,7 @@
     }
    ],
    "created": "2026-12-09T15:52:12Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -19853,7 +19853,7 @@
     }
    ],
    "created": "2026-12-09T15:52:12Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20879,7 +20879,7 @@
    "event_ref": "df0950283b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-10T03:03:33Z",
+   "wave_at": "2026-12-10T03:13:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21590,7 +21590,7 @@
     }
    ],
    "created": "2026-12-09T18:52:24Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22053,7 +22053,8 @@
    "posted_pages": [
     "main",
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html",
    "n_sources": 1,
@@ -22110,7 +22111,8 @@
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122152710813085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122132227712692424",
-    "dhaka": "https://www.facebook.com/122140110062772872/posts/122140774538772872"
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122140774538772872",
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122150785610737459"
    },
    "ig": {
     "main": "ok"
@@ -24136,7 +24138,7 @@
    "day": "2026-12-10",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-10T03:11:45Z"
+   "cool_until": "2026-12-10T03:18:49Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24170,8 +24172,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-10",
-   "req": 4,
-   "tok": 5411,
+   "req": 5,
+   "tok": 6767,
    "cool_until": null
   },
   "cohere-command": {
@@ -24182,7 +24184,7 @@
   }
  },
  "last_scan": "2026-12-10T02:54:21Z",
- "last_global_post": "2026-12-10T03:06:59Z",
+ "last_global_post": "2026-12-10T03:14:01Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24223,42 +24225,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-09T19:52:47Z",
-   "story": "263e3427d1",
-   "what": "queued",
-   "why": "সিপিবি রোকেয়ার আদর্শে নারী মুক্তির আন্দোলন এগিয়ে নিতে হবে | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-09T19:52:48Z",
-   "story": "e5b4d0d21d",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): প্রিন্সেস ডায়ানার রিভেঞ্জ ড্রেস নিলামে বিক্রি"
-  },
-  {
-   "t": "2026-12-09T19:52:48Z",
-   "story": "bbc9605c0a",
-   "what": "বাদ",
-   "why": "ব্যক্তিগত অভিজ্ঞতা, বিজ্ঞাপন/প্রচারমূলক নয়, তবে সংবাদযোগ্য নয়"
-  },
-  {
-   "t": "2026-12-09T19:52:48Z",
-   "story": "e829912905",
-   "what": "queued",
-   "why": "গাজীপুরে তিন কিশোরী নিখোঁজ | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-09T19:52:48Z",
-   "story": "ea7d9d13b4",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 2d2cbdc457, মিল 0.42): সীমান্তে আ.লীগ নেতাদের ধারাবাহিক সফর, ভারতীয় সরকারি গাড়ি নিয়ে প্রশ্ন"
-  },
-  {
-   "t": "2026-12-09T19:52:48Z",
-   "story": "ea7d9d13b4",
-   "what": "queued",
-   "why": "সীমান্তে আ.লীগ নেতাদের ধারাবাহিক সফর, ভারতীয় সরকারি গাড়ি নিয়ে প্রশ্ন | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-09T19:59:28Z",
    "story": "b7326cea5e",
@@ -25722,13 +25688,45 @@
    "story": "1a361615ba",
    "what": "পোস্ট",
    "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html"
+  },
+  {
+   "t": "2026-12-10T03:10:07Z",
+   "story": "b7326cea5e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-10T03:13:46Z",
+   "story": "e7a742ed68",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-10T03:13:46Z",
+   "story": "b3f88b4785",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-10T03:13:47Z",
+   "story": "0c27f7755a",
+   "what": "মেইন পেজের পালা",
+   "why": "নেতানিয়াহু হাত ছেড়ে আইজেনকটের পাশে ইউটিজে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T03:13:50Z",
+   "story": "1a361615ba",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-10T03:14:00Z",
+   "story": "1a361615ba",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T23:59:19Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T23:59:35Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25784,6 +25782,10 @@
   {
    "t": "2026-12-10T03:03:36Z",
    "m": "AI: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
+  },
+  {
+   "t": "2026-12-10T03:13:47Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25912,7 +25914,8 @@
    "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
    "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত",
    "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
-   "দেশে ডেঙ্গুতে একজনের মৃত্যু ও হাসপাতালে ভর্তি ৮৩৮"
+   "দেশে ডেঙ্গুতে একজনের মৃত্যু ও হাসপাতালে ভর্তি ৮৩৮",
+   "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার"
   ],
   "sylhet": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -25971,7 +25974,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T03:13:36Z",
+ "main_next_at": "2026-12-10T03:23:47Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [
   {
@@ -25980,10 +25983,6 @@
    "headline": "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_10.html",
    "pending": [
-    {
-     "page": "rajshahi",
-     "kind": "national"
-    },
     {
      "page": "sylhet",
      "kind": "national"
@@ -26003,17 +26002,18 @@
    ],
    "done": [
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-10T02:50:26Z",
-   "last_at": "2026-12-10T03:06:59Z",
+   "last_at": "2026-12-10T03:14:01Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-10T03:13:46Z",
+ "regional_next_at": "2026-12-10T03:19:02Z",
  "regional_stats": {
   "done": 24,
   "failed": 0,
