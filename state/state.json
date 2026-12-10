@@ -10802,70 +10802,6 @@
   }
  },
  "stories": {
-  "a76181a5ef": {
-   "id": "a76181a5ef",
-   "event": "আজ টিভিতে বিভিন্ন চ্যানেলে প্রচার করা হবে নির্দিষ্ট কিছু অনুষ্ঠান ও খেলাধুলা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 2,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/ftn7khwmw2",
-     "title": "আজ টিভিতে যা দেখবেন (৮ ডিসেম্বর ২০২৬)",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/evyk9793/WhatsApp-Image-2025-09-07-at-18.49.36c164e40f.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-08T01:50:19Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "28098776f1",
-   "event_link": "related"
-  },
-  "cc7b81e2d2": {
-   "id": "cc7b81e2d2",
-   "event": "সোমালিয়ায় মিলিশিয়া বাহিনীর সঙ্গে সংঘর্ষে নিহত হয়েছেন চল্লিশ জন",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825148/%E0%A6%B8%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AA%E0%A7%A6",
-     "title": "সোমালিয়ায় মিলিশিয়া বাহিনীর সঙ্গে সংঘর্ষে নিহত ৪০",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-08T01:50:19Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-08T01:53:24Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-08T01:53:25Z",
-   "review_msg": 598,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
   "a93e888dc6": {
    "id": "a93e888dc6",
    "event": "৫২তম বিসিএস পরীক্ষার সময়সূচি নিয়ে পিএসসির বক্তব্য",
@@ -22116,7 +22052,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-10T01:39:28Z",
+   "wave_at": "2026-12-10T01:49:42Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23520,8 +23456,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-10",
-   "req": 33,
-   "tok": 108936,
+   "req": 34,
+   "tok": 111647,
    "cool_until": null
   },
   "mistral-small": {
@@ -23556,8 +23492,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-10",
-   "req": 9,
-   "tok": 18945,
+   "req": 10,
+   "tok": 21006,
    "cool_until": null
   },
   "cloudflare-gptoss-120b": {
@@ -23633,12 +23569,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-09T12:12:20Z",
-   "story": "c93be876be",
-   "what": "মেইন পেজের পালা",
-   "why": "১৩০ কিমি বেগে ধেয়ে আসছে ঘূর্ণিঝড় ‘কানি’, আছড়ে পড়বে যেসব অঞ্চলে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-09T12:20:54Z",
    "story": "bbb87926e5",
@@ -25132,13 +25062,15 @@
    "story": "594e210c5c",
    "what": "মেইন পেজের পালা",
    "why": "ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী অন্তঃসত্ত্বা, অজ্ঞাতনামা আসামি করে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T01:49:42Z",
+   "story": "594e210c5c",
+   "what": "মেইন পেজের পালা",
+   "why": "ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী অন্তঃসত্ত্বা, অজ্ঞাতনামা আসামি করে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-09T23:58:31Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-09T23:58:47Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25193,6 +25125,10 @@
   },
   {
    "t": "2026-12-10T01:39:29Z",
+   "m": "AI: write: empty draft"
+  },
+  {
+   "t": "2026-12-10T01:49:44Z",
    "m": "AI: write: empty draft"
   }
  ],
@@ -25378,7 +25314,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T01:49:29Z",
+ "main_next_at": "2026-12-10T01:59:44Z",
  "main_last_at": "2026-12-09T01:04:29Z",
  "regional": [],
  "regional_next_at": "2026-12-09T01:29:45Z",
