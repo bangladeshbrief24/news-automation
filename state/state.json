@@ -21492,7 +21492,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-10T22:28:48Z",
+   "wave_at": "2026-12-10T22:38:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22397,12 +22397,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-10T05:39:43Z",
-   "story": "1ff89bacb9",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-10T05:40:47Z",
    "story": "951edde30d",
@@ -23896,67 +23890,73 @@
    "story": "0442bc552f",
    "what": "মেইন পেজের পালা",
    "why": "যুদ্ধ থামানো → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-10T22:38:54Z",
+   "story": "0442bc552f",
+   "what": "মেইন পেজের পালা",
+   "why": "যুদ্ধ থামানো → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-10T22:27:13Z",
+   "t": "2026-12-10T22:37:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:27:29Z",
+   "t": "2026-12-10T22:37:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:27:44Z",
+   "t": "2026-12-10T22:37:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:28:00Z",
+   "t": "2026-12-10T22:38:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:28:16Z",
+   "t": "2026-12-10T22:38:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:28:32Z",
+   "t": "2026-12-10T22:38:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:28:48Z",
+   "t": "2026-12-10T22:38:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:28:48Z",
+   "t": "2026-12-10T22:38:54Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:29:04Z",
+   "t": "2026-12-10T22:39:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:29:22Z",
+   "t": "2026-12-10T22:39:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:29:38Z",
+   "t": "2026-12-10T22:39:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:29:53Z",
+   "t": "2026-12-10T22:39:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:30:09Z",
+   "t": "2026-12-10T22:40:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:30:25Z",
+   "t": "2026-12-10T22:40:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-10T22:30:41Z",
+   "t": "2026-12-10T22:40:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24150,7 +24150,7 @@
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু"
   ]
  },
- "main_next_at": "2026-12-10T22:38:48Z",
+ "main_next_at": "2026-12-10T22:48:54Z",
  "main_last_at": "2026-12-10T02:50:26Z",
  "regional": [],
  "regional_next_at": "2026-12-10T03:48:04Z",
