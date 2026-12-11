@@ -23842,7 +23842,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T08:16:26Z",
+   "wave_at": "2026-12-11T08:26:42Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24179,12 +24179,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T01:10:11Z",
-   "story": "19365c4deb",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-11T01:10:40Z",
    "story": "19365c4deb",
@@ -25678,67 +25672,73 @@
    "story": "44c0e707ef",
    "what": "মেইন পেজের পালা",
    "why": "অটোরিকশার চাপায় শিশুর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T08:26:42Z",
+   "story": "44c0e707ef",
+   "what": "মেইন পেজের পালা",
+   "why": "অটোরিকশার চাপায় শিশুর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T08:21:51Z",
+   "t": "2026-12-11T08:32:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:22:06Z",
+   "t": "2026-12-11T08:32:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:22:27Z",
+   "t": "2026-12-11T08:32:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:22:42Z",
+   "t": "2026-12-11T08:33:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:22:59Z",
+   "t": "2026-12-11T08:33:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:23:15Z",
+   "t": "2026-12-11T08:33:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:23:31Z",
+   "t": "2026-12-11T08:33:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:23:47Z",
+   "t": "2026-12-11T08:34:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:24:02Z",
+   "t": "2026-12-11T08:34:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:24:18Z",
+   "t": "2026-12-11T08:34:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:24:34Z",
+   "t": "2026-12-11T08:34:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:24:50Z",
+   "t": "2026-12-11T08:35:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:25:05Z",
+   "t": "2026-12-11T08:35:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:25:21Z",
+   "t": "2026-12-11T08:35:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T08:25:37Z",
+   "t": "2026-12-11T08:35:54Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25943,7 +25943,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T08:26:27Z",
+ "main_next_at": "2026-12-11T08:36:42Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
