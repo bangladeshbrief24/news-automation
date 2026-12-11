@@ -19506,7 +19506,7 @@
     }
    ],
    "created": "2026-12-10T17:41:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19532,7 +19532,7 @@
     }
    ],
    "created": "2026-12-10T17:41:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19558,7 +19558,7 @@
     }
    ],
    "created": "2026-12-10T17:41:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19716,7 +19716,7 @@
     }
    ],
    "created": "2026-12-10T17:41:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19805,7 +19805,7 @@
     }
    ],
    "created": "2026-12-10T17:41:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24315,7 +24315,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T09:28:26Z",
+   "wave_at": "2026-12-11T09:38:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24595,12 +24595,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T01:26:18Z",
-   "story": "19365c4deb",
-   "what": "পোস্ট",
-   "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_11.html"
-  },
   {
    "t": "2026-12-11T01:31:49Z",
    "story": "19365c4deb",
@@ -26094,67 +26088,73 @@
    "story": "94b41bb20f",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T09:38:34Z",
+   "story": "94b41bb20f",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T09:32:42Z",
+   "t": "2026-12-11T09:42:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:32:58Z",
+   "t": "2026-12-11T09:43:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:33:13Z",
+   "t": "2026-12-11T09:43:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:33:29Z",
+   "t": "2026-12-11T09:43:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:33:45Z",
+   "t": "2026-12-11T09:43:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:34:01Z",
+   "t": "2026-12-11T09:44:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:34:17Z",
+   "t": "2026-12-11T09:44:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:34:33Z",
+   "t": "2026-12-11T09:44:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:34:49Z",
+   "t": "2026-12-11T09:44:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:35:05Z",
+   "t": "2026-12-11T09:45:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:35:21Z",
+   "t": "2026-12-11T09:45:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:35:37Z",
+   "t": "2026-12-11T09:45:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:35:53Z",
+   "t": "2026-12-11T09:46:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:36:08Z",
+   "t": "2026-12-11T09:46:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:36:24Z",
+   "t": "2026-12-11T09:46:34Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26359,7 +26359,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T09:38:27Z",
+ "main_next_at": "2026-12-11T09:48:35Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
