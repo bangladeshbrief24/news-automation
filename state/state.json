@@ -22247,7 +22247,7 @@
     }
    ],
    "created": "2026-12-11T01:16:34Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22532,7 +22532,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T04:16:45Z",
+   "wave_at": "2026-12-11T04:26:49Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23295,18 +23295,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T00:12:30Z",
-   "story": "0442bc552f",
-   "what": "ছবি-যাচাই",
-   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
-  },
-  {
-   "t": "2026-12-11T00:12:31Z",
-   "story": "0442bc552f",
-   "what": "ছবির জন্য আটকানো",
-   "why": "প্রথম আলো: অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com"
-  },
   {
    "t": "2026-12-11T00:13:02Z",
    "story": "3186e5f93d",
@@ -24794,13 +24782,21 @@
    "story": "a96c1b6a34",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-11T04:26:49Z",
+   "story": "88eec99c5f",
+   "what": "মেইন পেজের পালা",
+   "why": "তালেবান ফিরেছে পাঁচ বছর, পাকিস্তানের সঙ্গে শান্তি ফিরল না কেন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T04:33:20Z",
+   "story": "5da0a5953f",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-11T01:39:54Z",
-   "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
-  },
   {
    "t": "2026-12-11T02:04:56Z",
    "m": "AI: no provider with a key is configured"
@@ -24855,6 +24851,10 @@
   },
   {
    "t": "2026-12-11T04:16:46Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-11T04:26:49Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25059,7 +25059,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T04:26:46Z",
+ "main_next_at": "2026-12-11T04:36:49Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
