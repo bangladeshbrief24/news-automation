@@ -22869,7 +22869,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T05:29:09Z",
+   "wave_at": "2026-12-11T05:39:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23632,12 +23632,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T00:30:59Z",
-   "story": "c586deca7a",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং সূত্রের হাইলাইট ফরম্যাট অনুসরণ করে না; খসড়ায় কোনো সংখ্যা, সময় বা স্থান তথ্য সূত্রের সঙ্গে সঠিকভাবে মেলে না (উদাহরণস্বরূপ, 'শুক্রবার (৫ ডিসেম্' উল্লেখ নেই); খসড়ার কিছু বাক্যাংশ সূত্রের সঙ্গে প্রায় হুবহু কপি করা হয়েছে, যা অনুমোদিত নয়"
-  },
   {
    "t": "2026-12-11T00:33:09Z",
    "story": "c586deca7a",
@@ -25131,67 +25125,73 @@
    "story": "88eec99c5f",
    "what": "মেইন পেজের পালা",
    "why": "তালেবান ফিরেছে পাঁচ বছর, পাকিস্তানের সঙ্গে শান্তি ফিরল না কেন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T05:39:13Z",
+   "story": "88eec99c5f",
+   "what": "মেইন পেজের পালা",
+   "why": "তালেবান ফিরেছে পাঁচ বছর, পাকিস্তানের সঙ্গে শান্তি ফিরল না কেন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T05:30:45Z",
+   "t": "2026-12-11T05:40:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:31:00Z",
+   "t": "2026-12-11T05:40:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:31:16Z",
+   "t": "2026-12-11T05:40:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:31:32Z",
+   "t": "2026-12-11T05:40:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:31:48Z",
+   "t": "2026-12-11T05:41:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:32:04Z",
+   "t": "2026-12-11T05:41:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:32:19Z",
+   "t": "2026-12-11T05:41:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:32:35Z",
+   "t": "2026-12-11T05:41:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:32:51Z",
+   "t": "2026-12-11T05:42:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:33:07Z",
+   "t": "2026-12-11T05:42:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:33:23Z",
+   "t": "2026-12-11T05:42:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:33:39Z",
+   "t": "2026-12-11T05:42:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:33:55Z",
+   "t": "2026-12-11T05:43:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:34:11Z",
+   "t": "2026-12-11T05:43:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:34:27Z",
+   "t": "2026-12-11T05:43:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25396,7 +25396,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T05:39:10Z",
+ "main_next_at": "2026-12-11T05:49:13Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
