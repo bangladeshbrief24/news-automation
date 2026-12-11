@@ -24117,10 +24117,19 @@
     }
    ],
    "created": "2026-12-11T09:18:51Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-11T09:27:22Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-11T09:27:23Z",
+   "review_msg": 1016,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "e7ffb31dd1": {
    "id": "e7ffb31dd1",
@@ -24304,7 +24313,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-11T09:28:26Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "e35a086956": {
    "id": "e35a086956",
@@ -24580,24 +24595,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T01:21:12Z",
-   "story": "49ac33e370",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-11T01:21:37Z",
-   "story": "49ac33e370",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_273.html"
-  },
-  {
-   "t": "2026-12-11T01:26:07Z",
-   "story": "19365c4deb",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-11T01:26:18Z",
    "story": "19365c4deb",
@@ -26079,67 +26076,85 @@
    "story": "c3168b60ef",
    "what": "queued",
    "why": "কাদের-নানকরা বাংলাদেশে পা রাখলে টেনেহিঁচড়ে ফাঁসিতে ঝোলাবে জনতা | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-11T09:27:22Z",
+   "story": "ca029d5c53",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফেরার প্রচারণায় বাড়ছে সহিংসতা, চাপে ঢাকা–দিল্লি সম্পর্ক → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T09:27:23Z",
+   "story": "ca029d5c53",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-11T09:28:26Z",
+   "story": "94b41bb20f",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T09:22:34Z",
+   "t": "2026-12-11T09:32:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:22:50Z",
+   "t": "2026-12-11T09:32:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:23:06Z",
+   "t": "2026-12-11T09:33:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:23:21Z",
+   "t": "2026-12-11T09:33:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:23:37Z",
+   "t": "2026-12-11T09:33:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:23:53Z",
+   "t": "2026-12-11T09:34:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:24:09Z",
+   "t": "2026-12-11T09:34:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:24:25Z",
+   "t": "2026-12-11T09:34:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:24:41Z",
+   "t": "2026-12-11T09:34:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:24:57Z",
+   "t": "2026-12-11T09:35:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:25:13Z",
+   "t": "2026-12-11T09:35:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:25:29Z",
+   "t": "2026-12-11T09:35:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:25:44Z",
+   "t": "2026-12-11T09:35:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:26:00Z",
+   "t": "2026-12-11T09:36:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T09:26:16Z",
+   "t": "2026-12-11T09:36:24Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26344,7 +26359,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T09:27:09Z",
+ "main_next_at": "2026-12-11T09:38:27Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
