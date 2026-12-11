@@ -20336,7 +20336,8 @@
    },
    "held_at": "2026-12-11T00:26:17Z",
    "review_msg": 929,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় সমাবেশে উপস্থিত এনসিপি নেতাদের হাততালির উল্লেখ সূত্রে নেই; খসড়ায় রাজনৈতিক বিশ্লেষকদের ইঙ্গিতের উল্লেখ সূত্রে নেই; খসড়ায় কোনো সরকারী কর্মকর্তা বা বিদেশি মন্ত্রণালয়ের প্রতিক্রিয়া না থাকার তথ্য সূত্রে নেই"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় সমাবেশে উপস্থিত এনসিপি নেতাদের হাততালির উল্লেখ সূত্রে নেই; খসড়ায় রাজনৈতিক বিশ্লেষকদের ইঙ্গিতের উল্লেখ সূত্রে নেই; খসড়ায় কোনো সরকারী কর্মকর্তা বা বিদেশি মন্ত্রণালয়ের প্রতিক্রিয়া না থাকার তথ্য সূত্রে নেই",
+   "reminded": true
   },
   "7c4f0e4254": {
    "id": "7c4f0e4254",
@@ -21090,7 +21091,8 @@
    "planned_pages": [],
    "held_at": "2026-12-11T00:27:47Z",
    "review_msg": 930,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "49ac33e370": {
    "id": "49ac33e370",
@@ -21113,7 +21115,7 @@
     }
    ],
    "created": "2026-12-10T19:41:35Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -22703,7 +22705,8 @@
    "planned_pages": [],
    "held_at": "2026-12-11T00:28:51Z",
    "review_msg": 931,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "6475efc526": {
    "id": "6475efc526",
@@ -23283,7 +23286,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/opinion/column/iu6q80hsz7",
      "title": "তালেবান ফিরেছে পাঁচ বছর, পাকিস্তানের সঙ্গে শান্তি ফিরল না কেন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-10-04/v0mhgfji/F3MKGJRWHBMLXMSD2AIVFQOL7U.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-10-04%2Fv0mhgfji%2FF3MKGJRWHBMLXMSD2AIVFQOL7U.jpg?rect=0%2C63%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -23291,7 +23294,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-11T02:25:05Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "f58baf8ba4": {
    "id": "f58baf8ba4",
@@ -23804,12 +23813,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-10T21:11:56Z",
-   "story": "59cc39eeac",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-10T21:17:57Z",
    "story": "0442bc552f",
@@ -25303,13 +25306,15 @@
    "story": "6df7da9b45",
    "what": "queued",
    "why": "বারের বদলে পেস্ট, সোনা চোরাচালানে নতুন কৌশল | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-11T02:25:05Z",
+   "story": "88eec99c5f",
+   "what": "মেইন পেজের পালা",
+   "why": "তালেবান ফিরেছে পাঁচ বছর, পাকিস্তানের সঙ্গে শান্তি ফিরল না কেন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-10T23:57:34Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-10T23:57:50Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25364,6 +25369,10 @@
   },
   {
    "t": "2026-12-11T02:15:03Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-11T02:25:05Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25568,30 +25577,12 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T02:25:03Z",
+ "main_next_at": "2026-12-11T02:35:05Z",
  "main_last_at": "2026-12-11T01:21:39Z",
- "regional": [
-  {
-   "id": "j27",
-   "sid": "49ac33e370",
-   "headline": "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_273.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "business"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-11T01:21:39Z",
-   "last_at": "2026-12-11T02:14:45Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
  "regional_stats": {
-  "done": 26,
+  "done": 27,
   "failed": 0,
   "expired": 0
  },
@@ -33355,16 +33346,6 @@
  "seq_job": 27,
  "regional_recent": [
   {
-   "id": "j12",
-   "sid": "0fe3360efb",
-   "status": "complete",
-   "done": [
-    "dhaka"
-   ],
-   "failed": [],
-   "t": "2026-12-06T06:14:58Z"
-  },
-  {
    "id": "j13",
    "sid": "12af1a5dfe",
    "status": "complete",
@@ -33526,6 +33507,17 @@
    ],
    "failed": [],
    "t": "2026-12-11T02:07:03Z"
+  },
+  {
+   "id": "j27",
+   "sid": "49ac33e370",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "business"
+   ],
+   "failed": [],
+   "t": "2026-12-11T02:23:43Z"
   }
  ]
 }
