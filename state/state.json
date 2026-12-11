@@ -23661,7 +23661,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/district/kv2s3pikbj",
      "title": "মাহফিলের জন্য সড়কে টাকা কুড়াতে গিয়েছিল শিশু তাহসিনা, অটোরিকশার চাপায় মৃত্যু",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-11/1nsgd5xb/tangaildh125420261211sakhipur-tahsina-pic-6.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F1nsgd5xb%2Ftangaildh125420261211sakhipur-tahsina-pic-6.jpg?rect=0%2C290%2C720%2C378&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -23669,7 +23669,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-11T07:56:19Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "8829dd74e8": {
    "id": "8829dd74e8",
@@ -24002,12 +24008,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T01:08:55Z",
-   "story": "64d8e0168b",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-11T01:09:57Z",
    "story": "19365c4deb",
@@ -25501,67 +25501,73 @@
    "story": "a9a2afbeda",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা 74ae8fb379, মিল 0.75): টাইমস টুডের অপরাধ ও নিয়োগ সংক্রান্ত খবর"
+  },
+  {
+   "t": "2026-12-11T07:56:19Z",
+   "story": "44c0e707ef",
+   "what": "মেইন পেজের পালা",
+   "why": "অটোরিকশার চাপায় শিশুর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T07:51:47Z",
+   "t": "2026-12-11T08:01:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:52:03Z",
+   "t": "2026-12-11T08:02:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:52:18Z",
+   "t": "2026-12-11T08:02:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:52:34Z",
+   "t": "2026-12-11T08:02:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:52:50Z",
+   "t": "2026-12-11T08:02:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:53:06Z",
+   "t": "2026-12-11T08:03:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:53:22Z",
+   "t": "2026-12-11T08:03:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:53:38Z",
+   "t": "2026-12-11T08:03:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:53:54Z",
+   "t": "2026-12-11T08:04:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:54:10Z",
+   "t": "2026-12-11T08:04:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:54:26Z",
+   "t": "2026-12-11T08:04:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:54:41Z",
+   "t": "2026-12-11T08:04:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:54:57Z",
+   "t": "2026-12-11T08:05:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:55:13Z",
+   "t": "2026-12-11T08:05:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T07:55:29Z",
+   "t": "2026-12-11T08:05:36Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25766,7 +25772,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T07:56:12Z",
+ "main_next_at": "2026-12-11T08:06:19Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
