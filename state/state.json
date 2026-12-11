@@ -18436,7 +18436,7 @@
     }
    ],
    "created": "2026-12-10T13:09:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18462,7 +18462,7 @@
     }
    ],
    "created": "2026-12-10T13:09:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18550,7 +18550,7 @@
     }
    ],
    "created": "2026-12-10T13:09:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18612,7 +18612,7 @@
     }
    ],
    "created": "2026-12-10T13:09:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18638,7 +18638,7 @@
     }
    ],
    "created": "2026-12-10T13:09:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22678,7 +22678,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T04:58:57Z",
+   "wave_at": "2026-12-11T05:09:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23441,12 +23441,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T00:28:50Z",
-   "story": "3186e5f93d",
-   "what": "মেইন পেজের পালা",
-   "why": "আইজেনকট শপথের প্রস্তুতি, নেতানিয়াহু সমর্থকদের বিক্ষোভ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-11T00:28:51Z",
    "story": "3186e5f93d",
@@ -24940,67 +24934,73 @@
    "story": "44205bc320",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-11T05:09:05Z",
+   "story": "88eec99c5f",
+   "what": "মেইন পেজের পালা",
+   "why": "তালেবান ফিরেছে পাঁচ বছর, পাকিস্তানের সঙ্গে শান্তি ফিরল না কেন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T05:00:17Z",
+   "t": "2026-12-11T05:10:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:00:33Z",
+   "t": "2026-12-11T05:10:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:00:49Z",
+   "t": "2026-12-11T05:10:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:01:05Z",
+   "t": "2026-12-11T05:11:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:01:21Z",
+   "t": "2026-12-11T05:11:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:01:37Z",
+   "t": "2026-12-11T05:11:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:01:53Z",
+   "t": "2026-12-11T05:12:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:02:09Z",
+   "t": "2026-12-11T05:12:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:02:25Z",
+   "t": "2026-12-11T05:12:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:02:41Z",
+   "t": "2026-12-11T05:12:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:02:57Z",
+   "t": "2026-12-11T05:13:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:03:13Z",
+   "t": "2026-12-11T05:13:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:03:29Z",
+   "t": "2026-12-11T05:13:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:03:45Z",
+   "t": "2026-12-11T05:13:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T05:04:01Z",
+   "t": "2026-12-11T05:14:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25205,7 +25205,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T05:08:58Z",
+ "main_next_at": "2026-12-11T05:19:05Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
