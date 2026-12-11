@@ -18325,7 +18325,8 @@
    },
    "held_at": "2026-12-11T02:03:50Z",
    "review_msg": 971,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 8"
+   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 8",
+   "reminded": true
   },
   "2605f09d29": {
    "id": "2605f09d29",
@@ -19032,7 +19033,7 @@
     }
    ],
    "created": "2026-12-10T15:40:17Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19333,7 +19334,7 @@
     }
    ],
    "created": "2026-12-10T17:41:03Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20321,7 +20322,7 @@
     }
    ],
    "created": "2026-12-10T18:41:21Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20621,7 +20622,7 @@
     }
    ],
    "created": "2026-12-10T19:41:35Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22730,7 +22731,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T03:56:18Z",
+   "wave_at": "2026-12-11T04:06:32Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23275,36 +23276,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-10T23:12:09Z",
-   "story": "50dcfea537",
-   "what": "queued",
-   "why": "পরীক্ষায় এআই দিয়ে নকল করলেই ১০ বছরের নিষেধাজ্ঞা | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-10T23:19:20Z",
-   "story": "0442bc552f",
-   "what": "মেইন পেজের পালা",
-   "why": "যুদ্ধ থামানো → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-10T23:29:32Z",
-   "story": "0442bc552f",
-   "what": "মেইন পেজের পালা",
-   "why": "যুদ্ধ থামানো → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-10T23:39:42Z",
-   "story": "0442bc552f",
-   "what": "মেইন পেজের পালা",
-   "why": "যুদ্ধ থামানো → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-10T23:42:22Z",
-   "story": "796e3daf0e",
-   "what": "queued",
-   "why": "ইউক্রেনের কেন্দ্রীয় ব্যাংকের গভর্নর পদত্যাগ | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-10T23:42:22Z",
    "story": "c586deca7a",
@@ -24774,13 +24745,39 @@
    "story": "59c548ce53",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-11T04:04:25Z",
+   "story": "091b8c1070",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-11T04:05:28Z",
+   "story": "6e9fac95e0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-11T04:06:31Z",
+   "story": "801b2fa91f",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-11T04:06:32Z",
+   "story": "88eec99c5f",
+   "what": "মেইন পেজের পালা",
+   "why": "তালেবান ফিরেছে পাঁচ বছর, পাকিস্তানের সঙ্গে শান্তি ফিরল না কেন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T04:09:09Z",
+   "story": "64d8e0168b",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-10T23:59:58Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-11T00:50:10Z",
    "m": "AI: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
@@ -24835,6 +24832,10 @@
   },
   {
    "t": "2026-12-11T03:56:18Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-11T04:06:32Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25038,7 +25039,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T04:06:18Z",
+ "main_next_at": "2026-12-11T04:16:32Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
