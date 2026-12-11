@@ -23692,7 +23692,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T07:05:33Z",
+   "wave_at": "2026-12-11T07:15:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24134,12 +24134,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T01:04:13Z",
-   "story": "091b8c1070",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম ৭ থেকে ১১ শব্দের সীমার মধ্যে নেই, শিরোনামে মাত্র ৬টি শব্দ রয়েছে এবং ক্রিয়ার পদ নিয়মমাফিক নয়।"
-  },
   {
    "t": "2026-12-11T01:04:14Z",
    "story": "091b8c1070",
@@ -25633,13 +25627,15 @@
    "story": "b5c3853671",
    "what": "মেইন পেজের পালা",
    "why": "সীমান্তে সতর্ক বিএনপি, এলাকায় মন্ত্রী-এমপিরা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T07:15:44Z",
+   "story": "b5c3853671",
+   "what": "মেইন পেজের পালা",
+   "why": "সীমান্তে সতর্ক বিএনপি, এলাকায় মন্ত্রী-এমপিরা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-11T06:44:38Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-11T06:44:55Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25694,6 +25690,10 @@
   },
   {
    "t": "2026-12-11T07:05:34Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-11T07:15:44Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25898,7 +25898,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T07:15:34Z",
+ "main_next_at": "2026-12-11T07:25:44Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
