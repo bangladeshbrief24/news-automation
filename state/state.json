@@ -19862,7 +19862,7 @@
     }
    ],
    "created": "2026-12-10T17:41:03Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20647,7 +20647,7 @@
     }
    ],
    "created": "2026-12-10T19:41:35Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22264,7 +22264,7 @@
     }
    ],
    "created": "2026-12-11T00:13:02Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22626,7 +22626,8 @@
    },
    "held_at": "2026-12-11T01:33:07Z",
    "review_msg": 950,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম 'খবর স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়' দেওয়া হয়েছে, যা ৭-১১ শব্দের সাংবাদিকতার মানসম্মত শিরোনাম নীতির পরিপন্থী।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম 'খবর স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়' দেওয়া হয়েছে, যা ৭-১১ শব্দের সাংবাদিকতার মানসম্মত শিরোনাম নীতির পরিপন্থী।",
+   "reminded": true
   },
   "0cd278b124": {
    "id": "0cd278b124",
@@ -22870,7 +22871,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T03:15:35Z",
+   "wave_at": "2026-12-11T03:25:42Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23415,30 +23416,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-10T21:58:25Z",
-   "story": "0442bc552f",
-   "what": "মেইন পেজের পালা",
-   "why": "যুদ্ধ থামানো → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-10T22:08:31Z",
-   "story": "0442bc552f",
-   "what": "মেইন পেজের পালা",
-   "why": "যুদ্ধ থামানো → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-10T22:12:07Z",
-   "story": "32128873bb",
-   "what": "queued",
-   "why": "মাদারীপুর জেলা মহিলা আওয়ামী লীগের সাধারণ সম্পাদক গ্রেপ্তার | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-10T22:12:07Z",
-   "story": "06471a2852",
-   "what": "queued",
-   "why": "রেকর্ড উষ্ণতায় প্রথম বার বৈশ্বিক তাপমাত্রা দুই ডিগ্রি ছাড়াল | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-10T22:12:07Z",
    "story": "25c52755c3",
@@ -24914,13 +24891,33 @@
    "story": "7ecb53d1f9",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-11T03:25:42Z",
+   "story": "88eec99c5f",
+   "what": "মেইন পেজের পালা",
+   "why": "তালেবান ফিরেছে পাঁচ বছর, পাকিস্তানের সঙ্গে শান্তি ফিরল না কেন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T03:26:29Z",
+   "story": "88e4f3631f",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-11T03:27:47Z",
+   "story": "9d3c6edc16",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-11T03:29:06Z",
+   "story": "3186e5f93d",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-10T23:59:10Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-10T23:59:26Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24975,6 +24972,10 @@
   },
   {
    "t": "2026-12-11T03:15:35Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-11T03:25:43Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25178,7 +25179,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T03:25:35Z",
+ "main_next_at": "2026-12-11T03:35:43Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
