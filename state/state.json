@@ -23741,7 +23741,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T13:52:49Z",
+   "wave_at": "2026-12-11T14:02:51Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24632,12 +24632,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T01:58:14Z",
-   "story": "2b5e42f335",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংশ্লিষ্টতার কারণে খবরটি স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয় (Rule 8: রাজনৈতিক সংঘর্ষ/অভিযোগ)"
-  },
   {
    "t": "2026-12-11T01:58:16Z",
    "story": "2b5e42f335",
@@ -26131,67 +26125,73 @@
    "story": "94b41bb20f",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T14:02:51Z",
+   "story": "94b41bb20f",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T13:54:09Z",
+   "t": "2026-12-11T14:03:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:54:25Z",
+   "t": "2026-12-11T14:03:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:54:40Z",
+   "t": "2026-12-11T14:04:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:54:56Z",
+   "t": "2026-12-11T14:04:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:55:12Z",
+   "t": "2026-12-11T14:04:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:55:28Z",
+   "t": "2026-12-11T14:04:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:55:44Z",
+   "t": "2026-12-11T14:05:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:55:59Z",
+   "t": "2026-12-11T14:05:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:56:15Z",
+   "t": "2026-12-11T14:05:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:56:31Z",
+   "t": "2026-12-11T14:06:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:56:47Z",
+   "t": "2026-12-11T14:06:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:57:02Z",
+   "t": "2026-12-11T14:06:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:57:18Z",
+   "t": "2026-12-11T14:06:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:57:34Z",
+   "t": "2026-12-11T14:07:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T13:57:50Z",
+   "t": "2026-12-11T14:07:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26396,7 +26396,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T14:02:50Z",
+ "main_next_at": "2026-12-11T14:12:52Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
