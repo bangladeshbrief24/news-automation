@@ -3960,7 +3960,9 @@
   "https://timestodaybd.com/details/নেতানিয়াহুর-বিদায়ের-পর-পদত্যাগ-করলেন-ইসরায়েলি-রাষ্ট্রদূত": "2026-12-11T21:21:25Z",
   "https://www.ittefaq.com.bd/825836/%E0%A6%89%E0%A6%87%E0%A6%B2%E0%A6%B8-%E0%A6%B2%E0%A6%BF%E0%A6%9F%E0%A6%B2-%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%81%E0%A6%B2-%E0%A7%A8%E0%A7%AA%E0%A7%AC-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%87-%E0%A6%85%E0%A6%AC%E0%A7%88%E0%A6%A7": "2026-12-11T21:51:19Z",
   "https://www.prothomalo.com/world/usa/czqrnpulo1": "2026-12-11T22:21:22Z",
-  "https://www.ittefaq.com.bd/825834/%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%C2%A0%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%A4": "2026-12-11T22:21:23Z"
+  "https://www.ittefaq.com.bd/825834/%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%C2%A0%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%A4": "2026-12-11T22:21:23Z",
+  "https://www.prothomalo.com/world/europe/eca7tdaaw7": "2026-12-11T22:52:13Z",
+  "https://www.npbnews.com/religion-news/islam/65200": "2026-12-11T22:52:21Z"
  },
  "candidates": {
   "91643838aa": {
@@ -21451,7 +21453,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T22:35:40Z",
+   "wave_at": "2026-12-11T22:45:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23670,6 +23672,60 @@
    "n_sources": 1,
    "event_ref": "9363d75bc8",
    "event_link": "related"
+  },
+  "3aef55f9af": {
+   "id": "3aef55f9af",
+   "event": "ইউক্রেনে রুশ হামলা",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/europe/eca7tdaaw7",
+     "title": "ইউক্রেনে রুশ হামলায় নিহত ২৯, বাসেও আঘাত",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-11/vschjyqo/ukraine-bbc.avif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-11T22:52:33Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "58f4e2fe81": {
+   "id": "58f4e2fe81",
+   "event": "আজকের নামাজের সময়সূচি",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 2,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/religion-news/islam/65200",
+     "title": "আজকের নামাজের সময়সূচি",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-11T22:52:33Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "15d47522aa",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23824,8 +23880,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-11",
-   "req": 5,
-   "tok": 46176,
+   "req": 6,
+   "tok": 55410,
    "cool_until": "2026-12-11T20:20:34Z"
   },
   "zai-glm-flash": {
@@ -23847,7 +23903,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-11T22:21:20Z",
+ "last_scan": "2026-12-11T22:51:21Z",
  "last_global_post": "2026-12-11T02:14:45Z",
  "pending_msgs": {
   "151": {
@@ -23893,30 +23949,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T06:17:58Z",
-   "story": "5179135457",
-   "what": "queued",
-   "why": "রাজধানীর বাজারে ব্রয়লারের চেয়ে বেশি দামে বিক্রি হচ্ছে পাঙ্গাস মাছ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-11T06:17:58Z",
-   "story": "87775325a9",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 95772092bc, মিল 0.46): ত্যাগের বেলায় জনগণ, ভোগের বেলায় পরিবার—এ রাজনীতি আর কত দিন?"
-  },
-  {
-   "t": "2026-12-11T06:17:58Z",
-   "story": "87775325a9",
-   "what": "queued",
-   "why": "ত্যাগের বেলায় জনগণ, ভোগের বেলায় পরিবার—এ রাজনীতি আর কত দিন? | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-11T06:17:58Z",
-   "story": "2cacd28ca7",
-   "what": "queued",
-   "why": "শেখ হাসিনাকে যেকোনো অঙ্গরাজ্যের মুখ্যমন্ত্রী বানিয়ে দিতে পারে ভারত: রাশেদ খাঁন | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-11T06:17:58Z",
    "story": "d1ec48d79b",
@@ -25392,67 +25424,91 @@
    "story": "94b41bb20f",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T22:45:47Z",
+   "story": "94b41bb20f",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T22:52:33Z",
+   "story": "3aef55f9af",
+   "what": "queued",
+   "why": "ইউক্রেনে রুশ হামলা | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-11T22:52:33Z",
+   "story": "58f4e2fe81",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 15d47522aa, মিল 0.42): আজকের নামাজের সময়সূচি"
+  },
+  {
+   "t": "2026-12-11T22:52:33Z",
+   "story": "58f4e2fe81",
+   "what": "বাদ",
+   "why": "রাশিফল/প্রচারমূলক"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T22:38:20Z",
+   "t": "2026-12-11T22:47:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:38:36Z",
+   "t": "2026-12-11T22:47:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:38:52Z",
+   "t": "2026-12-11T22:48:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:39:08Z",
+   "t": "2026-12-11T22:48:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:39:24Z",
+   "t": "2026-12-11T22:48:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:39:39Z",
+   "t": "2026-12-11T22:48:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:39:55Z",
+   "t": "2026-12-11T22:49:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:40:11Z",
+   "t": "2026-12-11T22:49:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:40:27Z",
+   "t": "2026-12-11T22:49:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:40:43Z",
+   "t": "2026-12-11T22:50:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:40:59Z",
+   "t": "2026-12-11T22:50:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:41:15Z",
+   "t": "2026-12-11T22:50:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:41:30Z",
+   "t": "2026-12-11T22:50:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:41:46Z",
+   "t": "2026-12-11T22:51:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:42:03Z",
+   "t": "2026-12-11T22:51:21Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25483,8 +25539,7 @@
    "homepage": true,
    "retry_at": "2026-12-12T14:20:30Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/",
-  "purbanchal": "https://purbanchal.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -25657,7 +25712,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T22:45:41Z",
+ "main_next_at": "2026-12-11T22:55:48Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
@@ -32631,6 +32686,21 @@
    "created": "2026-12-11T22:21:45Z",
    "urls": [
     "https://www.ittefaq.com.bd/825834/%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%C2%A0%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%A4"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "3aef55f9af": {
+   "tokens": [
+    "ইউক",
+    "মল"
+   ],
+   "headline": "ইউক্রেনে রুশ হামলা",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "created": "2026-12-11T22:52:33Z",
+   "urls": [
+    "https://www.prothomalo.com/world/europe/eca7tdaaw7"
    ],
    "updates": [],
    "status": "seen"
