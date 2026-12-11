@@ -13284,32 +13284,6 @@
   }
  },
  "stories": {
-  "1c5918292c": {
-   "id": "1c5918292c",
-   "event": "মাদক স্পট পরিচালনা ও সরবরাহে যুক্ত 'ভাবি গ্রুপ'র বিরুদ্ধে অভিযোগ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825516/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%93-%E0%A6%B8%E0%A6%B0%E0%A6%AC%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E2%80%98%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%AA%E2%80%99",
-     "title": "মাদক স্পট পরিচালনা ও সরবরাহে যুক্ত ‘ভাবি গ্রুপ’",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-09T22:54:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "2dee1238ca": {
    "id": "2dee1238ca",
    "event": "চেয়ারম্যানশূন্য কমিশনে দেড় সহস্রাধিক অভিযোগ নিষ্পত্তির অপেক্ষায়",
@@ -21453,7 +21427,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T22:45:47Z",
+   "wave_at": "2026-12-11T22:56:03Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23952,12 +23926,6 @@
   {
    "t": "2026-12-11T06:17:58Z",
    "story": "d1ec48d79b",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা c32d94db38, মিল 0.44): হারামাইনে আজ জুমার নামাজ পড়াবেন যারা"
-  },
-  {
-   "t": "2026-12-11T06:17:58Z",
-   "story": "d1ec48d79b",
    "what": "queued",
    "why": "হারামাইনে আজ জুমার নামাজ পড়াবেন যারা | সূত্র 1 | স্কোর 4"
   },
@@ -25448,67 +25416,73 @@
    "story": "58f4e2fe81",
    "what": "বাদ",
    "why": "রাশিফল/প্রচারমূলক"
+  },
+  {
+   "t": "2026-12-11T22:56:03Z",
+   "story": "94b41bb20f",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T22:47:39Z",
+   "t": "2026-12-11T22:58:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:47:55Z",
+   "t": "2026-12-11T22:59:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:48:11Z",
+   "t": "2026-12-11T22:59:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:48:26Z",
+   "t": "2026-12-11T22:59:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:48:42Z",
+   "t": "2026-12-11T23:00:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:48:58Z",
+   "t": "2026-12-11T23:00:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:49:14Z",
+   "t": "2026-12-11T23:00:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:49:30Z",
+   "t": "2026-12-11T23:00:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:49:46Z",
+   "t": "2026-12-11T23:01:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:50:02Z",
+   "t": "2026-12-11T23:01:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:50:17Z",
+   "t": "2026-12-11T23:01:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:50:33Z",
+   "t": "2026-12-11T23:01:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:50:49Z",
+   "t": "2026-12-11T23:02:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:51:05Z",
+   "t": "2026-12-11T23:02:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T22:51:21Z",
+   "t": "2026-12-11T23:02:40Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25712,7 +25686,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T22:55:48Z",
+ "main_next_at": "2026-12-11T23:06:04Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
