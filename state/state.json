@@ -22311,7 +22311,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T18:59:35Z",
+   "wave_at": "2026-12-11T19:12:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24265,8 +24265,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-11",
-   "req": 20,
-   "tok": 95779,
+   "req": 25,
+   "tok": 124261,
    "cool_until": "2026-12-11T18:55:28Z"
   },
   "cloudflare-llama70b": {
@@ -24340,12 +24340,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T04:26:49Z",
-   "story": "88eec99c5f",
-   "what": "মেইন পেজের পালা",
-   "why": "তালেবান ফিরেছে পাঁচ বছর, পাকিস্তানের সঙ্গে শান্তি ফিরল না কেন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-11T04:33:20Z",
    "story": "5da0a5953f",
@@ -25839,68 +25833,74 @@
    "story": "6d8a13074e",
    "what": "অনুমতির জন্য আটকানো",
    "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় ঘটনাকাল ‘বুধবার’ উল্লেখ করা হয়েছে, অথচ সূত্রে ‘গতকাল বৃহস্পতিবার’ বলা হয়েছে; খসড়ায় ‘দিবাগত রাত দেড়টার পরে’ উল্লেখ আছে, সূত্রে ‘দেড়টার পর’ মাত্র; খসড়ায় ‘কোনো ব্যক্তি আহত হয়েছে বলে কোনো তথ্য পাওয়া যায়নি’ বলা হয়েছে, সূত্রে আহতের কোনো উল্লেখ নেই; খসড়ায় ‘স্থান"
+  },
+  {
+   "t": "2026-12-11T19:12:00Z",
+   "story": "94b41bb20f",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T18:55:08Z",
+   "t": "2026-12-11T19:16:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:55:24Z",
+   "t": "2026-12-11T19:17:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:56:12Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:17:25Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:56:53Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:17:41Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:57:37Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:17:56Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:58:07Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:18:12Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:58:53Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:18:28Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:59:35Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:18:43Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T19:01:35Z",
-   "m": "AI: cloudflare-gptoss-120b: HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=120)"
+   "t": "2026-12-11T19:18:59Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T19:02:22Z",
-   "m": "reviews: 'list' object has no attribute 'get'"
+   "t": "2026-12-11T19:19:14Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T19:03:06Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:19:30Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T19:03:45Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:19:47Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T19:05:03Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:20:02Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T19:07:25Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:20:18Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T19:10:01Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-11T19:20:34Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -26104,7 +26104,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T19:11:35Z",
+ "main_next_at": "2026-12-11T19:22:23Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
