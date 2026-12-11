@@ -21703,7 +21703,7 @@
     }
    ],
    "created": "2026-12-11T01:16:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21822,7 +21822,7 @@
     }
    ],
    "created": "2026-12-11T01:16:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21848,7 +21848,7 @@
     }
    ],
    "created": "2026-12-11T01:16:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21874,7 +21874,7 @@
     }
    ],
    "created": "2026-12-11T01:16:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23831,7 +23831,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T17:08:14Z",
+   "wave_at": "2026-12-11T17:18:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25096,12 +25096,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T02:16:52Z",
-   "story": "93e31164f9",
-   "what": "queued",
-   "why": "ডান হাতের কবজি নেই, বাঁ হাতে কুড়াল চালিয়ে সংসার চালান শেরাজুল | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-11T02:16:52Z",
    "story": "3603582dc4",
@@ -26595,67 +26589,73 @@
    "story": "94b41bb20f",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T17:18:25Z",
+   "story": "94b41bb20f",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T17:06:07Z",
+   "t": "2026-12-11T17:16:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:06:23Z",
+   "t": "2026-12-11T17:16:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:06:39Z",
+   "t": "2026-12-11T17:16:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:06:55Z",
+   "t": "2026-12-11T17:17:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:07:11Z",
+   "t": "2026-12-11T17:17:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:07:27Z",
+   "t": "2026-12-11T17:17:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:07:42Z",
+   "t": "2026-12-11T17:17:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:07:58Z",
+   "t": "2026-12-11T17:18:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:08:14Z",
+   "t": "2026-12-11T17:18:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:08:15Z",
+   "t": "2026-12-11T17:18:25Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:08:31Z",
+   "t": "2026-12-11T17:18:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:08:47Z",
+   "t": "2026-12-11T17:18:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:09:03Z",
+   "t": "2026-12-11T17:19:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:09:19Z",
+   "t": "2026-12-11T17:19:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T17:09:35Z",
+   "t": "2026-12-11T17:19:45Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26860,7 +26860,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T17:18:15Z",
+ "main_next_at": "2026-12-11T17:28:25Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
