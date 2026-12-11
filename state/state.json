@@ -21412,7 +21412,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21438,7 +21438,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21464,7 +21464,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21490,7 +21490,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21516,7 +21516,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21548,7 +21548,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21574,7 +21574,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21600,7 +21600,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21626,7 +21626,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21652,7 +21652,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21678,7 +21678,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21704,7 +21704,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21732,7 +21732,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21758,7 +21758,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21850,7 +21850,7 @@
     }
    ],
    "created": "2026-12-11T02:16:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23167,7 +23167,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-11T18:08:58Z",
+   "wave_at": "2026-12-11T18:19:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24783,12 +24783,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-11T03:19:41Z",
-   "story": "06471a2852",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
    "t": "2026-12-11T03:19:42Z",
    "story": "796e3daf0e",
    "what": "মেয়াদ শেষ",
@@ -26281,67 +26275,73 @@
    "story": "94b41bb20f",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-11T18:19:08Z",
+   "story": "94b41bb20f",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-11T18:06:51Z",
+   "t": "2026-12-11T18:15:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:07:07Z",
+   "t": "2026-12-11T18:16:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:07:23Z",
+   "t": "2026-12-11T18:16:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:07:38Z",
+   "t": "2026-12-11T18:16:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:07:54Z",
+   "t": "2026-12-11T18:17:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:08:10Z",
+   "t": "2026-12-11T18:17:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:08:26Z",
+   "t": "2026-12-11T18:17:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:08:42Z",
+   "t": "2026-12-11T18:17:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:08:58Z",
+   "t": "2026-12-11T18:18:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:08:59Z",
+   "t": "2026-12-11T18:18:20Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-11T18:18:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-11T18:18:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-11T18:19:08Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-11T18:19:09Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-11T18:09:15Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-11T18:09:30Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-11T18:09:46Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-11T18:10:02Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-11T18:10:18Z",
+   "t": "2026-12-11T18:19:25Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26546,7 +26546,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-11T18:18:59Z",
+ "main_next_at": "2026-12-11T18:29:09Z",
  "main_last_at": "2026-12-11T01:21:39Z",
  "regional": [],
  "regional_next_at": "2026-12-11T02:23:41Z",
