@@ -24426,7 +24426,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T05:24:45Z",
+   "wave_at": "2026-12-12T05:34:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25476,12 +25476,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T01:48:07Z",
-   "story": "c3168b60ef",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-12T01:48:16Z",
    "story": "c3168b60ef",
@@ -26975,13 +26969,15 @@
    "story": "9b7b660f1e",
    "what": "queued",
    "why": "কোনালের নতুন গানে তমা মির্জা, মুক্তির তারিখ ঘোষণা | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-12T05:34:48Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T03:13:18Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
-  },
   {
    "t": "2026-12-12T03:23:32Z",
    "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
@@ -27036,6 +27032,10 @@
   },
   {
    "t": "2026-12-12T05:24:45Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T05:34:48Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27267,7 +27267,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T05:34:45Z",
+ "main_next_at": "2026-12-12T05:44:48Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
