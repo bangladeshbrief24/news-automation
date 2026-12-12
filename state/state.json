@@ -21335,7 +21335,8 @@
    "created": "2026-12-11T09:18:51Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_907.html",
    "n_sources": 1,
@@ -21392,7 +21393,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797037550/bb24/card-1797037550.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152877949085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152877949085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122132402840692424"
    },
    "ig": {
     "main": "ok"
@@ -24248,7 +24250,7 @@
    "day": "2026-12-12",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-12T01:06:22Z"
+   "cool_until": "2026-12-12T01:19:35Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24282,8 +24284,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-12",
-   "req": 7,
-   "tok": 9476,
+   "req": 8,
+   "tok": 10844,
    "cool_until": null
   },
   "cohere-command": {
@@ -24294,7 +24296,7 @@
   }
  },
  "last_scan": "2026-12-12T00:54:02Z",
- "last_global_post": "2026-12-12T01:06:16Z",
+ "last_global_post": "2026-12-12T01:14:50Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24339,18 +24341,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-11T09:49:08Z",
-   "story": "7b18852ac1",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 885b12f66b, মিল 0.42): স্বর্ণের বাজারে বড় ধস, ক্রেতাদের জন্য সুখবর"
-  },
-  {
-   "t": "2026-12-11T09:49:08Z",
-   "story": "7b18852ac1",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): স্বর্ণের বাজারে বড় ধস, ক্রেতাদের জন্য সুখবর"
-  },
   {
    "t": "2026-12-11T09:49:08Z",
    "story": "fb02ba1eb7",
@@ -25838,6 +25828,18 @@
    "story": "c3168b60ef",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_907.html"
+  },
+  {
+   "t": "2026-12-12T01:14:36Z",
+   "story": "c3168b60ef",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-12T01:14:49Z",
+   "story": "c3168b60ef",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_907.html"
   }
  ],
  "errors": [
@@ -26018,7 +26020,8 @@
    "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার",
    "চট্টগ্রামে গণমাধ্যমের নিবন্ধন ও ওয়েজ বোর্ড নিয়ে তথ্য প্রতিমন্ত্রীর বক্তব্য",
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা",
-   "খুলনায় আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে নতুন পরিকল্পনা গৃহীত হবে"
+   "খুলনায় আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে নতুন পরিকল্পনা গৃহীত হবে",
+   "কাদেন-নানকরা বাংলাদেশে পা রাখলে জনতা ফাঁসিতে ঝোলাবে বলে রাশেদ খাঁনের মন্তব্য"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26117,10 +26120,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_907.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "national"
-    },
-    {
      "page": "dhaka",
      "kind": "national"
     },
@@ -26145,16 +26144,18 @@
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-12T01:06:16Z",
-   "last_at": null,
+   "last_at": "2026-12-12T01:14:50Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-12T01:14:34Z",
+ "regional_next_at": "2026-12-12T01:22:51Z",
  "regional_stats": {
   "done": 28,
   "failed": 0,
