@@ -21097,7 +21097,7 @@
     }
    ],
    "created": "2026-12-11T18:20:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21216,7 +21216,7 @@
     }
    ],
    "created": "2026-12-11T18:20:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24103,7 +24103,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T10:08:35Z",
+   "wave_at": "2026-12-12T10:18:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25189,12 +25189,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T02:13:33Z",
-   "story": "559b0ecfac",
-   "what": "মেইন পেজের পালা",
-   "why": "উইলস লিটল ফ্লাওয়ার স্কুলের ২৪৬ শিক্ষক অবৈধ → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-12T02:13:34Z",
    "story": "559b0ecfac",
@@ -26688,67 +26682,73 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T10:18:43Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T10:09:57Z",
+   "t": "2026-12-12T10:19:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:10:14Z",
+   "t": "2026-12-12T10:19:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:10:30Z",
+   "t": "2026-12-12T10:19:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:10:46Z",
+   "t": "2026-12-12T10:20:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:11:03Z",
+   "t": "2026-12-12T10:20:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:11:19Z",
+   "t": "2026-12-12T10:20:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:11:36Z",
+   "t": "2026-12-12T10:20:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:11:52Z",
+   "t": "2026-12-12T10:21:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:12:09Z",
+   "t": "2026-12-12T10:21:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:12:26Z",
+   "t": "2026-12-12T10:21:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:12:42Z",
+   "t": "2026-12-12T10:22:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:12:59Z",
+   "t": "2026-12-12T10:22:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:13:15Z",
+   "t": "2026-12-12T10:22:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:13:31Z",
+   "t": "2026-12-12T10:22:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:13:48Z",
+   "t": "2026-12-12T10:23:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26980,7 +26980,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T10:18:35Z",
+ "main_next_at": "2026-12-12T10:28:43Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
