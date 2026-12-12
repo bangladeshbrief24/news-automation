@@ -13048,285 +13048,6 @@
   }
  },
  "stories": {
-  "8e4d39a930": {
-   "id": "8e4d39a930",
-   "event": "পিসিওএস রোগ",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/lj5i24zbfd",
-     "title": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–০৫ | নুভিস্তা ফার্মা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-10/r3lcf8on/EP-05.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T18:11:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "f4d4bdbf06": {
-   "id": "f4d4bdbf06",
-   "event": "জিম্মি মুক্তি",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/zqjhyidu2d",
-     "title": "জিম্মিরা সুস্থ আছেন, ছেড়ে দেওয়ার বিষয়ে ইতিবাচক কেএনএফ: মধ্যস্থতাকারী ও অন্যান্য খবর",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-10/vg3ju6st/AUDIO-NEWS-THUMB-UP.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T18:11:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "held_at": "2026-12-10T18:11:23Z",
-   "review_msg": 916,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "2268378d1d": {
-   "id": "2268378d1d",
-   "event": "বিনিয়োগ পরিষদ",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/industry/anffhdjffb",
-     "title": "ইনভেস্ট বাংলাদেশের পর্ষদে যুক্ত হলেন বিশিষ্ট চার ব্যবসায়ী",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-10/5m9om1ed/Untitled-11.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T18:11:06Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "fc5234a12d": {
-   "id": "fc5234a12d",
-   "event": "অসংক্রামক রোগ",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825668/%E0%A6%B6%E0%A6%B9%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%9B%E0%A7%87-%E0%A6%85%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%95-%E0%A6%B0%E0%A7%8B%E0%A6%97-%E0%A6%9A%E0%A6%BE%E0%A6%87-%E0%A6%AC%E0%A6%B9%E0%A7%81%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A6%AD%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%95",
-     "title": "শহরে বাড়ছে অসংক্রামক রোগ, চাই বহুখাতভিত্তিক উদ্যোগ: অ্যাডভোকেসি সংলাপে বক্তারা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T18:11:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "59cc39eeac": {
-   "id": "59cc39eeac",
-   "event": "মস্কোতে এফবিআই প্রধানের সফর",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825667/%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%8B%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%AB%E0%A6%AC%E0%A6%BF%E0%A6%86%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B6-%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0",
-     "title": "মস্কোয় যুক্তরাষ্ট্রের এফবিআই প্রধান কাশ প্যাটেলের গোপন সফর",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T18:11:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "held_at": "2026-12-10T18:11:40Z",
-   "review_msg": 917,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "07e56f89c7": {
-   "id": "07e56f89c7",
-   "event": "তামিমের সেঞ্চুরি",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3989191",
-     "title": "তানজিদের রেকর্ডগড়া সেঞ্চুরিতে দুইশ ছাড়ানো পুঁজি বাংলাদেশের",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T18:11:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "8d6c65bab4": {
-   "id": "8d6c65bab4",
-   "event": "ইসলামী আন্দোলন নেতা পদত্যাগ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ইসলামী-আন্দোলন-ছাড়লেন-সাবেক-এমপি-শাহীন",
-     "title": "ইসলামী আন্দোলন ছাড়লেন সাবেক এমপি শাহীন",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/99aa0715-676d-4650-8766-a0f4869169e4-YlWdww.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T18:11:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "263e3427d1",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "draft": {
-    "headline": "ইশ্বরগঞ্জের কাকনহাটি গ্রামে শাহীন ইসলামিক আন্দোলন ত্যাগে সরে দাঁড়ালেন",
-    "highlights": [
-     "ইশ্বরগঞ্জের কাকনহাটি গ্রামে",
-     "ইসলামিক আন্দোলন ত্যাগে সরে দাঁড়ালেন"
-    ],
-    "paragraphs": [
-     "শাহ নূরুল কবীর শাহীন, যিনি পূর্বে বিএনপি থেকে ইসলামিক আন্দোলনে যোগ দেন, বৃহস্পতিবার (১০ ডিসেম্বর) সন্ধ্যায় ইশ্বরগঞ্জের কাকনহাটি গ্রামে নিজের বাড়িতে সংবাদ সম্মেলন করে ইসলামিক আন্দোলন বাংলাদেশ থেকে সরে দাঁড়ানোর ঘোষণা দেন।",
-     "সম্মেলনে তিনি জানিয়ে বলেন, তিনি এখন কোনো রাজনৈতিক দলের সঙ্গে যুক্ত না থেকে সাধারণ নাগরিক হিসেবে থাকতে চান এবং ভবিষ্যৎ পরিকল্পনা সম্পর্কে কোনো নির্দিষ্ট উত্তর দিতে পারছেন না।",
-     "শাহীন দীর্ঘদিনের অসুস্থতার কথা উল্লেখ করে জানান, ত্রয়োদশ জাতীয় সংসদ নির্বাচনের পর থেকে শারীরিক সমস্যায় ভুগছিলেন, তবে বর্তমানে আগের চেয়ে সুস্থ বোধ করছেন।",
-     "তিনি ২০০১ থেকে ২০০৬ পর্যন্ত সংসদ সদস্য হিসেবে দায়িত্ব পালন করেন এবং ২০২৫ পর্যন্ত বিএনপির সঙ্গে যুক্ত ছিলেন; ২০২৫ সালের ২৮ ডিসেম্বর তিনি দল ত্যাগ করে ইসলামিক আন্দোলনে যোগ দেন।",
-     "বিএনপি মনোনয়নে ২০০১ সালের জাতীয় সংসদ নির্বাচনে তিনি সংসদ সদস্য নির্বাচিত হন, তবে ত্রয়োদশ নির্বাচনে মনোনয়ন না পেয়ে ইসলামিক আন্দোলনে যোগ দেন।",
-     "সংবাদ সম্মেলনে উপস্থিত ছিলেন উপজেলাভিত্তিক বিভিন্ন ইউনিয়ন ও এলাকার কর্মী-সমর্থক, যারা তার রাজনৈতিক ভবিষ্যৎ সম্পর্কে প্রশ্ন তুলেছিলেন।",
-     "শাহীন বলেন, ‘রাজনীতিতে শেষ কথা বলতে কিছু নেই’; তিনি ৪৩ বছর বিএনপিতে যুক্ত থাকার পর সম্পূর্ণভাবে দল থেকে বিচ্ছিন্ন হওয়ার সিদ্ধান্ত নিয়েছেন।",
-     "এখন পর্যন্ত তিনি কোনো রাজনৈতিক দলের সঙ্গে যুক্ত না থেকে ব্যক্তিগত জীবনে মনোযোগ দিতে চান এবং তার ভবিষ্যৎ পরিকল্পনা সম্পর্কে কোনো স্পষ্ট মন্তব্য করেননি।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#ইশ্বরগঞ্জ",
-     "#ইসলামিকআন্দোলন"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-11T00:10:22Z",
-   "review_msg": 924,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় ২০২৫ সালের ২৮ ডিসেম্বর তিনি দল ত্যাগ করে ইসলামিক আন্দোলনে যোগ দেন বলে ভুল তথ্য রয়েছে; সূত্রে এই তারিখে তিনি ইসলামী আন্দোলন ত্যাগের ঘোষণা দেন, না যে তাতে যোগ দেন।; খসড়ায় 'ইশ্বরগঞ্জের কাকনহাটি গ্রামে' লেখা হয়েছে, তবে শিরোন্যে 'ইশ্বরগঞ্জের' শব্দটি 'ইশ্বরগঞ্জের' হিসেবে বানান ভুল রয়েছে।",
-   "reminded": true
-  },
-  "554c9c7d46": {
-   "id": "554c9c7d46",
-   "event": "নতুন প্রজন্মের ভবিষ্যৎ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বাংলাদেশ-কত-দূর-এগিয়ে-যাবে-তা-নির্ভর-করছে-নতুন-প্রজন্মের-ওপর",
-     "title": "বাংলাদেশ কত দূর এগিয়ে যাবে, তা নির্ভর করছে নতুন প্রজন্মের ওপর",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b9b0399c-5442-4b54-9854-696902118759-4DsiAg.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T18:11:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "2f38728b0e": {
-   "id": "2f38728b0e",
-   "event": "সহকারী সচিব পদোন্নতি",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/সহকারী-সচিব-পদে-পদোন্নতি-পেলেন-৪০-কর্মকর্তা",
-     "title": "সহকারী সচিব পদে পদোন্নতি পেলেন ৪০ কর্মকর্তা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/76821eb3-9e67-40e1-bc7c-640331f9c130-Z1dWUi.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T18:11:06Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "02ba990a8a": {
    "id": "02ba990a8a",
    "event": "কবরস্থানের এক সেলফি",
@@ -22737,7 +22458,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T18:00:11Z",
+   "wave_at": "2026-12-12T18:10:18Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25179,12 +24900,6 @@
  "decisions": [
   {
    "t": "2026-12-12T02:58:05Z",
-   "story": "4ab1231124",
-   "what": "queued",
-   "why": "ঢাকার বাতাস | সূত্র 1 | স্কোর 9"
-  },
-  {
-   "t": "2026-12-12T02:58:05Z",
    "story": "671b95ef1d",
    "what": "needs_review",
    "why": "কারাগারে শিশুর মৃত্যু | সূত্র 1 | স্কোর 8"
@@ -26676,67 +26391,73 @@
    "story": "85de092437",
    "what": "queued",
    "why": "পাঠদান বাদ দিয়ে নেতা হতে চাওয়া শিক্ষকদের বিরুদ্ধে আইনি ব্যবস্থা | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-12T18:10:18Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T18:05:54Z",
+   "t": "2026-12-12T18:16:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:06:10Z",
+   "t": "2026-12-12T18:16:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:06:26Z",
+   "t": "2026-12-12T18:16:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:06:43Z",
+   "t": "2026-12-12T18:16:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:06:59Z",
+   "t": "2026-12-12T18:17:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:07:15Z",
+   "t": "2026-12-12T18:17:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:07:31Z",
+   "t": "2026-12-12T18:17:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:07:48Z",
+   "t": "2026-12-12T18:17:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:08:06Z",
+   "t": "2026-12-12T18:18:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:08:23Z",
+   "t": "2026-12-12T18:18:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:08:39Z",
+   "t": "2026-12-12T18:18:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:08:55Z",
+   "t": "2026-12-12T18:19:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:09:11Z",
+   "t": "2026-12-12T18:19:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:09:28Z",
+   "t": "2026-12-12T18:19:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:09:44Z",
+   "t": "2026-12-12T18:19:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26967,7 +26688,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T18:10:11Z",
+ "main_next_at": "2026-12-12T18:20:18Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
