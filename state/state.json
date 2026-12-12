@@ -3693,7 +3693,11 @@
   "https://www.prothomalo.com/bangladesh/capital/niy0jejgzw": "2026-12-12T18:02:24Z",
   "https://www.ittefaq.com.bd/825991/%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%8B%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A6%81%E2%80%99%E0%A6%B8%E0%A6%BF-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE": "2026-12-12T18:02:27Z",
   "https://bangla.thedailystar.net/sports/cricket/news-3989676": "2026-12-12T18:02:27Z",
-  "https://www.dhakapost.com/sports/504866": "2026-12-12T18:02:31Z"
+  "https://www.dhakapost.com/sports/504866": "2026-12-12T18:02:31Z",
+  "https://www.prothomalo.com/bangladesh/district/ue1ou1tuh1": "2026-12-12T18:37:28Z",
+  "https://www.prothomalo.com/bangladesh/crime/3ie0rk3hc7": "2026-12-12T18:37:28Z",
+  "https://www.ittefaq.com.bd/825992/%E0%A6%87%E0%A7%9F%E0%A7%87%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AB%E0%A7%AB": "2026-12-12T18:37:29Z",
+  "https://www.dhakapost.com/national/504867": "2026-12-12T18:37:34Z"
  },
  "candidates": {
   "0a92368586": {
@@ -22458,7 +22462,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T18:20:27Z",
+   "wave_at": "2026-12-12T18:30:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24675,6 +24679,88 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "d5841feff0": {
+   "id": "d5841feff0",
+   "event": "অচেনা নম্বর থেকে কল এলেই বুক ধড়ফড় করে, মনে হয় এই বুঝি খবর এল",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/ue1ou1tuh1",
+     "title": "‘অচেনা নম্বর থেকে কল এলেই বুক ধড়ফড় করে, মনে হয় এই বুঝি খবর এল’",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-12/vzlg7a0e/WhatsApp-Image-2026-12-12-at-11.47.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-12T18:37:40Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "9f9d97f232",
+   "event_link": "related"
+  },
+  "cefab43ac4": {
+   "id": "cefab43ac4",
+   "event": "রাজধানীর পাঁচ এলাকায় রাতে ককটেল বিস্ফোরণ",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/3ie0rk3hc7",
+     "title": "রাজধানীর পাঁচ এলাকায় রাতে ককটেল বিস্ফোরণ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-12/p87rht44/00-5.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-12T18:37:40Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "e58af0673b",
+   "event_link": "related"
+  },
+  "4e0b9920da": {
+   "id": "4e0b9920da",
+   "event": "ডব্লিউএইচওর ভোট নিশ্চিত করতে চায় মালদ্বীপ, বাংলাদেশের চাওয়া কী তিন দিনের সফরে রোববার (১৩ ডিসেম্বর) বিকেলে ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট মোহামেদ মুইজ্জু। পরদিন প্রধানমন্ত্রী তারেক রহমানের সঙ্গে",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/504867",
+     "title": "ডব্লিউএইচওর ভোট নিশ্চিত করতে চায় মালদ্বীপ, বাংলাদেশের চাওয়া কী তিন দিনের সফরে রোববার (১৩ ডিসেম্বর) বিকেলে ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট মোহামেদ মুইজ্জু। পরদিন প্রধানমন্ত্রী তারেক রহমানের সঙ্গে দ্বিপক্ষীয় বৈঠক...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-12T18:37:40Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -24793,8 +24879,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-12",
-   "req": 31,
-   "tok": 155706,
+   "req": 32,
+   "tok": 159205,
    "cool_until": null
   },
   "groq-qwen": {
@@ -24852,7 +24938,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-12T18:01:32Z",
+ "last_scan": "2026-12-12T18:31:45Z",
  "last_global_post": "2026-12-12T03:39:16Z",
  "pending_msgs": {
   "151": {
@@ -24898,42 +24984,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T02:58:05Z",
-   "story": "7e37ad09ff",
-   "what": "queued",
-   "why": "একটি কম্বল | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-12T02:58:05Z",
-   "story": "fb2a895700",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা e3ab3866b4, মিল 0.67): ব্রুনাই যাওয়ার সুযোগ"
-  },
-  {
-   "t": "2026-12-12T02:58:05Z",
-   "story": "e8bf49ec3c",
-   "what": "queued",
-   "why": "ভারত-বাংলাদেশ ইস্যুতে পাকিস্তান-চীনের বৈঠক | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-12T02:58:05Z",
-   "story": "616c049b9f",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 6da0285d03, মিল 0.67): বাংলাদেশের বাঁচা-মরার ম্যাচ"
-  },
-  {
-   "t": "2026-12-12T02:58:05Z",
-   "story": "d4f5e4efb7",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 9b8a0eaa78, মিল 0.70): ঢাকার শীত ও আবহাওয়া"
-  },
-  {
-   "t": "2026-12-12T02:58:05Z",
-   "story": "4ab1231124",
-   "what": "মেইন পেজের পালা",
-   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
-  },
   {
    "t": "2026-12-12T02:59:17Z",
    "story": "eef2493fbf",
@@ -26397,67 +26447,103 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T18:30:40Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T18:37:40Z",
+   "story": "d5841feff0",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 9f9d97f232, মিল 0.43): অচেনা নম্বর থেকে কল এলেই বুক ধড়ফড় করে, মনে হয় এই বুঝি খবর এল"
+  },
+  {
+   "t": "2026-12-12T18:37:40Z",
+   "story": "d5841feff0",
+   "what": "queued",
+   "why": "অচেনা নম্বর থেকে কল এলেই বুক ধড়ফড় করে, মনে হয় এই বুঝি খবর এল | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-12T18:37:40Z",
+   "story": "cefab43ac4",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা e58af0673b, মিল 0.53): রাজধানীর পাঁচ এলাকায় রাতে ককটেল বিস্ফোরণ"
+  },
+  {
+   "t": "2026-12-12T18:37:40Z",
+   "story": "cefab43ac4",
+   "what": "queued",
+   "why": "রাজধানীর পাঁচ এলাকায় রাতে ককটেল বিস্ফোরণ | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-12T18:37:40Z",
+   "story": "4e0b9920da",
+   "what": "queued",
+   "why": "ডব্লিউএইচওর ভোট নিশ্চিত করতে চায় মালদ্বীপ, বাংলাদেশের চাওয়া কী তিন দিনের সফরে রোববার (১৩ ডিসেম্বর) বিকেলে ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট মোহামেদ মুইজ্জু। পরদিন প্রধানমন্ত্রী তারেক রহমানের সঙ্গে | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T18:26:11Z",
+   "t": "2026-12-12T18:30:40Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T18:30:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:26:27Z",
+   "t": "2026-12-12T18:31:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:26:44Z",
+   "t": "2026-12-12T18:31:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:27:00Z",
+   "t": "2026-12-12T18:31:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:27:16Z",
+   "t": "2026-12-12T18:37:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:27:32Z",
+   "t": "2026-12-12T18:38:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:27:49Z",
+   "t": "2026-12-12T18:38:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:28:05Z",
+   "t": "2026-12-12T18:38:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:28:28Z",
+   "t": "2026-12-12T18:39:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:28:45Z",
+   "t": "2026-12-12T18:39:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:29:01Z",
+   "t": "2026-12-12T18:39:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:29:17Z",
+   "t": "2026-12-12T18:39:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:29:33Z",
+   "t": "2026-12-12T18:40:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:29:49Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-12T18:30:05Z",
+   "t": "2026-12-12T18:40:22Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26688,7 +26774,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T18:30:27Z",
+ "main_next_at": "2026-12-12T18:40:40Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
@@ -26698,178 +26784,6 @@
   "expired": 0
  },
  "events": {
-  "e741c9e829": {
-   "tokens": [
-    "ইউক",
-    "রশ",
-    "সন"
-   ],
-   "headline": "ট্রাম্প প্রশাসন চায় না ইউক্রেন যুদ্ধে জিতুক",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-09T18:22:22Z",
-   "urls": [
-    "https://www.prothomalo.com/world/usa/1rkkdipq7e",
-    "https://www.prothomalo.com/bangladesh/kew6ztoetr",
-    "https://www.prothomalo.com/bangladesh/oe1ek33feh"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "088e72926f": {
-   "tokens": [
-    "25তম",
-    "তত",
-    "ভব",
-    "যদ",
-    "রব"
-   ],
-   "headline": "‘জোকোভিচ ২৫তম গ্র্যান্ড স্লাম জিততে পারবে না’: নাদালের ভবিষ্যদ্বাণী",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "created": "2026-12-09T18:22:22Z",
-   "urls": [
-    "https://www.prothomalo.com/sports/tennis/2slhgg1frf"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "97b0725c44": {
-   "tokens": [
-    "আই",
-    "আম",
-    "ইনব",
-    "বগঞ",
-    "লভ"
-   ],
-   "headline": "চাঁপাইনবাবগঞ্জের গোপালভোগ আম পেল জিআই স্বীকৃতি",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "আঞ্চলিক",
-   "created": "2026-12-09T18:22:22Z",
-   "urls": [
-    "https://www.prothomalo.com/video/bangladesh/0knx9ohv7s",
-    "https://khulnagazette.com/bangladesh/507292/"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ac760502f1": {
-   "tokens": [
-    "অত",
-    "আটক",
-    "রক",
-    "রব",
-    "সকক",
-    "সচ"
-   ],
-   "headline": "ভুয়া অতিরিক্ত সচিব সেজে বিচারকের খাসকক্ষে প্রবেশ, আটক ৩",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-09T18:22:22Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/825504/%E0%A6%AD%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B8%E0%A6%9A%E0%A6%BF%E0%A6%AC-%E0%A6%B8%E0%A7%87%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%96%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6",
-    "https://www.ittefaq.com.bd/825577/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%96%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A4%E0%A6%A6%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%AD%E0%A7%81%E0%A7%9F%E0%A6%BE-%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%A4"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "f46e11ee48": {
-   "tokens": [
-    "আইআরজ",
-    "ইর",
-    "কখন",
-    "রণ",
-    "হরম",
-    "ড়ব",
-    "য়ন"
-   ],
-   "headline": "হরমুজ প্রণালির নিয়ন্ত্রণ কখনো ছাড়বে না ইরান: আইআরজিসি",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-09T18:22:22Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/825503/%E0%A6%B9%E0%A6%B0%E0%A6%AE%E0%A7%81%E0%A6%9C-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A6%96%E0%A6%A8%E0%A7%8B-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6e796791b9": {
-   "tokens": [
-    "অনল",
-    "আদ",
-    "ইন",
-    "চট",
-    "টগ",
-    "বত",
-    "মক",
-    "মল",
-    "হত",
-    "হয়"
-   ],
-   "headline": "পার্বত্য চট্টগ্রামে হামলার পর অনলাইনে আদিবাসী নারীদের যৌন হয়রানি ও হত্যার হুমকি",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-09T18:22:22Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/news-3988881"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "752badde90": {
-   "tokens": [
-    "নল",
-    "মড",
-    "লত",
-    "সঙ"
-   ],
-   "headline": "হালান্ডের সঙ্গে খেলতে চান রাফিনিয়া, মানলেন ‘রোল মডেল’ হিসেবেও",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "created": "2026-12-09T18:22:22Z",
-   "urls": [
-    "https://bangla.thedailystar.net/sports/football/news-3988886"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "849ecd570b": {
-   "tokens": [
-    "আন",
-    "মন",
-    "যবস",
-    "রণ",
-    "লনক",
-    "লয়"
-   ],
-   "headline": "চুয়েটে আন্দোলনকারীদের বিরুদ্ধে ব্যবস্থা নিতে মন্ত্রণালয়ের চিঠি",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-09T18:22:22Z",
-   "urls": [
-    "https://www.dhakapost.com/campus/504228"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "3d7882b914": {
-   "tokens": [
-    "টজ",
-    "নকল",
-    "রদল",
-    "সহ",
-    "য়ত"
-   ],
-   "headline": "চ্যাটজিপিটির সহায়তায় নকল, বিভাগে তালা দিল ছাত্রদল নেতা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-09T18:22:22Z",
-   "urls": [
-    "https://timestodaybd.com/details/চ্যাটজিপিটির-সহায়তায়-নকল-বিভাগে-তালা-দিল-ছাত্রদল-নেতা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "1430fc025e": {
    "tokens": [
     "নয়",
@@ -30835,7 +30749,8 @@
    "urls": [
     "https://khulnagazette.com/international/507708/",
     "https://www.ittefaq.com.bd/825950/%E0%A6%87%E0%A7%9F%E0%A7%87%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AA%E0%A7%A7",
-    "https://khulnagazette.com/international/507896/"
+    "https://khulnagazette.com/international/507896/",
+    "https://www.ittefaq.com.bd/825992/%E0%A6%87%E0%A7%9F%E0%A7%87%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AB%E0%A7%AB"
    ],
    "updates": [],
    "status": "seen"
@@ -33290,6 +33205,74 @@
    "created": "2026-12-12T18:02:38Z",
    "urls": [
     "https://khulnagazette.com/education/507913/"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d5841feff0": {
+   "tokens": [
+    "অচ",
+    "এল",
+    "কর",
+    "কল",
+    "ধড়ফড়",
+    "নম",
+    "বর",
+    "মন",
+    "হয়"
+   ],
+   "headline": "অচেনা নম্বর থেকে কল এলেই বুক ধড়ফড় করে, মনে হয় এই বুঝি খবর এল",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-12T18:37:40Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/ue1ou1tuh1"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "cefab43ac4": {
+   "tokens": [
+    "এল",
+    "ককট",
+    "জধ",
+    "রণ"
+   ],
+   "headline": "রাজধানীর পাঁচ এলাকায় রাতে ককটেল বিস্ফোরণ",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-12T18:37:40Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/crime/3ie0rk3hc7"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "4e0b9920da": {
+   "tokens": [
+    "13",
+    "আসছ",
+    "ইজ",
+    "উএইচও",
+    "ওয",
+    "করত",
+    "ডব",
+    "নমন",
+    "পরদ",
+    "বব",
+    "বর",
+    "রধ",
+    "রহম",
+    "লদ",
+    "সঙ",
+    "সফ"
+   ],
+   "headline": "ডব্লিউএইচওর ভোট নিশ্চিত করতে চায় মালদ্বীপ, বাংলাদেশের চাওয়া কী তিন দিনের সফরে রোববার (১৩ ডিসেম্বর) বিকেলে ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট মোহামেদ মুইজ্জু। পরদিন প্রধানমন্ত্রী তারেক রহমানের সঙ্গে",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-12T18:37:40Z",
+   "urls": [
+    "https://www.dhakapost.com/national/504867"
    ],
    "updates": [],
    "status": "seen"
