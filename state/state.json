@@ -23789,7 +23789,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T20:41:57Z",
+   "wave_at": "2026-12-12T20:51:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24403,12 +24403,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T04:03:47Z",
-   "story": "4ab1231124",
-   "what": "মেইন পেজের পালা",
-   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
-  },
   {
    "t": "2026-12-12T04:13:47Z",
    "story": "4ab1231124",
@@ -25902,13 +25896,15 @@
    "story": "303202f964",
    "what": "মেইন পেজের পালা",
    "why": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-12T20:51:58Z",
+   "story": "303202f964",
+   "what": "মেইন পেজের পালা",
+   "why": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T20:25:39Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-12T20:25:55Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25963,6 +25959,10 @@
   },
   {
    "t": "2026-12-12T20:41:57Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T20:51:59Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26194,7 +26194,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T20:51:57Z",
+ "main_next_at": "2026-12-12T21:01:59Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
