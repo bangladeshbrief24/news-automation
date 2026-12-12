@@ -23854,7 +23854,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T14:12:38Z",
+   "wave_at": "2026-12-12T14:22:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25234,12 +25234,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T02:24:55Z",
-   "story": "eef2493fbf",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-12T02:25:04Z",
    "story": "eef2493fbf",
@@ -26733,67 +26727,73 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T14:22:47Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T14:12:05Z",
+   "t": "2026-12-12T14:22:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:12:22Z",
+   "t": "2026-12-12T14:22:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:12:38Z",
+   "t": "2026-12-12T14:22:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:12:38Z",
+   "t": "2026-12-12T14:22:47Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:12:54Z",
+   "t": "2026-12-12T14:23:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:13:11Z",
+   "t": "2026-12-12T14:23:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:13:27Z",
+   "t": "2026-12-12T14:23:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:13:44Z",
+   "t": "2026-12-12T14:23:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:14:00Z",
+   "t": "2026-12-12T14:24:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:14:16Z",
+   "t": "2026-12-12T14:24:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:14:32Z",
+   "t": "2026-12-12T14:24:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:14:49Z",
+   "t": "2026-12-12T14:24:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:15:05Z",
+   "t": "2026-12-12T14:25:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:15:21Z",
+   "t": "2026-12-12T14:25:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:15:38Z",
+   "t": "2026-12-12T14:25:45Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27024,7 +27024,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T14:22:38Z",
+ "main_next_at": "2026-12-12T14:32:47Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
