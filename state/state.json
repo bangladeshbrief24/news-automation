@@ -20133,7 +20133,7 @@
     }
    ],
    "created": "2026-12-11T13:50:43Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -21814,7 +21814,7 @@
     }
    ],
    "created": "2026-12-11T18:50:56Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22846,7 +22846,7 @@
     }
    ],
    "created": "2026-12-12T00:21:52Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23605,7 +23605,7 @@
     }
    ],
    "created": "2026-12-12T02:27:16Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23829,7 +23829,7 @@
     }
    ],
    "created": "2026-12-12T02:27:16Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23984,7 +23984,7 @@
     }
    ],
    "created": "2026-12-12T02:27:16Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24020,7 +24020,7 @@
     }
    ],
    "created": "2026-12-12T02:27:16Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24426,7 +24426,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T05:34:48Z",
+   "wave_at": "2026-12-12T05:45:02Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25476,48 +25476,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T01:48:16Z",
-   "story": "c3168b60ef",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_907.html"
-  },
-  {
-   "t": "2026-12-12T01:49:06Z",
-   "story": "54393f60d3",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদিতে ক্ষেপণাস্ত্র হামলায় ২ বাংলাদেশি নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-12T01:49:10Z",
-   "story": "54393f60d3",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে হতে হবে এবং নির্দিষ্ট বিন্যাস (স্থান + কে/কী + ঘটনা + ফলাফল) অনুসরণ করতে হবে।"
-  },
-  {
-   "t": "2026-12-12T01:49:13Z",
-   "story": "54393f60d3",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম ৭ থেকে ১১ শব্দের মধ্যে হতে হবে। খসড়া শিরোনামটি ৬ শব্দের।; খসড়া শিরোনামে নির্দিষ্ট স্থান (যেমন সখীপুর বা জিজান) উল্লেখ করা হয়নি।"
-  },
-  {
-   "t": "2026-12-12T01:49:13Z",
-   "story": "54393f60d3",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭ থেকে ১১ শব্দের মধ্যে হতে হবে। খসড়া শিরোনামটি ৬ শব্দের।; খসড়া শিরোনামে নির্দিষ্ট স্থান (যেমন সখীপুর বা জিজান) উল্লেখ করা হয়নি।"
-  },
-  {
-   "t": "2026-12-12T01:50:15Z",
-   "story": "94f1544d6f",
-   "what": "মেইন পেজের পালা",
-   "why": "ভারতের রাষ্ট্রীয় আগ্রাসন মোকাবিলায় সরকারের ব্যর্থতা গ্রহণযোগ্য নয় → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-12T01:50:19Z",
-   "story": "94f1544d6f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় এমন তথ্য ও শব্দ ব্যবহার করা হয়েছে যা মূল সূত্রে ছিল না (যেমন ভারতের রাষ্ট্রীয় আগ্রাসন মোকাবিলা, বিপজ্জনক পথ, অসাম্প্রদায়িক চেতনা ক্ষুণ্ন করা, জোরালো দাবি, অসৎ উদ্দেশ্য, কড়া দাবি, সুনির্দিষ্ট দাবি, জীবনরক্ষাকারী ওষুধ, সমুদ্রবন্দর, বহুগুণ বাড়বে, আনুষ্ঠানিক ঘোষণা, কৌশলগত ও সংবেদনশীল)।; প্র"
-  },
   {
    "t": "2026-12-12T01:50:21Z",
    "story": "94f1544d6f",
@@ -26975,68 +26933,110 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T05:44:30Z",
+   "story": "40f0cd9ce7",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T05:45:02Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T05:46:52Z",
+   "story": "151fbc7fc3",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T05:47:55Z",
+   "story": "5727a93510",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T05:49:01Z",
+   "story": "9802081909",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T05:50:39Z",
+   "story": "393ec16f7b",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T05:51:45Z",
+   "story": "679a2ac8b8",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T03:23:32Z",
-   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
+   "t": "2026-12-12T05:47:57Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T03:28:47Z",
-   "m": "scan: 'list' object has no attribute 'get'"
+   "t": "2026-12-12T05:48:13Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T03:33:34Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:48:29Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T03:43:41Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:48:45Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T03:53:42Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:49:02Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T04:03:47Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:49:18Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T04:13:47Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:49:34Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T04:23:50Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:49:51Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T04:33:55Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:50:07Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T04:44:05Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:50:23Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T04:54:20Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:50:40Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T05:04:29Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:50:56Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T05:14:31Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:51:13Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T05:24:45Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:51:29Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T05:34:48Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-12T05:51:46Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -27267,7 +27267,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T05:44:48Z",
+ "main_next_at": "2026-12-12T05:55:02Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
