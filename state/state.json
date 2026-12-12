@@ -19594,7 +19594,7 @@
     }
    ],
    "created": "2026-12-11T09:49:08Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20038,7 +20038,7 @@
     }
    ],
    "created": "2026-12-11T13:50:43Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -23072,7 +23072,8 @@
    "created": "2026-12-12T00:54:23Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "business"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_638.html",
    "n_sources": 1,
@@ -23122,7 +23123,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797042236/bb24/card-1797042235.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152882239085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152882239085510",
+    "business": "https://www.facebook.com/122150702703343368/posts/122151971391343368"
    },
    "ig": {
     "main": "ok"
@@ -24713,7 +24715,7 @@
    "day": "2026-12-12",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-12T03:20:40Z"
+   "cool_until": "2026-12-12T03:27:12Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24747,8 +24749,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-12",
-   "req": 37,
-   "tok": 50299,
+   "req": 38,
+   "tok": 51660,
    "cool_until": null
   },
   "cohere-command": {
@@ -24759,7 +24761,7 @@
   }
  },
  "last_scan": "2026-12-12T02:57:00Z",
- "last_global_post": "2026-12-12T03:15:56Z",
+ "last_global_post": "2026-12-12T03:22:27Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24804,24 +24806,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T00:35:55Z",
-   "story": "c5fdfc1c2d",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_12.html"
-  },
-  {
-   "t": "2026-12-12T00:40:53Z",
-   "story": "3aef55f9af",
-   "what": "মেইন পেজের পালা",
-   "why": "ইউক্রেনে রুশ হামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-12T00:41:58Z",
-   "story": "3aef55f9af",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় আহতদের সংখ্যা ও বয়স (বয়স্ক ও শিশু) সম্পর্কে তথ্য যোগ করা হয়েছে, যা সূত্রে নেই; খসড়ায় রাশিয়া-ইউক্রেন সংঘাতের পটভূমি ও আন্তর্জাতিক নিন্দা উল্লেখ করা হয়েছে, যা সূত্রে উল্লেখ নেই; শিরোনাম সূত্রের তথ্যের সঙ্গে সঠিকভাবে মেলে না; শিরোনারে 'আহত' শব্দ ব্যবহার করা হয়েছে যদিও সূত্রে আহত সংখ্যা "
-  },
   {
    "t": "2026-12-12T00:44:05Z",
    "story": "3aef55f9af",
@@ -26303,6 +26287,24 @@
    "story": "c59a9319bc",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_903.html"
+  },
+  {
+   "t": "2026-12-12T03:18:48Z",
+   "story": "91bdead469",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T03:22:13Z",
+   "story": "42e5033ec0",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-12T03:22:27Z",
+   "story": "42e5033ec0",
+   "what": "পোস্ট",
+   "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_638.html"
   }
  ],
  "errors": [
@@ -26589,45 +26591,26 @@
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
    "আন্তর্জাতিক বাজারে কর্মসংস্থান কমে যাওয়ায় স্বর্ণের দাম বেড়েছে",
    "আমেরিকায় চড়া দামে বিক্রি হচ্ছে বাংলাদেশের ৫ সাধারণ বস্তু",
-   "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
+   "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা",
+   "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
  "main_next_at": "2026-12-12T03:23:18Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [
   {
-   "id": "j31",
-   "sid": "c59a9319bc",
-   "headline": "ঝিনাইদহ ও চট্টগ্রামে সড়ক দুর্ঘটনায় চারজনের মৃত্যু",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_903.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-12T01:53:17Z",
-   "last_at": "2026-12-12T03:15:56Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j32",
    "sid": "42e5033ec0",
    "headline": "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_638.html",
-   "pending": [
-    {
-     "page": "business",
-     "kind": "business"
-    }
+   "pending": [],
+   "done": [
+    "business"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2026-12-12T02:24:19Z",
-   "last_at": null,
+   "last_at": "2026-12-12T03:22:27Z",
    "status": "queued",
    "error": ""
   },
@@ -26655,9 +26638,9 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-12T03:21:53Z",
+ "regional_next_at": "2026-12-12T03:29:26Z",
  "regional_stats": {
-  "done": 30,
+  "done": 31,
   "failed": 0,
   "expired": 0
  },
@@ -34075,17 +34058,6 @@
  "seq_job": 33,
  "regional_recent": [
   {
-   "id": "j16",
-   "sid": "2b45a4b3a4",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-08T01:29:15Z"
-  },
-  {
    "id": "j17",
    "sid": "c869f95514",
    "status": "complete",
@@ -34253,6 +34225,17 @@
    ],
    "failed": [],
    "t": "2026-12-12T03:08:36Z"
+  },
+  {
+   "id": "j31",
+   "sid": "c59a9319bc",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-12T03:21:54Z"
   }
  ]
 }
