@@ -20051,7 +20051,7 @@
     }
    ],
    "created": "2026-12-11T16:50:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20077,7 +20077,7 @@
     }
    ],
    "created": "2026-12-11T16:50:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20103,7 +20103,7 @@
     }
    ],
    "created": "2026-12-11T16:50:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20129,7 +20129,7 @@
     }
    ],
    "created": "2026-12-11T16:50:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20155,7 +20155,7 @@
     }
    ],
    "created": "2026-12-11T16:50:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20209,7 +20209,7 @@
     }
    ],
    "created": "2026-12-11T16:50:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20261,7 +20261,7 @@
     }
    ],
    "created": "2026-12-11T16:50:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20287,7 +20287,7 @@
     }
    ],
    "created": "2026-12-11T16:50:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20313,7 +20313,7 @@
     }
    ],
    "created": "2026-12-11T16:50:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24033,7 +24033,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T08:37:26Z",
+   "wave_at": "2026-12-12T08:47:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25119,12 +25119,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T02:01:59Z",
-   "story": "c3168b60ef",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_907.html"
-  },
   {
    "t": "2026-12-12T02:09:54Z",
    "story": "eef2493fbf",
@@ -26618,67 +26612,73 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T08:47:30Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T08:38:32Z",
+   "t": "2026-12-12T08:49:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:38:48Z",
+   "t": "2026-12-12T08:49:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:39:04Z",
+   "t": "2026-12-12T08:49:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:39:21Z",
+   "t": "2026-12-12T08:49:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:39:37Z",
+   "t": "2026-12-12T08:50:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:39:54Z",
+   "t": "2026-12-12T08:50:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:40:10Z",
+   "t": "2026-12-12T08:50:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:40:26Z",
+   "t": "2026-12-12T08:51:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:40:43Z",
+   "t": "2026-12-12T08:51:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:40:59Z",
+   "t": "2026-12-12T08:51:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:41:15Z",
+   "t": "2026-12-12T08:51:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:41:32Z",
+   "t": "2026-12-12T08:52:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:41:48Z",
+   "t": "2026-12-12T08:52:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:42:04Z",
+   "t": "2026-12-12T08:52:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T08:42:21Z",
+   "t": "2026-12-12T08:52:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26910,7 +26910,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T08:47:26Z",
+ "main_next_at": "2026-12-12T08:57:30Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
