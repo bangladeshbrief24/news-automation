@@ -13117,201 +13117,6 @@
   }
  },
  "stories": {
-  "fb2567da7c": {
-   "id": "fb2567da7c",
-   "event": "কেএনএফের সশস্ত্র হামলায় জিম্মি ৩ জন",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/mh6iy3wisv",
-     "title": "কেএনএফের সশস্ত্র হামলা: ৩ জন ৭ দিন ধরে জিম্মি, মুক্তির শর্ত নিয়ে জট",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-10/5v16st7s/WEB.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3989091",
-     "title": "জিম্মি ৩ জনকে আজকালের মধ্যে ‘বিনাশর্তে’ ছাড়তে পারে কেএনএফ, বলছেন বম নেতারা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T12:08:23Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "4489393fcb",
-   "event_link": "related"
-  },
-  "435f9ca060": {
-   "id": "435f9ca060",
-   "event": "অপহৃতদের অক্ষত ফেরত চেয়ে স্বরাষ্ট্রমন্ত্রী",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/szbamovaly",
-     "title": "অপহৃতদের অক্ষত ফেরত চাই, বেশি সময় অপেক্ষা করব না: স্বরাষ্ট্রমন্ত্রী",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-10/vwo86tp8/WEB.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/504389",
-     "title": "আলোচনার নামে বেশি সময়ক্ষেপণ করা হবে না অপহৃত বিজিবি সদস্য ও দুই বেসামরিক নাগরিককে ফেরাতে আলোচনার নামে সময়ক্ষেপণ করা হবে না বলে জানিয়েছেন স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ। তিনি বলেন, সরকার এখনও আলোচ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T12:08:23Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "520bd60226": {
-   "id": "520bd60226",
-   "event": "বন্দুকের মুখে বাংলাদেশি তরুণীকে ধর্ষণ করেন ভারতীয় পুলিশ সদস্য",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "ধর্ষণ",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825613/%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3%E0%A7%80%E0%A6%95%E0%A7%87-%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F",
-     "title": "বন্দুকের মুখে বাংলাদেশি তরুণীকে ধর্ষণ করেন ভারতীয় পুলিশ সদস্য",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T12:08:23Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "594e210c5c",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: ধর্ষণ",
-   "held_at": "2026-12-10T12:09:44Z",
-   "review_msg": 904,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "a96c1b6a34": {
-   "id": "a96c1b6a34",
-   "event": "নরসিংদীতে ট্রেনের ধাক্কায় প্রাণ গেল কলেজ ছাত্রের",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825610/%E0%A6%A8%E0%A6%B0%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%A6%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A7%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2-%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0",
-     "title": "নরসিংদীতে ট্রেনের ধাক্কায় প্রাণ গেল কলেজ ছাত্রের",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T12:08:23Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "8474eb0221",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-11T01:20:02Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-11T01:20:02Z",
-   "review_msg": 945,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "44205bc320": {
-   "id": "44205bc320",
-   "event": "ভারতীয় আগ্রাসনের প্রতিবাদে ইনকিলাব মঞ্চের মানববন্ধন",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ভারতীয়-আগ্রাসনের-প্রতিবাদে-ইনকিলাব-মঞ্চের-মানববন্ধন",
-     "title": "ভারতীয় আগ্রাসনের প্রতিবাদে ইনকিলাব মঞ্চের মানববন্ধন",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/160601de-a263-4100-bdb0-c904209bb833-VUlJjw.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-10T12:09:24Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-11T02:03:46Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "খবর স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়",
-    "highlights": [
-     "খবর",
-     "উপযোগী নয়"
-    ],
-    "paragraphs": [
-     "এই সংবাদটি স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়। কারণ নীতিমালার ৮ নম্বর ধারা অনুযায়ী রাজনৈতিক সংঘর্ষ বা অভিযোগ, সেনা বা বিজিবি বা জাতীয় নিরাপত্তা সংক্রান্ত দাবি এবং সংবেদনশীল বিষয়সমূহ স্বয়ংক্রিয়ভাবে প্রকাশ করা নিষিদ্ধ। সংশ্লিষ্ট সূত্রটিতে জাতীয় নিরাপত্তা, সেনা ও বিজিবি সদস্যের ওপর হামলা এবং রাজনৈতিক কিংবা আধিপত্যবাদী নানা অভিযোগ ও দাবির বিষয় উল্লেখ রয়েছে। ফলে এই প্রতিবেদনটি বর্তমান নির্দেশিকা অনুযায়ী প্রকাশিত হচ্ছে না। সংবাদ মাধ্যমটির সম্পাদকীয় নীতিমালার আলোকে এটি এড়িয়ে যাওয়া হয়েছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়"
-    ],
-    "hashtags": [
-     "#বাংলাদেশ#সংবাদ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-11T02:03:50Z",
-   "review_msg": 971,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 8",
-   "reminded": true
-  },
   "2605f09d29": {
    "id": "2605f09d29",
    "event": "73 police officers promoted to higher ranks",
@@ -24544,7 +24349,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T12:00:07Z",
+   "wave_at": "2026-12-12T12:10:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25656,12 +25461,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T02:16:59Z",
-   "story": "5bf9807d35",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক দল ও নীতিগত দাবি সংক্রান্ত বিষয় সংবেদনশীল তালিকার অন্তর্ভুক্ত হওয়ায় এই সংবাদটি স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়।"
-  },
   {
    "t": "2026-12-12T02:17:00Z",
    "story": "5bf9807d35",
@@ -27155,67 +26954,73 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T12:10:08Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T12:00:07Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-12T12:00:24Z",
+   "t": "2026-12-12T12:10:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:00:40Z",
+   "t": "2026-12-12T12:10:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:00:57Z",
+   "t": "2026-12-12T12:11:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:01:13Z",
+   "t": "2026-12-12T12:11:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:01:29Z",
+   "t": "2026-12-12T12:11:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:01:46Z",
+   "t": "2026-12-12T12:12:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:02:02Z",
+   "t": "2026-12-12T12:12:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:02:19Z",
+   "t": "2026-12-12T12:12:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:02:35Z",
+   "t": "2026-12-12T12:12:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:02:51Z",
+   "t": "2026-12-12T12:13:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:03:07Z",
+   "t": "2026-12-12T12:13:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:03:24Z",
+   "t": "2026-12-12T12:13:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:03:40Z",
+   "t": "2026-12-12T12:13:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T12:03:57Z",
+   "t": "2026-12-12T12:14:15Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T12:14:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27447,7 +27252,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T12:10:07Z",
+ "main_next_at": "2026-12-12T12:20:09Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
