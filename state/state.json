@@ -21721,7 +21721,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T23:02:26Z",
+   "wave_at": "2026-12-12T23:13:33Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23761,12 +23761,21 @@
     }
    ],
    "created": "2026-12-12T23:03:08Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "cd42e1337f",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-12T23:12:30Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-12T23:12:31Z",
+   "review_msg": 1145,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   }
  },
  "pages": {
@@ -23990,24 +23999,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T05:24:45Z",
-   "story": "4ab1231124",
-   "what": "মেইন পেজের পালা",
-   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-12T05:28:14Z",
-   "story": "a7ec8a91fe",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 0431b1004e, মিল 0.46): কেএনএফের হাতে জিম্মিদের উদ্ধারে আলোচনায় গুরুত্বপূর্ণ অগ্রগতি"
-  },
-  {
-   "t": "2026-12-12T05:28:14Z",
-   "story": "a7ec8a91fe",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-12T05:28:14Z",
    "story": "93a7b2d164",
@@ -25489,13 +25480,27 @@
    "story": "0b5ca5b26e",
    "what": "queued",
    "why": "ভারত বাংলাদেশের আকাশসীমায় গোয়েন্দা বেলুন পাঠায় | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-12T23:12:30Z",
+   "story": "0b5ca5b26e",
+   "what": "মেইন পেজের পালা",
+   "why": "ভারত বাংলাদেশের আকাশসীমায় গোয়েন্দা বেলুন পাঠায় → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T23:12:31Z",
+   "story": "0b5ca5b26e",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-12T23:13:33Z",
+   "story": "504ab4fe07",
+   "what": "মেইন পেজের পালা",
+   "why": "বিজিবি সদস্যসহ তিন জিম্মির মুক্তির প্রক্রিয়া স্থগিত করল কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T20:41:57Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-12T20:51:59Z",
    "m": "AI: no provider with a key is configured"
@@ -25550,6 +25555,10 @@
   },
   {
    "t": "2026-12-12T23:02:26Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T23:13:34Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25781,7 +25790,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T23:12:27Z",
+ "main_next_at": "2026-12-12T23:23:34Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
