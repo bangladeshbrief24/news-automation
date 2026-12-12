@@ -23091,7 +23091,7 @@
     }
    ],
    "created": "2026-12-11T23:27:32Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23193,7 +23193,7 @@
     }
    ],
    "created": "2026-12-12T00:21:52Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24707,7 +24707,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T04:54:20Z",
+   "wave_at": "2026-12-12T05:04:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25325,24 +25325,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T01:26:11Z",
-   "story": "c3168b60ef",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-12T01:26:21Z",
-   "story": "c3168b60ef",
-   "what": "পোস্ট",
-   "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_907.html"
-  },
-  {
-   "t": "2026-12-12T01:27:04Z",
-   "story": "ab06250d09",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): ডলফিন ও তিমি লেজ ওপর-নিচে নাড়ে, অন্য মাছ কেন ডানে-বাঁয়ে"
-  },
   {
    "t": "2026-12-12T01:27:04Z",
    "story": "59c0e1e7b5",
@@ -26824,13 +26806,27 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T05:04:29Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T05:10:33Z",
+   "story": "ba4a260aa0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T05:11:36Z",
+   "story": "c0700934cf",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T01:37:17Z",
-   "m": "AI: write: empty draft"
-  },
   {
    "t": "2026-12-12T02:58:42Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
@@ -26885,6 +26881,10 @@
   },
   {
    "t": "2026-12-12T04:54:20Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T05:04:29Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27116,7 +27116,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T05:04:20Z",
+ "main_next_at": "2026-12-12T05:14:29Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
