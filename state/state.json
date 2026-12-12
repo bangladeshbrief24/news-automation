@@ -21809,7 +21809,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T22:22:01Z",
+   "wave_at": "2026-12-12T22:32:09Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24022,12 +24022,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-12T05:14:47Z",
-   "story": "aec7ab0d07",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
    "t": "2026-12-12T05:16:05Z",
    "story": "4d85990871",
    "what": "মেয়াদ শেষ",
@@ -25520,13 +25514,15 @@
    "story": "504ab4fe07",
    "what": "মেইন পেজের পালা",
    "why": "বিজিবি সদস্যসহ তিন জিম্মির মুক্তির প্রক্রিয়া স্থগিত করল কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T22:32:09Z",
+   "story": "504ab4fe07",
+   "what": "মেইন পেজের পালা",
+   "why": "বিজিবি সদস্যসহ তিন জিম্মির মুক্তির প্রক্রিয়া স্থগিত করল কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T20:28:17Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-12T20:28:33Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25581,6 +25577,10 @@
   },
   {
    "t": "2026-12-12T22:22:01Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T22:32:10Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25812,7 +25812,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T22:32:01Z",
+ "main_next_at": "2026-12-12T22:42:10Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
