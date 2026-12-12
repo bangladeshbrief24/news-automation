@@ -21695,7 +21695,7 @@
     }
    ],
    "created": "2026-12-12T04:28:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21729,7 +21729,7 @@
     }
    ],
    "created": "2026-12-12T04:28:44Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -21790,7 +21790,7 @@
     }
    ],
    "created": "2026-12-12T04:28:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -21818,7 +21818,7 @@
     }
    ],
    "created": "2026-12-12T04:28:44Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21845,7 +21845,7 @@
     }
    ],
    "created": "2026-12-12T04:28:44Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21872,7 +21872,7 @@
     }
    ],
    "created": "2026-12-12T04:28:44Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21899,7 +21899,7 @@
     }
    ],
    "created": "2026-12-12T04:28:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23946,7 +23946,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T20:11:40Z",
+   "wave_at": "2026-12-12T20:21:42Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24436,12 +24436,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T03:39:15Z",
-   "story": "dd9e722407",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_326.html"
-  },
   {
    "t": "2026-12-12T03:43:40Z",
    "story": "4ab1231124",
@@ -25935,67 +25929,73 @@
    "story": "303202f964",
    "what": "মেইন পেজের পালা",
    "why": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-12T20:21:42Z",
+   "story": "303202f964",
+   "what": "মেইন পেজের পালা",
+   "why": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T20:17:12Z",
+   "t": "2026-12-12T20:25:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:17:28Z",
+   "t": "2026-12-12T20:25:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:17:44Z",
+   "t": "2026-12-12T20:25:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:17:59Z",
+   "t": "2026-12-12T20:25:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:18:15Z",
+   "t": "2026-12-12T20:26:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:18:31Z",
+   "t": "2026-12-12T20:26:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:18:47Z",
+   "t": "2026-12-12T20:26:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:19:03Z",
+   "t": "2026-12-12T20:26:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:19:18Z",
+   "t": "2026-12-12T20:27:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:19:34Z",
+   "t": "2026-12-12T20:27:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:19:50Z",
+   "t": "2026-12-12T20:27:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:20:06Z",
+   "t": "2026-12-12T20:28:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:20:22Z",
+   "t": "2026-12-12T20:28:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:20:37Z",
+   "t": "2026-12-12T20:28:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T20:20:53Z",
+   "t": "2026-12-12T20:28:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26227,7 +26227,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T20:21:41Z",
+ "main_next_at": "2026-12-12T20:31:43Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
