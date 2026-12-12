@@ -22008,7 +22008,8 @@
    },
    "held_at": "2026-12-12T01:36:14Z",
    "review_msg": 1050,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম 'খবর স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়' দেওয়া হয়েছে যা নির্দেশিকা অনুযায়ী সঠিক নয়।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম 'খবর স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়' দেওয়া হয়েছে যা নির্দেশিকা অনুযায়ী সঠিক নয়।",
+   "reminded": true
   },
   "679a2ac8b8": {
    "id": "679a2ac8b8",
@@ -24286,7 +24287,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_326.html",
    "n_sources": 1,
@@ -24341,7 +24343,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797042811/bb24/card-1797042811.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122152882923085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122132409986692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122132409986692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138706932883930"
    },
    "ig": {
     "main": "ok"
@@ -24625,7 +24628,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T03:23:31Z",
+   "wave_at": "2026-12-12T03:33:33Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24920,7 +24923,7 @@
    "day": "2026-12-12",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-12T03:34:52Z"
+   "cool_until": "2026-12-12T03:44:01Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24954,8 +24957,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-12",
-   "req": 39,
-   "tok": 53019,
+   "req": 40,
+   "tok": 54378,
    "cool_until": null
   },
   "cohere-command": {
@@ -24966,7 +24969,7 @@
   }
  },
  "last_scan": "2026-12-12T03:27:09Z",
- "last_global_post": "2026-12-12T03:30:11Z",
+ "last_global_post": "2026-12-12T03:39:16Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -25011,24 +25014,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T00:45:08Z",
-   "story": "5968d80110",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-12T00:46:10Z",
-   "story": "cec91a19ef",
-   "what": "মেইন পেজের পালা",
-   "why": "চীনের নতুন অস্ত্রের চমক দেখে মার্কিন বাহিনী বলল, ‘শান্তি চাই’ এবং ভারতে যাওয়ার পথে চিন্ময় কৃষ্ণ দাসের সহযোগী গ্রেফতার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-12T00:47:19Z",
-   "story": "cec91a19ef",
-   "what": "ছবি-যাচাই",
-   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
-  },
   {
    "t": "2026-12-12T00:47:22Z",
    "story": "cec91a19ef",
@@ -26510,13 +26495,27 @@
    "story": "dd9e722407",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_326.html"
+  },
+  {
+   "t": "2026-12-12T03:33:33Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T03:39:02Z",
+   "story": "dd9e722407",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-12T03:39:15Z",
+   "story": "dd9e722407",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_326.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-11T23:57:40Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-11T23:57:56Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26572,6 +26571,10 @@
   {
    "t": "2026-12-12T03:28:47Z",
    "m": "scan: 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2026-12-12T03:33:34Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -26791,7 +26794,8 @@
    "খুলনায় আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে নতুন পরিকল্পনা গৃহীত হবে",
    "কাদেন-নানকরা বাংলাদেশে পা রাখলে জনতা ফাঁসিতে ঝোলাবে বলে রাশেদ খাঁনের মন্তব্য",
    "সাতক্ষীরার ভোমরা সীমান্তে বিদেশফেরত দুজনের এমপক্স রোধে নজরদারি",
-   "ঝিনাইদহ ও চট্টগ্রামে সড়ক দুর্ঘটনায় চারজনের মৃত্যু"
+   "ঝিনাইদহ ও চট্টগ্রামে সড়ক দুর্ঘটনায় চারজনের মৃত্যু",
+   "বড়দিন ও নতুন বছরে যুদ্ধবিরতিতে সম্মত পুতিন জেলেনস্কি"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26801,7 +26805,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T03:33:32Z",
+ "main_next_at": "2026-12-12T03:43:34Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [
   {
@@ -26809,24 +26813,20 @@
    "sid": "dd9e722407",
    "headline": "বড়দিন ও নতুন বছরে যুদ্ধবিরতিতে সম্মত পুতিন জেলেনস্কি",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_326.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-12T02:33:54Z",
-   "last_at": "2026-12-12T03:30:11Z",
+   "last_at": "2026-12-12T03:39:16Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-12T03:38:52Z",
+ "regional_next_at": "2026-12-12T03:45:46Z",
  "regional_stats": {
   "done": 32,
   "failed": 0,
