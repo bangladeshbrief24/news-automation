@@ -21594,7 +21594,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T23:33:46Z",
+   "wave_at": "2026-12-12T23:43:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23904,12 +23904,6 @@
   {
    "t": "2026-12-12T05:28:15Z",
    "story": "aa56466699",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 72b427654a, মিল 0.47): ট্রাম্পের মধ্যস্থতায় বড়দিন ও নববর্ষের ছুটিতে যুদ্ধবিরতিতে রাজি ইউক্রেন ও রাশিয়া"
-  },
-  {
-   "t": "2026-12-12T05:28:15Z",
-   "story": "aa56466699",
    "what": "queued",
    "why": "ট্রাম্পের মধ্যস্থতায় বড়দিন ও নববর্ষের ছুটিতে যুদ্ধবিরতিতে রাজি ইউক্রেন ও রাশিয়া | সূত্র 1 | স্কোর 8"
   },
@@ -25400,13 +25394,15 @@
    "story": "504ab4fe07",
    "what": "মেইন পেজের পালা",
    "why": "বিজিবি সদস্যসহ তিন জিম্মির মুক্তির প্রক্রিয়া স্থগিত করল কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T23:43:57Z",
+   "story": "504ab4fe07",
+   "what": "মেইন পেজের পালা",
+   "why": "বিজিবি সদস্যসহ তিন জিম্মির মুক্তির প্রক্রিয়া স্থগিত করল কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T21:15:08Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-12T21:25:42Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
@@ -25461,6 +25457,10 @@
   },
   {
    "t": "2026-12-12T23:33:46Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T23:43:57Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25692,7 +25692,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T23:43:46Z",
+ "main_next_at": "2026-12-12T23:53:57Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
