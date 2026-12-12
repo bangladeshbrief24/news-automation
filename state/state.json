@@ -21781,7 +21781,7 @@
     }
    ],
    "created": "2026-12-12T02:27:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21990,7 +21990,7 @@
     }
    ],
    "created": "2026-12-12T02:27:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22458,7 +22458,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T18:10:18Z",
+   "wave_at": "2026-12-12T18:20:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24900,12 +24900,6 @@
  "decisions": [
   {
    "t": "2026-12-12T02:58:05Z",
-   "story": "671b95ef1d",
-   "what": "needs_review",
-   "why": "কারাগারে শিশুর মৃত্যু | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-12T02:58:05Z",
    "story": "7e37ad09ff",
    "what": "queued",
    "why": "একটি কম্বল | সূত্র 1 | স্কোর 4"
@@ -26397,67 +26391,73 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T18:20:27Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T18:16:03Z",
+   "t": "2026-12-12T18:26:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:16:20Z",
+   "t": "2026-12-12T18:26:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:16:36Z",
+   "t": "2026-12-12T18:26:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:16:52Z",
+   "t": "2026-12-12T18:27:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:17:08Z",
+   "t": "2026-12-12T18:27:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:17:25Z",
+   "t": "2026-12-12T18:27:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:17:41Z",
+   "t": "2026-12-12T18:27:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:17:57Z",
+   "t": "2026-12-12T18:28:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:18:13Z",
+   "t": "2026-12-12T18:28:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:18:30Z",
+   "t": "2026-12-12T18:28:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:18:46Z",
+   "t": "2026-12-12T18:29:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:19:04Z",
+   "t": "2026-12-12T18:29:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:19:21Z",
+   "t": "2026-12-12T18:29:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:19:37Z",
+   "t": "2026-12-12T18:29:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:19:53Z",
+   "t": "2026-12-12T18:30:05Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26688,7 +26688,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T18:20:18Z",
+ "main_next_at": "2026-12-12T18:30:27Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
