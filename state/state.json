@@ -23101,7 +23101,8 @@
     "khulna",
     "dhaka",
     "rajshahi",
-    "sylhet"
+    "sylhet",
+    "barisal"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_432.html",
    "n_sources": 1,
@@ -23162,7 +23163,8 @@
     "khulna": "https://www.facebook.com/122131623278692424/posts/122132406140692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122141010464772872",
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122151131954737459",
-    "sylhet": "https://www.facebook.com/122135171912812234/posts/122135982386812234"
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122135982386812234",
+    "barisal": "https://www.facebook.com/122140620662736288/posts/122141706014736288"
    },
    "ig": {
     "main": "ok"
@@ -24986,7 +24988,7 @@
    "day": "2026-12-12",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-12T02:37:50Z"
+   "cool_until": "2026-12-12T02:47:34Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -25020,8 +25022,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-12",
-   "req": 26,
-   "tok": 35338,
+   "req": 27,
+   "tok": 36700,
    "cool_until": null
   },
   "cohere-command": {
@@ -25032,7 +25034,7 @@
   }
  },
  "last_scan": "2026-12-12T02:26:56Z",
- "last_global_post": "2026-12-12T02:33:54Z",
+ "last_global_post": "2026-12-12T02:42:47Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -25077,18 +25079,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-11T19:52:03Z",
-   "story": "c2370a0941",
-   "what": "queued",
-   "why": "আইনমন্ত্রী মৌলিক চাহিদাকে সংবিধানের মৌলিক অধিকারে অন্তর্ভুক্ত করার স্বপ্ন প্রকাশ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-11T19:52:54Z",
-   "story": "94b41bb20f",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনাকে সরে দাঁড়াতে বলল আইসিজি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-11T20:03:09Z",
    "story": "94b41bb20f",
@@ -26576,6 +26566,18 @@
    "story": "dd9e722407",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_326.html"
+  },
+  {
+   "t": "2026-12-12T02:42:36Z",
+   "story": "eef2493fbf",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-12T02:42:46Z",
+   "story": "eef2493fbf",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_432.html"
   }
  ],
  "errors": [
@@ -26806,7 +26808,8 @@
    "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
    "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার",
    "চট্টগ্রামে গণমাধ্যমের নিবন্ধন ও ওয়েজ বোর্ড নিয়ে তথ্য প্রতিমন্ত্রীর বক্তব্য",
-   "কাদেন-নানকরা বাংলাদেশে পা রাখলে জনতা ফাঁসিতে ঝোলাবে বলে রাশেদ খাঁনের মন্তব্য"
+   "কাদেন-নানকরা বাংলাদেশে পা রাখলে জনতা ফাঁসিতে ঝোলাবে বলে রাশেদ খাঁনের মন্তব্য",
+   "সাতক্ষীরার ভোমরা সীমান্তে বিদেশফেরত দুজনের এমপক্স রোধে নজরদারি"
   ],
   "chattogram": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26870,10 +26873,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_432.html",
    "pending": [
     {
-     "page": "barisal",
-     "kind": "national"
-    },
-    {
      "page": "chattogram",
      "kind": "national"
     },
@@ -26886,12 +26885,13 @@
     "khulna",
     "dhaka",
     "rajshahi",
-    "sylhet"
+    "sylhet",
+    "barisal"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-12T01:30:10Z",
-   "last_at": "2026-12-12T02:33:00Z",
+   "last_at": "2026-12-12T02:42:47Z",
    "status": "queued",
    "error": ""
   },
@@ -26961,7 +26961,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-12T02:42:29Z",
+ "regional_next_at": "2026-12-12T02:49:34Z",
  "regional_stats": {
   "done": 29,
   "failed": 0,
