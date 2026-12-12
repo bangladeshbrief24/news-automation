@@ -19404,7 +19404,7 @@
     }
    ],
    "created": "2026-12-11T09:18:51Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20041,7 +20041,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_903.html",
    "n_sources": 3,
@@ -20095,7 +20096,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797040372/bb24/card-1797040372.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122152880325085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122132409206692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122132409206692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138705732883930"
    },
    "ig": {
     "main": "ok"
@@ -20200,7 +20202,7 @@
     }
    ],
    "created": "2026-12-11T13:50:43Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 3,
@@ -22113,7 +22115,7 @@
     }
    ],
    "created": "2026-12-11T19:22:09Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22144,7 +22146,7 @@
     }
    ],
    "created": "2026-12-11T19:22:09Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24416,7 +24418,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T03:08:52Z",
+   "wave_at": "2026-12-12T03:12:46Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24711,7 +24713,7 @@
    "day": "2026-12-12",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-12T03:14:33Z"
+   "cool_until": "2026-12-12T03:20:40Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24727,8 +24729,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-12",
-   "req": 6,
-   "tok": 27905,
+   "req": 7,
+   "tok": 33345,
    "cool_until": null
   },
   "cloudflare-llama70b": {
@@ -24745,8 +24747,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-12",
-   "req": 34,
-   "tok": 46213,
+   "req": 37,
+   "tok": 50299,
    "cool_until": null
   },
   "cohere-command": {
@@ -24757,7 +24759,7 @@
   }
  },
  "last_scan": "2026-12-12T02:57:00Z",
- "last_global_post": "2026-12-12T03:09:53Z",
+ "last_global_post": "2026-12-12T03:15:56Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24802,60 +24804,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T00:21:52Z",
-   "story": "393ec16f7b",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা e3ab3866b4, মিল 0.43): সন্তানদের সম্পত্তি দান নিয়ে উত্তরাধিকার আইন নিয়ে আলোচনা"
-  },
-  {
-   "t": "2026-12-12T00:21:52Z",
-   "story": "393ec16f7b",
-   "what": "queued",
-   "why": "সন্তানদের সম্পত্তি দান নিয়ে উত্তরাধিকার আইন নিয়ে আলোচনা | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-12T00:21:52Z",
-   "story": "ba4a260aa0",
-   "what": "queued",
-   "why": "ওষুধের মূল্যের হঠাৎ বৃদ্ধি রোগীদের উপর প্রভাব | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-12T00:21:52Z",
-   "story": "c1cea146c3",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 482de89c61, মিল 0.64): মিলওয়াকি, উইসকনসিনে মসজিদে বন্দুক হামলা, দুইজন নিহত"
-  },
-  {
-   "t": "2026-12-12T00:21:52Z",
-   "story": "72b427654a",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 018fca562f, মিল 0.46): পুতিন-জেলেনস্কি বড়দিন ও নববর্ষে সাময়িক যুদ্ধবিরতির প্রস্তাব"
-  },
-  {
-   "t": "2026-12-12T00:21:52Z",
-   "story": "72b427654a",
-   "what": "queued",
-   "why": "পুতিন-জেলেনস্কি বড়দিন ও নববর্ষে সাময়িক যুদ্ধবিরতির প্রস্তাব | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-12T00:26:34Z",
-   "story": "c5fdfc1c2d",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-12T00:26:48Z",
-   "story": "c5fdfc1c2d",
-   "what": "পোস্ট",
-   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_12.html"
-  },
-  {
-   "t": "2026-12-12T00:35:42Z",
-   "story": "c5fdfc1c2d",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: ঠিক (checked)"
-  },
   {
    "t": "2026-12-12T00:35:55Z",
    "story": "c5fdfc1c2d",
@@ -26301,13 +26249,63 @@
    "story": "c59a9319bc",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_903.html"
+  },
+  {
+   "t": "2026-12-12T03:10:10Z",
+   "story": "1df37a4331",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T03:12:46Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T03:14:20Z",
+   "story": "94b41bb20f",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T03:14:52Z",
+   "story": "36835f8857",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T03:15:08Z",
+   "story": "515fc764f8",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T03:15:41Z",
+   "story": "c59a9319bc",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: খুলনা গেজেট)"
+  },
+  {
+   "t": "2026-12-12T03:15:42Z",
+   "story": "c59a9319bc",
+   "what": "ছবি-যাচাই",
+   "why": "ঢাকা পোস্ট: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: DHAKA POST)"
+  },
+  {
+   "t": "2026-12-12T03:15:45Z",
+   "story": "c59a9319bc",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-12T03:15:55Z",
+   "story": "c59a9319bc",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_903.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-11T23:57:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-11T23:57:23Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26363,6 +26361,10 @@
   {
    "t": "2026-12-12T03:09:33Z",
    "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2026-12-12T03:13:18Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
  "source_feeds": {
@@ -26580,7 +26582,8 @@
    "চট্টগ্রামে গণমাধ্যমের নিবন্ধন ও ওয়েজ বোর্ড নিয়ে তথ্য প্রতিমন্ত্রীর বক্তব্য",
    "খুলনায় আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে নতুন পরিকল্পনা গৃহীত হবে",
    "কাদেন-নানকরা বাংলাদেশে পা রাখলে জনতা ফাঁসিতে ঝোলাবে বলে রাশেদ খাঁনের মন্তব্য",
-   "সাতক্ষীরার ভোমরা সীমান্তে বিদেশফেরত দুজনের এমপক্স রোধে নজরদারি"
+   "সাতক্ষীরার ভোমরা সীমান্তে বিদেশফেরত দুজনের এমপক্স রোধে নজরদারি",
+   "ঝিনাইদহ ও চট্টগ্রামে সড়ক দুর্ঘটনায় চারজনের মৃত্যু"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26589,7 +26592,7 @@
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা"
   ]
  },
- "main_next_at": "2026-12-12T03:12:33Z",
+ "main_next_at": "2026-12-12T03:23:18Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [
   {
@@ -26597,19 +26600,15 @@
    "sid": "c59a9319bc",
    "headline": "ঝিনাইদহ ও চট্টগ্রামে সড়ক দুর্ঘটনায় চারজনের মৃত্যু",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_903.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-12T01:53:17Z",
-   "last_at": "2026-12-12T03:09:53Z",
+   "last_at": "2026-12-12T03:15:56Z",
    "status": "queued",
    "error": ""
   },
@@ -26656,7 +26655,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-12T03:15:34Z",
+ "regional_next_at": "2026-12-12T03:21:53Z",
  "regional_stats": {
   "done": 30,
   "failed": 0,
