@@ -3697,7 +3697,12 @@
   "https://www.prothomalo.com/bangladesh/district/ue1ou1tuh1": "2026-12-12T18:37:28Z",
   "https://www.prothomalo.com/bangladesh/crime/3ie0rk3hc7": "2026-12-12T18:37:28Z",
   "https://www.ittefaq.com.bd/825992/%E0%A6%87%E0%A7%9F%E0%A7%87%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AB%E0%A7%AB": "2026-12-12T18:37:29Z",
-  "https://www.dhakapost.com/national/504867": "2026-12-12T18:37:34Z"
+  "https://www.dhakapost.com/national/504867": "2026-12-12T18:37:34Z",
+  "https://www.prothomalo.com/world/middle-east/zuzfvgqazg": "2026-12-12T19:07:41Z",
+  "https://www.prothomalo.com/bangladesh/crime/ih2h45h44t": "2026-12-12T19:07:41Z",
+  "https://www.prothomalo.com/bangladesh/district/9yi77fvfe8": "2026-12-12T19:07:41Z",
+  "https://www.ittefaq.com.bd/825993/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%93-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%95%E0%A7%87%E0%A6%89-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9B%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%A5%E0%A6%BE": "2026-12-12T19:07:41Z",
+  "https://timestodaybd.com/details/জিডিপিতে-ক্ষুদ্র-শিল্পের-অবদান-৬০-শতাংশে-নিতে-চায়-সরকার": "2026-12-12T19:07:48Z"
  },
  "candidates": {
   "0a92368586": {
@@ -23591,7 +23596,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-12T19:00:50Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "ac0b183804": {
    "id": "ac0b183804",
@@ -24432,6 +24443,136 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "2dd092db59": {
+   "id": "2dd092db59",
+   "event": "সৌদি আরবের প্রাচীন হ্রদের তলদেশে রহস্যময় বিষাক্ত অস্ত্র",
+   "region": "আন্তর্জাতিক",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/middle-east/zuzfvgqazg",
+     "title": "সৌদি আরবের প্রাচীন হ্রদের তলদেশে রহস্যময় বিষাক্ত অস্ত্র",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-12T19:07:55Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "5c92e8b28f": {
+   "id": "5c92e8b28f",
+   "event": "শেখ হাসিনার পোস্টারসহ আটক দুই শিক্ষার্থী সাময়িক বহিষ্কার, সন্ত্রাসবিরোধী আইনে মামলা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/ih2h45h44t",
+     "title": "শেখ হাসিনার পোস্টারসহ আটক দুই শিক্ষার্থী সাময়িক বহিষ্কার, সন্ত্রাসবিরোধী আইনে মামলা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-09-13/f1rye4qi/janhgir_1.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-12T19:07:55Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "9712a56787": {
+   "id": "9712a56787",
+   "event": "ফরিদপুরের ঘটনাকে ‘মর্মান্তিক ও রহস্যময়’ বললেন স্থানীয় এমপি",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/9yi77fvfe8",
+     "title": "ফরিদপুরের ঘটনাকে ‘মর্মান্তিক ও রহস্যময়’ বললেন স্থানীয় এমপি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-12/3s2aprcy/faridpur1.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-12T19:07:55Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "7d78ca0e2c": {
+   "id": "7d78ca0e2c",
+   "event": "শেখ হাসিনা ও<|channel|>আওয়ামী লীগ ছাড়া কেউ দিল্লির কাছে মাথা নত করে না: রিজভী",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "ittefaq",
+     "name": "ইত্তেফাক",
+     "url": "https://www.ittefaq.com.bd/825993/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%93-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%95%E0%A7%87%E0%A6%89-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9B%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%A5%E0%A6%BE",
+     "title": "শেখ হাসিনা ও আওয়ামী লীগ ছাড়া কেউ দিল্লির কাছে মাথা নত করে না: রিজভী",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-12T19:07:55Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "303202f964": {
+   "id": "303202f964",
+   "event": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/জিডিপিতে-ক্ষুদ্র-শিল্পের-অবদান-৬০-শতাংশে-নিতে-চায়-সরকার",
+     "title": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/04fdf42e-803f-4791-8dc0-6827dbc0a21f-XjTvvv.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-12T19:07:55Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -24550,8 +24691,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-12",
-   "req": 32,
-   "tok": 159205,
+   "req": 33,
+   "tok": 162949,
    "cool_until": null
   },
   "groq-qwen": {
@@ -24609,7 +24750,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-12T18:31:45Z",
+ "last_scan": "2026-12-12T19:01:55Z",
  "last_global_post": "2026-12-12T03:39:16Z",
  "pending_msgs": {
   "151": {
@@ -24655,42 +24796,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T03:03:25Z",
-   "story": "482de89c61",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-12T03:06:47Z",
-   "story": "23d6aa0283",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-12T03:08:52Z",
-   "story": "4ab1231124",
-   "what": "মেইন পেজের পালা",
-   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-12T03:09:34Z",
-   "story": "c59a9319bc",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: খুলনা গেজেট)"
-  },
-  {
-   "t": "2026-12-12T03:09:35Z",
-   "story": "c59a9319bc",
-   "what": "ছবি-যাচাই",
-   "why": "ঢাকা পোস্ট: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: DHAKA POST সত্যের সাথে সন্ধি)"
-  },
-  {
-   "t": "2026-12-12T03:09:38Z",
-   "story": "c59a9319bc",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-12T03:09:52Z",
    "story": "c59a9319bc",
@@ -26154,67 +26259,103 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T19:00:50Z",
+   "story": "6b07e8326c",
+   "what": "মেইন পেজের পালা",
+   "why": "সার্বিয়ার সামরিক কারখানায় বিস্ফোরণে আহত বেড়ে ১৬০০, নিহত ১১ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T19:07:55Z",
+   "story": "2dd092db59",
+   "what": "queued",
+   "why": "সৌদি আরবের প্রাচীন হ্রদের তলদেশে রহস্যময় বিষাক্ত অস্ত্র | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-12T19:07:55Z",
+   "story": "5c92e8b28f",
+   "what": "queued",
+   "why": "শেখ হাসিনার পোস্টারসহ আটক দুই শিক্ষার্থী সাময়িক বহিষ্কার, সন্ত্রাসবিরোধী আইনে মামলা | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-12T19:07:55Z",
+   "story": "9712a56787",
+   "what": "queued",
+   "why": "ফরিদপুরের ঘটনাকে ‘মর্মান্তিক ও রহস্যময়’ বললেন স্থানীয় এমপি | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-12T19:07:55Z",
+   "story": "7d78ca0e2c",
+   "what": "queued",
+   "why": "শেখ হাসিনা ও<|channel|>আওয়ামী লীগ ছাড়া কেউ দিল্লির কাছে মাথা নত করে না: রিজভী | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-12T19:07:55Z",
+   "story": "303202f964",
+   "what": "queued",
+   "why": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T18:56:34Z",
+   "t": "2026-12-12T19:00:51Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T19:01:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:56:50Z",
+   "t": "2026-12-12T19:01:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:57:07Z",
+   "t": "2026-12-12T19:01:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:57:23Z",
+   "t": "2026-12-12T19:01:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:57:40Z",
+   "t": "2026-12-12T19:08:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:57:56Z",
+   "t": "2026-12-12T19:08:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:58:12Z",
+   "t": "2026-12-12T19:08:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:58:27Z",
+   "t": "2026-12-12T19:08:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:58:43Z",
+   "t": "2026-12-12T19:09:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:58:59Z",
+   "t": "2026-12-12T19:09:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:59:14Z",
+   "t": "2026-12-12T19:09:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:59:30Z",
+   "t": "2026-12-12T19:10:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T18:59:46Z",
+   "t": "2026-12-12T19:10:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:00:01Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-12T19:00:17Z",
+   "t": "2026-12-12T19:10:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26445,7 +26586,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T19:00:49Z",
+ "main_next_at": "2026-12-12T19:10:51Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
@@ -26455,194 +26596,6 @@
   "expired": 0
  },
  "events": {
-  "1430fc025e": {
-   "tokens": [
-    "নয়",
-    "শত",
-    "শহ",
-    "সব",
-    "য়ম"
-   ],
-   "headline": "সবার ভাতা নিয়মিত নয়, ৬ সুবিধা পেয়েছে মাত্র ২ শতাংশ জুলাই শহীদ পরিবার",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-09T18:52:24Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/k1ihyibs7c"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6acf0961f5": {
-   "tokens": [
-    "ইপ",
-    "চমক",
-    "নত",
-    "পণ",
-    "রব",
-    "রসন",
-    "সব",
-    "ড়ত"
-   ],
-   "headline": "চীনের নতুন সব ড্রোনের চমক, ছুড়তে পারবে হাইপারসনিক ক্ষেপণাস্ত্র",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "created": "2026-12-09T18:52:24Z",
-   "urls": [
-    "https://www.prothomalo.com/world/china/sdd4xjljl6"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "b3f88b4785": {
-   "tokens": [
-    "আদ",
-    "কল",
-    "জন",
-    "দণ",
-    "মর",
-    "মরদ",
-    "লত",
-    "হয"
-   ],
-   "headline": "কোমরে শিকল বেঁধে ডোবানো হয় কিশোরের মরদেহ, আদালতের রায়ে দুজনের মৃত্যুদণ্ড",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-09T18:52:24Z",
-   "urls": [
-    "https://www.prothomalo.com/video/bangladesh/9fg64jzo5e"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "594e210c5c": {
-   "tokens": [
-    "অজ",
-    "অন",
-    "আস",
-    "কর",
-    "তন",
-    "ধর",
-    "বন",
-    "মল",
-    "রত",
-    "ষণ",
-    "সত"
-   ],
-   "headline": "ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী অন্তঃসত্ত্বা, অজ্ঞাতনামা আসামি করে মামলা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-09T18:52:24Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/pyt0nxpi5w"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "801e807619": {
-   "tokens": [
-    "channel",
-    "অত",
-    "আওয",
-    "আহত",
-    "ইক",
-    "মল",
-    "যক",
-    "রম",
-    "রসহ",
-    "ষণ"
-   ],
-   "headline": "মাইকে ঘোষণা দিয়ে কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের হামলা, অতিরিক্ত পুলিশ সুপারসহ আহত ৩",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-09T18:52:24Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/c0n3psasak",
-    "https://timestodaybd.com/details/মসজিদের-মাইকে-ঘোষণা-দিয়ে-কার্যক্রম-নিষিদ্ধ-আলীগের-হামলা-অতিরিক্ত-পুলিশ-সুপারসহ-আহত-৩",
-    "https://www.ittefaq.com.bd/825535/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "06223060e0": {
-   "tokens": [
-    "ইসল",
-    "ঐক",
-    "জনগণক",
-    "পত",
-    "বভ",
-    "মত",
-    "যবদ",
-    "রক",
-    "হত",
-    "হব"
-   ],
-   "headline": "দেশের সার্বভৌমত্ব ও সীমান্তের নিরাপত্তা রক্ষায় জনগণকে ঐক্যবদ্ধ হতে হবে: নাহিদ ইসলাম",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-09T18:52:24Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/udekv3cb4k"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "eee7cd7138": {
-   "tokens": [
-    "123",
-    "টন",
-    "দর",
-    "নব",
-    "সরক"
-   ],
-   "headline": "১২৩ টাকা দরে ৮ হাজার টন চিনি কিনবে সরকার",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-09T18:52:24Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/825505/%E0%A7%A7%E0%A7%A8%E0%A7%A9-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%A6%E0%A6%B0%E0%A7%87-%E0%A7%AE-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%9F%E0%A6%A8-%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%AC%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "201194993c": {
-   "tokens": [
-    "ইক",
-    "ইভ",
-    "ঘর",
-    "টরস",
-    "লভ",
-    "হত"
-   ],
-   "headline": "মৌলভীবাজারে প্রাইভেট কার ও মোটরসাইকেলের সংঘর্ষে নিহত ২",
-   "region": "ময়মনসিংহ বিভাগ",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-09T18:52:24Z",
-   "urls": [
-    "https://timestodaybd.com/details/মৌলভীবাজারে-প্রাইভেট-কার-ও-মোটরসাইকেলের-সংঘর্ষে-নিহত-২"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "74c38e290b": {
-   "tokens": [
-    "আল",
-    "এনএফ",
-    "চন",
-    "নজন",
-    "নত",
-    "শর"
-   ],
-   "headline": "তিনজনের মুক্তির আলোচনা শেষ পর্যায়ে, নতুন শর্ত কেএনএফের",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-09T18:52:24Z",
-   "urls": [
-    "https://timestodaybd.com/details/তিনজনের-মুক্তির-আলোচনা-শেষ-পর্যায়ে-নতুন-শর্ত-কেএনএফের"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "ba192f4b83": {
    "tokens": [
     "জয়",
@@ -32944,6 +32897,102 @@
    "created": "2026-12-12T18:37:40Z",
    "urls": [
     "https://www.dhakapost.com/national/504867"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "2dd092db59": {
+   "tokens": [
+    "অস",
+    "আরব",
+    "তলদ",
+    "যময়",
+    "রদ",
+    "রহস"
+   ],
+   "headline": "সৌদি আরবের প্রাচীন হ্রদের তলদেশে রহস্যময় বিষাক্ত অস্ত্র",
+   "region": "আন্তর্জাতিক",
+   "category": "অন্যান্য",
+   "created": "2026-12-12T19:07:55Z",
+   "urls": [
+    "https://www.prothomalo.com/world/middle-east/zuzfvgqazg"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "5c92e8b28f": {
+   "tokens": [
+    "আইন",
+    "আটক",
+    "বহ",
+    "মল",
+    "ময়",
+    "রসহ",
+    "সন",
+    "সব"
+   ],
+   "headline": "শেখ হাসিনার পোস্টারসহ আটক দুই শিক্ষার্থী সাময়িক বহিষ্কার, সন্ত্রাসবিরোধী আইনে মামলা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-12T19:07:55Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/crime/ih2h45h44t"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "9712a56787": {
+   "tokens": [
+    "এমপ",
+    "ঘটন",
+    "দপ",
+    "ফর",
+    "বলল",
+    "মর",
+    "যময়",
+    "রহস"
+   ],
+   "headline": "ফরিদপুরের ঘটনাকে ‘মর্মান্তিক ও রহস্যময়’ বললেন স্থানীয় এমপি",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-12T19:07:55Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/9yi77fvfe8"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "7d78ca0e2c": {
+   "tokens": [
+    "channel",
+    "আওয়",
+    "কর",
+    "জভ",
+    "নত"
+   ],
+   "headline": "শেখ হাসিনা ও<|channel|>আওয়ামী লীগ ছাড়া কেউ দিল্লির কাছে মাথা নত করে না: রিজভী",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-12T19:07:55Z",
+   "urls": [
+    "https://www.ittefaq.com.bd/825993/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%93-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%95%E0%A7%87%E0%A6%89-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9B%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%A5%E0%A6%BE"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "303202f964": {
+   "tokens": [
+    "60",
+    "অবদ",
+    "শত",
+    "সরক"
+   ],
+   "headline": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-12T19:07:55Z",
+   "urls": [
+    "https://timestodaybd.com/details/জিডিপিতে-ক্ষুদ্র-শিল্পের-অবদান-৬০-শতাংশে-নিতে-চায়-সরকার"
    ],
    "updates": [],
    "status": "seen"
