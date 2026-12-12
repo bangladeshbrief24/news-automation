@@ -23498,7 +23498,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T21:04:54Z",
+   "wave_at": "2026-12-12T21:15:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24173,12 +24173,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T04:28:44Z",
-   "story": "c831385b49",
-   "what": "needs_review",
-   "why": "ইসরায়েলে ক্ষমতার পালাবদল ও গাজায় হামলা | সূত্র 2 | স্কোর 8"
-  },
   {
    "t": "2026-12-12T04:28:44Z",
    "story": "510b6f84c7",
@@ -25672,13 +25666,15 @@
    "story": "303202f964",
    "what": "মেইন পেজের পালা",
    "why": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-12T21:15:08Z",
+   "story": "303202f964",
+   "what": "মেইন পেজের পালা",
+   "why": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T20:26:11Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-12T20:26:26Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25733,6 +25729,10 @@
   },
   {
    "t": "2026-12-12T21:04:55Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T21:15:08Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25964,7 +25964,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T21:14:55Z",
+ "main_next_at": "2026-12-12T21:25:08Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
