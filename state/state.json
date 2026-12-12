@@ -24199,7 +24199,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T19:41:31Z",
+   "wave_at": "2026-12-12T19:51:33Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24637,12 +24637,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T03:23:31Z",
-   "story": "4ab1231124",
-   "what": "মেইন পেজের পালা",
-   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
-  },
   {
    "t": "2026-12-12T03:29:53Z",
    "story": "dd9e722407",
@@ -26136,67 +26130,73 @@
    "story": "303202f964",
    "what": "মেইন পেজের পালা",
    "why": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-12T19:51:33Z",
+   "story": "303202f964",
+   "what": "মেইন পেজের পালা",
+   "why": "জিডিপিতে ক্ষুদ্র শিল্পের অবদান ৬০ শতাংশে নিতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T19:47:03Z",
+   "t": "2026-12-12T19:57:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:47:19Z",
+   "t": "2026-12-12T19:57:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:47:35Z",
+   "t": "2026-12-12T19:57:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:47:51Z",
+   "t": "2026-12-12T19:57:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:48:07Z",
+   "t": "2026-12-12T19:58:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:48:22Z",
+   "t": "2026-12-12T19:58:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:48:38Z",
+   "t": "2026-12-12T19:58:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:48:54Z",
+   "t": "2026-12-12T19:58:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:49:10Z",
+   "t": "2026-12-12T19:59:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:49:25Z",
+   "t": "2026-12-12T19:59:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:49:41Z",
+   "t": "2026-12-12T19:59:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:49:57Z",
+   "t": "2026-12-12T20:00:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:50:13Z",
+   "t": "2026-12-12T20:00:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:50:28Z",
+   "t": "2026-12-12T20:00:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T19:50:44Z",
+   "t": "2026-12-12T20:00:47Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26427,7 +26427,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T19:51:32Z",
+ "main_next_at": "2026-12-12T20:01:35Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
