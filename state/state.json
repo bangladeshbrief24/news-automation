@@ -20533,7 +20533,7 @@
     }
    ],
    "created": "2026-12-11T17:20:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20679,7 +20679,7 @@
     }
    ],
    "created": "2026-12-11T17:20:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20856,7 +20856,7 @@
     }
    ],
    "created": "2026-12-11T17:20:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24076,7 +24076,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T09:07:38Z",
+   "wave_at": "2026-12-12T09:17:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25162,12 +25162,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T02:10:24Z",
-   "story": "ba4a260aa0",
-   "what": "মেইন পেজের পালা",
-   "why": "ওষুধের মূল্যের হঠাৎ বৃদ্ধি রোগীদের উপর প্রভাব → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-12T02:10:25Z",
    "story": "ba4a260aa0",
@@ -26661,67 +26655,73 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T09:17:45Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T09:09:20Z",
+   "t": "2026-12-12T09:19:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:09:37Z",
+   "t": "2026-12-12T09:19:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:09:53Z",
+   "t": "2026-12-12T09:19:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:10:09Z",
+   "t": "2026-12-12T09:20:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:10:25Z",
+   "t": "2026-12-12T09:20:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:10:41Z",
+   "t": "2026-12-12T09:20:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:10:58Z",
+   "t": "2026-12-12T09:20:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:11:14Z",
+   "t": "2026-12-12T09:21:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:11:30Z",
+   "t": "2026-12-12T09:21:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:11:46Z",
+   "t": "2026-12-12T09:21:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:12:03Z",
+   "t": "2026-12-12T09:22:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:12:19Z",
+   "t": "2026-12-12T09:22:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:12:35Z",
+   "t": "2026-12-12T09:22:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:12:51Z",
+   "t": "2026-12-12T09:22:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T09:13:07Z",
+   "t": "2026-12-12T09:23:09Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26953,7 +26953,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T09:17:38Z",
+ "main_next_at": "2026-12-12T09:27:45Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
