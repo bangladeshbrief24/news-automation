@@ -21721,7 +21721,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T23:13:33Z",
+   "wave_at": "2026-12-12T23:23:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24001,12 +24001,6 @@
  "decisions": [
   {
    "t": "2026-12-12T05:28:14Z",
-   "story": "93a7b2d164",
-   "what": "queued",
-   "why": "গুগলের ন্যানো ব্যানানা ৩ ফটোশপের বিকল্প হতে পারে | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-12T05:28:14Z",
    "story": "3dcef6d63b",
    "what": "queued",
    "why": "১৬ বছর বয়সেই রোনালদোর ছেলের জন্য ৬ কোটি টাকার চুক্তি | সূত্র 1 | স্কোর 5"
@@ -25498,13 +25492,15 @@
    "story": "504ab4fe07",
    "what": "মেইন পেজের পালা",
    "why": "বিজিবি সদস্যসহ তিন জিম্মির মুক্তির প্রক্রিয়া স্থগিত করল কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T23:23:43Z",
+   "story": "504ab4fe07",
+   "what": "মেইন পেজের পালা",
+   "why": "বিজিবি সদস্যসহ তিন জিম্মির মুক্তির প্রক্রিয়া স্থগিত করল কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T20:51:59Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-12T21:04:55Z",
    "m": "AI: no provider with a key is configured"
@@ -25559,6 +25555,10 @@
   },
   {
    "t": "2026-12-12T23:13:34Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T23:23:44Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25790,7 +25790,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T23:23:34Z",
+ "main_next_at": "2026-12-12T23:33:44Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
