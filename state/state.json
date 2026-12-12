@@ -23960,7 +23960,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T14:47:34Z",
+   "wave_at": "2026-12-12T14:57:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25231,7 +25231,7 @@
    "day": "2026-12-12",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-12T14:55:04Z"
+   "cool_until": "2026-12-13T02:55:14Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-12",
@@ -25340,12 +25340,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T02:27:16Z",
-   "story": "151fbc7fc3",
-   "what": "queued",
-   "why": "আগামী শুষ্ক মৌসুমে গঙ্গার পানি পাওয়া নিয়ে অনিশ্চয়তা | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-12T02:27:16Z",
    "story": "07548364eb",
@@ -26839,67 +26833,73 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T14:57:45Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T14:44:28Z",
+   "t": "2026-12-12T14:54:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:44:44Z",
+   "t": "2026-12-12T14:54:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:45:01Z",
+   "t": "2026-12-12T14:55:14Z",
+   "m": "review-draft: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
+  },
+  {
+   "t": "2026-12-12T14:55:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:45:18Z",
+   "t": "2026-12-12T14:55:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:45:35Z",
+   "t": "2026-12-12T14:56:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:45:51Z",
+   "t": "2026-12-12T14:56:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:46:10Z",
+   "t": "2026-12-12T14:56:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:46:26Z",
+   "t": "2026-12-12T14:56:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:46:42Z",
+   "t": "2026-12-12T14:57:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:46:59Z",
+   "t": "2026-12-12T14:57:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:47:16Z",
+   "t": "2026-12-12T14:57:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:47:34Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-12T14:47:34Z",
+   "t": "2026-12-12T14:57:46Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:47:50Z",
+   "t": "2026-12-12T14:58:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T14:48:06Z",
+   "t": "2026-12-12T14:58:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27130,7 +27130,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T14:57:34Z",
+ "main_next_at": "2026-12-12T15:07:46Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
