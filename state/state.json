@@ -22071,7 +22071,7 @@
     }
    ],
    "created": "2026-12-11T18:50:56Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24739,7 +24739,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T04:23:50Z",
+   "wave_at": "2026-12-12T04:33:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25357,18 +25357,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T01:06:14Z",
-   "story": "c3168b60ef",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_907.html"
-  },
-  {
-   "t": "2026-12-12T01:14:36Z",
-   "story": "c3168b60ef",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-12T01:14:49Z",
    "story": "c3168b60ef",
@@ -26856,13 +26844,21 @@
    "story": "c2370a0941",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-12T04:33:55Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T04:36:15Z",
+   "story": "b74c31ab77",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-11T23:59:16Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-11T23:59:32Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26917,6 +26913,10 @@
   },
   {
    "t": "2026-12-12T04:23:50Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-12T04:33:55Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27148,7 +27148,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T04:33:50Z",
+ "main_next_at": "2026-12-12T04:43:55Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
