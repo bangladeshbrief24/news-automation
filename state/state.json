@@ -21611,7 +21611,7 @@
     }
    ],
    "created": "2026-12-11T18:50:56Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24379,7 +24379,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T10:38:53Z",
+   "wave_at": "2026-12-12T10:48:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25465,12 +25465,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-12T02:14:41Z",
-   "story": "aec7ab0d07",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনাম ৭-১১ শব্দের নিয়মের বাইরে রয়েছে (৪ শব্দ)।; খসড়ার শিরোনামে ক্রিয়ার জায়গায় সংবাদের স্বাভাবিক শেষ-পদ ব্যবহার করা হয়নি।; খসড়ায় 'মধ্যপ্রাচ্যভিত্তিক গণমাধ্যম আল জাজিরা' ও 'নাটকীয়' শব্দগুলো যোগ করা হয়েছে যা সূত্রে নেই।"
-  },
   {
    "t": "2026-12-12T02:14:42Z",
    "story": "aec7ab0d07",
@@ -26964,67 +26958,73 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T10:48:56Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T10:39:58Z",
+   "t": "2026-12-12T10:50:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:40:15Z",
+   "t": "2026-12-12T10:50:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:40:31Z",
+   "t": "2026-12-12T10:50:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:40:47Z",
+   "t": "2026-12-12T10:50:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:41:03Z",
+   "t": "2026-12-12T10:51:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:41:19Z",
+   "t": "2026-12-12T10:51:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:41:36Z",
+   "t": "2026-12-12T10:51:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:41:52Z",
+   "t": "2026-12-12T10:51:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:42:08Z",
+   "t": "2026-12-12T10:52:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:42:25Z",
+   "t": "2026-12-12T10:52:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:42:41Z",
+   "t": "2026-12-12T10:52:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:42:57Z",
+   "t": "2026-12-12T10:53:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:43:13Z",
+   "t": "2026-12-12T10:53:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:43:29Z",
+   "t": "2026-12-12T10:53:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T10:43:46Z",
+   "t": "2026-12-12T10:53:50Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27061,7 +27061,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-06T04:20:44Z",
-  "llm": "2026-12-12T07:46:48Z"
+  "llm": "2026-12-12T10:48:56Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -27256,7 +27256,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T10:48:53Z",
+ "main_next_at": "2026-12-12T10:58:57Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
