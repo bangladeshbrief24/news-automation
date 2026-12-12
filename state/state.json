@@ -21892,7 +21892,7 @@
     }
    ],
    "created": "2026-12-12T00:54:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23279,7 +23279,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-12T16:39:10Z",
+   "wave_at": "2026-12-12T16:49:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24988,12 +24988,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-12T02:44:29Z",
-   "story": "40f0cd9ce7",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শেষ লাইনে বলা হয়েছে যে পুলিশ এবং পরিবার তাঁকে মৃত বলেই ধরে নিয়েছিল, যা মূল সূত্রে নেই।"
-  },
-  {
    "t": "2026-12-12T02:45:32Z",
    "story": "202141a4d5",
    "what": "মেইন পেজের পালা",
@@ -26486,67 +26480,73 @@
    "story": "4ab1231124",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-12T16:49:17Z",
+   "story": "4ab1231124",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকার বাতাস → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-12T16:45:07Z",
+   "t": "2026-12-12T16:55:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:45:23Z",
+   "t": "2026-12-12T16:55:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:45:39Z",
+   "t": "2026-12-12T16:55:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:45:57Z",
+   "t": "2026-12-12T16:56:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:46:14Z",
+   "t": "2026-12-12T16:56:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:46:33Z",
+   "t": "2026-12-12T16:56:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:46:50Z",
+   "t": "2026-12-12T16:56:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:47:06Z",
+   "t": "2026-12-12T16:57:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:47:22Z",
+   "t": "2026-12-12T16:57:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:47:38Z",
+   "t": "2026-12-12T16:57:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:47:54Z",
+   "t": "2026-12-12T16:58:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:48:10Z",
+   "t": "2026-12-12T16:58:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:48:26Z",
+   "t": "2026-12-12T16:58:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:48:43Z",
+   "t": "2026-12-12T16:58:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T16:48:59Z",
+   "t": "2026-12-12T16:59:04Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26778,7 +26778,7 @@
    "জাতীয় বাজারে স্বর্ণের দাম বেড়ে পৌঁছেছে দুই লাখ ছয় হাজার আটশ দুই টাকায়"
   ]
  },
- "main_next_at": "2026-12-12T16:49:10Z",
+ "main_next_at": "2026-12-12T16:59:17Z",
  "main_last_at": "2026-12-12T02:33:54Z",
  "regional": [],
  "regional_next_at": "2026-12-12T03:45:46Z",
