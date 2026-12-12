@@ -25177,7 +25177,7 @@
    "day": "2026-12-12",
    "req": 7,
    "tok": 33345,
-   "cool_until": "2026-12-12T15:23:43Z"
+   "cool_until": "2026-12-12T21:23:57Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-12",
@@ -26753,63 +26753,63 @@
  ],
  "errors": [
   {
-   "t": "2026-12-12T15:14:47Z",
+   "t": "2026-12-12T15:23:57Z",
+   "m": "review-draft: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
+  },
+  {
+   "t": "2026-12-12T15:24:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:15:03Z",
+   "t": "2026-12-12T15:24:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:15:19Z",
+   "t": "2026-12-12T15:24:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:15:36Z",
+   "t": "2026-12-12T15:25:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:15:53Z",
+   "t": "2026-12-12T15:25:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:16:09Z",
+   "t": "2026-12-12T15:25:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:16:28Z",
+   "t": "2026-12-12T15:25:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:16:44Z",
+   "t": "2026-12-12T15:26:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:17:11Z",
+   "t": "2026-12-12T15:26:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:17:29Z",
+   "t": "2026-12-12T15:26:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:17:46Z",
+   "t": "2026-12-12T15:26:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:18:03Z",
+   "t": "2026-12-12T15:27:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:18:03Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-12T15:18:19Z",
+   "t": "2026-12-12T15:27:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-12T15:18:36Z",
+   "t": "2026-12-12T15:27:49Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
