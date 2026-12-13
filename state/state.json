@@ -21789,7 +21789,7 @@
    "event_ref": "54393f60d3",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-13T16:53:55Z",
+   "wave_at": "2026-12-13T17:04:06Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24148,12 +24148,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-13T02:44:35Z",
-   "story": "41c1fe5eeb",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক বক্তব্য সম্পর্কিত খবর স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয় (নিয়ম ৮ অনুযায়ী রাজনৈতিক সংঘর্ষ/অভিযোগ বা রাজনৈতিক বিষয় সংবেদনশীল)।; সূত্রে 'প্রধানমন্ত্রী' বা 'উপদেষ্টা' হিসেবে জহির উদ্দিন স্বপনের কোনো উল্লেখ নেই, অথচ খসড়ায় তাঁকে 'প্রধানমন্ত্রীর এই উপদেষ্টা' বলা হয়েছে।; সূত্রে 'আন্তর্জাতিক "
-  },
-  {
    "t": "2026-12-13T02:44:36Z",
    "story": "41c1fe5eeb",
    "what": "সম্পাদক আপত্তি",
@@ -25646,67 +25640,73 @@
    "story": "dc00813b71",
    "what": "মেইন পেজের পালা",
    "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T17:04:06Z",
+   "story": "dc00813b71",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T16:50:52Z",
+   "t": "2026-12-13T17:00:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:51:09Z",
+   "t": "2026-12-13T17:01:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:51:25Z",
+   "t": "2026-12-13T17:01:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:51:41Z",
+   "t": "2026-12-13T17:01:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:51:57Z",
+   "t": "2026-12-13T17:02:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:52:14Z",
+   "t": "2026-12-13T17:02:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:52:31Z",
+   "t": "2026-12-13T17:02:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:52:47Z",
+   "t": "2026-12-13T17:03:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:53:05Z",
+   "t": "2026-12-13T17:03:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:53:21Z",
+   "t": "2026-12-13T17:03:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:53:38Z",
+   "t": "2026-12-13T17:03:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:53:55Z",
+   "t": "2026-12-13T17:04:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:53:55Z",
+   "t": "2026-12-13T17:04:06Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:54:11Z",
+   "t": "2026-12-13T17:04:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T16:54:28Z",
+   "t": "2026-12-13T17:04:41Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25948,7 +25948,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T17:03:55Z",
+ "main_next_at": "2026-12-13T17:14:06Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
