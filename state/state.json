@@ -12018,42 +12018,6 @@
   }
  },
  "stories": {
-  "559b0ecfac": {
-   "id": "559b0ecfac",
-   "event": "উইলস লিটল ফ্লাওয়ার স্কুলের ২৪৬ শিক্ষক অবৈধ",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825836/%E0%A6%89%E0%A6%87%E0%A6%B2%E0%A6%B8-%E0%A6%B2%E0%A6%BF%E0%A6%9F%E0%A6%B2-%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%81%E0%A6%B2-%E0%A7%A8%E0%A7%AA%E0%A7%AC-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%87-%E0%A6%85%E0%A6%AC%E0%A7%88%E0%A6%A7",
-     "title": "উইলস লিটল ফ্লাওয়ার স্কুল: ২৪৬ শিক্ষকই অবৈধ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T21:51:38Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-12T02:13:33Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-12T02:13:34Z",
-   "review_msg": 1067,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
   "482de89c61": {
    "id": "482de89c61",
    "event": "মিলওয়াকিতে মসজিদে গুলি",
@@ -22838,7 +22802,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-13T21:38:03Z",
+   "wave_at": "2026-12-13T21:48:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24028,12 +23992,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-13T06:54:39Z",
-   "story": "dc00813b71",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-13T07:04:55Z",
    "story": "dc00813b71",
@@ -25527,67 +25485,73 @@
    "story": "dd12abd582",
    "what": "মেইন পেজের পালা",
    "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T21:48:05Z",
+   "story": "dd12abd582",
+   "what": "মেইন পেজের পালা",
+   "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T21:43:21Z",
+   "t": "2026-12-13T21:54:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:43:37Z",
+   "t": "2026-12-13T21:54:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:43:54Z",
+   "t": "2026-12-13T21:54:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:44:10Z",
+   "t": "2026-12-13T21:54:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:44:27Z",
+   "t": "2026-12-13T21:55:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:44:43Z",
+   "t": "2026-12-13T21:55:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:45:00Z",
+   "t": "2026-12-13T21:55:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:45:16Z",
+   "t": "2026-12-13T21:56:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:45:33Z",
+   "t": "2026-12-13T21:56:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:45:49Z",
+   "t": "2026-12-13T21:56:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:46:06Z",
+   "t": "2026-12-13T21:56:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:46:22Z",
+   "t": "2026-12-13T21:57:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:46:39Z",
+   "t": "2026-12-13T21:57:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:46:55Z",
+   "t": "2026-12-13T21:57:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T21:47:11Z",
+   "t": "2026-12-13T21:57:59Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25830,7 +25794,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T21:48:04Z",
+ "main_next_at": "2026-12-13T21:58:06Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
