@@ -20301,7 +20301,7 @@
     }
    ],
    "created": "2026-12-13T04:35:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20329,7 +20329,7 @@
     }
    ],
    "created": "2026-12-13T04:35:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21395,7 +21395,8 @@
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
    "held_at": "2026-12-13T18:34:21Z",
    "review_msg": 1249,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "2fd9eae928": {
    "id": "2fd9eae928",
@@ -23003,7 +23004,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-13T20:17:16Z",
+   "wave_at": "2026-12-13T20:27:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23977,12 +23978,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-13T05:35:47Z",
-   "story": "1758b7948d",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-13T05:42:37Z",
    "story": "51b449f01e",
@@ -25476,67 +25471,73 @@
    "story": "dd12abd582",
    "what": "মেইন পেজের পালা",
    "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T20:27:19Z",
+   "story": "dd12abd582",
+   "what": "মেইন পেজের পালা",
+   "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T20:23:15Z",
+   "t": "2026-12-13T20:33:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:23:31Z",
+   "t": "2026-12-13T20:33:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:23:47Z",
+   "t": "2026-12-13T20:33:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:24:03Z",
+   "t": "2026-12-13T20:34:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:24:19Z",
+   "t": "2026-12-13T20:34:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:24:35Z",
+   "t": "2026-12-13T20:34:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:24:52Z",
+   "t": "2026-12-13T20:34:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:25:08Z",
+   "t": "2026-12-13T20:35:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:25:24Z",
+   "t": "2026-12-13T20:35:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:25:41Z",
+   "t": "2026-12-13T20:35:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:25:57Z",
+   "t": "2026-12-13T20:36:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:26:13Z",
+   "t": "2026-12-13T20:36:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:26:29Z",
+   "t": "2026-12-13T20:36:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:26:45Z",
+   "t": "2026-12-13T20:36:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T20:27:01Z",
+   "t": "2026-12-13T20:37:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25779,7 +25780,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T20:27:17Z",
+ "main_next_at": "2026-12-13T20:37:20Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
