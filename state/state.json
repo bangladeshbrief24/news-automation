@@ -22234,7 +22234,7 @@
    "event_ref": "54393f60d3",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-13T13:01:21Z",
+   "wave_at": "2026-12-13T13:11:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23907,12 +23907,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-13T02:06:09Z",
-   "story": "2f7b4cd402",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে হতে হবে এবং 'স্থান + কে/কী + ঘটনা + ফলাফল' কাঠামোগত হতে হবে, যা খসড়ায় মানা হয়নি; অনুচ্ছেদের সংখ্যা ২৫০-৪৫০ শব্দের মধ্যে ৭-১১ টি অনুচ্ছেদ হতে হবে, কিন্তু খসড়ায় ১৬ টি অনুচ্ছেদ রয়েছে"
-  },
-  {
    "t": "2026-12-13T02:07:11Z",
    "story": "0040c1acab",
    "what": "মেইন পেজের পালা",
@@ -25405,67 +25399,73 @@
    "story": "dc00813b71",
    "what": "মেইন পেজের পালা",
    "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T13:11:29Z",
+   "story": "dc00813b71",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T13:05:04Z",
+   "t": "2026-12-13T13:15:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:05:22Z",
+   "t": "2026-12-13T13:15:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:05:39Z",
+   "t": "2026-12-13T13:15:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:05:55Z",
+   "t": "2026-12-13T13:16:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:06:11Z",
+   "t": "2026-12-13T13:16:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:06:28Z",
-   "m": "review-draft: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
-  },
-  {
-   "t": "2026-12-13T13:06:44Z",
+   "t": "2026-12-13T13:16:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:08:06Z",
+   "t": "2026-12-13T13:16:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:08:23Z",
+   "t": "2026-12-13T13:17:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:08:39Z",
+   "t": "2026-12-13T13:17:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:08:56Z",
+   "t": "2026-12-13T13:17:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:09:12Z",
+   "t": "2026-12-13T13:18:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:09:29Z",
+   "t": "2026-12-13T13:18:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:09:45Z",
+   "t": "2026-12-13T13:18:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T13:10:02Z",
+   "t": "2026-12-13T13:18:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T13:19:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25708,7 +25708,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T13:11:21Z",
+ "main_next_at": "2026-12-13T13:21:29Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
