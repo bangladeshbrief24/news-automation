@@ -22251,7 +22251,7 @@
    "event_ref": "54393f60d3",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-13T10:29:40Z",
+   "wave_at": "2026-12-13T10:39:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23899,12 +23899,6 @@
  "decisions": [
   {
    "t": "2026-12-13T02:03:45Z",
-   "story": "2b4c467d0e",
-   "what": "needs_review",
-   "why": "প্রেস মিনিস্টার সাইদুর সরকারের বিরুদ্ধে যুদ্ধে শামিল পাওলো কাসাকা | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-13T02:03:45Z",
    "story": "0040c1acab",
    "what": "queued",
    "why": "দুপুরের মধ্যে দেশের আট জেলায় ঝড় ও বজ্রসহ বৃষ্টির শঙ্কা | সূত্র 1 | স্কোর 5"
@@ -25396,67 +25390,73 @@
    "story": "ac4e5a1349",
    "what": "বাদ",
    "why": "পুরোনো, প্রচারমূলক"
+  },
+  {
+   "t": "2026-12-13T10:39:40Z",
+   "story": "dc00813b71",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T10:33:27Z",
+   "t": "2026-12-13T10:44:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:33:43Z",
+   "t": "2026-12-13T10:44:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:33:59Z",
+   "t": "2026-12-13T10:44:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:34:15Z",
+   "t": "2026-12-13T10:45:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:34:31Z",
+   "t": "2026-12-13T10:45:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:34:47Z",
+   "t": "2026-12-13T10:45:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:35:04Z",
+   "t": "2026-12-13T10:45:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:35:20Z",
+   "t": "2026-12-13T10:46:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:35:36Z",
+   "t": "2026-12-13T10:46:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:35:53Z",
+   "t": "2026-12-13T10:46:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:36:09Z",
+   "t": "2026-12-13T10:46:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:38:01Z",
+   "t": "2026-12-13T10:47:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:38:17Z",
+   "t": "2026-12-13T10:47:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:38:33Z",
+   "t": "2026-12-13T10:47:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T10:38:49Z",
+   "t": "2026-12-13T10:48:02Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25699,7 +25699,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T10:39:40Z",
+ "main_next_at": "2026-12-13T10:49:40Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
