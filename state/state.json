@@ -23006,7 +23006,7 @@
     }
    ],
    "created": "2026-12-12T22:32:51Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23146,7 +23146,7 @@
     }
    ],
    "created": "2026-12-13T00:03:23Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24871,7 +24871,7 @@
    "event_ref": "54393f60d3",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-13T05:33:37Z",
+   "wave_at": "2026-12-13T05:43:46Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25540,24 +25540,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-13T01:13:10Z",
-   "story": "dda98a642f",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-13T01:13:23Z",
-   "story": "dda98a642f",
-   "what": "পোস্ট",
-   "why": "Dhaka Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_283.html"
-  },
-  {
-   "t": "2026-12-13T01:19:09Z",
-   "story": "1a2b50393c",
-   "what": "মেইন পেজের পালা",
-   "why": "সাজা কম খেটেই হয়েছিলেন সংসদ সদস্য, সেই অভিযোগে আবার আলোচনায় নিজাম হাজারী → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-13T01:19:11Z",
    "story": "1a2b50393c",
@@ -27039,67 +27021,85 @@
    "story": "1758b7948d",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T05:42:37Z",
+   "story": "51b449f01e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T05:43:44Z",
+   "story": "76ab4a3e6a",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T05:43:46Z",
+   "story": "dc00813b71",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T04:32:54Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-13T04:42:54Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-13T04:53:06Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-13T05:03:09Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-13T05:13:21Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-13T05:23:36Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-13T05:33:37Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-13T05:34:10Z",
+   "t": "2026-12-13T05:40:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T05:34:28Z",
+   "t": "2026-12-13T05:40:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T05:34:44Z",
+   "t": "2026-12-13T05:41:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T05:35:50Z",
+   "t": "2026-12-13T05:41:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T05:36:10Z",
+   "t": "2026-12-13T05:41:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T05:36:28Z",
+   "t": "2026-12-13T05:42:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T05:36:45Z",
+   "t": "2026-12-13T05:42:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T05:37:02Z",
+   "t": "2026-12-13T05:42:39Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T05:42:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T05:43:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T05:43:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T05:43:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T05:43:46Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T05:44:04Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T05:44:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27342,7 +27342,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T05:43:37Z",
+ "main_next_at": "2026-12-13T05:53:46Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
