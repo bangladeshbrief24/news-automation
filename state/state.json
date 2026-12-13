@@ -22090,7 +22090,7 @@
    "event_ref": "54393f60d3",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-13T11:30:24Z",
+   "wave_at": "2026-12-13T11:40:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23765,12 +23765,6 @@
   {
    "t": "2026-12-13T02:03:51Z",
    "story": "8f186d11ed",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়ম মানেনি (খসড়া শিরোনামটি ৮ শব্দের হলেও, ক্রিয়ার জায়গায় সংবাদের স্বাভাবিক শেষ-পদ নেই)।; খসড়ায় সংখ্যা ও সময় লেখার ক্ষেত্রে বানান ব্যবহার করা হয়েছে (যেমন: চৌদ্দ, বিশ), যা সাংবাদিকতার মানসম্মত নীতি ও সূত্রের সঙ্গে পুরোপুরি সামঞ্জস্যপূর্ণ নয়।"
-  },
-  {
-   "t": "2026-12-13T02:03:51Z",
-   "story": "8f186d11ed",
    "what": "অনুমতির জন্য আটকানো",
    "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়ম মানেনি (খসড়া শিরোনামটি ৮ শব্দের হলেও, ক্রিয়ার জায়গায় সংবাদের স্বাভাবিক শেষ-পদ নেই)।; খসড়ায় সংখ্যা ও সময় লেখার ক্ষেত্রে বানান ব্যবহার করা হয়েছে (যেমন: চৌদ্দ, বিশ), যা সাংবাদিকতার মানসম্মত নীতি ও সূত্রের সঙ্গে পুরোপুরি সামঞ্জস্যপূর্ণ নয"
   },
@@ -25261,67 +25255,73 @@
    "story": "dc00813b71",
    "what": "মেইন পেজের পালা",
    "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T11:40:30Z",
+   "story": "dc00813b71",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T11:33:56Z",
+   "t": "2026-12-13T11:45:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:34:13Z",
+   "t": "2026-12-13T11:45:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:34:29Z",
+   "t": "2026-12-13T11:45:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:34:45Z",
+   "t": "2026-12-13T11:46:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:35:01Z",
+   "t": "2026-12-13T11:46:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:35:17Z",
+   "t": "2026-12-13T11:46:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:35:34Z",
+   "t": "2026-12-13T11:46:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:35:50Z",
+   "t": "2026-12-13T11:47:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:36:06Z",
+   "t": "2026-12-13T11:47:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:36:23Z",
+   "t": "2026-12-13T11:47:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:37:16Z",
-   "m": "scan: 'list' object has no attribute 'get'"
-  },
-  {
-   "t": "2026-12-13T11:37:33Z",
+   "t": "2026-12-13T11:47:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:37:49Z",
+   "t": "2026-12-13T11:48:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:38:05Z",
+   "t": "2026-12-13T11:48:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T11:38:21Z",
+   "t": "2026-12-13T11:48:45Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T11:49:01Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25564,7 +25564,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T11:40:25Z",
+ "main_next_at": "2026-12-13T11:50:30Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
