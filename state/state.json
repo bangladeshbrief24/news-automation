@@ -20353,7 +20353,8 @@
    },
    "held_at": "2026-12-13T02:02:40Z",
    "review_msg": 1185,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মে পড়েনি (খসড়া শিরোনাম ছিল ৭ শব্দ, কিন্তু হাইলাইটের নিয়ম বা অন্যান্য শর্তের সঙ্গে মিল রাখতে হবে; মূলত খসড়ার শিরোনামে নির্দিষ্ট ক্রিয়াপদ 'ফিরেছেন' ব্যবহার করা হয়েছে কিন্তু নিয়মের নির্দিষ্ট তালিকার বাইরে, এছাড়া খসড়ার অনুচ্ছেদ সংখ্যা ও কাঠামোগত কিছু ত্রুটি রয়েছে)"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মে পড়েনি (খসড়া শিরোনাম ছিল ৭ শব্দ, কিন্তু হাইলাইটের নিয়ম বা অন্যান্য শর্তের সঙ্গে মিল রাখতে হবে; মূলত খসড়ার শিরোনামে নির্দিষ্ট ক্রিয়াপদ 'ফিরেছেন' ব্যবহার করা হয়েছে কিন্তু নিয়মের নির্দিষ্ট তালিকার বাইরে, এছাড়া খসড়ার অনুচ্ছেদ সংখ্যা ও কাঠামোগত কিছু ত্রুটি রয়েছে)",
+   "reminded": true
   },
   "fdb419685a": {
    "id": "fdb419685a",
@@ -20464,7 +20465,7 @@
     }
    ],
    "created": "2026-12-12T14:01:28Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20750,7 +20751,7 @@
     }
    ],
    "created": "2026-12-12T15:00:55Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21509,7 +21510,7 @@
     }
    ],
    "created": "2026-12-12T17:01:56Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25230,7 +25231,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-13T03:52:08Z",
+   "wave_at": "2026-12-13T04:02:18Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25510,30 +25511,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-13T00:07:23Z",
-   "story": "504ab4fe07",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় 'শুক্রবার সকাল ১১টায়' উল্লেখ করা হয়েছে, তবে সূত্রে তা 'শনিবার সকাল ১১টায়' বলা হয়েছে; সময়ের অসঙ্গতি।"
-  },
-  {
-   "t": "2026-12-13T00:08:26Z",
-   "story": "85de092437",
-   "what": "মেইন পেজের পালা",
-   "why": "পাঠদান বাদ দিয়ে নেতা হতে চাওয়া শিক্ষকদের বিরুদ্ধে আইনি ব্যবস্থা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-13T00:09:33Z",
-   "story": "85de092437",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-13T00:09:59Z",
-   "story": "85de092437",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_13.html"
-  },
   {
    "t": "2026-12-13T00:17:07Z",
    "story": "105e539f73",
@@ -27009,13 +26986,33 @@
    "story": "b69694dcfc",
    "what": "মেইন পেজের পালা",
    "why": "Hadi murder trial not started, Tasinim Jarar angry → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T03:54:32Z",
+   "story": "40d73c211e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T03:58:45Z",
+   "story": "4d4965ca47",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T04:02:18Z",
+   "story": "b69694dcfc",
+   "what": "মেইন পেজের পালা",
+   "why": "Hadi murder trial not started, Tasinim Jarar angry → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T04:03:07Z",
+   "story": "d5eb4e7cce",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T22:42:11Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-12T22:52:19Z",
    "m": "AI: no provider with a key is configured"
@@ -27070,6 +27067,10 @@
   },
   {
    "t": "2026-12-13T03:52:09Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T04:02:19Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27312,7 +27313,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T04:02:09Z",
+ "main_next_at": "2026-12-13T04:12:19Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
