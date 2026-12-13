@@ -22313,7 +22313,8 @@
    "created": "2026-12-12T17:31:47Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_523.html",
    "n_sources": 1,
@@ -22364,7 +22365,8 @@
    "photo_source": "খুলনা গেজেট",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797125029/bb24/card-1797125029.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152965777085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122152965777085510",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138793356883930"
    },
    "ig": {
     "main": "ok"
@@ -23860,7 +23862,7 @@
     }
    ],
    "created": "2026-12-12T21:32:46Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "dhaka",
@@ -24304,7 +24306,7 @@
    "day": "2026-12-13",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-13T01:25:34Z"
+   "cool_until": "2026-12-13T01:34:26Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24338,8 +24340,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-13",
-   "req": 8,
-   "tok": 10808,
+   "req": 9,
+   "tok": 12150,
    "cool_until": null
   },
   "cohere-command": {
@@ -24350,7 +24352,7 @@
   }
  },
  "last_scan": "2026-12-13T01:03:23Z",
- "last_global_post": "2026-12-13T01:24:13Z",
+ "last_global_post": "2026-12-13T01:29:39Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24395,18 +24397,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-12T15:00:55Z",
-   "story": "4d487a0e83",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 283afcce7a, মিল 0.47): ভোলায় দুই পক্ষের সংঘর্ষে চারজন গুলিবিদ্ধসহ আহত ৫"
-  },
-  {
-   "t": "2026-12-12T15:00:55Z",
-   "story": "4d487a0e83",
-   "what": "queued",
-   "why": "ভোলায় দুই পক্ষের সংঘর্ষে চারজন গুলিবিদ্ধসহ আহত ৫ | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-12T15:00:55Z",
    "story": "d3326b6c33",
@@ -25894,6 +25884,18 @@
    "story": "4de488631d",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_523.html"
+  },
+  {
+   "t": "2026-12-13T01:29:27Z",
+   "story": "4de488631d",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-13T01:29:38Z",
+   "story": "4de488631d",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_523.html"
   }
  ],
  "errors": [
@@ -26182,7 +26184,8 @@
    "ঝিনাইদহ ও চট্টগ্রামে সড়ক দুর্ঘটনায় চারজনের মৃত্যু",
    "বড়দিন ও নতুন বছরে যুদ্ধবিরতিতে সম্মত পুতিন জেলেনস্কি",
    "গাজীপুরে শিক্ষক নেতা হলে আইনগত ব্যবস্থা নেওয়া হবে",
-   "ঢাকায় তিন দিনের রাষ্ট্রীয় সফরে আসছেন মালদ্বীপের প্রেসিডেন্ট"
+   "ঢাকায় তিন দিনের রাষ্ট্রীয় সফরে আসছেন মালদ্বীপের প্রেসিডেন্ট",
+   "বেলজিয়ামে বাজেট আলোচনা ব্যর্থ হওয়ায় প্রধানমন্ত্রীর পদত্যাগ গ্রহণ"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26196,45 +26199,25 @@
  "main_last_at": "2026-12-13T01:24:13Z",
  "regional": [
   {
-   "id": "j35",
-   "sid": "dda98a642f",
-   "headline": "ঢাকায় তিন দিনের রাষ্ট্রীয় সফরে আসছেন মালদ্বীপের প্রেসিডেন্ট",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_283.html",
-   "pending": [],
-   "done": [
-    "dhaka",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-13T01:06:59Z",
-   "last_at": "2026-12-13T01:20:49Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j36",
    "sid": "4de488631d",
    "headline": "বেলজিয়ামে বাজেট আলোচনা ব্যর্থ হওয়ায় প্রধানমন্ত্রীর পদত্যাগ গ্রহণ",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_523.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
+   "pending": [],
+   "done": [
+    "bangladeshbrief"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2026-12-13T01:24:13Z",
-   "last_at": null,
+   "last_at": "2026-12-13T01:29:39Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-13T01:29:08Z",
+ "regional_next_at": "2026-12-13T01:37:58Z",
  "regional_stats": {
-  "done": 34,
+  "done": 35,
   "failed": 0,
   "expired": 0
  },
@@ -32860,16 +32843,6 @@
  "seq_job": 36,
  "regional_recent": [
   {
-   "id": "j20",
-   "sid": "06ea71fccb",
-   "status": "complete",
-   "done": [
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-08T02:22:57Z"
-  },
-  {
    "id": "j21",
    "sid": "302bfe59f4",
    "status": "complete",
@@ -33040,6 +33013,17 @@
    ],
    "failed": [],
    "t": "2026-12-13T00:37:28Z"
+  },
+  {
+   "id": "j35",
+   "sid": "dda98a642f",
+   "status": "complete",
+   "done": [
+    "dhaka",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-13T01:29:10Z"
   }
  ]
 }
