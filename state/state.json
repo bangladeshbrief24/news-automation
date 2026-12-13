@@ -22199,7 +22199,7 @@
    "event_ref": "54393f60d3",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-13T12:31:10Z",
+   "wave_at": "2026-12-13T12:41:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23872,12 +23872,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-13T02:06:02Z",
-   "story": "2f7b4cd402",
-   "what": "মেইন পেজের পালা",
-   "why": "মুক্তিযুদ্ধের লাখো পৃষ্ঠার দলিল জাতীয় জাদুঘরে চার দশক বন্দী → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
    "t": "2026-12-13T02:06:06Z",
    "story": "2f7b4cd402",
    "what": "সম্পাদক আপত্তি",
@@ -25370,67 +25364,73 @@
    "story": "dc00813b71",
    "what": "মেইন পেজের পালা",
    "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T12:41:10Z",
+   "story": "dc00813b71",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T12:34:10Z",
+   "t": "2026-12-13T12:45:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:34:27Z",
+   "t": "2026-12-13T12:45:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:34:44Z",
+   "t": "2026-12-13T12:46:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:35:01Z",
+   "t": "2026-12-13T12:46:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:35:17Z",
+   "t": "2026-12-13T12:46:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:35:34Z",
+   "t": "2026-12-13T12:47:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:35:50Z",
+   "t": "2026-12-13T12:47:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:36:07Z",
+   "t": "2026-12-13T12:47:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:36:23Z",
+   "t": "2026-12-13T12:47:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:36:40Z",
+   "t": "2026-12-13T12:48:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:38:06Z",
+   "t": "2026-12-13T12:48:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:38:23Z",
+   "t": "2026-12-13T12:48:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:38:40Z",
+   "t": "2026-12-13T12:48:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:38:56Z",
+   "t": "2026-12-13T12:49:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T12:39:12Z",
+   "t": "2026-12-13T12:49:29Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25673,7 +25673,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T12:41:10Z",
+ "main_next_at": "2026-12-13T12:51:10Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
