@@ -20360,7 +20360,7 @@
     }
    ],
    "created": "2026-12-13T02:33:50Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20571,7 +20571,7 @@
     }
    ],
    "created": "2026-12-13T02:33:50Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22145,13 +22145,16 @@
     }
    ],
    "created": "2026-12-13T10:37:44Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
    "event_ref": "54393f60d3",
    "event_link": "update",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "held_at": "2026-12-13T18:34:21Z",
+   "review_msg": 1249,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "2fd9eae928": {
    "id": "2fd9eae928",
@@ -23759,7 +23762,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-13T18:15:14Z",
+   "wave_at": "2026-12-13T18:35:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24203,24 +24206,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-13T04:21:39Z",
-   "story": "9712a56787",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-13T04:22:42Z",
-   "story": "4e0b9920da",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-13T04:22:43Z",
-   "story": "dc00813b71",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-13T04:32:54Z",
    "story": "dc00813b71",
@@ -25702,68 +25687,86 @@
    "story": "dd12abd582",
    "what": "মেইন পেজের পালা",
    "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T18:25:23Z",
+   "story": "dd12abd582",
+   "what": "মেইন পেজের পালা",
+   "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T18:34:21Z",
+   "story": "63caf1803b",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-13T18:35:27Z",
+   "story": "dd12abd582",
+   "what": "মেইন পেজের পালা",
+   "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T18:20:59Z",
+   "t": "2026-12-13T18:31:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:21:15Z",
+   "t": "2026-12-13T18:31:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:21:32Z",
+   "t": "2026-12-13T18:32:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:21:48Z",
+   "t": "2026-12-13T18:32:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:22:04Z",
+   "t": "2026-12-13T18:32:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:22:20Z",
+   "t": "2026-12-13T18:33:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:22:37Z",
+   "t": "2026-12-13T18:33:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:22:53Z",
+   "t": "2026-12-13T18:33:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:23:09Z",
+   "t": "2026-12-13T18:33:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:23:25Z",
+   "t": "2026-12-13T18:34:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:23:42Z",
+   "t": "2026-12-13T18:34:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:23:58Z",
+   "t": "2026-12-13T18:34:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:24:14Z",
+   "t": "2026-12-13T18:35:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:24:30Z",
+   "t": "2026-12-13T18:35:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:24:47Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-13T18:35:27Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -26005,7 +26008,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T18:25:15Z",
+ "main_next_at": "2026-12-13T18:45:27Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
