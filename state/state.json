@@ -23419,7 +23419,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-13T18:55:49Z",
+   "wave_at": "2026-12-13T19:06:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24011,12 +24011,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-13T04:36:20Z",
-   "story": "cd42e1337f",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-13T04:37:23Z",
    "story": "cf6dc1ba62",
@@ -25510,67 +25504,73 @@
    "story": "dd12abd582",
    "what": "মেইন পেজের পালা",
    "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T19:06:00Z",
+   "story": "dd12abd582",
+   "what": "মেইন পেজের পালা",
+   "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T18:52:15Z",
+   "t": "2026-12-13T19:02:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:52:32Z",
+   "t": "2026-12-13T19:02:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:52:49Z",
+   "t": "2026-12-13T19:02:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:53:05Z",
+   "t": "2026-12-13T19:03:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:53:21Z",
+   "t": "2026-12-13T19:03:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:53:37Z",
+   "t": "2026-12-13T19:03:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:53:54Z",
+   "t": "2026-12-13T19:04:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:54:11Z",
+   "t": "2026-12-13T19:04:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:54:27Z",
+   "t": "2026-12-13T19:04:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:54:43Z",
+   "t": "2026-12-13T19:04:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:54:59Z",
+   "t": "2026-12-13T19:05:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:55:16Z",
+   "t": "2026-12-13T19:05:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:55:32Z",
+   "t": "2026-12-13T19:05:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:55:49Z",
+   "t": "2026-12-13T19:06:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T18:55:49Z",
+   "t": "2026-12-13T19:06:01Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25813,7 +25813,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T19:05:49Z",
+ "main_next_at": "2026-12-13T19:16:01Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
