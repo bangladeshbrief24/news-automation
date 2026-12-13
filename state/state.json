@@ -12866,224 +12866,6 @@
   }
  },
  "stories": {
-  "bf53c3cc69": {
-   "id": "bf53c3cc69",
-   "event": "গাজীপুরে সড়ক দুর্ঘটনায় মা‑মেয়ে নিহত",
-   "region": "খুলনা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/507533/",
-     "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/গাজীপুরে-সড়ক-দুর্ঘটনায়-মা-মেয়ে-নিহত",
-     "title": "গাজীপুরে সড়ক দুর্ঘটনায় মা-মেয়ে নিহত",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/00758592-2830-4777-87cc-b30d0f9f22b5-xHwFgP.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T04:17:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "5f285fae47",
-   "event_link": "related"
-  },
-  "9f9d97f232": {
-   "id": "9f9d97f232",
-   "event": "কামিন্সের বিশ্বরেকর্ড টস জিতে",
-   "region": "খুলনা বিভাগ",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khela/507530/",
-     "title": "১০ টেস্টে টস জিতে কামিন্সের বিশ্বরেকর্ড",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T04:17:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b89a97863c": {
-   "id": "b89a97863c",
-   "event": "যুবাদের সামনে ব্যস্ত ক্রিকেট সূচি",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825701/%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%8D%E0%A6%A4-%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF",
-     "title": "যুবাদের সামনে ব্যস্ত ক্রিকেট সূচি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T04:17:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "2e06dca35f": {
-   "id": "2e06dca35f",
-   "event": "নাসীরুদ্দীন পাটওয়ারী তিনটি প্রশ্নের উত্তর দেন",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 3,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825700/%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A7%8D%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%A8-%E0%A6%9C%E0%A6%A8%E0%A6%97%E0%A6%A3-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%B9%E0%A6%B2%E0%A7%87",
-     "title": "তিনটি প্রশ্নের উত্তর দেন, জনগণ সন্তুষ্ট হলে বাকিগুলো নিয়ে আসবো: নাসীরুদ্দীন পাটওয়ারী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T04:17:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "fc3baddb32": {
-   "id": "fc3baddb32",
-   "event": "লিটনের আক্ষেপ, ভালো স্কোর কিন্তু যথেষ্ট নয়",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3989216",
-     "title": "আরেকটি হারের পর লিটনের আক্ষেপ, ‘ভালো স্কোর, কিন্তু যথেষ্ট নয়’",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T04:17:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "8d30e9e33b": {
-   "id": "8d30e9e33b",
-   "event": "সালমান রুশদিকে ছুরিকাঘাতকারীর কারাদণ্ড আরও ১০ বছর বাড়ল",
-   "region": "ঢাকা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/international/504511",
-     "title": "সালমান রুশদিকে ছুরিকাঘাতকারীর কারাদণ্ড আরও ১০ বছর বাড়ল",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T04:17:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "5411c98f41": {
-   "id": "5411c98f41",
-   "event": "মহিউদ্দিন আহমেদ আর নেই",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 3,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বীর-মুক্তিযোদ্ধা-ও-সাবেক-সংসদ-সদস্য-মহিউদ্দিন-আহমেদ-আর-নেই",
-     "title": "বীর মুক্তিযোদ্ধা ও সাবেক সংসদ সদস্য মহিউদ্দিন আহমেদ আর নেই",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b5b145f7-1324-4707-9fe9-914c55201ce4-Zzu7Hy.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T04:17:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "8ae9534040": {
-   "id": "8ae9534040",
-   "event": "নারী বিশ্বকাপের ম্যাচ দেখা যাবে টিকটকে",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নেতানিয়াহুর-পতন-নিয়ে-যা-বলল-ইরান",
-     "title": "নেতানিয়াহুর পতন নিয়ে যা বলল ইরান",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/6c328d4f-e1ce-4595-901d-0304177c2f2d-vMUjmf.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T04:17:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "65e4ba8dab": {
    "id": "65e4ba8dab",
    "event": "বাংলাদেশ-ভারত সীমান্তে ১০টি ড্রোন জব্দ",
@@ -22485,7 +22267,7 @@
     }
    ],
    "created": "2026-12-12T18:37:40Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22643,7 +22425,7 @@
     }
    ],
    "created": "2026-12-12T19:07:55Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22795,7 +22577,7 @@
     }
    ],
    "created": "2026-12-12T19:38:07Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22948,7 +22730,7 @@
     }
    ],
    "created": "2026-12-12T19:38:07Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25474,7 +25256,7 @@
    "event_ref": "54393f60d3",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-13T04:12:31Z",
+   "wave_at": "2026-12-13T04:22:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25758,36 +25540,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-13T00:29:54Z",
-   "story": "5c92e8b28f",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনার পোস্টারসহ আটক দুই শিক্ষার্থী সাময়িক বহিষ্কার, সন্ত্রাসবিরোধী আইনে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-13T00:30:58Z",
-   "story": "5c92e8b28f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে \"সাময়িক বহিষ্কৃত\" যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই। শিরোনামটি সূত্রের তথ্যের সঙ্গে সঠিকভাবে মেলাতে হবে।; খসড়ায় \"সন্ত্রাসবিরোধী আইনে মামলা দায়ের করা হবে\" এবং \"পোস্টার ও অন্যান্য সামগ্রী নষ্ট করা হবে\" ইত্যাদি তথ্য যোগ করা হয়েছে, যা সূত্রে নেই।; খসড়ায় \"শিক্ষার্থীদের শৈল্পিক ক"
-  },
-  {
-   "t": "2026-12-13T00:33:03Z",
-   "story": "5c92e8b28f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় বিশ্ববিদ্যালয়ের নিরাপত্তা বিভাগের মন্তব্য ও পোস্টারের আইনি বিশ্লেষণ যোগ করা হয়েছে, যা সূত্রে নেই; প্রো-রেক্টর অফিসে শিক্ষার্থীদের উপস্থিতি ও পোস্টার সংক্রান্ত তথ্য নথিভুক্ত করা হয়েছে বলে উল্লেখ করা হয়েছে, যা সূত্রে উল্লেখ নেই; পোস্টার নষ্ট করা হবে এবং পুনরায় ভর্তি প্রক্রিয়া সম্পর্কে নি"
-  },
-  {
-   "t": "2026-12-13T00:33:04Z",
-   "story": "5c92e8b28f",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় বিশ্ববিদ্যালয়ের নিরাপত্তা বিভাগের মন্তব্য ও পোস্টারের আইনি বিশ্লেষণ যোগ করা হয়েছে, যা সূত্রে নেই; প্রো-রেক্টর অফিসে শিক্ষার্থীদের উপস্থিতি ও পোস্টার সংক্রান্ত তথ্য নথিভুক্ত করা হয়েছে বলে উল্লেখ করা হয়েছে, যা সূত্রে উল্লেখ নেই; পোস্টার নষ্ট করা হবে এবং পুনরায় ভর্তি"
-  },
-  {
-   "t": "2026-12-13T00:34:19Z",
-   "story": "cefab43ac4",
-   "what": "মেইন পেজের পালা",
-   "why": "রাজধানীর পাঁচ এলাকায় রাতে ককটেল বিস্ফোরণ → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
   {
    "t": "2026-12-13T00:35:23Z",
    "story": "cefab43ac4",
@@ -27257,13 +27009,39 @@
    "story": "dc00813b71",
    "what": "মেইন পেজের পালা",
    "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T04:19:18Z",
+   "story": "1a2b50393c",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T04:20:21Z",
+   "story": "69df6d26c8",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T04:21:39Z",
+   "story": "9712a56787",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T04:22:42Z",
+   "story": "4e0b9920da",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T04:22:43Z",
+   "story": "dc00813b71",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T23:02:26Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-12T23:13:34Z",
    "m": "AI: no provider with a key is configured"
@@ -27318,6 +27096,10 @@
   },
   {
    "t": "2026-12-13T04:12:32Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-13T04:22:44Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27559,7 +27341,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T04:22:32Z",
+ "main_next_at": "2026-12-13T04:32:44Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
