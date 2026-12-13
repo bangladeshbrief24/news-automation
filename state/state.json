@@ -22779,7 +22779,7 @@
     }
    ],
    "created": "2026-12-12T19:07:55Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23059,7 +23059,7 @@
     }
    ],
    "created": "2026-12-12T19:38:07Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23294,7 +23294,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-13T03:21:28Z",
+   "wave_at": "2026-12-13T03:32:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23321,7 +23321,7 @@
     }
    ],
    "created": "2026-12-12T20:02:26Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25446,7 +25446,7 @@
    "day": "2026-12-13",
    "req": 13,
    "tok": 56457,
-   "cool_until": null
+   "cool_until": "2026-12-13T09:32:05Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-13",
@@ -25519,30 +25519,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-12T23:12:31Z",
-   "story": "0b5ca5b26e",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-12T23:13:33Z",
-   "story": "504ab4fe07",
-   "what": "মেইন পেজের পালা",
-   "why": "বিজিবি সদস্যসহ তিন জিম্মির মুক্তির প্রক্রিয়া স্থগিত করল কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-12T23:23:43Z",
-   "story": "504ab4fe07",
-   "what": "মেইন পেজের পালা",
-   "why": "বিজিবি সদস্যসহ তিন জিম্মির মুক্তির প্রক্রিয়া স্থগিত করল কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-12T23:33:15Z",
-   "story": "b324aacae3",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা eeecd44da6, মিল 0.46): শাহ আমানত বিমানবন্দরে স্বর্ণ আটক ও পুলিশের ওপর হামলা"
-  },
   {
    "t": "2026-12-12T23:33:15Z",
    "story": "b324aacae3",
@@ -27018,13 +26994,33 @@
    "story": "b7ddab4858",
    "what": "মেইন পেজের পালা",
    "why": "বৃষ্টির ফলে বাংলাদেশকে রক্ষা → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T03:24:43Z",
+   "story": "5c060f52a0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T03:28:55Z",
+   "story": "6eca550170",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-13T03:32:05Z",
+   "story": "b7ddab4858",
+   "what": "মেইন পেজের পালা",
+   "why": "বৃষ্টির ফলে বাংলাদেশকে রক্ষা → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-13T03:33:08Z",
+   "story": "5c92e8b28f",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-12T22:11:53Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-12T22:22:01Z",
    "m": "AI: no provider with a key is configured"
@@ -27080,6 +27076,10 @@
   {
    "t": "2026-12-13T03:22:04Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-13T03:32:05Z",
+   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
   }
  ],
  "source_feeds": {
@@ -27321,7 +27321,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T03:32:04Z",
+ "main_next_at": "2026-12-13T03:42:05Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
