@@ -12004,42 +12004,6 @@
   }
  },
  "stories": {
-  "c2370a0941": {
-   "id": "c2370a0941",
-   "event": "আইনমন্ত্রী মৌলিক চাহিদাকে সংবিধানের মৌলিক অধিকারে অন্তর্ভুক্ত করার স্বপ্ন প্রকাশ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825830/%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%BF%E0%A6%95-%E0%A6%9A%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4",
-     "title": "মৌলিক চাহিদাকে সংবিধানের মৌলিক অধিকারে অন্তর্ভুক্ত করার স্বপ্ন রয়েছে: আইনমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-11T19:52:03Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-12T01:28:27Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-12T01:28:28Z",
-   "review_msg": 1047,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
   "5b4fdbf46b": {
    "id": "5b4fdbf46b",
    "event": "ইসরায়েলের নতুন প্রধানমন্ত্রী আল-আকসায় গেছেন",
@@ -23098,7 +23062,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-13T19:36:23Z",
+   "wave_at": "2026-12-13T19:46:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23990,12 +23954,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-13T05:32:32Z",
-   "story": "a551ecd3ac",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-13T05:33:37Z",
    "story": "dc00813b71",
@@ -25489,67 +25447,73 @@
    "story": "7045b3d566",
    "what": "queued",
    "why": "হেলিকপ্টার থেকে ফেলা বোমাসদৃশ বস্তুতে নিহত ইয়ামিনের দোষ কী ছিল, জানতে চায় পরিবার | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-13T19:46:29Z",
+   "story": "dd12abd582",
+   "what": "মেইন পেজের পালা",
+   "why": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার আশঙ্কা ৬০ শ্রমিক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-13T19:42:22Z",
+   "t": "2026-12-13T19:52:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:42:38Z",
+   "t": "2026-12-13T19:52:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:42:54Z",
+   "t": "2026-12-13T19:53:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:43:10Z",
+   "t": "2026-12-13T19:53:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:43:27Z",
+   "t": "2026-12-13T19:53:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:43:43Z",
+   "t": "2026-12-13T19:53:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:43:59Z",
+   "t": "2026-12-13T19:54:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:44:15Z",
+   "t": "2026-12-13T19:54:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:44:32Z",
+   "t": "2026-12-13T19:54:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:44:48Z",
+   "t": "2026-12-13T19:54:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:45:04Z",
+   "t": "2026-12-13T19:55:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:45:20Z",
+   "t": "2026-12-13T19:55:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:45:37Z",
+   "t": "2026-12-13T19:55:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:45:53Z",
+   "t": "2026-12-13T19:55:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-13T19:46:09Z",
+   "t": "2026-12-13T19:56:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25792,7 +25756,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-13T19:46:24Z",
+ "main_next_at": "2026-12-13T19:56:29Z",
  "main_last_at": "2026-12-13T02:37:07Z",
  "regional": [],
  "regional_next_at": "2026-12-13T02:44:06Z",
