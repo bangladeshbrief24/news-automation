@@ -21802,7 +21802,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T22:41:48Z",
+   "wave_at": "2026-12-14T22:51:51Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24801,12 +24801,6 @@
  "decisions": [
   {
    "t": "2026-12-14T06:17:28Z",
-   "story": "fb574b85bc",
-   "what": "queued",
-   "why": "রোম ডার্বির চাপ সামলাতে পারেননি ফ্রাত্তেসি, প্রেমিকাকে নিয়ে যা বললেন | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-14T06:17:28Z",
    "story": "4491f9bae9",
    "what": "queued",
    "why": "বরগুনায় এসআইয়ের পিস্তল ছিনতাইয়ের মামলায় আ. লীগ নেতাসহ গ্রেফতার ২ | সূত্র 1 | স্কোর 7"
@@ -26298,67 +26292,73 @@
    "story": "275094daae",
    "what": "মেইন পেজের পালা",
    "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-14T22:51:51Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T22:47:52Z",
+   "t": "2026-12-14T22:57:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:48:08Z",
+   "t": "2026-12-14T22:57:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:48:23Z",
+   "t": "2026-12-14T22:57:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:48:39Z",
+   "t": "2026-12-14T22:58:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:48:55Z",
+   "t": "2026-12-14T22:58:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:49:11Z",
+   "t": "2026-12-14T22:58:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:49:27Z",
+   "t": "2026-12-14T22:59:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:49:42Z",
+   "t": "2026-12-14T22:59:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:49:58Z",
+   "t": "2026-12-14T22:59:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:50:14Z",
+   "t": "2026-12-14T22:59:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:50:30Z",
+   "t": "2026-12-14T23:00:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:50:46Z",
+   "t": "2026-12-14T23:00:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:51:01Z",
+   "t": "2026-12-14T23:00:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:51:18Z",
+   "t": "2026-12-14T23:00:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T22:51:33Z",
+   "t": "2026-12-14T23:01:09Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26395,7 +26395,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-14T19:42:35Z",
+  "llm": "2026-12-14T22:51:51Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -26619,7 +26619,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T22:51:48Z",
+ "main_next_at": "2026-12-14T23:01:52Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
