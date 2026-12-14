@@ -12127,42 +12127,6 @@
   }
  },
  "stories": {
-  "a24624a02f": {
-   "id": "a24624a02f",
-   "event": "চাঁদপুর জেলা কারাগারে মায়ের সঙ্গে থাকা তিন বছরের শিশুর মৃত্যু",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/7ddu2kkqen",
-     "title": "চাঁদপুর জেলা কারাগারে মায়ের সঙ্গে থাকা তিন বছরের শিশুর মৃত্যু",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-06-10/zz8ngxxe/Prison.avif",
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825880/%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A0%E0%A6%BE%E0%A6%81%E0%A6%87-%E0%A6%B8%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A7%A9-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AC%E0%A6%AF%E0%A6%BC%E0%A6%B8%E0%A7%80",
-     "title": "মায়ের সঙ্গে কারাগারে ঠাঁই, সেখানেই ৩ বছর বয়সী শিশুর মৃত্যু",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T05:58:35Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "88eec99c5f",
-   "event_link": "related"
-  },
   "204bf53df4": {
    "id": "204bf53df4",
    "event": "খুলনা বিভাগে বিভিন্ন সংবাদ",
@@ -24481,7 +24445,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-14T05:50:45Z",
+   "wave_at": "2026-12-14T06:01:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25413,12 +25377,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T01:34:22Z",
-   "story": "1554a4602f",
-   "what": "মেইন পেজের পালা",
-   "why": "পরিচয়পত্রে কিউআর কোড যুক্ত করা হলে ভুয়া সাংবাদিকদের দৌরাত্ম্য কমবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-14T01:34:31Z",
    "story": "1554a4602f",
@@ -26912,67 +26870,73 @@
    "story": "d2a8ff4633",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় হিংসায় ধ্বংস কোটি টাকার বাজার, কয়রায় বৃত্তি পরীক্ষা চলাকালীন ধসে পড়লো ছাদের পলেস্তারা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-14T06:01:01Z",
+   "story": "d2a8ff4633",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় হিংসায় ধ্বংস কোটি টাকার বাজার, কয়রায় বৃত্তি পরীক্ষা চলাকালীন ধসে পড়লো ছাদের পলেস্তারা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T05:49:42Z",
+   "t": "2026-12-14T05:59:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:49:58Z",
+   "t": "2026-12-14T06:00:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:50:14Z",
+   "t": "2026-12-14T06:00:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:50:29Z",
+   "t": "2026-12-14T06:00:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:50:45Z",
+   "t": "2026-12-14T06:01:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:50:46Z",
+   "t": "2026-12-14T06:01:02Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:51:02Z",
+   "t": "2026-12-14T06:01:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:51:17Z",
+   "t": "2026-12-14T06:01:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:51:33Z",
+   "t": "2026-12-14T06:01:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:51:49Z",
+   "t": "2026-12-14T06:02:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:52:05Z",
+   "t": "2026-12-14T06:02:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:52:20Z",
+   "t": "2026-12-14T06:02:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:52:36Z",
+   "t": "2026-12-14T06:02:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:52:52Z",
+   "t": "2026-12-14T06:03:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:53:07Z",
+   "t": "2026-12-14T06:03:23Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27232,7 +27196,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T06:00:46Z",
+ "main_next_at": "2026-12-14T06:11:02Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [
   {
@@ -27255,7 +27219,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T05:59:09Z",
+ "regional_next_at": "2026-12-14T06:09:11Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
