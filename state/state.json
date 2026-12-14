@@ -21729,7 +21729,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T23:32:40Z",
+   "wave_at": "2026-12-14T23:42:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24807,12 +24807,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-14T06:51:30Z",
-   "story": "fe2171149c",
-   "what": "মেইন পেজের পালা",
-   "why": "মাইক্রোসফটের ক্লাউড সেবায় বিভ্রাট, ইন্ডিগোর ২৫০টির বেশি ফ্লাইট বাতিল → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
    "t": "2026-12-14T07:01:37Z",
    "story": "fe2171149c",
    "what": "মেইন পেজের পালা",
@@ -26305,67 +26299,73 @@
    "story": "bb3b8fb8c9",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা 1038621451, মিল 0.67): শৈত্যপ্রবাহ"
+  },
+  {
+   "t": "2026-12-14T23:42:45Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T23:38:24Z",
+   "t": "2026-12-14T23:47:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:38:40Z",
+   "t": "2026-12-14T23:48:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:38:56Z",
+   "t": "2026-12-14T23:48:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:39:11Z",
+   "t": "2026-12-14T23:48:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:39:27Z",
+   "t": "2026-12-14T23:49:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:39:42Z",
+   "t": "2026-12-14T23:49:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:39:58Z",
+   "t": "2026-12-14T23:49:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:40:14Z",
+   "t": "2026-12-14T23:49:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:40:29Z",
+   "t": "2026-12-14T23:50:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:40:45Z",
+   "t": "2026-12-14T23:50:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:41:01Z",
+   "t": "2026-12-14T23:50:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:41:16Z",
+   "t": "2026-12-14T23:50:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:41:32Z",
+   "t": "2026-12-14T23:51:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:42:12Z",
+   "t": "2026-12-14T23:51:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T23:42:28Z",
+   "t": "2026-12-14T23:51:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26626,7 +26626,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T23:42:40Z",
+ "main_next_at": "2026-12-14T23:52:46Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
