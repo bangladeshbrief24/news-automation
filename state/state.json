@@ -20674,7 +20674,7 @@
     }
    ],
    "created": "2026-12-13T17:38:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20700,7 +20700,7 @@
     }
    ],
    "created": "2026-12-13T17:38:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20752,7 +20752,7 @@
     }
    ],
    "created": "2026-12-13T17:38:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20778,7 +20778,7 @@
     }
    ],
    "created": "2026-12-13T17:38:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20806,7 +20806,7 @@
     }
    ],
    "created": "2026-12-13T17:38:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20870,7 +20870,7 @@
     }
    ],
    "created": "2026-12-13T17:38:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20959,7 +20959,7 @@
     }
    ],
    "created": "2026-12-13T17:38:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21050,7 +21050,7 @@
     }
    ],
    "created": "2026-12-13T17:38:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25531,7 +25531,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-14T09:33:30Z",
+   "wave_at": "2026-12-14T09:43:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26004,12 +26004,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T02:07:29Z",
-   "story": "33835f4c78",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-14T02:08:32Z",
    "story": "a7455ed439",
@@ -27503,67 +27497,73 @@
    "story": "bfdb552ce7",
    "what": "মেইন পেজের পালা",
    "why": "মোটরসাইকেল দুর্ঘটনায় নারীর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-14T09:43:43Z",
+   "story": "bfdb552ce7",
+   "what": "মেইন পেজের পালা",
+   "why": "মোটরসাইকেল দুর্ঘটনায় নারীর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T09:30:36Z",
+   "t": "2026-12-14T09:41:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:30:52Z",
+   "t": "2026-12-14T09:41:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:31:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T09:31:24Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T09:31:24Z",
+   "t": "2026-12-14T09:41:38Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:31:40Z",
+   "t": "2026-12-14T09:41:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:31:56Z",
+   "t": "2026-12-14T09:42:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:32:11Z",
+   "t": "2026-12-14T09:42:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:32:27Z",
+   "t": "2026-12-14T09:42:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:32:43Z",
+   "t": "2026-12-14T09:42:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:32:59Z",
+   "t": "2026-12-14T09:43:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:33:15Z",
+   "t": "2026-12-14T09:43:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:33:30Z",
+   "t": "2026-12-14T09:43:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:33:31Z",
+   "t": "2026-12-14T09:43:44Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T09:33:47Z",
+   "t": "2026-12-14T09:44:00Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T09:44:15Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T09:44:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27823,7 +27823,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T09:43:31Z",
+ "main_next_at": "2026-12-14T09:53:44Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [
   {
@@ -27846,7 +27846,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T09:41:24Z",
+ "regional_next_at": "2026-12-14T09:51:38Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
