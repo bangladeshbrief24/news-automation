@@ -20727,7 +20727,7 @@
     }
    ],
    "created": "2026-12-14T01:14:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20753,7 +20753,7 @@
     }
    ],
    "created": "2026-12-14T01:14:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20805,7 +20805,7 @@
     }
    ],
    "created": "2026-12-14T01:14:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23570,7 +23570,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T17:01:06Z",
+   "wave_at": "2026-12-14T17:11:18Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24812,12 +24812,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T03:16:19Z",
-   "story": "2aeaf34101",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা cbe20490e5, মিল 0.62): নারীর অধিকার"
-  },
   {
    "t": "2026-12-14T03:16:19Z",
    "story": "d5bb36a1bc",
@@ -26311,67 +26305,73 @@
    "story": "275094daae",
    "what": "মেইন পেজের পালা",
    "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-14T17:11:18Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T17:04:44Z",
+   "t": "2026-12-14T17:15:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:05:00Z",
+   "t": "2026-12-14T17:15:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:05:15Z",
+   "t": "2026-12-14T17:15:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:05:31Z",
+   "t": "2026-12-14T17:16:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:05:47Z",
+   "t": "2026-12-14T17:16:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:06:02Z",
+   "t": "2026-12-14T17:16:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:06:18Z",
+   "t": "2026-12-14T17:16:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:06:33Z",
+   "t": "2026-12-14T17:17:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:06:49Z",
+   "t": "2026-12-14T17:17:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:07:05Z",
+   "t": "2026-12-14T17:17:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:07:20Z",
+   "t": "2026-12-14T17:17:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:07:36Z",
+   "t": "2026-12-14T17:18:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:07:52Z",
+   "t": "2026-12-14T17:18:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:08:07Z",
+   "t": "2026-12-14T17:18:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:08:23Z",
+   "t": "2026-12-14T17:18:57Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26632,7 +26632,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T17:11:06Z",
+ "main_next_at": "2026-12-14T17:21:18Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
