@@ -19785,7 +19785,8 @@
    },
    "held_at": "2026-12-14T00:48:04Z",
    "review_msg": 1267,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে ফলাফল হিসেবে \"জয়\" উল্লেখ করা হয়েছে, যদিও সূত্রে শুধুমাত্র টস জিতার কথা আছে; জয় দাবি করা তথ্য সূত্রে নেই"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে ফলাফল হিসেবে \"জয়\" উল্লেখ করা হয়েছে, যদিও সূত্রে শুধুমাত্র টস জিতার কথা আছে; জয় দাবি করা তথ্য সূত্রে নেই",
+   "reminded": true
   },
   "1554a4602f": {
    "id": "1554a4602f",
@@ -25010,7 +25011,7 @@
      "name": "এনপিবি নিউজ",
      "url": "https://www.npbnews.com/political-news/bnp/65587",
      "title": "অভ্যন্তরীণ-বৈদেশিক ষড়যন্ত্র মোকাবিলায় দেশবাসী ঐক্যবদ্ধ: রিজভী",
-     "image": null,
+     "image": "https://img.npbnews.com/resize/1200x630x2/assets/news_photos/2026/12/14/image-65587-1797215697.webp",
      "kind": "news"
     }
    ],
@@ -25018,7 +25019,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-14T02:49:06Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "1dd2234a3b": {
    "id": "1dd2234a3b",
@@ -25193,8 +25200,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-14",
-   "req": 11,
-   "tok": 48965,
+   "req": 12,
+   "tok": 54383,
    "cool_until": null
   },
   "cloudflare-llama70b": {
@@ -25268,12 +25275,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T00:16:46Z",
-   "story": "df6cdefeb9",
-   "what": "মেইন পেজের পালা",
-   "why": "রাঙ্গামাটির কেরানী পাহাড়ে ভয়াবহ আগুন → মেইন: any | আঞ্চলিক সারি: rajshahi, bangladeshbrief"
-  },
   {
    "t": "2026-12-14T00:17:51Z",
    "story": "df6cdefeb9",
@@ -26767,13 +26768,15 @@
    "story": "1dd2234a3b",
    "what": "queued",
    "why": "রোহিত-কোহলির শতক বৃথা, ৪৭ বল হাতে রেখেই জিতল শ্রীলঙ্কা | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-14T02:49:06Z",
+   "story": "63036d02f8",
+   "what": "মেইন পেজের পালা",
+   "why": "অভ্যন্তরীণ-বৈদেশিক ষড়যন্ত্র মোকাবিলায় দেশবাসী ঐক্যবদ্ধ → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-13T23:57:24Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-13T23:57:39Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26828,6 +26831,10 @@
   },
   {
    "t": "2026-12-14T02:39:06Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-14T02:49:53Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
@@ -27087,7 +27094,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T02:49:06Z",
+ "main_next_at": "2026-12-14T02:59:53Z",
  "main_last_at": "2026-12-14T01:37:27Z",
  "regional": [],
  "regional_next_at": "2026-12-14T02:35:20Z",
