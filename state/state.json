@@ -20887,7 +20887,7 @@
     }
    ],
    "created": "2026-12-14T03:16:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20991,7 +20991,7 @@
     }
    ],
    "created": "2026-12-14T03:16:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 3
@@ -22629,7 +22629,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T19:02:13Z",
+   "wave_at": "2026-12-14T19:12:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24820,12 +24820,6 @@
  "decisions": [
   {
    "t": "2026-12-14T04:45:25Z",
-   "story": "aa5700265e",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 7e37ad09ff, মিল 0.67): চীনে ভূমিকম্প"
-  },
-  {
-   "t": "2026-12-14T04:45:25Z",
    "story": "b48f08d3eb",
    "what": "বাদ",
    "why": "সংবেদনশীল"
@@ -26317,67 +26311,73 @@
    "story": "275094daae",
    "what": "মেইন পেজের পালা",
    "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-14T19:12:20Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T19:06:11Z",
+   "t": "2026-12-14T19:16:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:06:28Z",
+   "t": "2026-12-14T19:16:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:06:45Z",
+   "t": "2026-12-14T19:16:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:07:00Z",
+   "t": "2026-12-14T19:17:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:07:16Z",
+   "t": "2026-12-14T19:17:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:07:33Z",
+   "t": "2026-12-14T19:17:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:07:50Z",
+   "t": "2026-12-14T19:17:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:08:08Z",
+   "t": "2026-12-14T19:18:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:08:23Z",
+   "t": "2026-12-14T19:18:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:08:39Z",
+   "t": "2026-12-14T19:18:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:08:55Z",
+   "t": "2026-12-14T19:18:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:09:11Z",
+   "t": "2026-12-14T19:19:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:09:26Z",
+   "t": "2026-12-14T19:19:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:09:42Z",
+   "t": "2026-12-14T19:19:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:09:57Z",
+   "t": "2026-12-14T19:19:59Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26638,7 +26638,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T19:12:13Z",
+ "main_next_at": "2026-12-14T19:22:20Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
