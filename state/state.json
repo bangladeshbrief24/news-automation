@@ -11928,238 +11928,6 @@
   }
  },
  "stories": {
-  "44ca880cd0": {
-   "id": "44ca880cd0",
-   "event": "হোয়াটসঅ্যাপে আর মিলবে না এআই এজেন্ট ইনস্টিংক্ট",
-   "region": "খুলনা বিভাগ",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/it/507752/",
-     "title": "হোয়াটসঅ্যাপে আর মিলবে না এআই এজেন্ট ইনস্টিংক্ট",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T04:28:44Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "c831385b49": {
-   "id": "c831385b49",
-   "event": "ইসরায়েলে ক্ষমতার পালাবদল ও গাজায় হামলা",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/photo/international/m73admq9va",
-     "title": "ইসরায়েলে ক্ষমতার পালাবদল",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-12%2F2hny2k7a%2F02.jpg?rect=0%2C397%2C5597%2C2938&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F18c58c05-9e66-46f3-8946-4437460f8f90%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825860/%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%A6%E0%A6%BE%E0%A7%9F%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AC-%E0%A6%A8%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A7%A8%E0%A7%AA",
-     "title": "ইসরায়েলের নতুন প্রধানমন্ত্রী দায়িত্ব নেওয়ার ২৪ ঘণ্টার মধ্যেই গাজায় হামলা, শিশুসহ নিহত ১০",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T04:28:44Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
-  "510b6f84c7": {
-   "id": "510b6f84c7",
-   "event": "ব্যক্তিগত সাফল্য, অনৈতিক কাজ ও বিভিন্ন বিষয়",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/entertainment/bollywood/hbiskdzxo2",
-     "title": "৩০টি ব্যাংক ঋণ দিতে রাজি হয়নি, তিনি এখন ৫৩০ কোটি টাকার মালিক",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/df9z1m8t/Aarti-Gill-co-founder-of-OZiva-and-GIGA-Capital.jpeg.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T04:28:44Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d33e0ac9b6": {
-   "id": "d33e0ac9b6",
-   "event": "আবহাওয়া ও আন্তর্জাতিক নদী চুক্তি",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/environment/kjmd5p8fpu",
-     "title": "দেশের কয়েকটি জায়গায় বৃষ্টি হতে পারে আজ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-04-16/ac1rxrms/b4322d60_076b_43cf_a841_a07e7a3f7d8d.jfif",
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825859/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B8%E0%A6%B9-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%B8",
-     "title": "ঢাকাসহ দেশের বিভিন্ন স্থানে বৃষ্টির পূর্বাভাস, আসছে শৈত্যপ্রবাহ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T04:28:44Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "7190fee818",
-   "event_link": "related"
-  },
-  "6a672f9d1d": {
-   "id": "6a672f9d1d",
-   "event": "প্রেমিকাকে মুগ্ধ করতে সেনা কর্মকর্তার ছদ্মবেশে সেনানিবাসে কিশোর",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "শিশু নির্যাতন",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825857/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A7%81%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%9B%E0%A6%A6%E0%A7%8D%E0%A6%AE%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%87",
-     "title": "প্রেমিকাকে মুগ্ধ করতে সেনা কর্মকর্তার ছদ্মবেশে সেনানিবাসে কিশোর, পুলিশের হাতে ধরা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T04:28:44Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: শিশু নির্যাতন"
-  },
-  "02cfc712a0": {
-   "id": "02cfc712a0",
-   "event": "চরবাসীর দুর্ভোগ ও চাঁদপুরে জেলে শিশুর মৃত্যু",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "শিশু নির্যাতন",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/culture/art-design/photograph/news-3989451",
-     "title": "পদ্মায় বিস্তীর্ণ বালুচর, দুর্ভোগে চরবাসী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T04:28:44Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: শিশু নির্যাতন"
-  },
-  "17bab71dca": {
-   "id": "17bab71dca",
-   "event": "মুক্তিযুদ্ধে কলম ও কণ্ঠ ও বিজিবি মোতায়েন",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/opinion/504688",
-     "title": "মুক্তিযুদ্ধে কলম ও কণ্ঠ যখন অস্ত্র মাইনুল হাসান সোহেল",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T04:28:44Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
-  "1d30936909": {
-   "id": "1d30936909",
-   "event": "হাসপাতালে লোকবল নিচ্ছে, ইরান-ভারত সম্পর্ক",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/উচ্চ-বেতনে-লোকবল-নিচ্ছে-ইস্পাহানী-ইসলামিয়া-চক্ষু-হাসপাতাল",
-     "title": "উচ্চ বেতনে লোকবল নিচ্ছে ইস্পাহানী ইসলামিয়া চক্ষু হাসপাতাল",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5cf5ecac-b36b-46cb-9546-d5101e8c2783-qGpbZn.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T04:28:44Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "018fca562f",
-   "event_link": "related"
-  },
   "a7ec8a91fe": {
    "id": "a7ec8a91fe",
    "event": "কেএনএফের হাতে জিম্মিদের উদ্ধারে আলোচনায় গুরুত্বপূর্ণ অগ্রগতি",
@@ -20577,7 +20345,8 @@
    "planned_pages": [],
    "held_at": "2026-12-14T02:23:03Z",
    "review_msg": 1329,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "3d8f0b3345": {
    "id": "3d8f0b3345",
@@ -24942,7 +24711,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-14T04:19:06Z",
+   "wave_at": "2026-12-14T04:29:09Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25394,12 +25163,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T01:07:41Z",
-   "story": "aaf9af4804",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় এমন কিছু তথ্য যোগ করা হয়েছে যা মূল সূত্রে নেই, যেমন মৃত্যুর সুনির্দিষ্ট কারণ সম্পর্কে তাৎক্ষণিকভাবে কিছু জানানো হয়নি।"
-  },
   {
    "t": "2026-12-14T01:07:53Z",
    "story": "aaf9af4804",
@@ -26893,17 +26656,15 @@
    "story": "06f8230ca6",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-14T04:29:09Z",
+   "story": "d2a8ff4633",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় হিংসায় ধ্বংস কোটি টাকার বাজার, কয়রায় বৃত্তি পরীক্ষা চলাকালীন ধসে পড়লো ছাদের পলেস্তারা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-14T02:35:31Z",
-   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
-  },
-  {
-   "t": "2026-12-14T02:39:06Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
-  },
   {
    "t": "2026-12-14T02:49:53Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
@@ -26955,6 +26716,14 @@
   {
    "t": "2026-12-14T04:19:07Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T04:28:06Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T04:29:10Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -26990,7 +26759,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-14T01:21:59Z"
+  "llm": "2026-12-14T04:29:10Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -27213,7 +26982,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T04:29:07Z",
+ "main_next_at": "2026-12-14T04:39:10Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [
   {
@@ -27236,7 +27005,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T04:28:02Z",
+ "regional_next_at": "2026-12-14T04:38:06Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
