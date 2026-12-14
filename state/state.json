@@ -19556,7 +19556,7 @@
     }
    ],
    "created": "2026-12-13T16:09:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19584,7 +19584,7 @@
     }
    ],
    "created": "2026-12-13T16:09:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19612,7 +19612,7 @@
     }
    ],
    "created": "2026-12-13T16:09:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19664,7 +19664,7 @@
     }
    ],
    "created": "2026-12-13T16:09:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19748,7 +19748,7 @@
     }
    ],
    "created": "2026-12-13T16:09:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19776,7 +19776,7 @@
     }
    ],
    "created": "2026-12-13T16:09:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19802,7 +19802,7 @@
     }
    ],
    "created": "2026-12-13T16:09:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25535,7 +25535,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-14T08:02:18Z",
+   "wave_at": "2026-12-14T08:12:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25763,12 +25763,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T01:50:30Z",
-   "story": "26f553e607",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামে ৭-১১ শব্দের নিয়ম লঙ্ঘন করা হয়েছে এবং হাইলাইটের নির্দেশনা বা মূল শিরোনামের কাঠামো মানা হয়নি; খসড়ায় কিছু শব্দ ও বাক্য গঠন সূত্র থেকে সরাসরি অনুকরণ বা অতিরিক্ত ব্যাখ্যামূলক শব্দ যোগ করা হয়েছে"
-  },
   {
    "t": "2026-12-14T01:50:33Z",
    "story": "836af459f1",
@@ -27262,67 +27256,73 @@
    "story": "fe2171149c",
    "what": "মেইন পেজের পালা",
    "why": "মাইক্রোসফটের ক্লাউড সেবায় বিভ্রাট, ইন্ডিগোর ২৫০টির বেশি ফ্লাইট বাতিল → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-14T08:12:30Z",
+   "story": "fe2171149c",
+   "what": "মেইন পেজের পালা",
+   "why": "মাইক্রোসফটের ক্লাউড সেবায় বিভ্রাট, ইন্ডিগোর ২৫০টির বেশি ফ্লাইট বাতিল → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T08:00:10Z",
+   "t": "2026-12-14T08:10:22Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:00:26Z",
+   "t": "2026-12-14T08:10:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:00:42Z",
+   "t": "2026-12-14T08:10:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:00:58Z",
+   "t": "2026-12-14T08:11:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:01:14Z",
+   "t": "2026-12-14T08:11:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:01:30Z",
+   "t": "2026-12-14T08:11:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:01:46Z",
+   "t": "2026-12-14T08:11:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:02:02Z",
+   "t": "2026-12-14T08:12:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:02:18Z",
+   "t": "2026-12-14T08:12:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:02:19Z",
+   "t": "2026-12-14T08:12:31Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:02:34Z",
+   "t": "2026-12-14T08:12:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:02:50Z",
+   "t": "2026-12-14T08:13:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:03:06Z",
+   "t": "2026-12-14T08:13:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:03:22Z",
+   "t": "2026-12-14T08:13:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:03:38Z",
+   "t": "2026-12-14T08:13:51Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27582,7 +27582,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T08:12:19Z",
+ "main_next_at": "2026-12-14T08:22:31Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [
   {
@@ -27605,7 +27605,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T08:10:10Z",
+ "regional_next_at": "2026-12-14T08:20:22Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
