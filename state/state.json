@@ -21873,7 +21873,7 @@
     }
    ],
    "created": "2026-12-13T19:08:32Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21962,7 +21962,7 @@
     }
    ],
    "created": "2026-12-13T19:08:32Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -27641,64 +27641,64 @@
  ],
  "errors": [
   {
-   "t": "2026-12-14T11:02:22Z",
+   "t": "2026-12-14T11:11:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:02:37Z",
+   "t": "2026-12-14T11:11:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:02:53Z",
+   "t": "2026-12-14T11:11:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:02:53Z",
+   "t": "2026-12-14T11:11:49Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T11:12:04Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T11:12:20Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T11:12:35Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T11:12:51Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T11:13:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T11:13:07Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:03:09Z",
+   "t": "2026-12-14T11:13:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:03:24Z",
+   "t": "2026-12-14T11:13:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:03:40Z",
+   "t": "2026-12-14T11:13:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:03:56Z",
+   "t": "2026-12-14T11:14:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:04:11Z",
+   "t": "2026-12-14T11:14:25Z",
    "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:04:27Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:04:43Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:04:58Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:05:14Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:05:30Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:05:31Z",
-   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -27980,7 +27980,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T11:12:53Z",
+ "regional_next_at": "2026-12-14T11:23:07Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
