@@ -11423,133 +11423,6 @@
   }
  },
  "stories": {
-  "18d757f014": {
-   "id": "18d757f014",
-   "event": "ফেরেইরার সেঞ্চুরিতে বড় সংগ্রহ দক্ষিণ আফ্রিকা",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khela/507916/",
-     "title": "ফেরেইরার সেঞ্চুরিতে বড় সংগ্রহ দক্ষিণ আফ্রিকার",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3989676",
-     "title": "ফেরেইরার ঝড়ো সেঞ্চুরিতে কোণঠাসা অবস্থা থেকেও দ. আফ্রিকার ২১৫",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/sports/504866",
-     "title": "ফেরেইরা-ব্রেভিসের শেষের ঝড়ে বড় সংগ্রহ দক্ষিণ আফ্রিকার",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T18:02:38Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3
-  },
-  "85de092437": {
-   "id": "85de092437",
-   "event": "পাঠদান বাদ দিয়ে নেতা হতে চাওয়া শিক্ষকদের বিরুদ্ধে আইনি ব্যবস্থা",
-   "region": "খুলনা বিভাগ",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/education/507913/",
-     "title": "পাঠদান বাদ দিয়ে নেতা হতে চাওয়া শিক্ষকদের বিরুদ্ধে আইনি ব্যবস্থা: শিক্ষামন্ত্রী",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/12.12.26-18.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T18:02:38Z",
-   "status": "published",
-   "posted_pages": [
-    "main",
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_13.html",
-   "n_sources": 1,
-   "wave": true,
-   "wave_at": "2026-12-13T00:08:26Z",
-   "main_done": true,
-   "main_kind": "any",
-   "reg_plan": [],
-   "planned_pages": [
-    "main",
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "draft": {
-    "headline": "গাজীপুরে শিক্ষক নেতা হলে আইনগত ব্যবস্থা নেওয়া হবে",
-    "highlights": [
-     "গাজীপুরে",
-     "আইনগত ব্যবস্থা"
-    ],
-    "paragraphs": [
-     "শিক্ষা ও প্রাথমিক ও গণশিক্ষা মন্ত্রী ড. এ. এন. এম. এহছানুল হক মিলন গাজীপুরের সরকারি কালীগঞ্জ শ্রমিক কলেজে শনিবার (১২ ডিসেম্বর) অনুষ্ঠিত নবীনবরণ ও সাংস্কৃতিক অনুষ্ঠানে শিক্ষক নেতার ইচ্ছা প্রকাশকারী শিক্ষকদের বিরুদ্ধে আইনগত ব্যবস্থা নেওয়া হবে বলে সতর্কবার্তা দেন।",
-     "মন্ত্রীর বক্তব্যে তিনি উল্লেখ করেন, যারা শ্রেণিকক্ষে পাঠদান ত্যাগ করে নেতা হওয়ার জন্য ঘুরে বেড়াচ্ছেন, তারা অবিলম্বে ক্লাশে ফিরে আসতে হবে, না হলে আইনি পদক্ষেপের মুখোমুখি হবে।",
-     "মিলন মন্ত্রী অতিরিক্ত বই সংগ্রহের অনিয়মের কথাও তুলে ধরেন; যশোরের একটি মাদরাসা মাত্র ১৭ টাকা কেজি দরে বই বিক্রি করেছে, যেখানে শিক্ষার্থী ও শিক্ষক উভয়ের উপস্থিতি অনুপস্থিত।",
-     "এ ধরনের অনিয়মের ফলে শিক্ষাব্যবস্থা ভঙ্গুর হয়ে পড়েছে, এ কথা মন্ত্রী বলেন এবং নতুন শিক্ষাবর্ষের বই বিতরণ কার্যক্রমের উদ্বোধন ২৪ ডিসেম্বর প্রধানমন্ত্রীর মাধ্যমে হবে বলে জানিয়ে দেন।",
-     "বিতরণে চারটি নতুন পাঠ্যবই যুক্ত করা হবে এবং শিক্ষার্থীদের জন্য পোশাক ও জুতা সরবরাহের উদ্যোগ নেওয়া হবে, মন্ত্রী এ বিষয়ে বিশদ ব্যাখ্যা দেন।",
-     "মন্ত্রীর মতে, ৩০ ডিসেম্বর পর্যন্ত প্রায় এক কোটি শিক্ষার্থীকে উপবৃত্তি প্রদান করা হবে; এই কর্মসূচিতে ছেলেমেয়ে উভয় শিক্ষার্থী অন্তর্ভুক্ত থাকবে।",
-     "শিক্ষকদের বকেয়া বেতন পরিশোধ এবং শিক্ষাব্যবস্থার অনিয়ম দূর করার জন্য সরকার ইতিমধ্যে কাজ করছে, এ কথাও মন্ত্রী উল্লেখ করেন।",
-     "উল্লেখযোগ্য যে, মন্ত্রী এই সব ঘোষণার পাশাপাশি শিক্ষক নেতার ইচ্ছা প্রকাশকারী ব্যক্তিদের ক্লাশে ফিরে আসার আহ্বান পুনর্ব্যক্ত করেছেন, যা শিক্ষাব্যবস্থার স্থিতিশীলতা রক্ষার উদ্দেশ্যে নেওয়া পদক্ষেপের অংশ।"
-    ],
-    "topic_labels": [
-     "বাংলাদেশ",
-     "রাজনীতি"
-    ],
-    "hashtags": [
-     "#গাজীপুর",
-     "#শিক্ষামন্ত্রী"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "labels": [
-    "সর্বশেষ",
-    "আজকের খবর",
-    "বাংলাদেশ",
-    "রাজনীতি",
-    "খুলনা বিভাগ"
-   ],
-   "photo_check": "checked",
-   "photo_source": "খুলনা গেজেট",
-   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797120578/bb24/card-1797120577.jpg",
-   "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122152959705085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122132486414692424",
-    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138790494883930"
-   },
-   "ig": {
-    "main": "ok"
-   }
-  },
   "d5841feff0": {
    "id": "d5841feff0",
    "event": "অচেনা নম্বর থেকে কল এলেই বুক ধড়ফড় করে, মনে হয় এই বুঝি খবর এল",
@@ -23144,7 +23017,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T17:51:30Z",
+   "wave_at": "2026-12-14T18:01:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24818,95 +24691,95 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "posted": {
-    "total": 4,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 4
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "posted": {
-    "total": 3,
-    "regional": 1,
-    "national": 2,
+    "total": 0,
+    "regional": 0,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "posted": {
-    "total": 4,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 4
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -25037,12 +24910,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T04:06:36Z",
-   "story": "3bb94d6736",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-14T04:07:57Z",
    "story": "aaf9af4804",
@@ -26536,67 +26403,73 @@
    "story": "545613bb41",
    "what": "queued",
    "why": "রায়হান রাফীর ‘প্রেমিক’-এ আফসান আরা বিন্দু, শুভ, সাবিলা ও রাজ | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-14T18:01:43Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T17:54:39Z",
+   "t": "2026-12-14T18:05:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:54:55Z",
+   "t": "2026-12-14T18:05:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:55:11Z",
+   "t": "2026-12-14T18:06:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:55:27Z",
+   "t": "2026-12-14T18:06:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:55:42Z",
+   "t": "2026-12-14T18:06:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:55:58Z",
+   "t": "2026-12-14T18:07:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:56:14Z",
+   "t": "2026-12-14T18:07:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:56:30Z",
+   "t": "2026-12-14T18:07:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:56:45Z",
+   "t": "2026-12-14T18:07:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:57:01Z",
+   "t": "2026-12-14T18:08:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:57:17Z",
+   "t": "2026-12-14T18:08:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:57:33Z",
+   "t": "2026-12-14T18:08:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:57:49Z",
+   "t": "2026-12-14T18:08:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:58:30Z",
+   "t": "2026-12-14T18:09:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T17:58:46Z",
+   "t": "2026-12-14T18:09:24Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26857,7 +26730,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T18:01:30Z",
+ "main_next_at": "2026-12-14T18:11:43Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
