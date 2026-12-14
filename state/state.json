@@ -18373,7 +18373,7 @@
     }
    ],
    "created": "2026-12-13T16:09:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24901,11 +24901,11 @@
   "bangladeshbrief": {
    "day": "2026-12-14",
    "posted": {
-    "total": 5,
+    "total": 4,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 5
+    "any": 4
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
@@ -26544,64 +26544,64 @@
  ],
  "errors": [
   {
-   "t": "2026-12-14T13:35:27Z",
+   "t": "2026-12-14T13:42:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:35:43Z",
+   "t": "2026-12-14T13:43:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:35:59Z",
+   "t": "2026-12-14T13:43:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:36:14Z",
+   "t": "2026-12-14T13:43:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:36:31Z",
+   "t": "2026-12-14T13:43:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:36:47Z",
+   "t": "2026-12-14T13:44:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:37:03Z",
+   "t": "2026-12-14T13:44:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:37:19Z",
+   "t": "2026-12-14T13:44:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:37:34Z",
+   "t": "2026-12-14T13:45:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:37:50Z",
+   "t": "2026-12-14T13:45:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:38:06Z",
+   "t": "2026-12-14T13:45:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:38:22Z",
+   "t": "2026-12-14T13:45:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:38:38Z",
+   "t": "2026-12-14T13:46:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:38:38Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-14T13:46:20Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T13:38:39Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-14T13:46:35Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -26637,7 +26637,8 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-14T13:38:38Z"
+  "llm": "2026-12-14T13:38:38Z",
+  "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -26862,32 +26863,12 @@
  },
  "main_next_at": "2026-12-14T13:48:39Z",
  "main_last_at": "2026-12-14T03:40:21Z",
- "regional": [
-  {
-   "id": "j45",
-   "sid": "9bdcacceb2",
-   "headline": "মব করতে করতে ছেলেমেয়েরা লেখাপড়া ভুলেই গেছে: রাষ্ট্রপতি",
-   "blog": null,
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
-   "done": [],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-14T03:40:21Z",
-   "last_at": null,
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
-  "expired": 0
+  "expired": 1
  },
  "events": {
   "c59a9319bc": {
@@ -33810,22 +33791,6 @@
  "seq_job": 45,
  "regional_recent": [
   {
-   "id": "j30",
-   "sid": "eef2493fbf",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-12T03:08:36Z"
-  },
-  {
    "id": "j31",
    "sid": "c59a9319bc",
    "status": "complete",
@@ -33981,6 +33946,14 @@
    ],
    "failed": [],
    "t": "2026-12-14T02:35:31Z"
+  },
+  {
+   "id": "j45",
+   "sid": "9bdcacceb2",
+   "status": "expired",
+   "done": [],
+   "failed": [],
+   "t": "2026-12-14T13:40:32Z"
   }
  ]
 }
