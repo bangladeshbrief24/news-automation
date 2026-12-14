@@ -20884,7 +20884,7 @@
     }
    ],
    "created": "2026-12-14T03:45:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20916,7 +20916,7 @@
     }
    ],
    "created": "2026-12-14T03:45:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21020,7 +21020,7 @@
     }
    ],
    "created": "2026-12-14T03:45:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2
@@ -22340,7 +22340,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T19:32:23Z",
+   "wave_at": "2026-12-14T19:42:35Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24690,12 +24690,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-14T04:51:59Z",
-   "story": "da94bd13fd",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
    "t": "2026-12-14T04:59:32Z",
    "story": "d2a8ff4633",
    "what": "মেইন পেজের পালা",
@@ -26188,67 +26182,73 @@
    "story": "275094daae",
    "what": "মেইন পেজের পালা",
    "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-14T19:42:35Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T19:36:03Z",
+   "t": "2026-12-14T19:46:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:36:18Z",
+   "t": "2026-12-14T19:47:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:36:34Z",
+   "t": "2026-12-14T19:47:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:36:50Z",
+   "t": "2026-12-14T19:47:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:37:06Z",
+   "t": "2026-12-14T19:47:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:37:22Z",
+   "t": "2026-12-14T19:48:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:37:37Z",
+   "t": "2026-12-14T19:48:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:37:53Z",
+   "t": "2026-12-14T19:48:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:38:09Z",
+   "t": "2026-12-14T19:48:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:38:24Z",
+   "t": "2026-12-14T19:49:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:38:40Z",
+   "t": "2026-12-14T19:49:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:38:56Z",
+   "t": "2026-12-14T19:49:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:39:11Z",
+   "t": "2026-12-14T19:49:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:39:27Z",
+   "t": "2026-12-14T19:50:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T19:39:43Z",
+   "t": "2026-12-14T19:50:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26285,7 +26285,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-14T16:40:38Z",
+  "llm": "2026-12-14T19:42:35Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -26509,7 +26509,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T19:42:24Z",
+ "main_next_at": "2026-12-14T19:52:36Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
