@@ -11461,68 +11461,6 @@
   }
  },
  "stories": {
-  "84b511dd41": {
-   "id": "84b511dd41",
-   "event": "মোহাম্মদপুরে আসিফ মাহমুদের গাড়ি লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ, একজনকে গ্রেপ্তার",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/825998/%E0%A6%AE%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BF%E0%A6%AB-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87",
-     "title": "মোহাম্মদপুরে আসিফ মাহমুদের গাড়ি লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ, গ্রেপ্তার ১",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T21:03:51Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-12T21:03:51Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-12T21:03:52Z",
-   "review_msg": 1140,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "b5d9f220ea": {
-   "id": "b5d9f220ea",
-   "event": "বৃষ্টিতে দ্বিতীয় টি-টোয়েন্টি ম্যাচ বাতিল, বাংলাদেশ প্রোটিয়া সিরিজে প্রথম হার এড়াতে সক্ষম",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 7,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বৃষ্টিতে-ভেসে-গেল-দ্বিতীয়-টি-টোয়েন্টি-প্রোটিয়া-সিরিজে-প্রথম-হার-এড়াল-বাংলাদেশ",
-     "title": "বৃষ্টিতে ভেসে গেল দ্বিতীয় টি-টোয়েন্টি, প্রোটিয়া সিরিজে প্রথম হার এড়াল বাংলাদেশ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/d9f47889-af30-4ceb-90c9-5d8d4344c306-vd3P1s.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T21:03:51Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "fd053d947b": {
    "id": "fd053d947b",
    "event": "শান্তিতে ঘুমাও পাঞ্চ",
@@ -22071,7 +22009,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T20:53:06Z",
+   "wave_at": "2026-12-14T21:03:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24859,12 +24797,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-14T05:50:45Z",
-   "story": "d2a8ff4633",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় হিংসায় ধ্বংস কোটি টাকার বাজার, কয়রায় বৃত্তি পরীক্ষা চলাকালীন ধসে পড়লো ছাদের পলেস্তারা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
    "t": "2026-12-14T06:01:01Z",
    "story": "d2a8ff4633",
    "what": "মেইন পেজের পালা",
@@ -26357,67 +26289,73 @@
    "story": "95c72c5edd",
    "what": "queued",
    "why": "‘ভারত থেকে সংবাদ এসেছে’ শুনেই বিজিবির সাথে পাহাড়ায় স্থানীয়রা | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-14T21:03:17Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T20:57:03Z",
+   "t": "2026-12-14T21:07:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T20:57:19Z",
+   "t": "2026-12-14T21:08:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T20:57:35Z",
+   "t": "2026-12-14T21:08:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T20:57:50Z",
+   "t": "2026-12-14T21:08:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T20:58:06Z",
+   "t": "2026-12-14T21:08:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T20:58:22Z",
+   "t": "2026-12-14T21:09:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T20:58:38Z",
+   "t": "2026-12-14T21:09:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T20:59:16Z",
+   "t": "2026-12-14T21:09:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T20:59:32Z",
+   "t": "2026-12-14T21:09:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T20:59:48Z",
+   "t": "2026-12-14T21:10:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:00:04Z",
+   "t": "2026-12-14T21:10:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:00:19Z",
+   "t": "2026-12-14T21:10:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:00:35Z",
+   "t": "2026-12-14T21:10:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:00:51Z",
+   "t": "2026-12-14T21:11:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:01:06Z",
+   "t": "2026-12-14T21:11:26Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26678,7 +26616,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T21:03:06Z",
+ "main_next_at": "2026-12-14T21:13:17Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
