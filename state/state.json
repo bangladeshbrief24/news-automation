@@ -21121,7 +21121,7 @@
     }
    ],
    "created": "2026-12-14T05:15:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21147,7 +21147,7 @@
     }
    ],
    "created": "2026-12-14T05:15:25Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21207,7 +21207,7 @@
     }
    ],
    "created": "2026-12-14T05:15:25Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21235,7 +21235,7 @@
     }
    ],
    "created": "2026-12-14T05:15:25Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21261,7 +21261,7 @@
     }
    ],
    "created": "2026-12-14T05:15:25Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22009,7 +22009,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T21:03:17Z",
+   "wave_at": "2026-12-14T21:13:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24797,12 +24797,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-14T06:01:01Z",
-   "story": "d2a8ff4633",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় হিংসায় ধ্বংস কোটি টাকার বাজার, কয়রায় বৃত্তি পরীক্ষা চলাকালীন ধসে পড়লো ছাদের পলেস্তারা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
    "t": "2026-12-14T06:11:02Z",
    "story": "d2a8ff4633",
    "what": "মেইন পেজের পালা",
@@ -26295,67 +26289,73 @@
    "story": "275094daae",
    "what": "মেইন পেজের পালা",
    "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-14T21:13:17Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T21:07:45Z",
+   "t": "2026-12-14T21:16:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:08:00Z",
+   "t": "2026-12-14T21:16:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:08:16Z",
+   "t": "2026-12-14T21:17:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:08:32Z",
+   "t": "2026-12-14T21:17:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:08:48Z",
+   "t": "2026-12-14T21:17:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:09:03Z",
+   "t": "2026-12-14T21:17:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:09:19Z",
+   "t": "2026-12-14T21:18:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:09:35Z",
+   "t": "2026-12-14T21:18:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:09:50Z",
+   "t": "2026-12-14T21:18:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:10:06Z",
+   "t": "2026-12-14T21:19:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:10:22Z",
+   "t": "2026-12-14T21:19:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:10:38Z",
+   "t": "2026-12-14T21:19:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:10:53Z",
+   "t": "2026-12-14T21:19:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:11:09Z",
+   "t": "2026-12-14T21:20:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T21:11:26Z",
+   "t": "2026-12-14T21:20:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26616,7 +26616,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T21:13:17Z",
+ "main_next_at": "2026-12-14T21:23:17Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
