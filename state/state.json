@@ -25621,7 +25621,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-14T08:32:53Z",
+   "wave_at": "2026-12-14T08:43:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25849,12 +25849,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T01:51:37Z",
-   "story": "da94bd13fd",
-   "what": "মেইন পেজের পালা",
-   "why": "সচিবালয়ের ভেতরে ককটেল বিস্ফোরণ, মাদারীপুরে সংঘর্ষ → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-14T01:51:40Z",
    "story": "da94bd13fd",
@@ -27348,67 +27342,73 @@
    "story": "fe2171149c",
    "what": "মেইন পেজের পালা",
    "why": "মাইক্রোসফটের ক্লাউড সেবায় বিভ্রাট, ইন্ডিগোর ২৫০টির বেশি ফ্লাইট বাতিল → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-14T08:43:01Z",
+   "story": "fe2171149c",
+   "what": "মেইন পেজের পালা",
+   "why": "মাইক্রোসফটের ক্লাউড সেবায় বিভ্রাট, ইন্ডিগোর ২৫০টির বেশি ফ্লাইট বাতিল → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T08:30:45Z",
+   "t": "2026-12-14T08:40:06Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T08:40:22Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T08:40:37Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T08:40:53Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T08:40:54Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:31:01Z",
+   "t": "2026-12-14T08:41:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:31:17Z",
+   "t": "2026-12-14T08:41:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:31:33Z",
+   "t": "2026-12-14T08:41:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:31:49Z",
+   "t": "2026-12-14T08:41:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:32:05Z",
+   "t": "2026-12-14T08:42:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:32:21Z",
+   "t": "2026-12-14T08:42:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:32:37Z",
+   "t": "2026-12-14T08:42:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:32:53Z",
+   "t": "2026-12-14T08:43:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:32:54Z",
+   "t": "2026-12-14T08:43:02Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T08:33:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T08:33:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T08:33:41Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T08:33:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T08:34:13Z",
+   "t": "2026-12-14T08:43:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27668,7 +27668,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T08:42:54Z",
+ "main_next_at": "2026-12-14T08:53:02Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [
   {
@@ -27691,7 +27691,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T08:40:45Z",
+ "regional_next_at": "2026-12-14T08:50:54Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
