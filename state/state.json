@@ -25375,7 +25375,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-14T07:01:37Z",
+   "wave_at": "2026-12-14T07:11:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25603,12 +25603,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T01:49:05Z",
-   "story": "5bdcbebec9",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় এমন অনেক তথ্য যোগ করা হয়েছে যা সূত্রে নেই (যেমন: ছাত্রশক্তি, পুষ্পস্তবক অর্পণ, বুদ্ধিজীবীদের আদর্শ অনুসরণের ওপর গুরুত্ব, অসন্তোষ প্রকাশ, বিচারহীনতার সংস্কৃতি, ন্যায়ভিত্তিক সমাজ গড়ার আহ্বান ইত্যাদি)।; সংবাদের সূত্র రాజకీయ সংঘর্ষ/বিতর্ক বা রাজনৈতিক বক্তব্যের সঙ্গে সম্পর্কিত বিধায় স্বয়ংক্রিয়"
-  },
   {
    "t": "2026-12-14T01:49:06Z",
    "story": "5bdcbebec9",
@@ -27102,67 +27096,73 @@
    "story": "fe2171149c",
    "what": "মেইন পেজের পালা",
    "why": "মাইক্রোসফটের ক্লাউড সেবায় বিভ্রাট, ইন্ডিগোর ২৫০টির বেশি ফ্লাইট বাতিল → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-14T07:11:43Z",
+   "story": "fe2171149c",
+   "what": "মেইন পেজের পালা",
+   "why": "মাইক্রোসফটের ক্লাউড সেবায় বিভ্রাট, ইন্ডিগোর ২৫০টির বেশি ফ্লাইট বাতিল → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T06:59:31Z",
+   "t": "2026-12-14T07:09:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T06:59:31Z",
+   "t": "2026-12-14T07:10:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T07:10:20Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T07:10:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T07:10:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T07:11:09Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T07:11:27Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T07:11:43Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T07:11:43Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T06:59:47Z",
+   "t": "2026-12-14T07:11:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T07:00:03Z",
+   "t": "2026-12-14T07:12:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T07:00:18Z",
+   "t": "2026-12-14T07:12:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T07:00:34Z",
+   "t": "2026-12-14T07:12:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T07:00:50Z",
+   "t": "2026-12-14T07:13:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T07:01:05Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T07:01:21Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T07:01:37Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T07:01:38Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T07:01:54Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T07:02:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T07:02:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T07:02:41Z",
+   "t": "2026-12-14T07:13:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27422,7 +27422,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T07:11:38Z",
+ "main_next_at": "2026-12-14T07:21:43Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [
   {
@@ -27445,7 +27445,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T07:09:31Z",
+ "regional_next_at": "2026-12-14T07:19:33Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
