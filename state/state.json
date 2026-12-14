@@ -11259,32 +11259,6 @@
   }
  },
  "stories": {
-  "204bf53df4": {
-   "id": "204bf53df4",
-   "event": "খুলনা বিভাগে বিভিন্ন সংবাদ",
-   "region": "খুলনা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khela/507849/",
-     "title": "সিরিজ বাঁচানোর ম্যাচে কেমন হবে বাংলাদেশের একাদশ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-12T12:00:07Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "b489196500": {
    "id": "b489196500",
    "event": "বেলুন দিয়ে উড়িয়ে নেওয়া হলো আস্ত বাড়ি",
@@ -25016,7 +24990,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/business/economics/4adpsu22r9",
      "title": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-05-21/5bq2afnz/12.PNG",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-05-21%2F5bq2afnz%2F12.PNG?rect=0%2C66%2C876%2C460&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -25026,7 +25000,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "d384f520c2",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-14T11:56:21Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   }
  },
  "pages": {
@@ -25250,12 +25230,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T02:13:11Z",
-   "story": "6430783dc1",
-   "what": "মেইন পেজের পালা",
-   "why": "কিউবায় হামলার পরিকল্পনার খবর নাকচ করলেন ট্রাম্প → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-14T02:13:12Z",
    "story": "6430783dc1",
@@ -26749,67 +26723,73 @@
    "story": "275094daae",
    "what": "queued",
    "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার | সূত্র 1 | স্কোর 9"
+  },
+  {
+   "t": "2026-12-14T11:56:21Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T11:52:08Z",
+   "t": "2026-12-14T12:01:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:52:24Z",
+   "t": "2026-12-14T12:01:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:52:39Z",
+   "t": "2026-12-14T12:01:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:52:55Z",
+   "t": "2026-12-14T12:02:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:53:11Z",
+   "t": "2026-12-14T12:02:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:53:26Z",
+   "t": "2026-12-14T12:02:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:53:42Z",
+   "t": "2026-12-14T12:02:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:53:42Z",
+   "t": "2026-12-14T12:03:09Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T12:03:24Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T12:03:40Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T12:03:56Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T12:03:56Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:53:58Z",
+   "t": "2026-12-14T12:04:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:54:13Z",
+   "t": "2026-12-14T12:04:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T11:54:29Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:54:45Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:55:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:55:16Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T11:55:32Z",
+   "t": "2026-12-14T12:04:43Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27069,7 +27049,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T11:56:21Z",
+ "main_next_at": "2026-12-14T12:06:21Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [
   {
@@ -27092,7 +27072,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T12:03:42Z",
+ "regional_next_at": "2026-12-14T12:13:56Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
