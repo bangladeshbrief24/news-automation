@@ -20704,7 +20704,7 @@
     }
    ],
    "created": "2026-12-14T02:45:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20793,7 +20793,7 @@
     }
    ],
    "created": "2026-12-14T02:45:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20845,7 +20845,7 @@
     }
    ],
    "created": "2026-12-14T02:45:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20897,7 +20897,7 @@
     }
    ],
    "created": "2026-12-14T02:45:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21045,7 +21045,7 @@
     }
    ],
    "created": "2026-12-14T02:45:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22863,7 +22863,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T18:31:59Z",
+   "wave_at": "2026-12-14T18:42:03Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24887,12 +24887,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-14T04:18:34Z",
-   "story": "3a9bd51295",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
    "t": "2026-12-14T04:19:06Z",
    "story": "d2a8ff4633",
    "what": "মেইন পেজের পালা",
@@ -26385,67 +26379,73 @@
    "story": "275094daae",
    "what": "মেইন পেজের পালা",
    "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-14T18:42:03Z",
+   "story": "275094daae",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T18:35:57Z",
+   "t": "2026-12-14T18:45:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:36:12Z",
+   "t": "2026-12-14T18:45:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:36:28Z",
+   "t": "2026-12-14T18:46:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:36:44Z",
+   "t": "2026-12-14T18:46:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:37:00Z",
+   "t": "2026-12-14T18:46:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:37:16Z",
+   "t": "2026-12-14T18:46:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:37:32Z",
+   "t": "2026-12-14T18:47:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:37:47Z",
+   "t": "2026-12-14T18:47:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:38:03Z",
+   "t": "2026-12-14T18:47:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:38:19Z",
+   "t": "2026-12-14T18:47:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:38:35Z",
+   "t": "2026-12-14T18:48:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:38:51Z",
+   "t": "2026-12-14T18:48:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:39:06Z",
+   "t": "2026-12-14T18:48:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:39:22Z",
+   "t": "2026-12-14T18:48:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T18:39:38Z",
+   "t": "2026-12-14T18:49:13Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26706,7 +26706,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T18:41:59Z",
+ "main_next_at": "2026-12-14T18:52:03Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [],
  "regional_next_at": "2026-12-14T13:48:39Z",
