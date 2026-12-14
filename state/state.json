@@ -24167,7 +24167,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-14T05:30:28Z",
+   "wave_at": "2026-12-14T05:40:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25099,12 +25099,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T01:33:19Z",
-   "story": "210bc7c020",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং খসড়ায় এমন অনেক অতিরিক্ত বিশেষণ ও বাক্য ব্যবহার করা হয়েছে যা মূল সূত্রে নেই।"
-  },
   {
    "t": "2026-12-14T01:33:20Z",
    "story": "210bc7c020",
@@ -26598,67 +26592,73 @@
    "story": "d2a8ff4633",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় হিংসায় ধ্বংস কোটি টাকার বাজার, কয়রায় বৃত্তি পরীক্ষা চলাকালীন ধসে পড়লো ছাদের পলেস্তারা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-14T05:40:34Z",
+   "story": "d2a8ff4633",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় হিংসায় ধ্বংস কোটি টাকার বাজার, কয়রায় বৃত্তি পরীক্ষা চলাকালীন ধসে পড়লো ছাদের পলেস্তারা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T05:29:10Z",
+   "t": "2026-12-14T05:39:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:29:25Z",
+   "t": "2026-12-14T05:39:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:29:41Z",
+   "t": "2026-12-14T05:40:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:29:57Z",
+   "t": "2026-12-14T05:40:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:30:12Z",
+   "t": "2026-12-14T05:40:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:30:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-14T05:30:33Z",
+   "t": "2026-12-14T05:40:34Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:30:49Z",
+   "t": "2026-12-14T05:40:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:31:05Z",
+   "t": "2026-12-14T05:41:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:31:20Z",
+   "t": "2026-12-14T05:41:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:31:36Z",
+   "t": "2026-12-14T05:41:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:31:52Z",
+   "t": "2026-12-14T05:41:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:32:08Z",
+   "t": "2026-12-14T05:42:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:32:24Z",
+   "t": "2026-12-14T05:42:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T05:32:40Z",
+   "t": "2026-12-14T05:42:40Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-14T05:42:56Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26918,7 +26918,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T05:40:33Z",
+ "main_next_at": "2026-12-14T05:50:34Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [
   {
@@ -26941,7 +26941,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T05:38:54Z",
+ "regional_next_at": "2026-12-14T05:48:59Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
