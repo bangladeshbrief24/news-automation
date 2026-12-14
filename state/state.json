@@ -21738,7 +21738,7 @@
     }
    ],
    "created": "2026-12-13T18:38:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21764,7 +21764,7 @@
     }
    ],
    "created": "2026-12-13T18:38:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21790,7 +21790,7 @@
     }
    ],
    "created": "2026-12-13T18:38:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25672,7 +25672,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-14T10:34:52Z",
+   "wave_at": "2026-12-14T10:45:06Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26145,12 +26145,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T02:09:43Z",
-   "story": "8d0077eaa7",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি রাজনীতি এবং রাজনৈতিক সংঘর্ষ বা বিতর্ক সংক্রান্ত হওয়ায় স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয় (sensitive=true)"
-  },
   {
    "t": "2026-12-14T02:09:47Z",
    "story": "8d0077eaa7",
@@ -27644,67 +27638,73 @@
    "story": "bfdb552ce7",
    "what": "মেইন পেজের পালা",
    "why": "মোটরসাইকেল দুর্ঘটনায় নারীর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-14T10:45:06Z",
+   "story": "bfdb552ce7",
+   "what": "মেইন পেজের পালা",
+   "why": "মোটরসাইকেল দুর্ঘটনায় নারীর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-14T10:31:44Z",
+   "t": "2026-12-14T10:41:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:31:59Z",
+   "t": "2026-12-14T10:42:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:32:15Z",
+   "t": "2026-12-14T10:42:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:32:15Z",
+   "t": "2026-12-14T10:42:30Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:32:31Z",
+   "t": "2026-12-14T10:42:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:32:47Z",
+   "t": "2026-12-14T10:43:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:33:02Z",
+   "t": "2026-12-14T10:43:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:33:18Z",
+   "t": "2026-12-14T10:43:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:33:34Z",
+   "t": "2026-12-14T10:43:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:33:49Z",
+   "t": "2026-12-14T10:44:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:34:05Z",
+   "t": "2026-12-14T10:44:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:34:21Z",
+   "t": "2026-12-14T10:44:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:34:36Z",
+   "t": "2026-12-14T10:44:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:34:52Z",
+   "t": "2026-12-14T10:45:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-14T10:34:53Z",
+   "t": "2026-12-14T10:45:07Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27964,7 +27964,7 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T10:44:53Z",
+ "main_next_at": "2026-12-14T10:55:07Z",
  "main_last_at": "2026-12-14T03:40:21Z",
  "regional": [
   {
@@ -27987,7 +27987,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-14T10:42:15Z",
+ "regional_next_at": "2026-12-14T10:52:30Z",
  "regional_stats": {
   "done": 44,
   "failed": 0,
