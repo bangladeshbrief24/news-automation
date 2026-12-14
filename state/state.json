@@ -19977,7 +19977,7 @@
     }
    ],
    "created": "2026-12-13T10:37:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -20123,7 +20123,7 @@
     }
    ],
    "created": "2026-12-13T10:37:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 3
@@ -20526,11 +20526,12 @@
    "event_ref": "6a672f9d1d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-14T02:24:06Z",
+   "wave_at": "2026-12-14T02:35:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "main_tries": 1
   },
   "6645aa6462": {
    "id": "6645aa6462",
@@ -21197,7 +21198,8 @@
    },
    "held_at": "2026-12-14T00:34:57Z",
    "review_msg": 1263,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় বিরাট কোহলির স্কোর ৯৫ রান উল্লেখ করা হয়েছে, যা সূত্রে ১৩৬ রান হিসেবে উল্লেখ আছে; তথ্য মেলে না।; খসড়ায় কোহলির ৯৫ রানকে লিস্ট ‘এ’ রেকর্ড ভাঙার কারণ বলা হয়েছে, যদিও সূত্রে ১৩৬ রান দিয়ে রেকর্ড ভাঙা হয়েছে; তথ্য অসঙ্গত।; খসড়ার শিরোনাম \"বিশাখাপত্তনমে ওয়ানডে সিরিজে 6 উইকেটে ভারতকে হারাল শ্রীলঙ্কা\" ব্যাকরণগতভাবে সঠিক নয় (\"হারাল\" শব্দের ব্যবহার ভুল) এবং শিরোনামের শব্দসংখ্যা ৭-১১ সীমার মধ্যে নয়।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় বিরাট কোহলির স্কোর ৯৫ রান উল্লেখ করা হয়েছে, যা সূত্রে ১৩৬ রান হিসেবে উল্লেখ আছে; তথ্য মেলে না।; খসড়ায় কোহলির ৯৫ রানকে লিস্ট ‘এ’ রেকর্ড ভাঙার কারণ বলা হয়েছে, যদিও সূত্রে ১৩৬ রান দিয়ে রেকর্ড ভাঙা হয়েছে; তথ্য অসঙ্গত।; খসড়ার শিরোনাম \"বিশাখাপত্তনমে ওয়ানডে সিরিজে 6 উইকেটে ভারতকে হারাল শ্রীলঙ্কা\" ব্যাকরণগতভাবে সঠিক নয় (\"হারাল\" শব্দের ব্যবহার ভুল) এবং শিরোনামের শব্দসংখ্যা ৭-১১ সীমার মধ্যে নয়।",
+   "reminded": true
   },
   "80cbf1a598": {
    "id": "80cbf1a598",
@@ -23855,7 +23857,7 @@
     }
    ],
    "created": "2026-12-13T23:39:55Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "bangladeshbrief"
@@ -24833,8 +24835,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-14",
-   "req": 8,
-   "tok": 33215,
+   "req": 9,
+   "tok": 38507,
    "cool_until": null
   },
   "cloudflare-llama70b": {
@@ -24908,12 +24910,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T00:02:12Z",
-   "story": "2fd9eae928",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় 'ঢাকা বিশ্ববিদ্যালয়ের একটি অনুষ্ঠানে সম্মানসূচক ডক্টর অব ল ডিগ্রি প্রদান' উল্লেখ আছে, যা সূত্রে নেই।; খসড়ায় 'বিকেলে বাংলাদেশ-মালদ্বীপ বিজনেস ফোরাম অনুষ্ঠিত হয়' উল্লেখ আছে, যা সূত্রে উল্লেখিত নয়।"
-  },
   {
    "t": "2026-12-14T00:02:12Z",
    "story": "d43d52379e",
@@ -26407,13 +26403,15 @@
    "story": "052eda142c",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_1914.html"
+  },
+  {
+   "t": "2026-12-14T02:35:00Z",
+   "story": "9bdcacceb2",
+   "what": "মেইন পেজের পালা",
+   "why": "মব করতে করতে ছেলেমেয়েরা লেখাপড়া ভুলেই গেছে: রাষ্ট্রপতি → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-13T23:56:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-13T23:57:08Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26469,6 +26467,10 @@
   {
    "t": "2026-12-14T02:24:45Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-14T02:35:31Z",
+   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
   }
  ],
  "source_feeds": {
@@ -26727,29 +26729,12 @@
    "দেশের বাজারে নির্ধারিত নতুন দামেই বিক্রি হচ্ছে স্বর্ণ"
   ]
  },
- "main_next_at": "2026-12-14T02:34:45Z",
+ "main_next_at": "2026-12-14T02:38:31Z",
  "main_last_at": "2026-12-14T01:37:27Z",
- "regional": [
-  {
-   "id": "j44",
-   "sid": "052eda142c",
-   "headline": "ঈশ্বরদীতে পাঁচ দেশের ক্বারীদের কণ্ঠে আন্তর্জাতিক ক্বিরাত সম্মেলন অনুষ্ঠিত",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_1914.html",
-   "pending": [],
-   "done": [
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-14T01:37:27Z",
-   "last_at": "2026-12-14T02:27:37Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-14T02:35:20Z",
  "regional_stats": {
-  "done": 43,
+  "done": 44,
   "failed": 0,
   "expired": 0
  },
@@ -33954,22 +33939,6 @@
  "seq_job": 44,
  "regional_recent": [
   {
-   "id": "j29",
-   "sid": "c3168b60ef",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-12T02:09:36Z"
-  },
-  {
    "id": "j30",
    "sid": "eef2493fbf",
    "status": "complete",
@@ -34131,6 +34100,16 @@
    ],
    "failed": [],
    "t": "2026-12-14T02:27:06Z"
+  },
+  {
+   "id": "j44",
+   "sid": "052eda142c",
+   "status": "complete",
+   "done": [
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-14T02:35:31Z"
   }
  ]
 }
