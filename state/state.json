@@ -11750,238 +11750,6 @@
   }
  },
  "stories": {
-  "7c057686fc": {
-   "id": "7c057686fc",
-   "event": "পাখির ডাক, মাছরাঙা আর হিজলগাছের গল্প",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/s41h4wrq9s",
-     "title": "পাখির ডাক, মাছরাঙা আর হিজলগাছের গল্প",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-12/4vf6vf5t/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:04:58Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "9bdd41ae05": {
-   "id": "9bdd41ae05",
-   "event": "দেশের বিভিন্ন স্থানে বৃষ্টি আর ঘন কুয়াশা, রাজধানীতেও সম্ভাবনা",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/environment/09wds19098",
-     "title": "দেশের বিভিন্ন স্থানে বৃষ্টি আর ঘন কুয়াশা, রাজধানীতেও সম্ভাবনা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-13/lqvvoqls/Fog-1.jfif",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বৃষ্টি-কুয়াশায়-ঢাকায়-অন্ধকারাচ্ছন্ন-পরিবেশ-দিনের-আলোতেও-জ্বলছে-হেডলাইট",
-     "title": "বৃষ্টি-কুয়াশায় ঢাকায় অন্ধকারাচ্ছন্ন পরিবেশ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/394b4a4e-9a56-4683-85d0-cbba58f6842a-qqYutD.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:04:58Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "abd12b3cf2",
-   "event_link": "related"
-  },
-  "ae80a4e760": {
-   "id": "ae80a4e760",
-   "event": "সকালেই পড়ুন আলোচিত ৫ খবর",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/i3gd6nixdx",
-     "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:04:58Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "3503bdcbbf": {
-   "id": "3503bdcbbf",
-   "event": "রাজধানীতে ২৪ ঘণ্টায় ৪৯১ গ্রেপ্তার, মামলা ৩৫ রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) নিয়মিত অভিযানে গত ২৪ ঘণ্টায় ৪৯১ জনকে গ্রেপ্তার করা হয়েছে।",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/504917",
-     "title": "রাজধানীতে ২৪ ঘণ্টায় ৪৯১ গ্রেপ্তার, মামলা ৩৫ রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) নিয়মিত অভিযানে গত ২৪ ঘণ্টায় ৪৯১ জনকে গ্রেপ্তার করা হয়েছে। এ সময় বিভিন্ন অপরাধে...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:04:58Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "00ece78baa",
-   "event_link": "related"
-  },
-  "b657184b5c": {
-   "id": "b657184b5c",
-   "event": "ঢাকাসহ নয় জেলায় ১২৯ প্লাটুন বিজিবি মোতায়েন",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/504916",
-     "title": "ঢাকাসহ নয় জেলায় ১২৯ প্লাটুন বিজিবি মোতায়েন",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:04:58Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "dc00813b71": {
-   "id": "dc00813b71",
-   "event": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/504909",
-     "title": "সৌদিতে হুথিদের হামলায় ২ বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/forein-ministy-20261213091413.jpg?cid=504909",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:04:58Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "54393f60d3",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-13T18:05:05Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": []
-  },
-  "d955cf550e": {
-   "id": "d955cf550e",
-   "event": "চট্টগ্রামের পথে প্রধানমন্ত্রী তারেক রহমান",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/চট্টগ্রামের-পথে-প্রধানমন্ত্রী-তারেক-রহমান",
-     "title": "চট্টগ্রামের পথে প্রধানমন্ত্রী তারেক রহমান",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/877c1938-569b-4bbb-a644-9aaeabb6a2ee-amgfQf.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:04:58Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "5c060f52a0",
-   "event_link": "related"
-  },
-  "eb4ab81901": {
-   "id": "eb4ab81901",
-   "event": "দুপুরের মধ্যে যেসব জেলায় ঝড় ও বজ্রবৃষ্টির শঙ্কা",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/weather-news/65369",
-     "title": "দুপুরের মধ্যে যেসব জেলায় ঝড় ও বজ্রবৃষ্টির শঙ্কা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:04:58Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "0040c1acab",
-   "event_link": "related"
-  },
   "00db4cab37": {
    "id": "00db4cab37",
    "event": "বিভিন্ন বিষয়ে সংবাদ",
@@ -22822,7 +22590,7 @@
     }
    ],
    "created": "2026-12-14T18:28:14Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23112,7 +22880,7 @@
     }
    ],
    "created": "2026-12-14T19:28:41Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23416,7 +23184,8 @@
    },
    "held_at": "2026-12-15T02:13:44Z",
    "review_msg": 1450,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার প্রথম বাক্যে 'আইজেনকটের ৯ মন্ত্রী' তথ্যটি মূল সূত্রে উল্লেখ নেই।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার প্রথম বাক্যে 'আইজেনকটের ৯ মন্ত্রী' তথ্যটি মূল সূত্রে উল্লেখ নেই।",
+   "reminded": true
   },
   "7083f8e2dd": {
    "id": "7083f8e2dd",
@@ -23932,7 +23701,8 @@
    },
    "held_at": "2026-12-15T02:12:28Z",
    "review_msg": 1447,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম ৭-১১ শব্দের নিয়মের বাইরে বা অসম্পূর্ণ; খসড়ায় এমন কিছু বাক্য রয়েছে যা সূত্রের তথ্যের সঙ্গে পুরোপুরি মিলছে না বা অতিরিক্ত সাধারণীকরণ করা হয়েছে"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম ৭-১১ শব্দের নিয়মের বাইরে বা অসম্পূর্ণ; খসড়ায় এমন কিছু বাক্য রয়েছে যা সূত্রের তথ্যের সঙ্গে পুরোপুরি মিলছে না বা অতিরিক্ত সাধারণীকরণ করা হয়েছে",
+   "reminded": true
   },
   "e0741c6f46": {
    "id": "e0741c6f46",
@@ -25862,7 +25632,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-15T03:57:02Z",
+   "wave_at": "2026-12-15T04:07:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26120,24 +25890,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-15T00:12:46Z",
-   "story": "fc7249f28b",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শেষ অনুচ্ছেদে ‘স্থানীয় প্রশাসন ঘটনাস্থলে উপস্থিত হয়েছে’ তথ্য সূত্রে উল্লেখ নেই"
-  },
-  {
-   "t": "2026-12-15T00:12:46Z",
-   "story": "fc7249f28b",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শেষ অনুচ্ছেদে ‘স্থানীয় প্রশাসন ঘটনাস্থলে উপস্থিত হয়েছে’ তথ্য সূত্রে উল্লেখ নেই"
-  },
-  {
-   "t": "2026-12-15T00:13:23Z",
-   "story": "142536e768",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 5a168cb0de, মিল 0.42): ডেঙ্গু রোগের নিয়ন্ত্রণে ব্যর্থতা"
-  },
   {
    "t": "2026-12-15T00:13:23Z",
    "story": "142536e768",
@@ -27619,13 +27371,27 @@
    "story": "15034d3262",
    "what": "মেইন পেজের পালা",
    "why": "সড়কে গাছ ফেলে মাদানীর গাড়ি আটকে গুলি → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T04:07:10Z",
+   "story": "15034d3262",
+   "what": "মেইন পেজের পালা",
+   "why": "সড়কে গাছ ফেলে মাদানীর গাড়ি আটকে গুলি → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T04:07:57Z",
+   "story": "cc162f5ce8",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-15T04:10:57Z",
+   "story": "89436024b7",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-14T23:57:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-14T23:58:12Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27680,6 +27446,10 @@
   },
   {
    "t": "2026-12-15T03:57:03Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T04:07:10Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27960,7 +27730,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T04:07:03Z",
+ "main_next_at": "2026-12-15T04:17:10Z",
  "main_last_at": "2026-12-15T03:11:51Z",
  "regional": [],
  "regional_next_at": "2026-12-15T03:26:53Z",
