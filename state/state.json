@@ -10542,42 +10542,6 @@
   }
  },
  "stories": {
-  "a5776e98a7": {
-   "id": "a5776e98a7",
-   "event": "মালয়েশিয়াগামী কর্মীদের স্বাস্থ্য পরীক্ষায় অনিয়ম",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826199/%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%AE",
-     "title": "মালয়েশিয়াগামী কর্মীদের স্বাস্থ্য পরীক্ষায় অনিয়ম, চার মেডিকেল সেন্টারকে জরিমানা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T23:10:02Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-14T01:47:56Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-14T01:47:56Z",
-   "review_msg": 1301,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
   "052eda142c": {
    "id": "052eda142c",
    "event": "পারফিউম ব্যবহারে বাড়তে পারে মস্তিষ্কের গ্রে ম্যাটার, জাপানি গবেষণায় মিলল বিস্ময়কর তথ্য",
@@ -22127,7 +22091,7 @@
    "event_ref": "8a0d9b4be9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T22:59:10Z",
+   "wave_at": "2026-12-15T23:09:18Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23035,12 +22999,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T07:48:49Z",
-   "story": "466a12338f",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 5d057a8880, মিল 0.41): ক্রিকেট ও ব্যক্তিগত ঘটনা"
-  },
   {
    "t": "2026-12-15T07:48:49Z",
    "story": "466a12338f",
@@ -24534,67 +24492,73 @@
    "story": "4a5b910fa0",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T23:09:18Z",
+   "story": "4a5b910fa0",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T22:56:14Z",
+   "t": "2026-12-15T23:06:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:56:30Z",
+   "t": "2026-12-15T23:06:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:56:46Z",
+   "t": "2026-12-15T23:07:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:57:02Z",
+   "t": "2026-12-15T23:07:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:57:18Z",
+   "t": "2026-12-15T23:07:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:57:34Z",
+   "t": "2026-12-15T23:07:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:57:50Z",
+   "t": "2026-12-15T23:08:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:58:06Z",
+   "t": "2026-12-15T23:08:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:58:22Z",
+   "t": "2026-12-15T23:08:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:58:38Z",
+   "t": "2026-12-15T23:09:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:58:54Z",
+   "t": "2026-12-15T23:09:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:59:10Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-15T22:59:10Z",
+   "t": "2026-12-15T23:09:19Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:59:26Z",
+   "t": "2026-12-15T23:09:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:59:42Z",
+   "t": "2026-12-15T23:09:51Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T23:10:07Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24878,7 +24842,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T23:09:10Z",
+ "main_next_at": "2026-12-15T23:19:19Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
