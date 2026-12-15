@@ -12172,264 +12172,6 @@
   }
  },
  "stories": {
-  "54e7194be9": {
-   "id": "54e7194be9",
-   "event": "রাজনৈতিক ঘটনা ও বিক্ষোভ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/entertainment/world-cinema/568xdy0vo0",
-     "title": "করপোরেট–জগতের দুর্নীতি ও ঘুষ-বাণিজ্যের ভয়াবহ চিত্র এই ৭ ছবিতে",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826061/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%AA%E0%A6%B2%E0%A7%8D%E0%A6%9F%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%AA%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%81",
-     "title": "নয়াপল্টন থেকে কেন্দ্রীয় যুবলীগ নেতা পিন্টু গ্রেপ্তার",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3989756",
-     "title": "নিজেদের অনাপত্তিপত্রের জালে আটকা বিসিবি",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/504953",
-     "title": "সশস্ত্র বাহিনীকে আধুনিক ও দক্ষ প্রযুক্তিতে সমৃদ্ধ করতে সরকার বদ্ধপরিকর সশস্ত্র বাহিনীকে আধুনিক, সময়োপযোগী ও দক্ষ প্রযুক্তিতে সমৃদ্ধ করতে সরকার বদ্ধপরিকর বলে জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান। তিনি বলেন, বাহিনীর অবকাঠামোগত...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T06:36:31Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 4
-  },
-  "3638ebf719": {
-   "id": "3638ebf719",
-   "event": "খেলাধুলা ও বিনোদন",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/football/gs21uz847t",
-     "title": "মেসি-পরবর্তী যুগে প্রথমবারের মতো বিশ্বের সেরা দল বার্সেলোনা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-12/xs177nq7/034048-01-02.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T06:36:31Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "83856ea593": {
-   "id": "83856ea593",
-   "event": "আবহাওয়া ও পরিবহন",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 7,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/environment/amqxga2w4g",
-     "title": "ঘন কুয়াশা আর বৃষ্টির পরও রাজধানীসহ নানা স্থানে বাড়ল তাপমাত্রা, কেন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-13/zxr8uvie/Fog-n-pollutrion.jfif",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/environment/weather/news-3989761",
-     "title": "ঘন কুয়াশায় ঢেকে গেছে ঢাকা, উত্তরের কয়েক জেলায় বৃষ্টি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T06:36:31Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "4792125ab7": {
-   "id": "4792125ab7",
-   "event": "সামাজিক ও সাংস্কৃতিক ঘটনা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/religion/islam/pabwwdsswi",
-     "title": "ভ্রমণ যেভাবে মানুষকে বদলে দেয়: মুসলিম পর্যটকের ৪ নীতি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-13/cna1oipd/pexels-mervesahin-8796004.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T06:36:31Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "4364050434": {
-   "id": "4364050434",
-   "event": "দুর্ঘটনা ও অপরাধ",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826060/%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF-%E0%A6%93-%E0%A6%AC%E0%A6%BE%E0%A6%AB%E0%A7%81%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B0%E0%A6%95%E0%A6%AE%C2%A0",
-     "title": "এনএসসি ও বাফুফের রিপোর্ট দুই রকম",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/504947",
-     "title": "পদ্মা সেতু হয়ে খুলনা থেকে ঢাকায় বাস চলাচল বন্ধ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/লংগদু-বাজারে-ভয়াবহ-আগুন-ক্ষয়ক্ষতির-পরিমাণ-১০০-কোটি",
-     "title": "লংগদু বাজারে ভয়াবহ আগুন, ক্ষয়ক্ষতির পরিমাণ ১০০ কোটি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/95b09ab6-128c-4c2f-b762-07f14b85c2e0-uecHLR.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T06:36:31Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3
-  },
-  "c0ee5c651f": {
-   "id": "c0ee5c651f",
-   "event": "স্বরাষ্ট্রমন্ত্রীর পদত্যাগের আল্টিমেটাম, যুবদল সভাপতির পদ স্থগিত",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/স্বরাষ্ট্রমন্ত্রীর-পদত্যাগের-আল্টিমেটাম-যুবদল-সভাপতির-পদ-স্থগিত",
-     "title": "স্বরাষ্ট্রমন্ত্রীর পদত্যাগের আল্টিমেটাম, যুবদল সভাপতির পদ স্থগিত",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/490b4b8d-29b0-4ce3-8a0b-9b58b05d7027-ersOXK.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T06:36:32Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "da4d3ee82f": {
-   "id": "da4d3ee82f",
-   "event": "সত্য ও ন্যায়ের অবিচল বাতিঘর: মজলুম জননেতা মওলানা ভাসানী",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/opinion/65413",
-     "title": "সত্য ও ন্যায়ের অবিচল বাতিঘর: মজলুম জননেতা মওলানা ভাসানী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T06:36:32Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "f0085715b8": {
-   "id": "f0085715b8",
-   "event": "আসিফ মাহমুদের ওপর পেট্রোল বোমা হামলায় নাহিদ ইসলামের নিন্দা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/ncp/65415",
-     "title": "আসিফ মাহমুদের ওপর পেট্রোল বোমা হামলায় নাহিদ ইসলামের নিন্দা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T06:36:32Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "105e539f73",
-   "event_link": "related"
-  },
   "3d7586c083": {
    "id": "3d7586c083",
    "event": "সচিবালয়ের ২ নম্বর গেটে ককটেল বিস্ফোরণ",
@@ -25807,7 +25549,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-15T06:29:19Z",
+   "wave_at": "2026-12-15T06:39:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26175,12 +25917,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-15T01:23:50Z",
-   "story": "35135b9e03",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_224.html"
-  },
   {
    "t": "2026-12-15T01:25:28Z",
    "story": "5a168cb0de",
@@ -27674,67 +27410,73 @@
    "story": "b52b157de2",
    "what": "মেইন পেজের পালা",
    "why": "মোহাম্মদপুরে সাবেক ছাত্রদল নেতার অর্ধগলিত লাশ → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T06:39:27Z",
+   "story": "b52b157de2",
+   "what": "মেইন পেজের পালা",
+   "why": "মোহাম্মদপুরে সাবেক ছাত্রদল নেতার অর্ধগলিত লাশ → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T06:31:09Z",
+   "t": "2026-12-15T06:41:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:31:25Z",
+   "t": "2026-12-15T06:42:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:31:41Z",
+   "t": "2026-12-15T06:42:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:31:57Z",
+   "t": "2026-12-15T06:42:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:32:12Z",
+   "t": "2026-12-15T06:42:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:32:28Z",
+   "t": "2026-12-15T06:43:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:32:44Z",
+   "t": "2026-12-15T06:43:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:32:59Z",
+   "t": "2026-12-15T06:43:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:33:15Z",
+   "t": "2026-12-15T06:43:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:33:31Z",
+   "t": "2026-12-15T06:44:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:33:46Z",
+   "t": "2026-12-15T06:44:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:34:02Z",
+   "t": "2026-12-15T06:44:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:34:18Z",
+   "t": "2026-12-15T06:44:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:34:33Z",
+   "t": "2026-12-15T06:45:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T06:34:49Z",
+   "t": "2026-12-15T06:45:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28015,7 +27757,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T06:39:19Z",
+ "main_next_at": "2026-12-15T06:49:27Z",
  "main_last_at": "2026-12-15T03:11:51Z",
  "regional": [],
  "regional_next_at": "2026-12-15T03:26:53Z",
