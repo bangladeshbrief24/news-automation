@@ -22127,7 +22127,7 @@
    "event_ref": "8a0d9b4be9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T22:48:59Z",
+   "wave_at": "2026-12-15T22:59:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22981,7 +22981,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-15T22:29:33Z",
+ "last_scan": "2026-12-15T22:59:42Z",
  "last_global_post": "2026-12-15T07:36:27Z",
  "pending_msgs": {
   "151": {
@@ -23035,12 +23035,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T07:48:49Z",
-   "story": "e09b8158e9",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 48e76ecb2b, মিল 0.67): গোপালগঞ্জে এনসিপি নেতাকে তুলে নিয়ে নির্যাতন"
-  },
   {
    "t": "2026-12-15T07:48:49Z",
    "story": "466a12338f",
@@ -24534,67 +24528,73 @@
    "story": "4a5b910fa0",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T22:59:10Z",
+   "story": "4a5b910fa0",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T22:46:19Z",
+   "t": "2026-12-15T22:56:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:46:35Z",
+   "t": "2026-12-15T22:56:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:46:51Z",
+   "t": "2026-12-15T22:56:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:47:07Z",
+   "t": "2026-12-15T22:57:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:47:24Z",
+   "t": "2026-12-15T22:57:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:47:39Z",
+   "t": "2026-12-15T22:57:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:47:55Z",
+   "t": "2026-12-15T22:57:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:48:11Z",
+   "t": "2026-12-15T22:58:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:48:27Z",
+   "t": "2026-12-15T22:58:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:48:43Z",
+   "t": "2026-12-15T22:58:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:48:59Z",
+   "t": "2026-12-15T22:58:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:49:00Z",
+   "t": "2026-12-15T22:59:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T22:59:10Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:49:16Z",
+   "t": "2026-12-15T22:59:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:49:32Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-15T22:49:48Z",
+   "t": "2026-12-15T22:59:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24878,7 +24878,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T22:59:00Z",
+ "main_next_at": "2026-12-15T23:09:10Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
