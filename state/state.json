@@ -21825,7 +21825,7 @@
     }
    ],
    "created": "2026-12-14T19:28:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21851,7 +21851,7 @@
     }
    ],
    "created": "2026-12-14T19:28:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21877,7 +21877,7 @@
     }
    ],
    "created": "2026-12-14T19:28:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25219,7 +25219,7 @@
     }
    ],
    "created": "2026-12-15T07:48:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25833,7 +25833,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/religion/islam/mom93q9w0l",
      "title": "অহংকার, খোঁটা ও মিথ্যা শপথ: যে তিন অভ্যাসে মিলবে না আল্লাহর রহমত",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/gj12b0wi/pexels-anggit-priyandani-2033570401-34358251.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-15%2Fgj12b0wi%2Fpexels-anggit-priyandani-2033570401-34358251.jpg?rect=0%2C424%2C6048%2C3175&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -25843,7 +25843,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "2fd9eae928",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-15T11:25:20Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "f1706666c2": {
    "id": "f1706666c2",
@@ -26267,18 +26273,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T02:22:31Z",
-   "story": "2bb03b02d5",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_486.html"
-  },
-  {
-   "t": "2026-12-15T02:23:20Z",
-   "story": "fbfac4020b",
-   "what": "মেইন পেজের পালা",
-   "why": "সংসদে ‘কাঠমোল্লা’ শব্দ ব্যবহারের সাফাইয়ে নেহরুর নজির টানলেন অমিত শাহ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-15T02:23:21Z",
    "story": "fbfac4020b",
@@ -27766,67 +27760,79 @@
    "story": "b02f85737d",
    "what": "queued",
    "why": "ব্যাংক এশিয়ার নিয়োগ | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-15T11:25:20Z",
+   "story": "ef7bf08959",
+   "what": "মেইন পেজের পালা",
+   "why": "বিজয় দিবস ও প্রধানমন্ত্রীর বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T11:29:53Z",
+   "story": "3f64b00cd0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T11:16:01Z",
+   "t": "2026-12-15T11:26:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:16:17Z",
+   "t": "2026-12-15T11:27:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:16:32Z",
+   "t": "2026-12-15T11:27:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:16:48Z",
+   "t": "2026-12-15T11:27:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:17:04Z",
+   "t": "2026-12-15T11:28:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:17:20Z",
+   "t": "2026-12-15T11:28:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:17:36Z",
+   "t": "2026-12-15T11:28:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:17:52Z",
+   "t": "2026-12-15T11:28:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:18:08Z",
+   "t": "2026-12-15T11:29:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:18:24Z",
+   "t": "2026-12-15T11:29:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:19:28Z",
+   "t": "2026-12-15T11:29:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:19:44Z",
+   "t": "2026-12-15T11:29:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:20:00Z",
+   "t": "2026-12-15T11:30:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:20:16Z",
+   "t": "2026-12-15T11:30:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:20:32Z",
+   "t": "2026-12-15T11:30:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27862,7 +27868,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-15T08:17:20Z",
+  "llm": "2026-12-15T11:25:21Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -28107,7 +28113,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T11:25:13Z",
+ "main_next_at": "2026-12-15T11:35:21Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
