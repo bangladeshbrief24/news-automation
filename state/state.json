@@ -21651,7 +21651,7 @@
     }
    ],
    "created": "2026-12-14T22:11:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21677,7 +21677,7 @@
     }
    ],
    "created": "2026-12-14T22:11:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21703,7 +21703,7 @@
     }
    ],
    "created": "2026-12-14T22:11:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21802,7 +21802,7 @@
     }
    ],
    "created": "2026-12-14T22:11:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25084,7 +25084,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-15T14:04:36Z",
+   "wave_at": "2026-12-15T14:14:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25638,12 +25638,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T02:50:31Z",
-   "story": "97cc983ca3",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-15T02:51:01Z",
    "story": "97cc983ca3",
@@ -27137,67 +27131,73 @@
    "story": "598d87360b",
    "what": "মেইন পেজের পালা",
    "why": "নেতাকর্মীদের সংযত থাকা ও আইন মেনে চলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T14:14:48Z",
+   "story": "598d87360b",
+   "what": "মেইন পেজের পালা",
+   "why": "নেতাকর্মীদের সংযত থাকা ও আইন মেনে চলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T14:04:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-15T14:04:20Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-15T14:04:36Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-15T14:04:37Z",
+   "t": "2026-12-15T14:14:48Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:04:55Z",
+   "t": "2026-12-15T14:15:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:05:11Z",
+   "t": "2026-12-15T14:15:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:05:27Z",
+   "t": "2026-12-15T14:15:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:05:43Z",
+   "t": "2026-12-15T14:15:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:05:59Z",
+   "t": "2026-12-15T14:16:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:06:15Z",
+   "t": "2026-12-15T14:16:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:06:31Z",
+   "t": "2026-12-15T14:16:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:06:47Z",
+   "t": "2026-12-15T14:16:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:07:02Z",
+   "t": "2026-12-15T14:17:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:07:18Z",
+   "t": "2026-12-15T14:17:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T14:07:34Z",
+   "t": "2026-12-15T14:17:41Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T14:17:57Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T14:18:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T14:18:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27477,7 +27477,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T14:14:37Z",
+ "main_next_at": "2026-12-15T14:24:48Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
