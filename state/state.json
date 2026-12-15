@@ -21037,7 +21037,7 @@
     }
    ],
    "created": "2026-12-14T14:57:29Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -24909,7 +24909,8 @@
    "created": "2026-12-15T01:15:10Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_201.html",
    "n_sources": 1,
@@ -24958,7 +24959,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797303038/bb24/card-1797303037.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153152143085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153152143085510",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122138974538883930"
    },
    "ig": {
     "main": "ok"
@@ -25770,7 +25772,7 @@
    "day": "2026-12-15",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-15T02:55:29Z"
+   "cool_until": "2026-12-15T03:03:02Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -25804,8 +25806,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-15",
-   "req": 25,
-   "tok": 33874,
+   "req": 26,
+   "tok": 35233,
    "cool_until": null
   },
   "cohere-command": {
@@ -25816,7 +25818,7 @@
   }
  },
  "last_scan": "2026-12-15T02:45:16Z",
- "last_global_post": "2026-12-15T02:51:24Z",
+ "last_global_post": "2026-12-15T02:58:18Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -25865,18 +25867,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-14T21:03:17Z",
-   "story": "275094daae",
-   "what": "মেইন পেজের পালা",
-   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-14T21:13:17Z",
-   "story": "275094daae",
-   "what": "মেইন পেজের পালা",
-   "why": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-14T22:11:37Z",
    "story": "9766179aeb",
@@ -27364,6 +27354,18 @@
    "story": "a786968466",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_604.html"
+  },
+  {
+   "t": "2026-12-15T02:58:04Z",
+   "story": "97cc983ca3",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-15T02:58:17Z",
+   "story": "97cc983ca3",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_201.html"
   }
  ],
  "errors": [
@@ -27689,7 +27691,8 @@
    "ঈশ্বরদীতে পাঁচ দেশের ক্বারীদের কণ্ঠে আন্তর্জাতিক ক্বিরাত সম্মেলন অনুষ্ঠিত",
    "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা",
    "রাশিয়ায় বড়দিন ও নববর্ষে ছয় দিন যুদ্ধবিরতি ঘোষণা",
-   "লালমনিরহাটের পাটগ্রাম সীমান্তে বাংলাদেশি যুবককে ধরে নিয়ে গেল বিএসএফ"
+   "লালমনিরহাটের পাটগ্রাম সীমান্তে বাংলাদেশি যুবককে ধরে নিয়ে গেল বিএসএফ",
+   "জেরুজালেমে বিশ তলা আবাসিক ভবনে আগুন লেগে আট আহত"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -27707,45 +27710,25 @@
  "main_last_at": "2026-12-15T02:51:03Z",
  "regional": [
   {
-   "id": "j50",
-   "sid": "a786968466",
-   "headline": "লালমনিরহাটের পাটগ্রাম সীমান্তে বাংলাদেশি যুবককে ধরে নিয়ে গেল বিএসএফ",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_604.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-15T02:29:51Z",
-   "last_at": "2026-12-15T02:51:24Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j51",
    "sid": "97cc983ca3",
    "headline": "জেরুজালেমে বিশ তলা আবাসিক ভবনে আগুন লেগে আট আহত",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_201.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
+   "pending": [],
+   "done": [
+    "bangladeshbrief"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2026-12-15T02:51:03Z",
-   "last_at": null,
+   "last_at": "2026-12-15T02:58:18Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-15T02:57:36Z",
+ "regional_next_at": "2026-12-15T03:07:37Z",
  "regional_stats": {
-  "done": 48,
+  "done": 49,
   "failed": 0,
   "expired": 1
  },
@@ -35525,17 +35508,6 @@
  "seq_job": 51,
  "regional_recent": [
   {
-   "id": "j35",
-   "sid": "dda98a642f",
-   "status": "complete",
-   "done": [
-    "dhaka",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-13T01:29:10Z"
-  },
-  {
    "id": "j36",
    "sid": "4de488631d",
    "status": "complete",
@@ -35697,6 +35669,17 @@
    ],
    "failed": [],
    "t": "2026-12-15T02:40:26Z"
+  },
+  {
+   "id": "j50",
+   "sid": "a786968466",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-15T02:57:45Z"
   }
  ]
 }
