@@ -20735,7 +20735,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20824,7 +20824,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20850,7 +20850,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20876,7 +20876,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20904,7 +20904,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20930,7 +20930,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20956,7 +20956,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20982,7 +20982,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21010,7 +21010,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21036,7 +21036,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21090,7 +21090,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21118,7 +21118,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21144,7 +21144,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -26200,7 +26200,7 @@
    "event_ref": "1f4d6d9b32",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T08:48:44Z",
+   "wave_at": "2026-12-15T08:59:32Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26633,12 +26633,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T02:13:40Z",
-   "story": "55f407d25c",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনাম ও সংবাদের মূল বিষয়ে ইসরায়েল ও নরওয়ের রাজনৈতিক আইনের প্রসঙ্গ থাকায় তা ৮ নম্বর নিয়ম অনুযায়ী সংবেদনশীল বা আন্তর্জাতিক রাজনৈতিক উত্তেজনার আওতায় পড়ে।"
-  },
   {
    "t": "2026-12-15T02:13:44Z",
    "story": "55f407d25c",
@@ -28132,13 +28126,15 @@
    "story": "847215069b",
    "what": "সম্পাদক আপত্তি",
    "why": "শিরোনামে সামরিক হামলার আশঙ্কা নেই বলা হয়েছে, কিন্তু সূত্রে এমন কোনো তথ্য নেই। সূত্রে শুধু সম্পর্কের মধ্যে অস্বস্তি থাকার কথা বলা হয়েছে।"
+  },
+  {
+   "t": "2026-12-15T08:59:32Z",
+   "story": "847215069b",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশ-ভারত সম্পর্কে সামরিক হামলার আশঙ্কা নেই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-15T07:04:46Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-15T07:05:01Z",
    "m": "review-draft: no provider with a key is configured"
@@ -28193,6 +28189,10 @@
   },
   {
    "t": "2026-12-15T08:49:18Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T08:59:33Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -28474,7 +28474,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T08:59:18Z",
+ "main_next_at": "2026-12-15T09:09:33Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
