@@ -3073,7 +3073,9 @@
   "https://www.prothomalo.com/bangladesh/3adwyvtil5": "2026-12-15T19:58:52Z",
   "https://www.prothomalo.com/entertainment/bollywood/w3ksemvvuo": "2026-12-15T19:58:52Z",
   "https://www.prothomalo.com/bangladesh/4414k1foov": "2026-12-15T19:58:52Z",
-  "https://timestodaybd.com/details/সার্বভৌমত্বের-প্রশ্নে-সবার-ঐক্য-জরুরি-নাহিদ-ইসলাম": "2026-12-15T19:59:04Z"
+  "https://timestodaybd.com/details/সার্বভৌমত্বের-প্রশ্নে-সবার-ঐক্য-জরুরি-নাহিদ-ইসলাম": "2026-12-15T19:59:04Z",
+  "https://www.prothomalo.com/bangladesh/k9mbygtxfg": "2026-12-15T20:29:05Z",
+  "https://www.npbnews.com/sports-news/65813": "2026-12-15T20:29:23Z"
  },
  "candidates": {
   "735d9b48ba": {
@@ -22563,7 +22565,7 @@
    "event_ref": "8a0d9b4be9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T20:16:53Z",
+   "wave_at": "2026-12-15T20:27:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23080,6 +23082,58 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "8d9318a14f": {
+   "id": "8d9318a14f",
+   "event": "বেনজীরের স্ত্রী ও দুই মেয়ের ‘৮৬ কোটি টাকার অবৈধ সম্পদ’",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/k9mbygtxfg",
+     "title": "বেনজীরের স্ত্রী ও দুই মেয়ের ‘৮৬ কোটি টাকার অবৈধ সম্পদ’, অভিযোগপত্র দিচ্ছে দুদক",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-06-14/77in9dp0/bengir_jj.PNG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-15T20:29:27Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "c23733c4f5": {
+   "id": "c23733c4f5",
+   "event": "মেসি ভক্তদের জার্সি উপহার দিচ্ছেন",
+   "region": "জাতীয়",
+   "category": "খেলাধুলা",
+   "business": false,
+   "score": 5,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/sports-news/65813",
+     "title": "ভক্তদের জার্সি উপহার দিচ্ছেন মেসি, পেতে পারেন আপনিও",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-15T20:29:27Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23198,8 +23252,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-15",
-   "req": 36,
-   "tok": 164515,
+   "req": 37,
+   "tok": 167883,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23257,7 +23311,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-15T19:58:49Z",
+ "last_scan": "2026-12-15T20:29:03Z",
  "last_global_post": "2026-12-15T07:36:27Z",
  "pending_msgs": {
   "151": {
@@ -23311,24 +23365,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T07:14:24Z",
-   "story": "b52b157de2",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামটি ৭-১১ শব্দের সীমার মধ্যে নেই (বর্তমানে মাত্র ৫ শব্দ)।; শিরোনামে স্থান, ব্যক্তি, ঘটনা ও ফলাফল স্পষ্টভাবে অন্তর্ভুক্ত আছে তবে শব্দসংখ্যা অপর্যাপ্ত, যা শিরোনাম‑নীতিমালা লঙ্ঘন করে।"
-  },
-  {
-   "t": "2026-12-15T07:14:25Z",
-   "story": "b52b157de2",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনামটি ৭-১১ শব্দের সীমার মধ্যে নেই (বর্তমানে মাত্র ৫ শব্দ)।; শিরোনামে স্থান, ব্যক্তি, ঘটনা ও ফলাফল স্পষ্টভাবে অন্তর্ভুক্ত আছে তবে শব্দসংখ্যা অপর্যাপ্ত, যা শিরোনাম‑নীতিমালা লঙ্ঘন করে।"
-  },
-  {
-   "t": "2026-12-15T07:15:27Z",
-   "story": "2c9b5272c9",
-   "what": "মেইন পেজের পালা",
-   "why": "সড়কের পাশে বাসে আগুন → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-15T07:16:32Z",
    "story": "2c9b5272c9",
@@ -24810,67 +24846,85 @@
    "story": "4a5b910fa0",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T20:27:10Z",
+   "story": "4a5b910fa0",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T20:29:27Z",
+   "story": "8d9318a14f",
+   "what": "queued",
+   "why": "বেনজীরের স্ত্রী ও দুই মেয়ের ‘৮৬ কোটি টাকার অবৈধ সম্পদ’ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-15T20:29:27Z",
+   "story": "c23733c4f5",
+   "what": "queued",
+   "why": "মেসি ভক্তদের জার্সি উপহার দিচ্ছেন | সূত্র 1 | স্কোর 5"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T20:15:15Z",
+   "t": "2026-12-15T20:25:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:15:32Z",
+   "t": "2026-12-15T20:25:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:15:48Z",
+   "t": "2026-12-15T20:26:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:16:04Z",
+   "t": "2026-12-15T20:26:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:16:20Z",
+   "t": "2026-12-15T20:26:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:16:37Z",
+   "t": "2026-12-15T20:26:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:16:53Z",
+   "t": "2026-12-15T20:27:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:16:55Z",
+   "t": "2026-12-15T20:27:11Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:17:11Z",
+   "t": "2026-12-15T20:27:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:17:27Z",
+   "t": "2026-12-15T20:27:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:17:43Z",
+   "t": "2026-12-15T20:27:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:17:59Z",
+   "t": "2026-12-15T20:28:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:18:16Z",
+   "t": "2026-12-15T20:28:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:18:32Z",
+   "t": "2026-12-15T20:28:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T20:18:48Z",
+   "t": "2026-12-15T20:29:03Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25154,7 +25208,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T20:26:55Z",
+ "main_next_at": "2026-12-15T20:37:11Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
@@ -25164,43 +25218,6 @@
   "expired": 1
  },
  "events": {
-  "b7ddab4858": {
-   "tokens": [
-    "ফল",
-    "রক",
-    "শক"
-   ],
-   "headline": "বৃষ্টির ফলে বাংলাদেশকে রক্ষা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-12T20:02:26Z",
-   "urls": [
-    "https://www.prothomalo.com/sports/cricket/yzv5o3aygr"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "5c060f52a0": {
-   "tokens": [
-    "চট",
-    "জনসভ",
-    "টগ",
-    "নমন",
-    "পত",
-    "রধ",
-    "রস"
-   ],
-   "headline": "চট্টগ্রামে প্রধানমন্ত্রী জনসভা ঘিরে নিরাপত্তা প্রস্তুতি",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-12T20:02:26Z",
-   "urls": [
-    "https://timestodaybd.com/details/চট্টগ্রামে-প্রধানমন্ত্রীর-জনসভা-ঘিরে-চসিকের-ব্যাপক-প্রস্তুতি",
-    "https://timestodaybd.com/details/আজ-চট্টগ্রাম-যাচ্ছেন-প্রধানমন্ত্রী"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "41c1fe5eeb": {
    "tokens": [
     "ধক",
@@ -32574,6 +32591,40 @@
    "created": "2026-12-15T19:59:12Z",
    "urls": [
     "https://timestodaybd.com/details/সার্বভৌমত্বের-প্রশ্নে-সবার-ঐক্য-জরুরি-নাহিদ-ইসলাম"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "8d9318a14f": {
+   "tokens": [
+    "86",
+    "অব",
+    "নজ",
+    "পদ",
+    "সম"
+   ],
+   "headline": "বেনজীরের স্ত্রী ও দুই মেয়ের ‘৮৬ কোটি টাকার অবৈধ সম্পদ’",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-15T20:29:27Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/k9mbygtxfg"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c23733c4f5": {
+   "tokens": [
+    "উপহ",
+    "তদ",
+    "ভক"
+   ],
+   "headline": "মেসি ভক্তদের জার্সি উপহার দিচ্ছেন",
+   "region": "জাতীয়",
+   "category": "খেলাধুলা",
+   "created": "2026-12-15T20:29:27Z",
+   "urls": [
+    "https://www.npbnews.com/sports-news/65813"
    ],
    "updates": [],
    "status": "seen"
