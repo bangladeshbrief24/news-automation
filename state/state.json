@@ -22149,7 +22149,7 @@
    "event_ref": "8a0d9b4be9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T21:17:52Z",
+   "wave_at": "2026-12-15T21:28:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22895,7 +22895,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-15T20:59:16Z",
+ "last_scan": "2026-12-15T21:29:20Z",
  "last_global_post": "2026-12-15T07:36:27Z",
  "pending_msgs": {
   "151": {
@@ -22949,12 +22949,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T07:27:43Z",
-   "story": "15034d3262",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে নয়, ফলাফল শব্দ (যেমন ‘আহত’, ‘মৃত্যু’ ইত্যাদি) অনুপস্থিত, এবং ব্যাকরণগতভাবে সঠিক নয়।; প্রবন্ধে ‘গাছের গুঁড়িতে পেট্রোল রেখে গুলি চালিয়ে সেখানে আগুন ধরেছে’ বাক্যটি অভিযোগ হিসেবে উল্লেখ করা হয়নি; সূত্রে এটি ‘অভিযোগ’ হিসেবে উল্লেখ আছে, তাই সূত্র‑অনুযা"
-  },
   {
    "t": "2026-12-15T07:28:46Z",
    "story": "54daf9e3a4",
@@ -24448,67 +24442,73 @@
    "story": "4a5b910fa0",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T21:28:00Z",
+   "story": "4a5b910fa0",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T21:15:46Z",
+   "t": "2026-12-15T21:25:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:16:02Z",
+   "t": "2026-12-15T21:26:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:16:17Z",
+   "t": "2026-12-15T21:26:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:16:33Z",
+   "t": "2026-12-15T21:26:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:16:49Z",
+   "t": "2026-12-15T21:26:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:17:05Z",
+   "t": "2026-12-15T21:27:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:17:21Z",
+   "t": "2026-12-15T21:27:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:17:36Z",
+   "t": "2026-12-15T21:27:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:17:52Z",
+   "t": "2026-12-15T21:28:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:17:53Z",
+   "t": "2026-12-15T21:28:01Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:18:09Z",
+   "t": "2026-12-15T21:28:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:18:25Z",
+   "t": "2026-12-15T21:28:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:18:41Z",
+   "t": "2026-12-15T21:28:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:18:57Z",
+   "t": "2026-12-15T21:29:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:19:12Z",
+   "t": "2026-12-15T21:29:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24792,7 +24792,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T21:27:53Z",
+ "main_next_at": "2026-12-15T21:38:01Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
