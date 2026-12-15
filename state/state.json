@@ -24286,9 +24286,71 @@
    ],
    "created": "2026-12-14T20:59:01Z",
    "status": "queued",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
+   "posted_pages": [
+    "main"
+   ],
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_224.html",
+   "n_sources": 1,
+   "wave": true,
+   "wave_at": "2026-12-15T00:31:28Z",
+   "main_done": true,
+   "main_kind": "any",
+   "reg_plan": [],
+   "planned_pages": [
+    "main",
+    "khulna",
+    "dhaka",
+    "rajshahi",
+    "sylhet",
+    "barisal",
+    "chattogram",
+    "bangladeshbrief"
+   ],
+   "draft": {
+    "headline": "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা",
+    "highlights": [
+     "রাঙামাটি",
+     "ভ্রমণ সতর্কতা"
+    ],
+    "paragraphs": [
+     "যুক্তরাজ্যের ফরেন, কমনওয়েলথ অ্যান্ড ডেভেলপমেন্ট অফিস (এফসিডিও) ১৪ ডিসেম্বর তাদের ওয়েবসাইটে বাংলাদেশে জরুরি প্রয়োজন ছাড়া ভ্রমণ না করার নির্দেশনা প্রকাশ করেছে।",
+     "এফসিডিও রাঙামাটি, খাগড়াছড়ি ও বান্দরবান তিনটি পার্বত্য জেলায় ব্রিটিশ নাগরিকদের সব ধরনের ভ্রমণ এড়িয়ে চলতে পরামর্শ দিয়েছে।",
+     "সতর্কতা অনুযায়ী, এই এলাকায় ভ্রমণ করলে ভ্রমণবিমার সুবিধা বাতিল হতে পারে বলে সংস্থা সতর্ক করেছে।",
+     "নির্দেশনায় বাংলাদেশের রাজনৈতিক পরিস্থিতি এবং আসন্ন রমজানকে কেন্দ্র করে সম্ভাব্য নিরাপত্তা ঝুঁকির কথাও উল্লেখ করা হয়েছে।",
+     "এফসিডিওর বিবৃতি অনুসারে, অন্য বাংলাদেশের অঞ্চলে যাওয়ার ক্ষেত্রেও নিরাপত্তা ও সুরক্ষার বিষয়ে তথ্য সংগ্রহ করে ভ্রমণ পরিকল্পনা করা উচিত।",
+     "সংস্থা ভ্রমণের পূর্বে উপযুক্ত ভ্রমণবিমা নিশ্চিত করার পরামর্শও দিয়েছে, যাতে কোনো অপ্রত্যাশিত ঘটনার ক্ষেত্রে সুরক্ষা থাকে।",
+     "এই সতর্কতা যুক্তরাজ্যের নাগরিকদের জন্য হালনাগাদ ভ্রমণ নির্দেশনার অংশ এবং বিদেশে ভ্রমণ পরিকল্পনা করা সকলের জন্য প্রযোজ্য।",
+     "এফসিডিও উল্লেখ করেছে যে, নির্দেশনা অনুসরণ না করলে বিমা সংস্থা থেকে কভারেজ প্রত্যাহার করা হতে পারে, ফলে ভ্রমণকারীরা আর্থিক ক্ষতির সম্মুখীন হতে পারেন।"
+    ],
+    "topic_labels": [
+     "আন্তর্জাতিক",
+     "রাজনীতি",
+     "বাংলাদেশ"
+    ],
+    "hashtags": [
+     "#Bangladesh",
+     "#UKTravel"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "labels": [
+    "সর্বশেষ",
+    "আজকের খবর",
+    "আন্তর্জাতিক",
+    "রাজনীতি",
+    "বাংলাদেশ",
+    "শিরোনাম"
+   ],
+   "photo_check": "checked",
+   "photo_source": "টাইমস টুডে",
+   "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797294762/bb24/card-1797294761.jpg",
+   "fb_links": {
+    "main": "https://www.facebook.com/122152202895085510/posts/122153141979085510"
+   },
+   "ig": {
+    "main": "ok"
+   }
   },
   "95c72c5edd": {
    "id": "95c72c5edd",
@@ -24723,20 +24785,20 @@
   "main": {
    "day": "2026-12-15",
    "posted": {
-    "total": 1,
+    "total": 2,
     "regional": 0,
     "national": 0,
     "business": 1,
-    "any": 0
+    "any": 1
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
    "day": "2026-12-15",
    "posted": {
-    "total": 0,
+    "total": 1,
     "regional": 0,
-    "national": 0,
+    "national": 1,
     "business": 0,
     "any": 0
    },
@@ -24745,9 +24807,9 @@
   "dhaka": {
    "day": "2026-12-15",
    "posted": {
-    "total": 0,
+    "total": 1,
     "regional": 0,
-    "national": 0,
+    "national": 1,
     "business": 0,
     "any": 0
    },
@@ -24756,9 +24818,9 @@
   "rajshahi": {
    "day": "2026-12-15",
    "posted": {
-    "total": 0,
+    "total": 1,
     "regional": 0,
-    "national": 0,
+    "national": 1,
     "business": 0,
     "any": 0
    },
@@ -24767,9 +24829,9 @@
   "sylhet": {
    "day": "2026-12-15",
    "posted": {
-    "total": 0,
+    "total": 1,
     "regional": 0,
-    "national": 0,
+    "national": 1,
     "business": 0,
     "any": 0
    },
@@ -24778,9 +24840,9 @@
   "barisal": {
    "day": "2026-12-15",
    "posted": {
-    "total": 0,
+    "total": 1,
     "regional": 0,
-    "national": 0,
+    "national": 1,
     "business": 0,
     "any": 0
    },
@@ -24789,9 +24851,9 @@
   "chattogram": {
    "day": "2026-12-15",
    "posted": {
-    "total": 0,
+    "total": 1,
     "regional": 0,
-    "national": 0,
+    "national": 1,
     "business": 0,
     "any": 0
    },
@@ -24800,11 +24862,11 @@
   "bangladeshbrief": {
    "day": "2026-12-15",
    "posted": {
-    "total": 0,
+    "total": 1,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 0
+    "any": 1
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
@@ -24823,8 +24885,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-15",
-   "req": 25,
-   "tok": 79222,
+   "req": 28,
+   "tok": 88255,
    "cool_until": null
   },
   "mistral-small": {
@@ -24883,8 +24945,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-15",
-   "req": 3,
-   "tok": 4059,
+   "req": 4,
+   "tok": 5407,
    "cool_until": null
   },
   "cohere-command": {
@@ -24895,7 +24957,7 @@
   }
  },
  "last_scan": "2026-12-15T00:13:02Z",
- "last_global_post": "2026-12-15T00:30:54Z",
+ "last_global_post": "2026-12-15T00:33:06Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24941,27 +25003,9 @@
  "awaiting_edit": null,
  "ig_today": {
   "day": "2026-12-15",
-  "n": 1
+  "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-14T09:03:12Z",
-   "story": "bfdb552ce7",
-   "what": "মেইন পেজের পালা",
-   "why": "মোটরসাইকেল দুর্ঘটনায় নারীর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-14T09:13:15Z",
-   "story": "bfdb552ce7",
-   "what": "মেইন পেজের পালা",
-   "why": "মোটরসাইকেল দুর্ঘটনায় নারীর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-14T09:23:24Z",
-   "story": "bfdb552ce7",
-   "what": "মেইন পেজের পালা",
-   "why": "মোটরসাইকেল দুর্ঘটনায় নারীর মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-14T09:33:30Z",
    "story": "bfdb552ce7",
@@ -26443,6 +26487,24 @@
    "story": "fe1db3d39f",
    "what": "পোস্ট",
    "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_15.html"
+  },
+  {
+   "t": "2026-12-15T00:31:28Z",
+   "story": "35135b9e03",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের ৩ জেলায় ভ্রমণে সতর্কবার্তা দিল যুক্তরাজ্য → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T00:32:36Z",
+   "story": "35135b9e03",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-15T00:33:04Z",
+   "story": "35135b9e03",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_224.html"
   }
  ],
  "errors": [
@@ -26547,7 +26609,6 @@
  "next_wave_at": "2026-12-05T17:00:00Z",
  "posted_log": {
   "main": [
-   "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
    "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট",
    "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক",
    "স্পিকারের ভারতীয় বয়ান দাফনকে সমর্থন হেফাজতে ইসলাম",
@@ -26606,7 +26667,8 @@
    "ফেনীর পরশুরাম সীমান্তে অবৈধভাবে ভারতে গমনকারী ঘানার নাগরিক গ্রেপ্তার",
    "খুলনা শহীদ বুদ্ধিজীবী দিবসে প্রধানমন্ত্রী বিনম্র শ্রদ্ধা জানালেন",
    "ঈশ্বরদীতে পাঁচ দেশের ক্বারীদের কণ্ঠে আন্তর্জাতিক ক্বিরাত সম্মেলন অনুষ্ঠিত",
-   "বারাতে যুক্তরাষ্ট্র-ভারত ৫০০ বিলিয়ন বাণিজ্য চুক্তি স্বাক্ষর করেছে"
+   "বারাতে যুক্তরাষ্ট্র-ভারত ৫০০ বিলিয়ন বাণিজ্য চুক্তি স্বাক্ষর করেছে",
+   "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা"
   ],
   "khulna": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26765,8 +26827,8 @@
    "বারাতে যুক্তরাষ্ট্র-ভারত ৫০০ বিলিয়ন বাণিজ্য চুক্তি স্বাক্ষর করেছে"
   ]
  },
- "main_next_at": "2026-12-15T00:31:19Z",
- "main_last_at": "2026-12-15T00:21:54Z",
+ "main_next_at": "2026-12-15T00:47:44Z",
+ "main_last_at": "2026-12-15T00:33:06Z",
  "regional": [
   {
    "id": "j46",
@@ -26781,6 +26843,49 @@
    "tries": {},
    "created": "2026-12-15T00:21:54Z",
    "last_at": "2026-12-15T00:30:54Z",
+   "status": "queued",
+   "error": ""
+  },
+  {
+   "id": "j47",
+   "sid": "35135b9e03",
+   "headline": "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা",
+   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_224.html",
+   "pending": [
+    {
+     "page": "khulna",
+     "kind": "national"
+    },
+    {
+     "page": "dhaka",
+     "kind": "national"
+    },
+    {
+     "page": "rajshahi",
+     "kind": "national"
+    },
+    {
+     "page": "sylhet",
+     "kind": "national"
+    },
+    {
+     "page": "barisal",
+     "kind": "national"
+    },
+    {
+     "page": "chattogram",
+     "kind": "national"
+    },
+    {
+     "page": "bangladeshbrief",
+     "kind": "any"
+    }
+   ],
+   "done": [],
+   "failed": [],
+   "tries": {},
+   "created": "2026-12-15T00:33:06Z",
+   "last_at": null,
    "status": "queued",
    "error": ""
   }
@@ -34425,7 +34530,7 @@
   "rules": [],
   "seq": 16
  },
- "seq_job": 46,
+ "seq_job": 47,
  "regional_recent": [
   {
    "id": "j31",
