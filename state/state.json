@@ -11772,138 +11772,6 @@
   }
  },
  "stories": {
-  "00db4cab37": {
-   "id": "00db4cab37",
-   "event": "বিভিন্ন বিষয়ে সংবাদ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/onnoalo/treatise/oxzptf4420",
-     "title": "মায়াকোভস্কির ‘লেফট মার্চ’ ও হেলাল হাফিজের ‘নিষিদ্ধ সম্পাদকীয়’",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-12/sn1u3rmd/WhatsApp-Image-2026-12-12-at-8.09.46-PM.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:35:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "137d8ffdd0": {
-   "id": "137d8ffdd0",
-   "event": "আবহাওয়া ও পরিবহন",
-   "region": "ঢাকা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826033/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%9B%E0%A7%87-%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AD%E0%A7%82%E0%A6%A4%E0%A6%BF-%E0%A6%AD%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A6%BE%E0%A6%A6%E0%A6%B0%E0%A7%87",
-     "title": "ঢাকায় বাড়ছে শীতের অনুভূতি, ভোরে কুয়াশার চাদরে ঢাকা পড়ছে নগরী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:35:30Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d33e0ac9b6",
-   "event_link": "related"
-  },
-  "8d06df2da8": {
-   "id": "8d06df2da8",
-   "event": "খেলাধুলা",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3989721",
-     "title": "সাউদিকে ছাড়িয়ে ইতিহাস গড়লেন মোস্তাফিজ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:35:30Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "e50ce0e62a": {
-   "id": "e50ce0e62a",
-   "event": "অপরাধ ও স্বাস্থ্য",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "অপরাধ-আদালত",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/exclusive/504927",
-     "title": "ওসমান হাদি হত্যা মামলা: আদেশ ও জামিন আবেদনে ৩০২ ধারা গেল কোথায়? ইনকিলাব মঞ্চের মুখপাত্র শহীদ শরীফ ওসমান বিন হাদিকে হত্যাচেষ্টার অভিযোগে ২০২৫ সালের ১৪ ডিসেম্বর পল্টন থানায় মামলা করা হয়। একই বছরের ১৮ ডিসেম্বর তিনি মারা...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:35:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "0358b3a0a8": {
-   "id": "0358b3a0a8",
-   "event": "অপরাধ ও দুর্ঘটনা",
-   "region": "ঢাকা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "অপরাধ-আদালত",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/রাজধানীতে-একদিনে-ডিএমপির-অভিযানে-গ্রেফতার-৪৯১",
-     "title": "রাজধানীতে একদিনে ডিএমপির অভিযানে গ্রেফতার ৪৯১",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/2a8e3123-0e53-4af4-b50d-0f76d403811b-lAiYiz.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T04:35:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "8a0d9b4be9": {
    "id": "8a0d9b4be9",
    "event": "খুলনা বিভাগের বিভিন্ন ঘটনা",
@@ -23496,7 +23364,7 @@
     }
    ],
    "created": "2026-12-14T20:59:01Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23561,7 +23429,7 @@
     }
    ],
    "created": "2026-12-14T20:59:01Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25666,7 +25534,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-15T04:27:33Z",
+   "wave_at": "2026-12-15T04:37:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25952,24 +25820,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-15T00:30:19Z",
-   "story": "e0741c6f46",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-15T00:30:37Z",
-   "story": "fe1db3d39f",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-15T00:30:53Z",
-   "story": "fe1db3d39f",
-   "what": "পোস্ট",
-   "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_15.html"
-  },
   {
    "t": "2026-12-15T00:31:28Z",
    "story": "35135b9e03",
@@ -27451,13 +27301,27 @@
    "story": "7a203012a2",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-15T04:35:48Z",
+   "story": "87c0704398",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-15T04:36:51Z",
+   "story": "2c34c44f8a",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-15T04:37:38Z",
+   "story": "15034d3262",
+   "what": "মেইন পেজের পালা",
+   "why": "সড়কে গাছ ফেলে মাদানীর গাড়ি আটকে গুলি → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-14T23:58:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-14T23:59:00Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27512,6 +27376,10 @@
   },
   {
    "t": "2026-12-15T04:27:34Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T04:37:39Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27792,7 +27660,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T04:37:34Z",
+ "main_next_at": "2026-12-15T04:47:39Z",
  "main_last_at": "2026-12-15T03:11:51Z",
  "regional": [],
  "regional_next_at": "2026-12-15T03:26:53Z",
