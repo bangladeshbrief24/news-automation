@@ -24361,7 +24361,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-15T16:37:23Z",
+   "wave_at": "2026-12-15T16:47:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25077,12 +25077,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T04:25:42Z",
-   "story": "5a168cb0de",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-15T04:27:17Z",
    "story": "731189c2e2",
@@ -26576,67 +26570,73 @@
    "story": "03b0421481",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রী খুলনা বিভাগে ঐক্যবদ্ধ থাকার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T16:47:29Z",
+   "story": "03b0421481",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রী খুলনা বিভাগে ঐক্যবদ্ধ থাকার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T16:42:44Z",
+   "t": "2026-12-15T16:53:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:43:00Z",
+   "t": "2026-12-15T16:53:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:43:16Z",
+   "t": "2026-12-15T16:54:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:43:31Z",
+   "t": "2026-12-15T16:54:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:43:47Z",
+   "t": "2026-12-15T16:54:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:44:03Z",
+   "t": "2026-12-15T16:54:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:44:19Z",
+   "t": "2026-12-15T16:55:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:44:35Z",
+   "t": "2026-12-15T16:55:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:44:51Z",
+   "t": "2026-12-15T16:55:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:45:07Z",
+   "t": "2026-12-15T16:55:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:45:22Z",
+   "t": "2026-12-15T16:56:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:45:38Z",
+   "t": "2026-12-15T16:56:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:45:54Z",
+   "t": "2026-12-15T16:56:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:46:10Z",
+   "t": "2026-12-15T16:57:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T16:46:26Z",
+   "t": "2026-12-15T16:57:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26916,7 +26916,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T16:47:24Z",
+ "main_next_at": "2026-12-15T16:57:30Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
