@@ -3076,7 +3076,10 @@
   "https://timestodaybd.com/details/সার্বভৌমত্বের-প্রশ্নে-সবার-ঐক্য-জরুরি-নাহিদ-ইসলাম": "2026-12-15T19:59:04Z",
   "https://www.prothomalo.com/bangladesh/k9mbygtxfg": "2026-12-15T20:29:05Z",
   "https://www.npbnews.com/sports-news/65813": "2026-12-15T20:29:23Z",
-  "https://www.npbnews.com/political-news/awami-league/65944": "2026-12-15T21:59:34Z"
+  "https://www.npbnews.com/political-news/awami-league/65944": "2026-12-15T21:59:34Z",
+  "https://www.prothomalo.com/world/usa/z3dib4ckbb": "2026-12-15T22:29:37Z",
+  "https://timestodaybd.com/details/আবাসন-সংকটে-হলের-বাইরে-বিজয়-দিবসের-খাবারেও-উপেক্ষিত-অনাবাসিকরা": "2026-12-15T22:29:46Z",
+  "https://www.npbnews.com/political-news/awami-league/65946": "2026-12-15T22:29:47Z"
  },
  "candidates": {
   "735d9b48ba": {
@@ -22150,7 +22153,7 @@
    "event_ref": "8a0d9b4be9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T22:18:36Z",
+   "wave_at": "2026-12-15T22:28:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22747,6 +22750,86 @@
    "n_sources": 1,
    "event_ref": "54daf9e3a4",
    "event_link": "update"
+  },
+  "eb2014fef2": {
+   "id": "eb2014fef2",
+   "event": "ইউক্রেন যুদ্ধ বন্ধে পুতিনের পক্ষ নিয়ে ট্রাম্প বললেন ‘ট্যাঙ্গো নাচতে দুজন লাগে’",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/usa/z3dib4ckbb",
+     "title": "ইউক্রেন যুদ্ধ বন্ধে পুতিনের পক্ষ নিয়ে ট্রাম্প বললেন ‘ট্যাঙ্গো নাচতে দুজন লাগে’",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/wf2kmy04/trump-ukraine-war-1.avif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-15T22:29:52Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "40c51f9acd": {
+   "id": "40c51f9acd",
+   "event": "আবাসন সংকটে হলের বাইরে, বিজয় দিবসের খাবারেও উপেক্ষিত অনাবাসিকরা",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/আবাসন-সংকটে-হলের-বাইরে-বিজয়-দিবসের-খাবারেও-উপেক্ষিত-অনাবাসিকরা",
+     "title": "আবাসন সংকটে হলের বাইরে, বিজয় দিবসের খাবারেও উপেক্ষিত অনাবাসিকরা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/671d878c-ec2d-494b-b4a8-0445201540f3-2cicIM.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-15T22:29:52Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "ea1cf61dde": {
+   "id": "ea1cf61dde",
+   "event": "আত্মগোপনে থাকা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের দুই নেতা গ্রেপ্তার",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/political-news/awami-league/65946",
+     "title": "আত্মগোপনে থাকা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের দুই নেতা গ্রেপ্তার",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-15T22:29:52Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "7eae4e3774",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22865,8 +22948,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-15",
-   "req": 38,
-   "tok": 171209,
+   "req": 39,
+   "tok": 174863,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22924,7 +23007,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-15T21:59:21Z",
+ "last_scan": "2026-12-15T22:29:33Z",
  "last_global_post": "2026-12-15T07:36:27Z",
  "pending_msgs": {
   "151": {
@@ -22978,36 +23061,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T07:40:46Z",
-   "story": "b35700026f",
-   "what": "ছবির জন্য আটকানো",
-   "why": "টাইমস টুডে: অন্য সংস্থার লোগো/ওয়াটারমার্ক: ICRC"
-  },
-  {
-   "t": "2026-12-15T07:41:49Z",
-   "story": "4f644ccb3a",
-   "what": "মেইন পেজের পালা",
-   "why": "নিজের পোস্টার নিজেই বহন করছেন প্রার্থী → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2026-12-15T07:41:50Z",
-   "story": "4f644ccb3a",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-15T07:42:52Z",
-   "story": "5b115d4950",
-   "what": "মেইন পেজের পালা",
-   "why": "জাবির সাবেক ছাত্রদল নেতার লাশ উদ্ধার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2026-12-15T07:48:49Z",
-   "story": "8620128e04",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 8a0d9b4be9, মিল 1.00): খুলনা বিভাগে বিভিন্ন ঘটনা"
-  },
   {
    "t": "2026-12-15T07:48:49Z",
    "story": "9e3f21316f",
@@ -24477,67 +24530,97 @@
    "story": "4a5b910fa0",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T22:28:45Z",
+   "story": "4a5b910fa0",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T22:29:52Z",
+   "story": "eb2014fef2",
+   "what": "queued",
+   "why": "ইউক্রেন যুদ্ধ বন্ধে পুতিনের পক্ষ নিয়ে ট্রাম্প বললেন ‘ট্যাঙ্গো নাচতে দুজন লাগে’ | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-15T22:29:52Z",
+   "story": "40c51f9acd",
+   "what": "queued",
+   "why": "আবাসন সংকটে হলের বাইরে, বিজয় দিবসের খাবারেও উপেক্ষিত অনাবাসিকরা | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-15T22:29:52Z",
+   "story": "ea1cf61dde",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 7eae4e3774, মিল 0.58): আত্মগোপনে থাকা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের দুই নেতা গ্রেপ্তার"
+  },
+  {
+   "t": "2026-12-15T22:29:52Z",
+   "story": "ea1cf61dde",
+   "what": "queued",
+   "why": "আত্মগোপনে থাকা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের দুই নেতা গ্রেপ্তার | সূত্র 1 | স্কোর 7"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T22:16:46Z",
+   "t": "2026-12-15T22:26:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:17:01Z",
+   "t": "2026-12-15T22:26:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:17:17Z",
+   "t": "2026-12-15T22:27:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:17:33Z",
+   "t": "2026-12-15T22:27:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:17:48Z",
+   "t": "2026-12-15T22:27:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:18:04Z",
+   "t": "2026-12-15T22:27:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:18:20Z",
+   "t": "2026-12-15T22:28:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:18:36Z",
+   "t": "2026-12-15T22:28:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:18:37Z",
+   "t": "2026-12-15T22:28:45Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T22:28:46Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:18:53Z",
+   "t": "2026-12-15T22:29:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:19:09Z",
+   "t": "2026-12-15T22:29:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:19:25Z",
+   "t": "2026-12-15T22:29:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:19:40Z",
+   "t": "2026-12-15T22:30:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:19:56Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-15T22:20:12Z",
+   "t": "2026-12-15T22:30:24Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24821,7 +24904,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T22:28:37Z",
+ "main_next_at": "2026-12-15T22:38:46Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
@@ -32137,6 +32220,67 @@
    "created": "2026-12-15T21:59:39Z",
    "urls": [
     "https://www.npbnews.com/political-news/awami-league/65944"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "eb2014fef2": {
+   "tokens": [
+    "ইউক",
+    "চত",
+    "জন",
+    "পক",
+    "বন",
+    "বলল"
+   ],
+   "headline": "ইউক্রেন যুদ্ধ বন্ধে পুতিনের পক্ষ নিয়ে ট্রাম্প বললেন ‘ট্যাঙ্গো নাচতে দুজন লাগে’",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-15T22:29:52Z",
+   "urls": [
+    "https://www.prothomalo.com/world/usa/z3dib4ckbb"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "40c51f9acd": {
+   "tokens": [
+    "অন",
+    "আব",
+    "ইর",
+    "উপ",
+    "কট",
+    "কর",
+    "জয়",
+    "বস",
+    "সন",
+    "হল"
+   ],
+   "headline": "আবাসন সংকটে হলের বাইরে, বিজয় দিবসের খাবারেও উপেক্ষিত অনাবাসিকরা",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-15T22:29:52Z",
+   "urls": [
+    "https://timestodaybd.com/details/আবাসন-সংকটে-হলের-বাইরে-বিজয়-দিবসের-খাবারেও-উপেক্ষিত-অনাবাসিকরা"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "ea1cf61dde": {
+   "tokens": [
+    "আওয",
+    "আত",
+    "পন",
+    "মগ",
+    "যক",
+    "রম"
+   ],
+   "headline": "আত্মগোপনে থাকা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের দুই নেতা গ্রেপ্তার",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-15T22:29:52Z",
+   "urls": [
+    "https://www.npbnews.com/political-news/awami-league/65946"
    ],
    "updates": [],
    "status": "seen"
