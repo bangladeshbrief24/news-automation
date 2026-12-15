@@ -20245,7 +20245,7 @@
     }
    ],
    "created": "2026-12-14T14:57:29Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20369,7 +20369,7 @@
     }
    ],
    "created": "2026-12-14T14:57:29Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20922,7 +20922,7 @@
     }
    ],
    "created": "2026-12-14T16:58:08Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24658,7 +24658,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/crime/edozdtm6wm",
      "title": "নাশকতা-সহিংসতা ঠেকাতে ‘নতুন কৌশল’ পুলিশের",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-14/0e0sbegw/Police-1.jpeg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-14%2F0e0sbegw%2FPolice-1.jpeg?rect=0%2C113%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -25595,7 +25595,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-15T05:18:13Z",
+   "wave_at": "2026-12-15T05:28:22Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25963,30 +25963,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-15T01:12:54Z",
-   "story": "2bb03b02d5",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-15T01:13:25Z",
-   "story": "2bb03b02d5",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_486.html"
-  },
-  {
-   "t": "2026-12-15T01:13:33Z",
-   "story": "35135b9e03",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-15T01:13:46Z",
-   "story": "35135b9e03",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_224.html"
-  },
   {
    "t": "2026-12-15T01:15:10Z",
    "story": "dc7ad61fec",
@@ -27462,68 +27438,92 @@
    "story": "f72132cd02",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-15T05:25:42Z",
+   "story": "dc13f6c8d4",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-15T05:27:01Z",
+   "story": "a8f76454b8",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-15T05:28:06Z",
+   "story": "1ad00406df",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-15T05:28:22Z",
+   "story": "b52b157de2",
+   "what": "মেইন পেজের পালা",
+   "why": "মোহাম্মদপুরে সাবেক ছাত্রদল নেতার অর্ধগলিত লাশ → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T01:37:50Z",
-   "m": "AI: write: empty draft"
+   "t": "2026-12-15T05:31:33Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T01:50:24Z",
-   "m": "AI: write: empty draft"
+   "t": "2026-12-15T05:31:49Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T02:01:55Z",
-   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
+   "t": "2026-12-15T05:32:05Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T03:25:25Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:32:21Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T03:35:29Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:32:37Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T03:47:01Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:32:52Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T03:57:03Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:33:08Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T04:07:10Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:33:24Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T04:17:19Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:33:40Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T04:27:34Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:33:56Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T04:37:39Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:34:12Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T04:47:46Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:34:28Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T04:57:47Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:34:44Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:08:02Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:35:00Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:18:13Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-15T05:35:15Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -27802,7 +27802,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T05:28:13Z",
+ "main_next_at": "2026-12-15T05:38:23Z",
  "main_last_at": "2026-12-15T03:11:51Z",
  "regional": [],
  "regional_next_at": "2026-12-15T03:26:53Z",
