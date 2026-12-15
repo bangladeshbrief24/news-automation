@@ -24348,7 +24348,8 @@
     "main",
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_224.html",
    "n_sources": 1,
@@ -24410,7 +24411,8 @@
     "main": "https://www.facebook.com/122152202895085510/posts/122153141979085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122132681894692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122141348030772872",
-    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122151518072737459"
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122151518072737459",
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122136282794812234"
    },
    "ig": {
     "main": "ok"
@@ -25063,7 +25065,7 @@
    "day": "2026-12-15",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-15T00:58:12Z"
+   "cool_until": "2026-12-15T01:07:04Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -25097,8 +25099,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-15",
-   "req": 8,
-   "tok": 10834,
+   "req": 9,
+   "tok": 12196,
    "cool_until": null
   },
   "cohere-command": {
@@ -25109,7 +25111,7 @@
   }
  },
  "last_scan": "2026-12-15T00:43:07Z",
- "last_global_post": "2026-12-15T00:54:10Z",
+ "last_global_post": "2026-12-15T01:02:19Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -25158,18 +25160,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-14T11:47:27Z",
-   "story": "9ad2b1e79b",
-   "what": "queued",
-   "why": "ওসমান হাদি হ’ত্যা মামলায় নেই ৩০২ ধারা, বিচারকসহ ৪ জনকে হাইকোর্টের শোকজ | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-14T11:47:27Z",
-   "story": "275094daae",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d384f520c2, মিল 0.44): ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার"
-  },
   {
    "t": "2026-12-14T11:47:27Z",
    "story": "275094daae",
@@ -26657,6 +26647,18 @@
    "story": "35135b9e03",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_224.html"
+  },
+  {
+   "t": "2026-12-15T01:02:05Z",
+   "story": "35135b9e03",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-15T01:02:18Z",
+   "story": "35135b9e03",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_224.html"
   }
  ],
  "errors": [
@@ -26897,7 +26899,8 @@
    "কাদেন-নানকরা বাংলাদেশে পা রাখলে জনতা ফাঁসিতে ঝোলাবে বলে রাশেদ খাঁনের মন্তব্য",
    "সাতক্ষীরার ভোমরা সীমান্তে বিদেশফেরত দুজনের এমপক্স রোধে নজরদারি",
    "জামালপুরে ডাকাতি-ধর্ষণ মামলায় ৩ জনকে মৃত্যুদণ্ড",
-   "ফেনীর পরশুরাম সীমান্তে অবৈধভাবে ভারতে গমনকারী ঘানার নাগরিক গ্রেপ্তার"
+   "ফেনীর পরশুরাম সীমান্তে অবৈধভাবে ভারতে গমনকারী ঘানার নাগরিক গ্রেপ্তার",
+   "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা"
   ],
   "barisal": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26992,10 +26995,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_224.html",
    "pending": [
     {
-     "page": "sylhet",
-     "kind": "national"
-    },
-    {
      "page": "barisal",
      "kind": "national"
     },
@@ -27011,12 +27010,13 @@
    "done": [
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-15T00:33:06Z",
-   "last_at": "2026-12-15T00:54:10Z",
+   "last_at": "2026-12-15T01:02:19Z",
    "status": "queued",
    "error": ""
   },
@@ -27040,7 +27040,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-15T01:01:56Z",
+ "regional_next_at": "2026-12-15T01:11:59Z",
  "regional_stats": {
   "done": 45,
   "failed": 0,
