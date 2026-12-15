@@ -3064,7 +3064,11 @@
   "https://khulnagazette.com/bangladesh/508463/": "2026-12-15T18:58:42Z",
   "https://www.prothomalo.com/bangladesh/crime/vgdva2tai4": "2026-12-15T18:58:43Z",
   "https://timestodaybd.com/details/জবির-প্রধান-ফটকে-ব্যঙ্গচিত্রে-গোলাম-আজম-পাশে-পাকিস্তানের-পতাকা": "2026-12-15T18:58:53Z",
-  "https://timestodaybd.com/details/বিনম্র-শ্রদ্ধায়-জাতি-স্মরণ-করছে-বীর-শহীদদের": "2026-12-15T18:58:53Z"
+  "https://timestodaybd.com/details/বিনম্র-শ্রদ্ধায়-জাতি-স্মরণ-করছে-বীর-শহীদদের": "2026-12-15T18:58:53Z",
+  "https://www.prothomalo.com/bangladesh/x5d942iph3": "2026-12-15T19:28:45Z",
+  "https://www.prothomalo.com/religion/islam/jyp62ak3c4": "2026-12-15T19:28:45Z",
+  "https://www.prothomalo.com/politics/3bzyejm3ya": "2026-12-15T19:28:45Z",
+  "https://www.prothomalo.com/bangladesh/exvmmk0nls": "2026-12-15T19:28:45Z"
  },
  "candidates": {
   "735d9b48ba": {
@@ -22895,7 +22899,7 @@
    "event_ref": "8a0d9b4be9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T19:26:00Z",
+   "wave_at": "2026-12-15T19:36:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23254,6 +23258,32 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "4083b652d6": {
+   "id": "4083b652d6",
+   "event": "ক্যানসার ওষুধের চুক্তি ও কৃষক‑কৃষিশ্রমিকদের সুরক্ষা",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/x5d942iph3",
+     "title": "কৃষক-কৃষিশ্রমিকদের সুরক্ষা ও ক্যানসারসহ গুরুতর রোগ প্রতিরোধে ব্যবস্থা গ্রহণে ব্যর্থতা প্রশ্নে রুল",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-29/fx3gt4na/%E0%A7%AB.avif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-15T19:29:07Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23372,8 +23402,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-15",
-   "req": 34,
-   "tok": 157099,
+   "req": 35,
+   "tok": 160472,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23431,7 +23461,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-15T18:58:41Z",
+ "last_scan": "2026-12-15T19:28:42Z",
  "last_global_post": "2026-12-15T07:36:27Z",
  "pending_msgs": {
   "151": {
@@ -23485,18 +23515,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T06:19:10Z",
-   "story": "b52b157de2",
-   "what": "মেইন পেজের পালা",
-   "why": "মোহাম্মদপুরে সাবেক ছাত্রদল নেতার অর্ধগলিত লাশ → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-15T06:23:22Z",
-   "story": "5077826717",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-15T06:24:31Z",
    "story": "6c6eb16777",
@@ -24984,67 +25002,79 @@
    "story": "4a5b910fa0",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T19:29:07Z",
+   "story": "4083b652d6",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-15T19:36:01Z",
+   "story": "4a5b910fa0",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T19:24:56Z",
+   "t": "2026-12-15T19:34:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:25:12Z",
+   "t": "2026-12-15T19:35:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:25:28Z",
+   "t": "2026-12-15T19:35:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:25:44Z",
+   "t": "2026-12-15T19:35:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:26:00Z",
+   "t": "2026-12-15T19:36:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:26:01Z",
+   "t": "2026-12-15T19:36:04Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:26:17Z",
+   "t": "2026-12-15T19:36:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:26:33Z",
+   "t": "2026-12-15T19:36:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:26:49Z",
+   "t": "2026-12-15T19:36:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:27:05Z",
+   "t": "2026-12-15T19:37:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:27:21Z",
+   "t": "2026-12-15T19:37:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:27:36Z",
+   "t": "2026-12-15T19:37:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:27:52Z",
+   "t": "2026-12-15T19:37:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:28:08Z",
+   "t": "2026-12-15T19:38:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T19:28:24Z",
+   "t": "2026-12-15T19:38:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25074,7 +25104,11 @@
    "homepage": true,
    "retry_at": "2026-12-16T17:34:11Z"
   },
-  "purbanchal": "https://purbanchal.com/feed/"
+  "purbanchal": "https://purbanchal.com/feed/",
+  "rumorscanner": {
+   "homepage": true,
+   "retry_at": "2026-12-16T19:29:04Z"
+  }
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -25324,7 +25358,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T19:36:01Z",
+ "main_next_at": "2026-12-15T19:46:04Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
