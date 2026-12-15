@@ -3075,7 +3075,8 @@
   "https://www.prothomalo.com/bangladesh/4414k1foov": "2026-12-15T19:58:52Z",
   "https://timestodaybd.com/details/সার্বভৌমত্বের-প্রশ্নে-সবার-ঐক্য-জরুরি-নাহিদ-ইসলাম": "2026-12-15T19:59:04Z",
   "https://www.prothomalo.com/bangladesh/k9mbygtxfg": "2026-12-15T20:29:05Z",
-  "https://www.npbnews.com/sports-news/65813": "2026-12-15T20:29:23Z"
+  "https://www.npbnews.com/sports-news/65813": "2026-12-15T20:29:23Z",
+  "https://www.npbnews.com/political-news/awami-league/65944": "2026-12-15T21:59:34Z"
  },
  "candidates": {
   "735d9b48ba": {
@@ -22149,7 +22150,7 @@
    "event_ref": "8a0d9b4be9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T21:48:06Z",
+   "wave_at": "2026-12-15T21:58:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22718,6 +22719,34 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "7eae4e3774": {
+   "id": "7eae4e3774",
+   "event": "আ.লীগ নেতা পনু মোল্লা গ্রেপ্তার",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/political-news/awami-league/65944",
+     "title": "কার্যক্রম নিষিদ্ধ আ.লীগ নেতা পনু মোল্লা গ্রেপ্তার",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-15T21:59:39Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "54daf9e3a4",
+   "event_link": "update"
   }
  },
  "pages": {
@@ -22836,8 +22865,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-15",
-   "req": 37,
-   "tok": 167883,
+   "req": 38,
+   "tok": 171209,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22895,7 +22924,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-15T21:29:20Z",
+ "last_scan": "2026-12-15T21:59:21Z",
  "last_global_post": "2026-12-15T07:36:27Z",
  "pending_msgs": {
   "151": {
@@ -22949,24 +22978,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T07:30:23Z",
-   "story": "54daf9e3a4",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_855.html"
-  },
-  {
-   "t": "2026-12-15T07:36:17Z",
-   "story": "54daf9e3a4",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-15T07:36:26Z",
-   "story": "54daf9e3a4",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_855.html"
-  },
   {
    "t": "2026-12-15T07:39:38Z",
    "story": "b35700026f",
@@ -24448,67 +24459,85 @@
    "story": "4a5b910fa0",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T21:58:17Z",
+   "story": "4a5b910fa0",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T21:59:39Z",
+   "story": "7eae4e3774",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা 54daf9e3a4, মিল 0.62): আ.লীগ নেতা পনু মোল্লা গ্রেপ্তার"
+  },
+  {
+   "t": "2026-12-15T21:59:39Z",
+   "story": "7eae4e3774",
+   "what": "queued",
+   "why": "আ.লীগ নেতা পনু মোল্লা গ্রেপ্তার | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T21:45:28Z",
+   "t": "2026-12-15T21:55:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:45:44Z",
+   "t": "2026-12-15T21:56:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:46:00Z",
+   "t": "2026-12-15T21:56:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:46:15Z",
+   "t": "2026-12-15T21:56:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:46:31Z",
+   "t": "2026-12-15T21:56:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:46:47Z",
+   "t": "2026-12-15T21:57:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:47:03Z",
+   "t": "2026-12-15T21:57:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:47:18Z",
+   "t": "2026-12-15T21:57:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:47:34Z",
+   "t": "2026-12-15T21:58:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:47:50Z",
+   "t": "2026-12-15T21:58:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:48:06Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-15T21:48:07Z",
+   "t": "2026-12-15T21:58:18Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:48:22Z",
+   "t": "2026-12-15T21:58:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:48:38Z",
+   "t": "2026-12-15T21:58:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T21:48:54Z",
+   "t": "2026-12-15T21:59:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T21:59:21Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24792,7 +24821,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T21:58:07Z",
+ "main_next_at": "2026-12-15T22:08:18Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
@@ -24802,121 +24831,6 @@
   "expired": 1
  },
  "events": {
-  "41c1fe5eeb": {
-   "tokens": [
-    "ধক",
-    "নত",
-    "বয়",
-    "রত",
-    "সম",
-    "য়ন"
-   ],
-   "headline": "ভারত ও পাকিস্তানের বয়ান এক, স্বাধীনতাযুদ্ধকে সম্মান জানায়নি ভারত",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-12T20:32:30Z",
-   "urls": [
-    "https://www.prothomalo.com/politics/7tt06ako5k",
-    "https://www.ittefaq.com.bd/826000/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4-%E0%A6%93-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%9F%E0%A6%BE%E0%A6%A8-%E0%A6%8F%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%95%E0%A7%87"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "5c397dfa27": {
-   "tokens": [
-    "গঙ",
-    "জন",
-    "টন",
-    "নব",
-    "বলল",
-    "রক",
-    "শক",
-    "সরক",
-    "য়ন"
-   ],
-   "headline": "গঙ্গা চুক্তি নবায়নে সরকারকে কূটনৈতিক ও ভূরাজনৈতিক শক্তি কাজে লাগাতে বললেন",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-12T20:32:30Z",
-   "urls": [
-    "https://www.prothomalo.com/politics/i7kz3p5kz1"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "eb4801b3e9": {
-   "tokens": [
-    "কল",
-    "ঠক",
-    "পন",
-    "হত"
-   ],
-   "headline": "মাঠকর্মীদের দেখা মেলে না বাড়িতে, ব্যাহত পরিবার পরিকল্পনা সেবা",
-   "region": "ঢাকা বিভাগ",
-   "category": "আঞ্চলিক",
-   "created": "2026-12-12T20:32:30Z",
-   "urls": [
-    "https://www.dhakapost.com/country/504875"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "84b511dd41": {
-   "tokens": [
-    "আস",
-    "একজনক",
-    "কর",
-    "মদপ",
-    "লক",
-    "লব",
-    "হম"
-   ],
-   "headline": "মোহাম্মদপুরে আসিফ মাহমুদের গাড়ি লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ, একজনকে গ্রেপ্তার",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-12T21:03:51Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/825998/%E0%A6%AE%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BF%E0%A6%AB-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "105e539f73": {
-   "tokens": [
-    "আস",
-    "কর",
-    "ফত",
-    "লক",
-    "হম"
-   ],
-   "headline": "আসিফ মাহমুদের গাড়ি লক্ষ্য করে বোমা নিক্ষেপ, গ্রেফতার ১",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-12T21:32:46Z",
-   "urls": [
-    "https://timestodaybd.com/details/আসিফ-মাহমুদের-গাড়ি-লক্ষ্য-করে-বোমা-নিক্ষেপ-গ্রেফতার-১",
-    "https://www.prothomalo.com/bangladesh/crime/rr0wk53i5f"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "dda98a642f": {
-   "tokens": [
-    "আজ",
-    "আসছ",
-    "লদ"
-   ],
-   "headline": "আজ ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-12T21:32:46Z",
-   "urls": [
-    "https://timestodaybd.com/details/আজ-ঢাকায়-আসছেন-মালদ্বীপের-প্রেসিডেন্ট",
-    "https://www.ittefaq.com.bd/825999/%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%BF%E0%A6%A1%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%AE%E0%A7%81%E0%A6%87%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A7%81-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B8%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%86%E0%A6%9C"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "76ab4a3e6a": {
    "tokens": [
     "ইস",
@@ -32209,6 +32123,20 @@
    "created": "2026-12-15T20:29:27Z",
    "urls": [
     "https://www.npbnews.com/sports-news/65813"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "7eae4e3774": {
+   "tokens": [
+    "পন"
+   ],
+   "headline": "আ.লীগ নেতা পনু মোল্লা গ্রেপ্তার",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-15T21:59:39Z",
+   "urls": [
+    "https://www.npbnews.com/political-news/awami-league/65944"
    ],
    "updates": [],
    "status": "seen"
