@@ -21464,7 +21464,7 @@
     }
    ],
    "created": "2026-12-14T18:58:31Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21492,7 +21492,7 @@
     }
    ],
    "created": "2026-12-14T18:58:31Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21584,7 +21584,7 @@
     }
    ],
    "created": "2026-12-14T18:58:31Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21610,7 +21610,7 @@
     }
    ],
    "created": "2026-12-14T18:58:31Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21638,7 +21638,7 @@
     }
    ],
    "created": "2026-12-14T18:58:31Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24999,7 +24999,7 @@
     }
    ],
    "created": "2026-12-15T07:48:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25559,7 +25559,7 @@
    "blog": null,
    "n_sources": 2,
    "wave": false,
-   "wave_at": "2026-12-15T10:44:24Z",
+   "wave_at": "2026-12-15T10:54:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25989,18 +25989,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T02:17:14Z",
-   "story": "51dafd2aaf",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-15T02:18:17Z",
-   "story": "0cfda21d1b",
-   "what": "মেইন পেজের পালা",
-   "why": "৭০ বছর বয়সী নারী বৈদ্যুতিক শক‑পেপার স্প্রে গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-15T02:18:24Z",
    "story": "0cfda21d1b",
@@ -27488,67 +27476,79 @@
    "story": "18a5e1ab07",
    "what": "মেইন পেজের পালা",
    "why": "একনেক ৫৩ হাজার কোটি টাকার ২১ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-15T10:53:02Z",
+   "story": "3d6b04b282",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-15T10:54:39Z",
+   "story": "18a5e1ab07",
+   "what": "মেইন পেজের পালা",
+   "why": "একনেক ৫৩ হাজার কোটি টাকার ২১ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T10:45:29Z",
+   "t": "2026-12-15T10:56:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:45:45Z",
+   "t": "2026-12-15T10:56:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:46:00Z",
+   "t": "2026-12-15T10:57:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:46:16Z",
+   "t": "2026-12-15T10:57:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:46:32Z",
+   "t": "2026-12-15T10:57:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:46:48Z",
+   "t": "2026-12-15T10:57:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:47:04Z",
+   "t": "2026-12-15T10:58:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:47:20Z",
+   "t": "2026-12-15T10:58:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:47:36Z",
+   "t": "2026-12-15T10:58:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:47:51Z",
+   "t": "2026-12-15T10:58:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:48:07Z",
+   "t": "2026-12-15T10:59:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:48:23Z",
+   "t": "2026-12-15T10:59:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:48:59Z",
+   "t": "2026-12-15T10:59:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:49:15Z",
+   "t": "2026-12-15T10:59:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:49:31Z",
+   "t": "2026-12-15T11:00:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27829,7 +27829,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T10:54:26Z",
+ "main_next_at": "2026-12-15T11:04:40Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
