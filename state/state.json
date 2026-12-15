@@ -11819,147 +11819,6 @@
   }
  },
  "stories": {
-  "e8473ac31e": {
-   "id": "e8473ac31e",
-   "event": "পদ্মা-মেঘনায় লঞ্চ সংঘর্ষে আহত ২৫",
-   "region": "খুলনা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/507950/",
-     "title": "ঘন কুয়াশায় পদ্মা-মেঘনায় দুই দফা সংঘর্ষ, লঞ্চে আহত ২৫ যাত্রী",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/পদ্মা-মেঘনায়-দুই-দফা-লঞ্চে-সংঘর্ষে-আহত-২৫",
-     "title": "পদ্মা-মেঘনায় দুই দফা লঞ্চে সংঘর্ষে আহত ২৫",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5de368ed-ba12-4a0a-8171-f3739d6e0e87-rs4qHy.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T05:35:31Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "a6aaeeaaf1": {
-   "id": "a6aaeeaaf1",
-   "event": "আন্তর্জাতিক ও রাজনৈতিক বিভিন্ন ঘটনা",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.bondhushava.com/feature/t97tygcjuf",
-     "title": "চীনের ‘এক দেশ, দুই ব্যবস্থা’র অধীনে হংকং কীভাবে এল",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826049/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4-%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E2%80%98%E0%A6%90%E0%A6%A4%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%95%E2%80%99-%E0%A6%AC%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF",
-     "title": "ভারত-কানাডার মধ্যে ‘ঐতিহাসিক’ বাণিজ্য চুক্তি",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/football/news-3989731",
-     "title": "এই ম্যাচ আমাদের জেতা উচিত ছিল: মারেস্কা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/504930",
-     "title": "বিএমএর রাষ্ট্রপতি কুচকাওয়াজে যোগ দিলেন প্রধানমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T05:35:31Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 4,
-   "event_ref": "8829dd74e8",
-   "event_link": "related"
-  },
-  "1dce558091": {
-   "id": "1dce558091",
-   "event": "মুন্সীগঞ্জে সিমেন্ট কারখানায় আগুন",
-   "region": "ঢাকা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826048/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AE%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-     "title": "মুন্সীগঞ্জে সিমেন্ট কারখানায় আগুন, নিয়ন্ত্রণে আনল ফায়ার সার্ভিস",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T05:35:31Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "25b28f6fa6": {
-   "id": "25b28f6fa6",
-   "event": "কার্যক্রম নিষিদ্ধ মহিলা আ.লীগ নেত্রী মাহমুদা গ্রেফতার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/রাজধানী-থেকে-আত্মগোপনে-থাকা-মহিলা-আলীগ-নেত্রী-মাহমুদা-গ্রেফতার",
-     "title": "রাজধানী থেকে কার্যক্রম নিষিদ্ধ মহিলা আ.লীগ নেত্রী মাহমুদা গ্রেফতার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/587625ac-a694-4352-99ca-e2530088430a-tZYe6J.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T05:35:31Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "cf4689db30",
-   "event_link": "update",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
   "54e7194be9": {
    "id": "54e7194be9",
    "event": "রাজনৈতিক ঘটনা ও বিক্ষোভ",
@@ -25595,7 +25454,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-15T05:28:22Z",
+   "wave_at": "2026-12-15T05:38:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25963,12 +25822,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-15T01:15:10Z",
-   "story": "dc7ad61fec",
-   "what": "বাদ",
-   "why": "বিজ্ঞাপন বা ফিচারমূলক বিষয়"
-  },
   {
    "t": "2026-12-15T01:15:10Z",
    "story": "6e51da26df",
@@ -27462,67 +27315,73 @@
    "story": "b52b157de2",
    "what": "মেইন পেজের পালা",
    "why": "মোহাম্মদপুরে সাবেক ছাত্রদল নেতার অর্ধগলিত লাশ → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T05:38:28Z",
+   "story": "b52b157de2",
+   "what": "মেইন পেজের পালা",
+   "why": "মোহাম্মদপুরে সাবেক ছাত্রদল নেতার অর্ধগলিত লাশ → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T05:31:33Z",
+   "t": "2026-12-15T05:40:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:31:49Z",
+   "t": "2026-12-15T05:41:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:32:05Z",
+   "t": "2026-12-15T05:41:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:32:21Z",
+   "t": "2026-12-15T05:41:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:32:37Z",
+   "t": "2026-12-15T05:41:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:32:52Z",
+   "t": "2026-12-15T05:42:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:33:08Z",
+   "t": "2026-12-15T05:42:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:33:24Z",
+   "t": "2026-12-15T05:42:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:33:40Z",
+   "t": "2026-12-15T05:42:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:33:56Z",
+   "t": "2026-12-15T05:43:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:34:12Z",
+   "t": "2026-12-15T05:43:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:34:28Z",
+   "t": "2026-12-15T05:43:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:34:44Z",
+   "t": "2026-12-15T05:44:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:35:00Z",
+   "t": "2026-12-15T05:44:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T05:35:15Z",
+   "t": "2026-12-15T05:44:33Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27802,7 +27661,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T05:38:23Z",
+ "main_next_at": "2026-12-15T05:48:28Z",
  "main_last_at": "2026-12-15T03:11:51Z",
  "regional": [],
  "regional_next_at": "2026-12-15T03:26:53Z",
