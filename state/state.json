@@ -12137,32 +12137,6 @@
   }
  },
  "stories": {
-  "10441af366": {
-   "id": "10441af366",
-   "event": "ভরদুপুরে হঠাৎ অন্ধকার ঢাকার আকাশ, কারণ কী?",
-   "region": "ঢাকা বিভাগ",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/akyanziilc",
-     "title": "ভরদুপুরে হঠাৎ অন্ধকার ঢাকার আকাশ, কারণ কী?",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-13/kvtkrzer/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T11:06:34Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "e56f850a09": {
    "id": "e56f850a09",
    "event": "মাদারীপুর ও শরীয়তপুরে দুই শতাধিক ককটেল বিস্ফোরণ, ভাঙচুর, অগ্নিসংযোগ, আহত অন্তত ১২",
@@ -25559,7 +25533,7 @@
    "blog": null,
    "n_sources": 2,
    "wave": false,
-   "wave_at": "2026-12-15T10:54:39Z",
+   "wave_at": "2026-12-15T11:04:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25989,12 +25963,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T02:18:24Z",
-   "story": "0cfda21d1b",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে ৭-১১ শব্দের নিয়ম মানা হয়নি (শিরোনামে সুনির্দিষ্ট স্থান বা মূল বিষয় নেই, এবং হাইলাইট বা পূর্ণাঙ্গ ঘটনা মেলেনি); খসড়ায় 'তিন দশমিক আট পাঁচ' ও 'ছয় শ তেতাল্লিশ' এভাবে বানান করে সংখ্যা লেখার ফলে সূত্রের সাথে সংখ্যার ফরম্যাট ঠিকভাবে মেলেনি"
-  },
   {
    "t": "2026-12-15T02:18:31Z",
    "story": "0cfda21d1b",
@@ -27488,67 +27456,73 @@
    "story": "18a5e1ab07",
    "what": "মেইন পেজের পালা",
    "why": "একনেক ৫৩ হাজার কোটি টাকার ২১ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-15T11:04:47Z",
+   "story": "18a5e1ab07",
+   "what": "মেইন পেজের পালা",
+   "why": "একনেক ৫৩ হাজার কোটি টাকার ২১ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T10:56:32Z",
+   "t": "2026-12-15T11:06:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:56:48Z",
+   "t": "2026-12-15T11:06:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:57:04Z",
+   "t": "2026-12-15T11:07:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:57:19Z",
+   "t": "2026-12-15T11:07:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:57:35Z",
+   "t": "2026-12-15T11:07:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:57:51Z",
+   "t": "2026-12-15T11:08:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:58:07Z",
+   "t": "2026-12-15T11:08:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:58:23Z",
+   "t": "2026-12-15T11:08:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:58:39Z",
+   "t": "2026-12-15T11:08:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:58:55Z",
+   "t": "2026-12-15T11:09:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:59:11Z",
+   "t": "2026-12-15T11:09:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:59:27Z",
+   "t": "2026-12-15T11:09:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:59:43Z",
+   "t": "2026-12-15T11:09:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T10:59:59Z",
+   "t": "2026-12-15T11:10:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T11:00:15Z",
+   "t": "2026-12-15T11:10:26Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27829,7 +27803,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T11:04:40Z",
+ "main_next_at": "2026-12-15T11:14:49Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
