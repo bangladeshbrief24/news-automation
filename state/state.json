@@ -10542,32 +10542,6 @@
   }
  },
  "stories": {
-  "63a59acd27": {
-   "id": "63a59acd27",
-   "event": "কোরআনের হাফেজ হওয়ার পর ছেলেকে হাতির পিঠে চড়িয়ে বাড়ি নেয় বাবা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826198/%E0%A6%95%E0%A7%8B%E0%A6%B0%E0%A6%86%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AB%E0%A7%87%E0%A6%9C-%E0%A6%B9%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%9B%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A6%BF%E0%A6%A0%E0%A7%87-%E0%A6%9A%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF",
-     "title": "কোরআনের হাফেজ হওয়ায় ছেলেকে হাতির পিঠে চড়িয়ে বাড়ি নিলেন বাবা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T22:40:00Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "a5776e98a7": {
    "id": "a5776e98a7",
    "event": "মালয়েশিয়াগামী কর্মীদের স্বাস্থ্য পরীক্ষায় অনিয়ম",
@@ -22153,7 +22127,7 @@
    "event_ref": "8a0d9b4be9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T22:38:48Z",
+   "wave_at": "2026-12-15T22:48:59Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23061,12 +23035,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T07:48:49Z",
-   "story": "3d6b04b282",
-   "what": "queued",
-   "why": "শাহজালাল আন্তর্জাতিক বিমানবন্দরের সেবা উন্নয়ন | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-15T07:48:49Z",
    "story": "e09b8158e9",
@@ -24560,67 +24528,73 @@
    "story": "4a5b910fa0",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T22:48:59Z",
+   "story": "4a5b910fa0",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-15T22:35:40Z",
+   "t": "2026-12-15T22:46:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:35:55Z",
+   "t": "2026-12-15T22:46:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:36:11Z",
+   "t": "2026-12-15T22:46:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:36:27Z",
+   "t": "2026-12-15T22:47:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:36:43Z",
+   "t": "2026-12-15T22:47:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:36:59Z",
+   "t": "2026-12-15T22:47:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:37:14Z",
+   "t": "2026-12-15T22:47:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:37:30Z",
+   "t": "2026-12-15T22:48:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:37:46Z",
+   "t": "2026-12-15T22:48:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:38:01Z",
+   "t": "2026-12-15T22:48:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:38:17Z",
+   "t": "2026-12-15T22:48:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:38:33Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-15T22:38:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-15T22:38:51Z",
+   "t": "2026-12-15T22:49:00Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-15T22:39:07Z",
+   "t": "2026-12-15T22:49:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T22:49:32Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T22:49:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24904,7 +24878,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T22:48:51Z",
+ "main_next_at": "2026-12-15T22:59:00Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
