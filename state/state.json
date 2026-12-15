@@ -23272,7 +23272,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "dhaka"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_486.html",
    "n_sources": 1,
@@ -23332,7 +23333,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797297180/bb24/card-1797297180.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153145261085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122132687198692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122132687198692424",
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122141353052772872"
    },
    "ig": {
     "main": "ok"
@@ -24351,7 +24353,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-15T01:37:49Z",
+   "wave_at": "2026-12-15T01:50:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25417,10 +25419,19 @@
     }
    ],
    "created": "2026-12-15T01:45:24Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-15T01:49:19Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-15T01:49:19Z",
+   "review_msg": 1439,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "07571ddc49": {
    "id": "07571ddc49",
@@ -25609,7 +25620,7 @@
    "day": "2026-12-15",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-15T01:53:16Z"
+   "cool_until": "2026-12-15T02:02:12Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -25619,8 +25630,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-15",
-   "req": 40,
-   "tok": 99775,
+   "req": 41,
+   "tok": 101974,
    "cool_until": "2026-12-15T01:12:22Z"
   },
   "cloudflare-gptoss-120b": {
@@ -25643,8 +25654,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-15",
-   "req": 15,
-   "tok": 20339,
+   "req": 16,
+   "tok": 21683,
    "cool_until": null
   },
   "cohere-command": {
@@ -25655,7 +25666,7 @@
   }
  },
  "last_scan": "2026-12-15T01:45:01Z",
- "last_global_post": "2026-12-15T01:48:30Z",
+ "last_global_post": "2026-12-15T01:57:25Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -25704,36 +25715,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-14T17:28:14Z",
-   "story": "fc7249f28b",
-   "what": "queued",
-   "why": "যশোরে বৈদ্যুতিক শর্ট সার্কিটে শ্রমিকের মৃত্যু | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-14T17:28:14Z",
-   "story": "fa7c57d594",
-   "what": "queued",
-   "why": "এমপি আখতারের সঙ্গে ধাক্কাধাক্কি, শোকজ পেলেন ছাত্রশক্তির ঢাবি সভাপতি হাসিব | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-14T17:28:14Z",
-   "story": "a9961c8293",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-14T17:28:14Z",
-   "story": "bf599190c7",
-   "what": "queued",
-   "why": "এক শয্যায় দুই শিশুকে রাখা নিয়ে ঝগড়া, রামেক হাসপাতালে হামলার চেষ্টা রাবি শিক্ষার্থীদের | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-14T17:28:14Z",
-   "story": "a6187f82fa",
-   "what": "queued",
-   "why": "চিলমারীর ব্রহ্মপুত্র নদে স্রোত-ঢেউ নেই, তবু বাঁধে ধস | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-14T17:28:14Z",
    "story": "c3607108dc",
@@ -27203,13 +27184,39 @@
    "story": "2bb03b02d5",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_486.html"
+  },
+  {
+   "t": "2026-12-15T01:49:19Z",
+   "story": "b5fdb8ccc8",
+   "what": "মেইন পেজের পালা",
+   "why": "বাড়তি ১৬ লাখ টন তেলের প্রায় অর্ধেকই যাবে বিদ্যুৎ উৎপাদনে → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-15T01:49:19Z",
+   "story": "b5fdb8ccc8",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-15T01:50:23Z",
+   "story": "6fca034d99",
+   "what": "মেইন পেজের পালা",
+   "why": "’৭১-এর শকুনেরা এখনো জনগণের ওপর হিংস্র থাবা বসাচ্ছে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T01:57:14Z",
+   "story": "2bb03b02d5",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-15T01:57:24Z",
+   "story": "2bb03b02d5",
+   "what": "পোস্ট",
+   "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_486.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-14T23:56:22Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-14T23:56:38Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27264,6 +27271,10 @@
   },
   {
    "t": "2026-12-15T01:37:50Z",
+   "m": "AI: write: empty draft"
+  },
+  {
+   "t": "2026-12-15T01:50:24Z",
    "m": "AI: write: empty draft"
   }
  ],
@@ -27416,7 +27427,8 @@
    "ঢাকায় তিন দিনের রাষ্ট্রীয় সফরে আসছেন মালদ্বীপের প্রেসিডেন্ট",
    "জামালপুরে ডাকাতি-ধর্ষণ মামলায় ৩ জনকে মৃত্যুদণ্ড",
    "ফেনীর পরশুরাম সীমান্তে অবৈধভাবে ভারতে গমনকারী ঘানার নাগরিক গ্রেপ্তার",
-   "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা"
+   "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা",
+   "রাশিয়ায় বড়দিন ও নববর্ষে ছয় দিন যুদ্ধবিরতি ঘোষণা"
   ],
   "rajshahi": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -27534,7 +27546,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T01:49:13Z",
+ "main_next_at": "2026-12-15T02:00:24Z",
  "main_last_at": "2026-12-15T01:13:28Z",
  "regional": [
   {
@@ -27543,10 +27555,6 @@
    "headline": "রাশিয়ায় বড়দিন ও নববর্ষে ছয় দিন যুদ্ধবিরতি ঘোষণা",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_486.html",
    "pending": [
-    {
-     "page": "dhaka",
-     "kind": "national"
-    },
     {
      "page": "rajshahi",
      "kind": "national"
@@ -27569,17 +27577,18 @@
     }
    ],
    "done": [
-    "khulna"
+    "khulna",
+    "dhaka"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-15T01:13:28Z",
-   "last_at": "2026-12-15T01:48:30Z",
+   "last_at": "2026-12-15T01:57:25Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-15T01:57:08Z",
+ "regional_next_at": "2026-12-15T02:03:31Z",
  "regional_stats": {
   "done": 47,
   "failed": 0,
