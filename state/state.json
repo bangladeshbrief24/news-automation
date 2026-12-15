@@ -12086,225 +12086,6 @@
   }
  },
  "stories": {
-  "1817410022": {
-   "id": "1817410022",
-   "event": "খুলনায় জামায়াতের তিন দিনের কর্মসূচি",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/politics/507993/",
-     "title": "খুলনায় আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে জামায়াতের তিন দিনের কর্মসূচি, ১০ দাবি",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/13.12.26-3.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T09:37:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "6e43fa8c4d",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "held_at": "2026-12-13T22:48:35Z",
-   "review_msg": 1252,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "e7f3f316fc": {
-   "id": "e7f3f316fc",
-   "event": "প্রবাসী শহীদ হোসেন জাহাঙ্গীর ৭ কোটি টাকা বন্ডে আটকে",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/economics/4zr0ttco51",
-     "title": "সাড়ে ৭ কোটি টাকা বন্ডে বিনিয়োগ করে আটকে গেছেন প্রবাসী শহীদ হোসেন জাহাঙ্গীর",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-09/ac0fc934-b78e-4b93-a2a6-aaf7a9197b5c/dollar_1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T09:37:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "a551ecd3ac",
-   "event_link": "update"
-  },
-  "0b8035f2b5": {
-   "id": "0b8035f2b5",
-   "event": "দেশে আহত-মৃত্যু ও গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "অপরাধ-আদালত",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/9fgj4r9vqz",
-     "title": "কুষ্টিয়া ও মেহেরপুর সীমান্তে তিনজনকে ঠেলে পাঠানোর চেষ্টা ঠেকাল বিজিবি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-13%2Fe3ghiovb%2FPush-In-Kushtia.jpg?rect=0%2C3%2C750%2C394&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/505012",
-     "title": "হাম : উপসর্গ নিয়ে আরও ৫ জনের মৃত্যু দেশে গত ২৪ ঘণ্টায় হাম উপসর্গ নিয়ে আরও ৫ জনের মৃত্যু হয়েছে। এ নিয়ে চলতি বছর নিশ্চিত হামে ১০৭...",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/measless-20261213153043.jpg?cid=505012",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/কারাগারে-শিশু-মৃত্যু-জেলা-প্রশাসনের-তদন্ত-কমিটি-গঠন",
-     "title": "কারাগারে শিশু মৃত্যু, জেলা প্রশাসনের তদন্ত কমিটি গঠন",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/31193a32-3a2a-4ca9-b027-e4c8a5a553de-mMW5nx.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T09:37:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3,
-   "event_ref": "6eca550170",
-   "event_link": "update",
-   "review_reason": "সংবেদনশীল: অপরাধ-আদালত",
-   "draft": {
-    "headline": "কুষ্টিয়া-মেহেরপুরে পুশ-ইন থামিয়ে তিনজনকে ভারত ফেরত পাঠানো",
-    "highlights": [
-     "কুষ্টিয়া-মেহেরপুরে",
-     "পুশ-ইন থামিয়ে"
-    ],
-    "paragraphs": [
-     "কুষ্টিয়া ও মেহেরপুর সীমান্তে আজ রোববার সকালবেলা তিনজনকে বাংলাদেশে পুশ-ইন করার দুইটি পৃথক প্রচেষ্টা বর্ডার গার্ড বাংলাদেশ (বিজিবি) বাধা দিয়েছে।",
-     "বিজিবি কুষ্টিয়া ব্যাটালিয়ন (৪৭ বিজিবি) অধিনায়কের প্রকাশিত সংবাদ বিজ্ঞপ্তি অনুযায়ী, দুপুর ১২ টার দিকে সীমান্ত রক্ষী বাহিনী (বিএসএফ) বাধা সাপেক্ষে ওই তিনজনকে ভারতের ভিতরে ফেরত পাঠাতে বাধ্য হয়।",
-     "বিএসএফের সঙ্গে সমন্বয় করে সীমান্তে অবৈধ প্রবেশের প্রচেষ্টা রোধ করা হয় এবং কোনো ঘটনার ফলে কোনো আহত-মৃত্যু ঘটেনি।",
-     "স্বাস্থ্য অধিদপ্তরের হেলথ বুলেটিনে জানানো হয়েছে যে রোববার (১৩ ডিসেম্বর) হাম উপসর্গে ঢাকা ও চট্টগ্রাম বিভাগে মোট পাঁচজনের মৃত্যু ঘটেছে।",
-     "বুলেটিনে উল্লেখ করা হয়েছে, শনিবার সকাল ৮টা থেকে পরবর্তী ২৪ ঘণ্টায় ঢাকা বিভাগে তিনজন ও চট্টগ্রাম বিভাগে দুইজনের মৃত্যু হয়েছে; একই সময়ে দেশের বিভিন্ন হাসপাতালে ১,১৩৭ জন রোগী ভর্তি হয়েছে।",
-     "গত ২৪ ঘণ্টায় ঢাকা বিভাগে ৫১১ জন, রাজশাহীতে ৪২ জন, সিলেটে ১৪০ জন, চট্টগ্রামে ১৮৫ জন, বরিশালে ৯২ জন, ময়মনসিংহে ৯৯ জন, খুলনায় ৫১ জন এবং রংপুরে ১৫ জনকে হাসপাতালে ভর্তি করা হয়েছে।",
-     "বছরের শুরু থেকে ১৫ মার্চ থেকে এখন পর্যন্ত হামের উপসর্গে মোট ২,৫২,৫৩৩ রোগী ভর্তি হয়েছে; এর মধ্যে ২,৪৩,৪০৬ জন ইতিমধ্যে চিকিৎসা শেষ করে ছেড়ে গেছে, সন্দেহজনক রোগীর সংখ্যা ২,৮০,৯০১ এবং নিশ্চিত আক্রান্ত ২৭,৭২৫।"
-    ],
-    "topic_labels": [
-     "জাতীয়"
-    ],
-    "hashtags": [
-     "#কুষ্টিয়া",
-     "#মেহেরপুর"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-14T00:14:56Z",
-   "review_msg": 1257,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 1137, 243406, 252533, 27725, 280901",
-   "reminded": true
-  },
-  "2b31c04667": {
-   "id": "2b31c04667",
-   "event": "দেশের বিভিন্ন জেলায় বৃষ্টি",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/o747bepq3p",
-     "title": "বগুড়াসহ দেশের কয়েক জেলায় বৃষ্টি, ঢাকাতেও বৃষ্টির পূর্বাভাস",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-13/u1gwh01c/Weather-Dec-13.00033504.Still003.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/505009",
-     "title": "কুয়াশা-মেঘে অন্ধকারের পর নামল বৃষ্টি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T09:37:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "e44a2e5bb5": {
-   "id": "e44a2e5bb5",
-   "event": "বিভিন্ন সংবাদ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 2,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/india/xb2po29d6b",
-     "title": "কলকাতায় ইন্দিরা গান্ধীর নামে থাকা সড়কের নাম পরিবর্তনের সুপারিশ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2024-10-30/bmadfsym/INDIRA-inc.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826101/%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A7%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A7%8C%E0%A6%95%E0%A6%BE-%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A7%87-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-     "title": "কক্সবাজারে ট্রলারের ধাক্কায় নৌকা ডুবে জেলে নিহত, নিখোঁজ ৮",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3989811",
-     "title": "সচিবালয়ের ভেতরে ২ ককটেল বিস্ফোরণ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/সেনাবাহিনীতে-যোগ-দিলেন-২৭২-নবীন-কর্মকর্তা-রয়েছেন-৫-বিদেশি",
-     "title": "সেনাবাহিনীতে যোগ দিলেন ২৭২ নবীন কর্মকর্তা, রয়েছেন ৫ বিদেশি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/055f478d-bdef-4832-a405-34204fdd2ebb-befIha.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-13T09:37:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 4
-  },
   "c5dc459a0e": {
    "id": "c5dc459a0e",
    "event": "বাংলাদেশ নারী ফুটবল দলের কোচ পিটার বাটলার মারা গেছেন",
@@ -23750,7 +23531,8 @@
    "planned_pages": [],
    "held_at": "2026-12-15T07:41:50Z",
    "review_msg": 1521,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "fe1db3d39f": {
    "id": "fe1db3d39f",
@@ -23924,7 +23706,8 @@
     "আন্তর্জাতিক",
     "বাংলাদেশ"
    ],
-   "held_at": "2026-12-15T07:40:46Z"
+   "held_at": "2026-12-15T07:40:46Z",
+   "reminded": true
   },
   "bb3b8fb8c9": {
    "id": "bb3b8fb8c9",
@@ -26135,7 +25918,7 @@
    "event_ref": "1f4d6d9b32",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-15T09:32:06Z",
+   "wave_at": "2026-12-15T09:42:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26568,12 +26351,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-15T02:14:54Z",
-   "story": "fa3d13c8d7",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে বা ব্যাকরণসম্মত নয়; খসড়ার শেষ অনুচ্ছেদে এমন অতিরিক্ত কথা বা মূল্যায়ন আছে যা সূত্রে নেই।"
-  },
   {
    "t": "2026-12-15T02:14:57Z",
    "story": "fa3d13c8d7",
@@ -28067,13 +27844,15 @@
    "story": "847215069b",
    "what": "মেইন পেজের পালা",
    "why": "বাংলাদেশ-ভারত সম্পর্কে সামরিক হামলার আশঙ্কা নেই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-15T09:42:21Z",
+   "story": "847215069b",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশ-ভারত সম্পর্কে সামরিক হামলার আশঙ্কা নেই → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-15T07:05:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-15T07:06:06Z",
    "m": "review-draft: no provider with a key is configured"
@@ -28128,6 +27907,10 @@
   },
   {
    "t": "2026-12-15T09:32:08Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-15T09:42:38Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -28409,7 +28192,7 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত"
   ]
  },
- "main_next_at": "2026-12-15T09:42:08Z",
+ "main_next_at": "2026-12-15T09:52:38Z",
  "main_last_at": "2026-12-15T07:30:25Z",
  "regional": [],
  "regional_next_at": "2026-12-15T07:45:27Z",
