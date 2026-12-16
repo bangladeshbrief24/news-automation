@@ -16288,7 +16288,7 @@
     }
    ],
    "created": "2026-12-16T07:07:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16314,7 +16314,7 @@
     }
    ],
    "created": "2026-12-16T07:07:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16340,7 +16340,7 @@
     }
    ],
    "created": "2026-12-16T07:07:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16368,7 +16368,7 @@
     }
    ],
    "created": "2026-12-16T07:07:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16394,7 +16394,7 @@
     }
    ],
    "created": "2026-12-16T07:07:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16422,7 +16422,7 @@
     }
    ],
    "created": "2026-12-16T07:07:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19004,7 +19004,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T22:48:35Z",
+   "wave_at": "2026-12-16T22:58:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21070,12 +21070,6 @@
  "decisions": [
   {
    "t": "2026-12-16T11:24:58Z",
-   "story": "6fdbf3fde2",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা b4ed9846a6, মিল 0.67): মুক্তিযুদ্ধের স্মরণ"
-  },
-  {
-   "t": "2026-12-16T11:24:58Z",
    "story": "85a1a89b46",
    "what": "needs_review",
    "why": "চাঁদা না পেয়ে ফার্মেসি মালিক খুন | সূত্র 1 | স্কোর 6"
@@ -22567,67 +22561,73 @@
    "story": "e4f182b235",
    "what": "queued",
    "why": "হাইল হাওর ফুলে ঢাকা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-16T22:58:58Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T22:53:09Z",
+   "t": "2026-12-16T23:03:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:53:26Z",
+   "t": "2026-12-16T23:04:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:53:43Z",
+   "t": "2026-12-16T23:04:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:53:59Z",
+   "t": "2026-12-16T23:04:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:54:16Z",
+   "t": "2026-12-16T23:04:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:54:35Z",
+   "t": "2026-12-16T23:05:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:54:52Z",
+   "t": "2026-12-16T23:05:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:55:09Z",
+   "t": "2026-12-16T23:05:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:55:26Z",
+   "t": "2026-12-16T23:06:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:55:43Z",
+   "t": "2026-12-16T23:06:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:56:02Z",
+   "t": "2026-12-16T23:06:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:56:41Z",
+   "t": "2026-12-16T23:06:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:56:59Z",
+   "t": "2026-12-16T23:07:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:57:15Z",
+   "t": "2026-12-16T23:07:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:57:32Z",
+   "t": "2026-12-16T23:07:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22915,7 +22915,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T22:58:57Z",
+ "main_next_at": "2026-12-16T23:08:58Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
