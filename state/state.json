@@ -21920,7 +21920,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T06:14:15Z",
+   "wave_at": "2026-12-16T06:24:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23194,12 +23194,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T00:33:44Z",
-   "story": "4fe8ce893d",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 0ecd2b5541, মিল 0.62): ঠাকুরগাঁওয়ের প্রথম শহীদ মোহাম্মদ আলীর আত্মত্যাগ"
-  },
   {
    "t": "2026-12-16T00:33:44Z",
    "story": "a15835145a",
@@ -24693,67 +24687,73 @@
    "story": "0373021f3f",
    "what": "মেইন পেজের পালা",
    "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-16T06:24:25Z",
+   "story": "0373021f3f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T06:18:10Z",
+   "t": "2026-12-16T06:28:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:18:26Z",
+   "t": "2026-12-16T06:29:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:18:42Z",
+   "t": "2026-12-16T06:29:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:18:57Z",
+   "t": "2026-12-16T06:29:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:19:13Z",
+   "t": "2026-12-16T06:29:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:19:29Z",
+   "t": "2026-12-16T06:30:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:19:44Z",
+   "t": "2026-12-16T06:30:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:20:00Z",
+   "t": "2026-12-16T06:30:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:20:16Z",
+   "t": "2026-12-16T06:30:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:20:31Z",
+   "t": "2026-12-16T06:31:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:20:47Z",
+   "t": "2026-12-16T06:31:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:21:03Z",
+   "t": "2026-12-16T06:31:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:21:19Z",
+   "t": "2026-12-16T06:32:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:21:34Z",
+   "t": "2026-12-16T06:32:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T06:21:50Z",
+   "t": "2026-12-16T06:32:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25041,7 +25041,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T06:24:15Z",
+ "main_next_at": "2026-12-16T06:34:25Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
