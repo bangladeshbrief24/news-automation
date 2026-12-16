@@ -18687,7 +18687,7 @@
     }
    ],
    "created": "2026-12-15T18:28:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18783,7 +18783,7 @@
     }
    ],
    "created": "2026-12-15T18:28:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18809,7 +18809,7 @@
     }
    ],
    "created": "2026-12-15T18:28:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18841,7 +18841,7 @@
     }
    ],
    "created": "2026-12-15T18:28:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18869,7 +18869,7 @@
     }
    ],
    "created": "2026-12-15T18:28:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18895,7 +18895,7 @@
     }
    ],
    "created": "2026-12-15T18:28:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18923,7 +18923,7 @@
     }
    ],
    "created": "2026-12-15T18:28:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20306,7 +20306,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T10:16:55Z",
+   "wave_at": "2026-12-16T10:27:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22554,12 +22554,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-16T01:14:13Z",
-   "story": "93bc1a8043",
-   "what": "মেইন পেজের পালা",
-   "why": "বাংলাদেশ-মালদ্বীপের যৌথ গবেষণা ও সহযোগিতা বাড়ানোর আহ্বান রাষ্ট্রপতির → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
    "t": "2026-12-16T01:14:18Z",
    "story": "93bc1a8043",
    "what": "সম্পাদক আপত্তি",
@@ -24052,67 +24046,73 @@
    "story": "0373021f3f",
    "what": "মেইন পেজের পালা",
    "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-16T10:27:05Z",
+   "story": "0373021f3f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T10:20:46Z",
+   "t": "2026-12-16T10:30:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:21:03Z",
+   "t": "2026-12-16T10:30:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:21:19Z",
+   "t": "2026-12-16T10:30:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:21:35Z",
+   "t": "2026-12-16T10:30:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:21:51Z",
+   "t": "2026-12-16T10:31:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:22:08Z",
+   "t": "2026-12-16T10:31:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:22:24Z",
+   "t": "2026-12-16T10:31:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:22:40Z",
+   "t": "2026-12-16T10:31:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:22:56Z",
+   "t": "2026-12-16T10:32:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:23:13Z",
+   "t": "2026-12-16T10:32:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:23:29Z",
+   "t": "2026-12-16T10:32:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:23:46Z",
+   "t": "2026-12-16T10:33:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:24:19Z",
+   "t": "2026-12-16T10:33:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:24:36Z",
+   "t": "2026-12-16T10:33:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:24:52Z",
+   "t": "2026-12-16T10:33:54Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24399,7 +24399,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T10:26:55Z",
+ "main_next_at": "2026-12-16T10:37:05Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
