@@ -19321,7 +19321,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T21:27:28Z",
+   "wave_at": "2026-12-16T21:37:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21333,12 +21333,6 @@
  "decisions": [
   {
    "t": "2026-12-16T10:54:27Z",
-   "story": "74d34fae1d",
-   "what": "queued",
-   "why": "মবের নতুন চেহারা | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-16T10:54:27Z",
    "story": "e4dab0d48f",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা 6c1f20c8f6, মিল 0.62): সাভারে স্মৃতিসৌধে মানুষের ঢল"
@@ -22830,67 +22824,73 @@
    "story": "81778e82eb",
    "what": "মেইন পেজের পালা",
    "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T21:37:38Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T21:32:02Z",
+   "t": "2026-12-16T21:42:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:32:19Z",
+   "t": "2026-12-16T21:42:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:32:35Z",
+   "t": "2026-12-16T21:43:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:32:52Z",
+   "t": "2026-12-16T21:43:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:33:08Z",
+   "t": "2026-12-16T21:43:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:33:24Z",
+   "t": "2026-12-16T21:43:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:33:40Z",
+   "t": "2026-12-16T21:44:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:33:56Z",
+   "t": "2026-12-16T21:44:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:34:12Z",
+   "t": "2026-12-16T21:44:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:34:28Z",
+   "t": "2026-12-16T21:45:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:34:44Z",
+   "t": "2026-12-16T21:45:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:35:00Z",
+   "t": "2026-12-16T21:45:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:35:16Z",
+   "t": "2026-12-16T21:45:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:35:32Z",
+   "t": "2026-12-16T21:46:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:35:48Z",
+   "t": "2026-12-16T21:46:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23178,7 +23178,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T21:37:30Z",
+ "main_next_at": "2026-12-16T21:47:41Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
