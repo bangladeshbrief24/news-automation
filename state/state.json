@@ -3649,7 +3649,11 @@
   "https://timestodaybd.com/details/শীর্ষ-সন্ত্রাসী-হান্নান-ও-তার-ভাইসহ-গ্রেফতার-৩": "2026-12-16T19:55:42Z",
   "https://timestodaybd.com/details/ব্রাহ্মণবাড়িয়ায়-লরি-অটোরিকশা-সংঘর্ষে-নিহত-৩-আহত-৪": "2026-12-16T19:55:42Z",
   "https://www.npbnews.com/political-news/66094": "2026-12-16T19:55:43Z",
-  "https://www.npbnews.com/weather-news/65989": "2026-12-16T19:55:43Z"
+  "https://www.npbnews.com/weather-news/65989": "2026-12-16T19:55:43Z",
+  "https://www.prothomalo.com/bangladesh/crime/etcgg8xfw0": "2026-12-16T20:25:33Z",
+  "https://www.prothomalo.com/bangladesh/gmvwaz13b4": "2026-12-16T20:25:33Z",
+  "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3990836": "2026-12-16T20:25:36Z",
+  "https://timestodaybd.com/details/মা-বাবাকে-দানের-টাকা-দেওয়া-যাবে-কি-ইসলামে-কী-বলা-হয়েছে": "2026-12-16T20:25:45Z"
  },
  "candidates": {
   "9e73254b08": {
@@ -19954,7 +19958,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T20:05:57Z",
+   "wave_at": "2026-12-16T20:16:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21545,6 +21549,112 @@
    "n_sources": 1,
    "event_ref": "526bbf68e2",
    "event_link": "related"
+  },
+  "f68face7fd": {
+   "id": "f68face7fd",
+   "event": "যুক্তরাষ্ট্রফেরত বন্ধুর সঙ্গে ছাত্রাবাসে গিয়ে আট দিন জিম্মি, ১২ লাখ টাকা নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/etcgg8xfw0",
+     "title": "যুক্তরাষ্ট্রফেরত বন্ধুর সঙ্গে ছাত্রাবাসে গিয়ে আট দিন জিম্মি, ১২ লাখ টাকা নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/eeki83hh/Atef-Police-01.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T20:25:50Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "b0af01b07e": {
+   "id": "b0af01b07e",
+   "event": "কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন",
+   "region": "আন্তর্জাতিক",
+   "category": "আঞ্চলিক",
+   "business": false,
+   "score": 6,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/gmvwaz13b4",
+     "title": "কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/lqvcsfay/IND16.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T20:25:50Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "7eae4e3774",
+   "event_link": "related"
+  },
+  "63d473ddb8": {
+   "id": "63d473ddb8",
+   "event": "শরীয়তপুরে পুলিশের গাড়িতে হামলা-ককটেল নিক্ষেপ, অতিরিক্ত এসপিসহ আহত ৫",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3990836",
+     "title": "শরীয়তপুরে পুলিশের গাড়িতে হামলা-ককটেল নিক্ষেপ, অতিরিক্ত এসপিসহ আহত ৫",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T20:25:50Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "a4d98a5688": {
+   "id": "a4d98a5688",
+   "event": "মা-বাবাকে দানের টাকা দেওয়া যাবে কি, ইসলামে কী বলা হয়েছে",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/মা-বাবাকে-দানের-টাকা-দেওয়া-যাবে-কি-ইসলামে-কী-বলা-হয়েছে",
+     "title": "মা-বাবাকে দানের টাকা দেওয়া যাবে কি, ইসলামে কী বলা হয়েছে",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/9b0d7df3-eac3-4e26-8e69-db2cccf8cc35-6V6A6Z.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T20:25:50Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21663,8 +21773,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-16",
-   "req": 29,
-   "tok": 127403,
+   "req": 30,
+   "tok": 131155,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21722,7 +21832,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-16T19:55:29Z",
+ "last_scan": "2026-12-16T20:25:30Z",
  "last_global_post": "2026-12-16T02:24:28Z",
  "pending_msgs": {
   "151": {
@@ -21776,42 +21886,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T09:54:31Z",
-   "story": "1888496f17",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 044e7943ed, মিল 0.67): পাকিস্তানে সেনা নিহত"
-  },
-  {
-   "t": "2026-12-16T09:54:31Z",
-   "story": "5836f2206c",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-16T09:54:31Z",
-   "story": "5b1048f990",
-   "what": "queued",
-   "why": "কারাগারে রোগ ও মৃত্যুঝুঁকি | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-16T09:54:31Z",
-   "story": "2bfd19678b",
-   "what": "queued",
-   "why": "ভিনদেশি কবি-হৃদয়ে মুক্তিযুদ্ধ | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-16T09:54:31Z",
-   "story": "05ddfe89e1",
-   "what": "queued",
-   "why": "ডিসি-ইউএনও মুক্তিযোদ্ধা সংসদের প্রশাসক | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-16T09:54:31Z",
-   "story": "11cb43a9a9",
-   "what": "queued",
-   "why": "রমজানের সেহরি ও ইফতারের সময়সূচি ও ভারত-বাংলাদেশ সম্পর্ক | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-16T09:56:43Z",
    "story": "0373021f3f",
@@ -23275,67 +23349,103 @@
    "story": "81778e82eb",
    "what": "মেইন পেজের পালা",
    "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T20:16:05Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T20:25:50Z",
+   "story": "f68face7fd",
+   "what": "queued",
+   "why": "যুক্তরাষ্ট্রফেরত বন্ধুর সঙ্গে ছাত্রাবাসে গিয়ে আট দিন জিম্মি, ১২ লাখ টাকা নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-16T20:25:50Z",
+   "story": "b0af01b07e",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 7eae4e3774, মিল 0.56): কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন"
+  },
+  {
+   "t": "2026-12-16T20:25:50Z",
+   "story": "b0af01b07e",
+   "what": "queued",
+   "why": "কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-16T20:25:50Z",
+   "story": "63d473ddb8",
+   "what": "queued",
+   "why": "শরীয়তপুরে পুলিশের গাড়িতে হামলা-ককটেল নিক্ষেপ, অতিরিক্ত এসপিসহ আহত ৫ | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-16T20:25:50Z",
+   "story": "a4d98a5688",
+   "what": "queued",
+   "why": "মা-বাবাকে দানের টাকা দেওয়া যাবে কি, ইসলামে কী বলা হয়েছে | সূত্র 1 | স্কোর 4"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T20:12:01Z",
+   "t": "2026-12-16T20:21:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:12:17Z",
+   "t": "2026-12-16T20:22:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:12:34Z",
+   "t": "2026-12-16T20:22:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:12:50Z",
+   "t": "2026-12-16T20:22:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:13:07Z",
+   "t": "2026-12-16T20:22:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:13:23Z",
+   "t": "2026-12-16T20:23:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:13:39Z",
+   "t": "2026-12-16T20:23:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:13:55Z",
+   "t": "2026-12-16T20:23:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:14:11Z",
+   "t": "2026-12-16T20:23:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:14:27Z",
+   "t": "2026-12-16T20:24:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:14:43Z",
+   "t": "2026-12-16T20:24:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:14:59Z",
+   "t": "2026-12-16T20:24:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:15:15Z",
+   "t": "2026-12-16T20:24:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:15:31Z",
+   "t": "2026-12-16T20:25:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:15:47Z",
+   "t": "2026-12-16T20:25:30Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23623,7 +23733,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T20:15:59Z",
+ "main_next_at": "2026-12-16T20:26:05Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
@@ -23633,59 +23743,6 @@
   "expired": 1
  },
  "events": {
-  "da94bd13fd": {
-   "tokens": [
-    "ককট",
-    "ঘর",
-    "তর",
-    "রণ",
-    "লয়",
-    "সচ"
-   ],
-   "headline": "সচিবালয়ের ভেতরে ককটেল বিস্ফোরণ, মাদারীপুরে সংঘর্ষ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-13T20:08:52Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/8um8gwoqto"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9cbfc2d3f5": {
-   "tokens": [
-    "একব",
-    "চল"
-   ],
-   "headline": "আরও একবার বৃষ্টিতে বাঁচল বাংলাদেশ",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-13T20:08:52Z",
-   "urls": [
-    "https://www.prothomalo.com/sports/cricket/2wbvqn5rhp"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9f8c201079": {
-   "tokens": [
-    "আব",
-    "কখন",
-    "নমন",
-    "রধ",
-    "ষক"
-   ],
-   "headline": "কখনো ভাবিনি প্রধানমন্ত্রীর হাত থেকে কৃষক কার্ড নেব: আবু তালেব",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-13T20:08:52Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826197/%E0%A6%95%E0%A6%96%E0%A6%A8%E0%A7%8B-%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1",
-    "https://timestodaybd.com/details/প্রধানমন্ত্রীকে-চিঠি-লেখা-আবিরার-নামে-হচ্ছে-দেড়-হাজার-কোটি-টাকার-সেতু"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "565ca5c9c8": {
    "tokens": [
     "কর",
@@ -31289,6 +31346,89 @@
    "created": "2026-12-16T19:55:50Z",
    "urls": [
     "https://www.npbnews.com/weather-news/65989"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "f68face7fd": {
+   "tokens": [
+    "12",
+    "অভ",
+    "আট",
+    "ওয়",
+    "তর",
+    "বন",
+    "রত",
+    "রদল",
+    "রফ",
+    "সঙ"
+   ],
+   "headline": "যুক্তরাষ্ট্রফেরত বন্ধুর সঙ্গে ছাত্রাবাসে গিয়ে আট দিন জিম্মি, ১২ লাখ টাকা নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-16T20:25:50Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/crime/etcgg8xfw0"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b0af01b07e": {
+   "tokens": [
+    "ইকম",
+    "উদ",
+    "উপহ",
+    "কলক",
+    "জয়",
+    "পন",
+    "বস",
+    "মহ",
+    "শন"
+   ],
+   "headline": "কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন",
+   "region": "আন্তর্জাতিক",
+   "category": "আঞ্চলিক",
+   "created": "2026-12-16T20:25:50Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/gmvwaz13b4"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "63d473ddb8": {
+   "tokens": [
+    "অত",
+    "আহত",
+    "এসপ",
+    "ককট",
+    "মল",
+    "শর",
+    "সহ",
+    "য়তপ"
+   ],
+   "headline": "শরীয়তপুরে পুলিশের গাড়িতে হামলা-ককটেল নিক্ষেপ, অতিরিক্ত এসপিসহ আহত ৫",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-16T20:25:50Z",
+   "urls": [
+    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3990836"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "a4d98a5688": {
+   "tokens": [
+    "ইসল",
+    "ওয়",
+    "বল",
+    "হয়"
+   ],
+   "headline": "মা-বাবাকে দানের টাকা দেওয়া যাবে কি, ইসলামে কী বলা হয়েছে",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-16T20:25:50Z",
+   "urls": [
+    "https://timestodaybd.com/details/মা-বাবাকে-দানের-টাকা-দেওয়া-যাবে-কি-ইসলামে-কী-বলা-হয়েছে"
    ],
    "updates": [],
    "status": "seen"
