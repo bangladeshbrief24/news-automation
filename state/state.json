@@ -16975,11 +16975,14 @@
     }
    ],
    "created": "2026-12-16T11:24:58Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
-   "review_reason": "সংবেদনশীল: হত্যা"
+   "review_reason": "সংবেদনশীল: হত্যা",
+   "held_at": "2026-12-16T23:34:24Z",
+   "review_msg": 1638,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "8bd753275b": {
    "id": "8bd753275b",
@@ -17081,7 +17084,7 @@
      "name": "প্রতিদিনের খুলনা",
      "url": "https://pratidinkhulna.com/news/13737",
      "title": "খুলনায় হামলায় ওয়ার্ড বিএনপির সভাপতি গুরুতর আহত",
-     "image": null,
+     "image": "https://pratidinkhulna.com/wp-content/uploads/2026/12/Screenshot_2026-12-16-17-38-19-60_965bbf4d18d205f782c6b8409c5773a4.jpg",
      "kind": "news"
     }
    ],
@@ -18911,7 +18914,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T23:19:16Z",
+   "wave_at": "2026-12-16T23:29:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21030,18 +21033,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-16T11:48:03Z",
-   "story": "0373021f3f",
-   "what": "মেইন পেজের পালা",
-   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-16T11:55:24Z",
-   "story": "0190aefa67",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 8d976f8389, মিল 0.42): খুলনায় হামলা"
-  },
-  {
    "t": "2026-12-16T11:55:24Z",
    "story": "0190aefa67",
    "what": "needs_review",
@@ -22528,67 +22519,79 @@
    "story": "155d2f83b6",
    "what": "queued",
    "why": "সিরিয়ায় ৪ শান্তিরক্ষী নিহত | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-16T23:29:21Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T23:34:24Z",
+   "story": "85a1a89b46",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T23:23:09Z",
+   "t": "2026-12-16T23:32:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:23:26Z",
+   "t": "2026-12-16T23:32:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:23:42Z",
+   "t": "2026-12-16T23:33:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:24:02Z",
+   "t": "2026-12-16T23:33:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:24:19Z",
+   "t": "2026-12-16T23:34:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:24:35Z",
+   "t": "2026-12-16T23:34:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:24:52Z",
+   "t": "2026-12-16T23:35:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:25:08Z",
+   "t": "2026-12-16T23:35:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:25:25Z",
+   "t": "2026-12-16T23:35:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:25:41Z",
+   "t": "2026-12-16T23:36:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:25:57Z",
+   "t": "2026-12-16T23:36:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:26:14Z",
+   "t": "2026-12-16T23:36:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:26:49Z",
+   "t": "2026-12-16T23:36:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:27:06Z",
+   "t": "2026-12-16T23:37:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:27:22Z",
+   "t": "2026-12-16T23:37:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22876,7 +22879,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T23:29:17Z",
+ "main_next_at": "2026-12-16T23:39:22Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
