@@ -20552,7 +20552,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T09:46:43Z",
+   "wave_at": "2026-12-16T09:56:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22800,12 +22800,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-16T01:13:09Z",
-   "story": "ea1cf61dde",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি রাজনৈতিক সংঘর্ষ বা অভিযোগ সংক্রান্ত এবং রাজনৈতিক দলের কার্যক্রম সম্পর্কিত হওয়ায় নিয়ম অনুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয় (sensitive=true)।"
-  },
-  {
    "t": "2026-12-16T01:13:10Z",
    "story": "ea1cf61dde",
    "what": "সম্পাদক আপত্তি",
@@ -24298,67 +24292,73 @@
    "story": "11cb43a9a9",
    "what": "queued",
    "why": "রমজানের সেহরি ও ইফতারের সময়সূচি ও ভারত-বাংলাদেশ সম্পর্ক | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-16T09:56:43Z",
+   "story": "0373021f3f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T09:49:58Z",
+   "t": "2026-12-16T10:00:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:50:14Z",
+   "t": "2026-12-16T10:01:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:50:30Z",
+   "t": "2026-12-16T10:01:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:50:47Z",
+   "t": "2026-12-16T10:01:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:51:03Z",
+   "t": "2026-12-16T10:01:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:51:19Z",
+   "t": "2026-12-16T10:02:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:51:35Z",
+   "t": "2026-12-16T10:02:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:51:52Z",
+   "t": "2026-12-16T10:02:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:52:08Z",
+   "t": "2026-12-16T10:02:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:52:24Z",
+   "t": "2026-12-16T10:03:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:52:40Z",
+   "t": "2026-12-16T10:03:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:52:56Z",
+   "t": "2026-12-16T10:03:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:53:13Z",
+   "t": "2026-12-16T10:04:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:53:29Z",
+   "t": "2026-12-16T10:04:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:53:45Z",
+   "t": "2026-12-16T10:04:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24646,7 +24646,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T09:56:43Z",
+ "main_next_at": "2026-12-16T10:06:43Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
