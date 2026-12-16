@@ -22736,7 +22736,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T04:12:56Z",
+   "wave_at": "2026-12-16T04:23:09Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23411,12 +23411,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-15T22:29:52Z",
-   "story": "ea1cf61dde",
-   "what": "queued",
-   "why": "আত্মগোপনে থাকা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের দুই নেতা গ্রেপ্তার | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-15T22:38:48Z",
    "story": "4a5b910fa0",
@@ -24910,13 +24904,15 @@
    "story": "0674e1aabd",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-16T04:23:09Z",
+   "story": "0373021f3f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-15T23:59:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-16T01:22:18Z",
    "m": "AI: write: empty draft"
@@ -24971,6 +24967,10 @@
   },
   {
    "t": "2026-12-16T04:12:56Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T04:23:09Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25258,7 +25258,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T04:22:56Z",
+ "main_next_at": "2026-12-16T04:33:09Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
