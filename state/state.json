@@ -22374,7 +22374,8 @@
    "planned_pages": [],
    "held_at": "2026-12-16T07:38:37Z",
    "review_msg": 1611,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "5b453052f3": {
    "id": "5b453052f3",
@@ -24383,64 +24384,64 @@
  ],
  "errors": [
   {
-   "t": "2026-12-16T09:12:09Z",
+   "t": "2026-12-16T09:39:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:17:59Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
-  },
-  {
-   "t": "2026-12-16T09:19:02Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
-  },
-  {
-   "t": "2026-12-16T09:19:44Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
-  },
-  {
-   "t": "2026-12-16T09:20:32Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
-  },
-  {
-   "t": "2026-12-16T09:21:27Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
-  },
-  {
-   "t": "2026-12-16T09:21:43Z",
+   "t": "2026-12-16T09:39:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:21:59Z",
+   "t": "2026-12-16T09:40:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:22:16Z",
+   "t": "2026-12-16T09:40:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:22:32Z",
+   "t": "2026-12-16T09:40:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:22:48Z",
+   "t": "2026-12-16T09:41:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:23:04Z",
+   "t": "2026-12-16T09:41:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:23:20Z",
+   "t": "2026-12-16T09:41:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:23:37Z",
+   "t": "2026-12-16T09:41:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T09:36:37Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-16T09:42:06Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T09:42:22Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T09:42:38Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T09:42:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T09:43:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T09:43:27Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
