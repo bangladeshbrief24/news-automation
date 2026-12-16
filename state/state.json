@@ -3654,7 +3654,9 @@
   "https://www.prothomalo.com/bangladesh/gmvwaz13b4": "2026-12-16T20:25:33Z",
   "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3990836": "2026-12-16T20:25:36Z",
   "https://timestodaybd.com/details/মা-বাবাকে-দানের-টাকা-দেওয়া-যাবে-কি-ইসলামে-কী-বলা-হয়েছে": "2026-12-16T20:25:45Z",
-  "https://timestodaybd.com/details/বৃহস্পতিবার-টানা-৮-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যে-এলাকায়": "2026-12-16T20:55:46Z"
+  "https://timestodaybd.com/details/বৃহস্পতিবার-টানা-৮-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যে-এলাকায়": "2026-12-16T20:55:46Z",
+  "https://www.prothomalo.com/bangladesh/crime/nrzgoermpb": "2026-12-16T21:25:51Z",
+  "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-সুজন-গ্রেফতার": "2026-12-16T21:26:00Z"
  },
  "candidates": {
   "9e73254b08": {
@@ -19319,7 +19321,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T21:07:11Z",
+   "wave_at": "2026-12-16T21:17:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21042,6 +21044,62 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "3a3c53797a": {
+   "id": "3a3c53797a",
+   "event": "রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/nrzgoermpb",
+     "title": "রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/uodwnuml/Pias.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T21:26:05Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "28152f1655",
+   "event_link": "related"
+  },
+  "534067a1e9": {
+   "id": "534067a1e9",
+   "event": "কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ নেতা সুজন গ্রেফতার",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-সুজন-গ্রেফতার",
+     "title": "কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ নেতা সুজন গ্রেফতার",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/45c7b0dc-e985-4eb5-ae3b-d03bce0cffbb-1iAnqE.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T21:26:05Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "8b65f67ad1",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21160,8 +21218,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-16",
-   "req": 31,
-   "tok": 134315,
+   "req": 32,
+   "tok": 137511,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21219,7 +21277,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-16T20:55:36Z",
+ "last_scan": "2026-12-16T21:25:49Z",
  "last_global_post": "2026-12-16T02:24:28Z",
  "pending_msgs": {
   "151": {
@@ -21273,36 +21331,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T10:47:19Z",
-   "story": "0373021f3f",
-   "what": "মেইন পেজের পালা",
-   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-16T10:54:27Z",
-   "story": "e30adcc0d9",
-   "what": "queued",
-   "why": "কোল্ড সুপারমুন ও উল্কাবৃষ্টি | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-16T10:54:27Z",
-   "story": "9fbd3ec7c7",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 3bb94d6736, মিল 0.42): জর্ডানে নারী কর্মী নিয়োগ"
-  },
-  {
-   "t": "2026-12-16T10:54:27Z",
-   "story": "9fbd3ec7c7",
-   "what": "queued",
-   "why": "জর্ডানে নারী কর্মী নিয়োগ | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-16T10:54:27Z",
-   "story": "a5c1f5d937",
-   "what": "queued",
-   "why": "মুজিব-কিসিঞ্জার মুখোমুখি | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-16T10:54:27Z",
    "story": "74d34fae1d",
@@ -22772,67 +22800,97 @@
    "story": "81778e82eb",
    "what": "মেইন পেজের পালা",
    "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T21:17:13Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T21:26:05Z",
+   "story": "3a3c53797a",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 28152f1655, মিল 0.58): রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’"
+  },
+  {
+   "t": "2026-12-16T21:26:05Z",
+   "story": "3a3c53797a",
+   "what": "queued",
+   "why": "রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-16T21:26:05Z",
+   "story": "534067a1e9",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 8b65f67ad1, মিল 0.60): কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ নেতা সুজন গ্রেফতার"
+  },
+  {
+   "t": "2026-12-16T21:26:05Z",
+   "story": "534067a1e9",
+   "what": "queued",
+   "why": "কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ নেতা সুজন গ্রেফতার | সূত্র 1 | স্কোর 5"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T21:12:50Z",
+   "t": "2026-12-16T21:22:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:13:06Z",
+   "t": "2026-12-16T21:23:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:13:22Z",
+   "t": "2026-12-16T21:23:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:13:38Z",
+   "t": "2026-12-16T21:23:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:13:55Z",
+   "t": "2026-12-16T21:23:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:14:11Z",
+   "t": "2026-12-16T21:24:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:14:27Z",
+   "t": "2026-12-16T21:24:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:14:43Z",
+   "t": "2026-12-16T21:24:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:14:59Z",
+   "t": "2026-12-16T21:25:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:15:15Z",
+   "t": "2026-12-16T21:25:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:15:31Z",
+   "t": "2026-12-16T21:25:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:15:47Z",
+   "t": "2026-12-16T21:25:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:16:03Z",
+   "t": "2026-12-16T21:26:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:16:20Z",
+   "t": "2026-12-16T21:26:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:16:39Z",
+   "t": "2026-12-16T21:26:54Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23120,7 +23178,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T21:17:13Z",
+ "main_next_at": "2026-12-16T21:27:14Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
@@ -23130,57 +23188,6 @@
   "expired": 1
  },
  "events": {
-  "5bdcbebec9": {
-   "tokens": [
-    "দন",
-    "রত",
-    "রদ",
-    "রদল",
-    "রশক",
-    "শহ"
-   ],
-   "headline": "শহীদ বুদ্ধিজীবীদের প্রতি ছাত্রদল ও ছাত্রশক্তির শ্রদ্ধা নিবেদন",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "created": "2026-12-13T21:09:23Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/ymurfkzmu2"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "791dc1721b": {
-   "tokens": [
-    "ছত",
-    "বচ",
-    "মশ"
-   ],
-   "headline": "নিয়োগে স্বচ্ছতার দাবিতে ঢাবিতে শিক্ষার্থীদের মশাল মিছিল",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-13T21:09:24Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826201/%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "df6cdefeb9": {
-   "tokens": [
-    "আগ",
-    "বহ",
-    "ভয়"
-   ],
-   "headline": "রাঙ্গামাটির কেরানী পাহাড়ে ভয়াবহ আগুন",
-   "region": "রংপুর বিভাগ",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-13T21:09:24Z",
-   "urls": [
-    "https://timestodaybd.com/details/রাঙ্গামাটির-কেরানী-পাহাড়ে-ভয়াবহ-আগুন"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "63a59acd27": {
    "tokens": [
     "চড",
@@ -30737,6 +30744,43 @@
    "created": "2026-12-16T20:55:51Z",
    "urls": [
     "https://timestodaybd.com/details/বৃহস্পতিবার-টানা-৮-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যে-এলাকায়"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "3a3c53797a": {
+   "tokens": [
+    "আঘ",
+    "জব",
+    "নবন",
+    "মম",
+    "সর",
+    "হত"
+   ],
+   "headline": "রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-16T21:26:05Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/crime/nrzgoermpb"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "534067a1e9": {
+   "tokens": [
+    "জন",
+    "ফত",
+    "বক",
+    "যক",
+    "রম"
+   ],
+   "headline": "কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ নেতা সুজন গ্রেফতার",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-16T21:26:05Z",
+   "urls": [
+    "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-সুজন-গ্রেফতার"
    ],
    "updates": [],
    "status": "seen"
