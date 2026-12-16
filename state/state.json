@@ -21092,7 +21092,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T01:42:42Z",
+   "wave_at": "2026-12-16T01:52:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23845,8 +23845,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-16",
-   "req": 75,
-   "tok": 183496,
+   "req": 76,
+   "tok": 185749,
    "cool_until": null
   },
   "cloudflare-gptoss-120b": {
@@ -23934,12 +23934,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-15T15:59:12Z",
-   "story": "39ef86bdc7",
-   "what": "queued",
-   "why": "যুদ্ধের মধ্যেও সরকারি কর্মীদের বেতন ৬০ শতাংশ বাড়াচ্ছে ইরান | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-15T16:06:59Z",
    "story": "03b0421481",
@@ -25433,13 +25427,15 @@
    "story": "52bff60d2b",
    "what": "মেইন পেজের পালা",
    "why": "ধারালো অস্ত্র হাতে বাসে বাসে বিএনপির লোক খুঁজছেন<|channel|>আওয়ামী নেতাকর্মীরা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T01:52:45Z",
+   "story": "52bff60d2b",
+   "what": "মেইন পেজের পালা",
+   "why": "ধারালো অস্ত্র হাতে বাসে বাসে বিএনপির লোক খুঁজছেন<|channel|>আওয়ামী নেতাকর্মীরা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-15T23:56:54Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-15T23:57:10Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25494,6 +25490,10 @@
   },
   {
    "t": "2026-12-16T01:42:43Z",
+   "m": "AI: write: empty draft"
+  },
+  {
+   "t": "2026-12-16T01:52:47Z",
    "m": "AI: write: empty draft"
   }
  ],
@@ -25779,7 +25779,7 @@
    "বিআইডব্লিউটিএতে ১৭ ক্যাটাগরিতে ১৩৮ জনের নিয়োগ বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-16T01:52:43Z",
+ "main_next_at": "2026-12-16T02:02:47Z",
  "main_last_at": "2026-12-16T00:59:59Z",
  "regional": [],
  "regional_next_at": "2026-12-16T01:13:57Z",
