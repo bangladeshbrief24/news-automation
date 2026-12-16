@@ -16015,7 +16015,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16043,7 +16043,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16069,7 +16069,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16097,7 +16097,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16151,7 +16151,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16179,7 +16179,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16205,7 +16205,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16231,7 +16231,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16257,7 +16257,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16283,7 +16283,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16309,7 +16309,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16337,7 +16337,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16363,7 +16363,7 @@
     }
    ],
    "created": "2026-12-16T06:35:52Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19145,7 +19145,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T22:18:04Z",
+   "wave_at": "2026-12-16T22:28:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21184,12 +21184,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-16T10:54:27Z",
-   "story": "c3f8bbe01d",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 178d546de9, মিল 0.62): ইরানের হুঁশিয়ারি"
-  },
-  {
    "t": "2026-12-16T10:57:28Z",
    "story": "0373021f3f",
    "what": "মেইন পেজের পালা",
@@ -22682,67 +22676,73 @@
    "story": "81778e82eb",
    "what": "মেইন পেজের পালা",
    "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T22:28:16Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T22:22:10Z",
+   "t": "2026-12-16T22:33:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:22:27Z",
+   "t": "2026-12-16T22:33:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:22:43Z",
+   "t": "2026-12-16T22:33:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:22:59Z",
+   "t": "2026-12-16T22:33:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:23:16Z",
+   "t": "2026-12-16T22:34:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:23:32Z",
+   "t": "2026-12-16T22:34:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:23:49Z",
+   "t": "2026-12-16T22:34:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:24:05Z",
+   "t": "2026-12-16T22:34:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:24:21Z",
+   "t": "2026-12-16T22:35:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:24:38Z",
+   "t": "2026-12-16T22:35:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:24:55Z",
+   "t": "2026-12-16T22:35:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:25:12Z",
+   "t": "2026-12-16T22:36:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:25:28Z",
+   "t": "2026-12-16T22:36:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:25:45Z",
+   "t": "2026-12-16T22:36:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T22:26:02Z",
+   "t": "2026-12-16T22:36:54Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23030,7 +23030,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T22:28:05Z",
+ "main_next_at": "2026-12-16T22:38:17Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
