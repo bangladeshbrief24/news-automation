@@ -20715,7 +20715,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T17:55:43Z",
+   "wave_at": "2026-12-16T18:05:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21792,21 +21792,21 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "posted": {
-    "total": 3,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 2,
-    "any": 1
+    "business": 0,
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "posted": {
-    "total": 1,
-    "regional": 1,
+    "total": 0,
+    "regional": 0,
     "national": 0,
     "business": 0,
     "any": 0
@@ -21814,7 +21814,7 @@
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21825,7 +21825,7 @@
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21836,7 +21836,7 @@
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21847,7 +21847,7 @@
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21858,7 +21858,7 @@
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21869,23 +21869,23 @@
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 2,
+    "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:18:13Z"
@@ -22019,12 +22019,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T07:07:07Z",
-   "story": "8454e6e1c7",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 4a5b910fa0, মিল 0.42): খুলনা বিভাগে বিভিন্ন ঘটনা"
-  },
   {
    "t": "2026-12-16T07:07:07Z",
    "story": "8454e6e1c7",
@@ -23518,67 +23512,73 @@
    "story": "5d1b84f5af",
    "what": "queued",
    "why": "নাসীরুদ্দীন পাটওয়ারীর শক্তি | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-16T18:05:44Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T18:01:22Z",
+   "t": "2026-12-16T18:10:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:01:38Z",
+   "t": "2026-12-16T18:10:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:01:55Z",
+   "t": "2026-12-16T18:10:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:02:11Z",
+   "t": "2026-12-16T18:10:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:02:27Z",
+   "t": "2026-12-16T18:11:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:02:43Z",
+   "t": "2026-12-16T18:11:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:02:59Z",
+   "t": "2026-12-16T18:11:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:03:16Z",
+   "t": "2026-12-16T18:11:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:03:32Z",
+   "t": "2026-12-16T18:12:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:03:48Z",
+   "t": "2026-12-16T18:12:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:04:04Z",
+   "t": "2026-12-16T18:12:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:04:20Z",
+   "t": "2026-12-16T18:13:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:04:37Z",
+   "t": "2026-12-16T18:13:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:04:53Z",
+   "t": "2026-12-16T18:13:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T18:05:09Z",
+   "t": "2026-12-16T18:14:10Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23866,7 +23866,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T18:05:44Z",
+ "main_next_at": "2026-12-16T18:15:45Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
