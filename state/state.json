@@ -3658,7 +3658,9 @@
   "https://www.prothomalo.com/bangladesh/crime/nrzgoermpb": "2026-12-16T21:25:51Z",
   "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-সুজন-গ্রেফতার": "2026-12-16T21:26:00Z",
   "https://www.prothomalo.com/bangladesh/docgm4pps9": "2026-12-16T21:55:52Z",
-  "https://timestodaybd.com/details/শীতের-শুরুতেই-ফুলের-চাদরে-ঢাকা-হাইল-হাওর": "2026-12-16T22:56:19Z"
+  "https://timestodaybd.com/details/শীতের-শুরুতেই-ফুলের-চাদরে-ঢাকা-হাইল-হাওর": "2026-12-16T22:56:19Z",
+  "https://timestodaybd.com/details/ভারত-সরকারের-প্রস্তাবের-পরও-ফাঁসির-ভয়ে-দেশে-ফিরতে-রাজি-হননি-শেখ-হাসিনা": "2026-12-16T23:26:25Z",
+  "https://timestodaybd.com/details/সিরিয়ায়-৪-শান্তিরক্ষী-নিহত-জাতিসংঘ-মহাসচিবের-শোক-প্রকাশ": "2026-12-16T23:26:25Z"
  },
  "candidates": {
   "9e73254b08": {
@@ -18909,7 +18911,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T23:09:04Z",
+   "wave_at": "2026-12-16T23:19:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20742,6 +20744,60 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "b4574e87e0": {
+   "id": "b4574e87e0",
+   "event": "শেখ হাসিনা দেশে ফিরতে রাজি হননি",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ভারত-সরকারের-প্রস্তাবের-পরও-ফাঁসির-ভয়ে-দেশে-ফিরতে-রাজি-হননি-শেখ-হাসিনা",
+     "title": "ভারত সরকারের প্রস্তাবের পরও ফাঁসির ভয়ে দেশে ফিরতে রাজি হননি শেখ হাসিনা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/12dec82f-25cb-483d-82ff-6cbb3c4a41af-qDhZej.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T23:26:33Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "155d2f83b6": {
+   "id": "155d2f83b6",
+   "event": "সিরিয়ায় ৪ শান্তিরক্ষী নিহত",
+   "region": "আন্তর্জাতিক",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/সিরিয়ায়-৪-শান্তিরক্ষী-নিহত-জাতিসংঘ-মহাসচিবের-শোক-প্রকাশ",
+     "title": "সিরিয়ায় ৪ শান্তিরক্ষী নিহত: জাতিসংঘ মহাসচিবের শোক প্রকাশ",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/30688792-b066-4638-ba69-8900fe497e1e-6Cr0vg.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T23:26:33Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "3af579a322",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -20860,8 +20916,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-16",
-   "req": 34,
-   "tok": 143828,
+   "req": 35,
+   "tok": 147001,
    "cool_until": null
   },
   "groq-qwen": {
@@ -20919,7 +20975,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-16T22:56:02Z",
+ "last_scan": "2026-12-16T23:26:14Z",
  "last_global_post": "2026-12-16T02:24:28Z",
  "pending_msgs": {
   "151": {
@@ -20973,30 +21029,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T11:24:58Z",
-   "story": "8bd753275b",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা ebd800bd7b, মিল 0.83): থার্ড টার্মিনালে বিমানের কার্যক্রম শুরু"
-  },
-  {
-   "t": "2026-12-16T11:24:58Z",
-   "story": "25a9edf41e",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 6f741224ce, মিল 0.75): বিভিন্ন বিষয়ের খবর"
-  },
-  {
-   "t": "2026-12-16T11:27:49Z",
-   "story": "0373021f3f",
-   "what": "মেইন পেজের পালা",
-   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-16T11:37:50Z",
-   "story": "0373021f3f",
-   "what": "মেইন পেজের পালা",
-   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-16T11:48:03Z",
    "story": "0373021f3f",
@@ -22472,67 +22504,91 @@
    "story": "81778e82eb",
    "what": "মেইন পেজের পালা",
    "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T23:19:16Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T23:26:33Z",
+   "story": "b4574e87e0",
+   "what": "queued",
+   "why": "শেখ হাসিনা দেশে ফিরতে রাজি হননি | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-16T23:26:33Z",
+   "story": "155d2f83b6",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 3af579a322, মিল 0.52): সিরিয়ায় ৪ শান্তিরক্ষী নিহত"
+  },
+  {
+   "t": "2026-12-16T23:26:33Z",
+   "story": "155d2f83b6",
+   "what": "queued",
+   "why": "সিরিয়ায় ৪ শান্তিরক্ষী নিহত | সূত্র 1 | স্কোর 7"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T23:12:58Z",
+   "t": "2026-12-16T23:23:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:13:14Z",
+   "t": "2026-12-16T23:23:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:13:30Z",
+   "t": "2026-12-16T23:23:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:13:46Z",
+   "t": "2026-12-16T23:24:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:14:03Z",
+   "t": "2026-12-16T23:24:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:14:19Z",
+   "t": "2026-12-16T23:24:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:14:36Z",
+   "t": "2026-12-16T23:24:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:14:52Z",
+   "t": "2026-12-16T23:25:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:15:09Z",
+   "t": "2026-12-16T23:25:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:15:26Z",
+   "t": "2026-12-16T23:25:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:15:42Z",
+   "t": "2026-12-16T23:25:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:15:58Z",
+   "t": "2026-12-16T23:26:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:16:15Z",
+   "t": "2026-12-16T23:26:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:16:31Z",
+   "t": "2026-12-16T23:27:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:16:47Z",
+   "t": "2026-12-16T23:27:22Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22820,7 +22876,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T23:19:06Z",
+ "main_next_at": "2026-12-16T23:29:17Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
@@ -22830,23 +22886,6 @@
   "expired": 1
  },
  "events": {
-  "a5776e98a7": {
-   "tokens": [
-    "অন",
-    "কর",
-    "লয়",
-    "য়ম"
-   ],
-   "headline": "মালয়েশিয়াগামী কর্মীদের স্বাস্থ্য পরীক্ষায় অনিয়ম",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-13T23:10:02Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826199/%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%AE"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "052eda142c": {
    "tokens": [
     "উম",
@@ -30439,6 +30478,36 @@
    "created": "2026-12-16T22:56:25Z",
    "urls": [
     "https://timestodaybd.com/details/শীতের-শুরুতেই-ফুলের-চাদরে-ঢাকা-হাইল-হাওর"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b4574e87e0": {
+   "tokens": [
+    "রত",
+    "হনন"
+   ],
+   "headline": "শেখ হাসিনা দেশে ফিরতে রাজি হননি",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-16T23:26:33Z",
+   "urls": [
+    "https://timestodaybd.com/details/ভারত-সরকারের-প্রস্তাবের-পরও-ফাঁসির-ভয়ে-দেশে-ফিরতে-রাজি-হননি-শেখ-হাসিনা"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "155d2f83b6": {
+   "tokens": [
+    "রক",
+    "হত"
+   ],
+   "headline": "সিরিয়ায় ৪ শান্তিরক্ষী নিহত",
+   "region": "আন্তর্জাতিক",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-16T23:26:33Z",
+   "urls": [
+    "https://timestodaybd.com/details/সিরিয়ায়-৪-শান্তিরক্ষী-নিহত-জাতিসংঘ-মহাসচিবের-শোক-প্রকাশ"
    ],
    "updates": [],
    "status": "seen"
