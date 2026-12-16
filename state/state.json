@@ -19524,7 +19524,7 @@
     }
    ],
    "created": "2026-12-15T14:03:33Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19888,7 +19888,7 @@
     }
    ],
    "created": "2026-12-15T14:03:33Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21831,7 +21831,7 @@
     }
    ],
    "created": "2026-12-15T19:59:12Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22977,7 +22977,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T03:42:45Z",
+   "wave_at": "2026-12-16T03:52:53Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23384,30 +23384,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-15T19:56:25Z",
-   "story": "4a5b910fa0",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-15T19:59:12Z",
-   "story": "93bc1a8043",
-   "what": "queued",
-   "why": "বাংলাদেশ-মালদ্বীপের যৌথ গবেষণা ও সহযোগিতা বাড়ানোর আহ্বান রাষ্ট্রপতির | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-15T19:59:12Z",
-   "story": "41b49f564e",
-   "what": "queued",
-   "why": "ফিরে এল লাল-সবুজ পতাকা পাওয়ার দিন | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-15T19:59:12Z",
-   "story": "dd7374da3a",
-   "what": "queued",
-   "why": "একতা কাপুরের বালাজি টেলিফিল্মসের কার্যালয়ের বাইরে গুলি | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-15T19:59:12Z",
    "story": "8b2e3695ba",
@@ -24883,13 +24859,33 @@
    "story": "598d87360b",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-16T03:52:53Z",
+   "story": "0373021f3f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-16T03:54:42Z",
+   "story": "dd7374da3a",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-16T03:57:03Z",
+   "story": "41f9c1e187",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-16T03:58:22Z",
+   "story": "687a11f1a9",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-15T23:59:01Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-15T23:59:16Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24944,6 +24940,10 @@
   },
   {
    "t": "2026-12-16T03:42:46Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T03:52:53Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25230,7 +25230,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T03:52:46Z",
+ "main_next_at": "2026-12-16T04:02:53Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
