@@ -3656,7 +3656,8 @@
   "https://timestodaybd.com/details/মা-বাবাকে-দানের-টাকা-দেওয়া-যাবে-কি-ইসলামে-কী-বলা-হয়েছে": "2026-12-16T20:25:45Z",
   "https://timestodaybd.com/details/বৃহস্পতিবার-টানা-৮-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যে-এলাকায়": "2026-12-16T20:55:46Z",
   "https://www.prothomalo.com/bangladesh/crime/nrzgoermpb": "2026-12-16T21:25:51Z",
-  "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-সুজন-গ্রেফতার": "2026-12-16T21:26:00Z"
+  "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-সুজন-গ্রেফতার": "2026-12-16T21:26:00Z",
+  "https://www.prothomalo.com/bangladesh/docgm4pps9": "2026-12-16T21:55:52Z"
  },
  "candidates": {
   "9e73254b08": {
@@ -19321,7 +19322,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T21:37:38Z",
+   "wave_at": "2026-12-16T21:47:41Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21100,6 +21101,34 @@
    "n_sources": 1,
    "event_ref": "8b65f67ad1",
    "event_link": "related"
+  },
+  "695d39b371": {
+   "id": "695d39b371",
+   "event": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
+   "region": "আন্তর্জাতিক",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/docgm4pps9",
+     "title": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/2834cwd5/6.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T21:56:08Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "ec775db51b",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21218,8 +21247,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-16",
-   "req": 32,
-   "tok": 137511,
+   "req": 33,
+   "tok": 140664,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21277,7 +21306,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-16T21:25:49Z",
+ "last_scan": "2026-12-16T21:55:49Z",
  "last_global_post": "2026-12-16T02:24:28Z",
  "pending_msgs": {
   "151": {
@@ -21331,24 +21360,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T10:54:27Z",
-   "story": "e4dab0d48f",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 6c1f20c8f6, মিল 0.62): সাভারে স্মৃতিসৌধে মানুষের ঢল"
-  },
-  {
-   "t": "2026-12-16T10:54:27Z",
-   "story": "fea791e601",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): বউরে নামাইতে চাইলাম গাড়ি থাইকা"
-  },
-  {
-   "t": "2026-12-16T10:54:27Z",
-   "story": "cd0e2cbaa6",
-   "what": "queued",
-   "why": "এসিসির ভবিষ্যৎ নিয়ে শঙ্কা | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-16T10:54:27Z",
    "story": "0932683938",
@@ -22830,67 +22841,85 @@
    "story": "81778e82eb",
    "what": "মেইন পেজের পালা",
    "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T21:47:41Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T21:56:08Z",
+   "story": "695d39b371",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা ec775db51b, মিল 0.53): ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক"
+  },
+  {
+   "t": "2026-12-16T21:56:08Z",
+   "story": "695d39b371",
+   "what": "queued",
+   "why": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T21:42:41Z",
+   "t": "2026-12-16T21:52:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:42:56Z",
+   "t": "2026-12-16T21:52:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:43:12Z",
+   "t": "2026-12-16T21:52:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:43:28Z",
+   "t": "2026-12-16T21:53:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:43:43Z",
+   "t": "2026-12-16T21:53:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:43:59Z",
+   "t": "2026-12-16T21:53:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:44:15Z",
+   "t": "2026-12-16T21:53:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:44:31Z",
+   "t": "2026-12-16T21:54:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:44:46Z",
+   "t": "2026-12-16T21:54:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:45:02Z",
+   "t": "2026-12-16T21:54:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:45:18Z",
+   "t": "2026-12-16T21:55:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:45:33Z",
+   "t": "2026-12-16T21:55:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:45:49Z",
+   "t": "2026-12-16T21:55:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:46:05Z",
+   "t": "2026-12-16T21:55:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:46:20Z",
+   "t": "2026-12-16T21:56:24Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23178,7 +23207,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T21:47:41Z",
+ "main_next_at": "2026-12-16T21:57:42Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
@@ -30781,6 +30810,23 @@
    "created": "2026-12-16T21:26:05Z",
    "urls": [
     "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-সুজন-গ্রেফতার"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "695d39b371": {
+   "tokens": [
+    "খন",
+    "রণ",
+    "রত",
+    "হত"
+   ],
+   "headline": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
+   "region": "আন্তর্জাতিক",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-16T21:56:08Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/docgm4pps9"
    ],
    "updates": [],
    "status": "seen"
