@@ -20881,7 +20881,7 @@
    "event_ref": "298666419e",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T15:13:20Z",
+   "wave_at": "2026-12-16T15:23:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22576,12 +22576,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-16T04:23:09Z",
-   "story": "0373021f3f",
-   "what": "মেইন পেজের পালা",
-   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
    "t": "2026-12-16T04:33:17Z",
    "story": "0373021f3f",
    "what": "মেইন পেজের পালা",
@@ -24074,67 +24068,73 @@
    "story": "9f51009f18",
    "what": "মেইন পেজের পালা",
    "why": "উত্তর কোরিয়ার ক্ষেপণাস্ত্র → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T15:23:27Z",
+   "story": "9f51009f18",
+   "what": "মেইন পেজের পালা",
+   "why": "উত্তর কোরিয়ার ক্ষেপণাস্ত্র → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T15:09:45Z",
+   "t": "2026-12-16T15:19:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:10:01Z",
+   "t": "2026-12-16T15:20:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:10:19Z",
+   "t": "2026-12-16T15:20:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:10:35Z",
+   "t": "2026-12-16T15:20:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:10:52Z",
+   "t": "2026-12-16T15:21:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:11:08Z",
+   "t": "2026-12-16T15:21:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:11:25Z",
+   "t": "2026-12-16T15:21:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:11:41Z",
+   "t": "2026-12-16T15:21:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:11:58Z",
+   "t": "2026-12-16T15:22:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:12:14Z",
+   "t": "2026-12-16T15:22:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:12:31Z",
+   "t": "2026-12-16T15:22:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:12:47Z",
+   "t": "2026-12-16T15:22:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:13:03Z",
+   "t": "2026-12-16T15:23:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:13:20Z",
+   "t": "2026-12-16T15:23:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T15:13:20Z",
+   "t": "2026-12-16T15:23:28Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24173,7 +24173,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-16T12:18:21Z",
+  "llm": "2026-12-16T15:23:28Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -24422,7 +24422,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T15:23:20Z",
+ "main_next_at": "2026-12-16T15:33:29Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
