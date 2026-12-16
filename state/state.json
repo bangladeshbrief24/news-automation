@@ -20306,7 +20306,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T10:27:05Z",
+   "wave_at": "2026-12-16T10:37:12Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21842,7 +21842,7 @@
     }
    ],
    "created": "2026-12-16T07:07:07Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22553,18 +22553,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T01:14:18Z",
-   "story": "93bc1a8043",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার প্রথম অনুচ্ছেদে 'যৌথ গবেষণা এবং পারস্পরিক সহযোগিতা আরও জোরদার করার তাগিদ দিয়েছেন রাষ্ট্রপতি' কথাটি উৎসে নেই।; খসড়ায় মির্জা ফখরুলের বক্তব্য ভুলভাবে রাষ্ট্রপতির বক্তব্য হিসেবে উপস্থাপন করা হয়েছে, যা উৎসে ভিন্ন।; খসড়ার শিরোনামটি উৎসের মূল বিষয়ের সঙ্গে পুরোপুরি সঙ্গতিপূর্ণ নয় এবং এতে অনুমানন"
-  },
-  {
-   "t": "2026-12-16T01:14:20Z",
-   "story": "93bc1a8043",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মে নেই এবং এর শেষে ক্রিয়ার সঠিক রূপ নেই।; খসড়ায় মির্জা ফখরুলের বক্তব্য রাষ্ট্রপতির বক্তব্য হিসেবে ভুলভাবে atribted করা হয়েছে।"
-  },
   {
    "t": "2026-12-16T01:14:21Z",
    "story": "93bc1a8043",
@@ -24052,67 +24040,79 @@
    "story": "0373021f3f",
    "what": "মেইন পেজের পালা",
    "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-16T10:37:12Z",
+   "story": "0373021f3f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-16T10:38:52Z",
+   "story": "8454e6e1c7",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T10:30:04Z",
+   "t": "2026-12-16T10:40:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:30:20Z",
+   "t": "2026-12-16T10:41:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:30:37Z",
+   "t": "2026-12-16T10:41:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:30:54Z",
+   "t": "2026-12-16T10:41:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:31:10Z",
+   "t": "2026-12-16T10:41:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:31:27Z",
+   "t": "2026-12-16T10:42:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:31:43Z",
+   "t": "2026-12-16T10:42:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:31:59Z",
+   "t": "2026-12-16T10:42:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:32:16Z",
+   "t": "2026-12-16T10:42:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:32:33Z",
+   "t": "2026-12-16T10:43:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:32:49Z",
+   "t": "2026-12-16T10:43:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:33:05Z",
+   "t": "2026-12-16T10:43:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:33:22Z",
+   "t": "2026-12-16T10:44:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:33:38Z",
+   "t": "2026-12-16T10:44:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T10:33:54Z",
+   "t": "2026-12-16T10:44:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24399,7 +24399,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T10:37:05Z",
+ "main_next_at": "2026-12-16T10:47:15Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
