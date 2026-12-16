@@ -18680,7 +18680,7 @@
     }
    ],
    "created": "2026-12-15T15:59:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18772,7 +18772,7 @@
     }
    ],
    "created": "2026-12-15T15:59:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18798,7 +18798,7 @@
     }
    ],
    "created": "2026-12-15T15:59:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18824,7 +18824,7 @@
     }
    ],
    "created": "2026-12-15T15:59:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18947,7 +18947,7 @@
     }
    ],
    "created": "2026-12-15T15:59:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18973,7 +18973,7 @@
     }
    ],
    "created": "2026-12-15T15:59:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21531,7 +21531,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T07:49:55Z",
+   "wave_at": "2026-12-16T07:59:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23415,12 +23415,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-16T01:05:54Z",
-   "story": "ef7bf08959",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে নয় এবং ক্রিয়ার সঠিক নিয়ম মেনে শেষ হয়নি।; খসড়ায় সূত্রের মূল উদ্ধৃতি ও আয়াতের তথ্য অনুপস্থিত।"
-  },
-  {
    "t": "2026-12-16T01:06:28Z",
    "story": "7393aae732",
    "what": "ছবি-যাচাই",
@@ -24913,67 +24907,73 @@
    "story": "0373021f3f",
    "what": "মেইন পেজের পালা",
    "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-16T07:59:55Z",
+   "story": "0373021f3f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T07:49:55Z",
+   "t": "2026-12-16T07:59:08Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T07:59:24Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T07:59:40Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T07:59:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T07:59:56Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:50:11Z",
+   "t": "2026-12-16T08:00:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:50:27Z",
+   "t": "2026-12-16T08:00:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:50:43Z",
+   "t": "2026-12-16T08:00:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:50:58Z",
+   "t": "2026-12-16T08:00:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:51:14Z",
+   "t": "2026-12-16T08:01:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:51:30Z",
+   "t": "2026-12-16T08:01:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:51:45Z",
+   "t": "2026-12-16T08:01:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:52:01Z",
+   "t": "2026-12-16T08:02:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:52:17Z",
+   "t": "2026-12-16T08:02:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T07:52:33Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-16T07:52:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-16T07:53:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-16T07:53:20Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-16T07:53:36Z",
+   "t": "2026-12-16T08:02:33Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25260,7 +25260,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T07:59:55Z",
+ "main_next_at": "2026-12-16T08:09:56Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
