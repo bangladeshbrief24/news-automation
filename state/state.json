@@ -3653,7 +3653,8 @@
   "https://www.prothomalo.com/bangladesh/crime/etcgg8xfw0": "2026-12-16T20:25:33Z",
   "https://www.prothomalo.com/bangladesh/gmvwaz13b4": "2026-12-16T20:25:33Z",
   "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3990836": "2026-12-16T20:25:36Z",
-  "https://timestodaybd.com/details/মা-বাবাকে-দানের-টাকা-দেওয়া-যাবে-কি-ইসলামে-কী-বলা-হয়েছে": "2026-12-16T20:25:45Z"
+  "https://timestodaybd.com/details/মা-বাবাকে-দানের-টাকা-দেওয়া-যাবে-কি-ইসলামে-কী-বলা-হয়েছে": "2026-12-16T20:25:45Z",
+  "https://timestodaybd.com/details/বৃহস্পতিবার-টানা-৮-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যে-এলাকায়": "2026-12-16T20:55:46Z"
  },
  "candidates": {
   "9e73254b08": {
@@ -19783,7 +19784,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T20:36:19Z",
+   "wave_at": "2026-12-16T20:46:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21480,6 +21481,32 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "61297d5dd0": {
+   "id": "61297d5dd0",
+   "event": "বিদ্যুৎ বিভ্রাট",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/বৃহস্পতিবার-টানা-৮-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যে-এলাকায়",
+     "title": "বৃহস্পতিবার টানা ৮ ঘণ্টা বিদ্যুৎ থাকবে না যে এলাকায়",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e353f458-68b4-4226-a55a-aecf78cb1090-Ki2CSq.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-16T20:55:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21598,8 +21625,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-16",
-   "req": 30,
-   "tok": 131155,
+   "req": 31,
+   "tok": 134315,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21657,7 +21684,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-16T20:25:30Z",
+ "last_scan": "2026-12-16T20:55:36Z",
  "last_global_post": "2026-12-16T02:24:28Z",
  "pending_msgs": {
   "151": {
@@ -21711,18 +21738,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T10:16:55Z",
-   "story": "0373021f3f",
-   "what": "মেইন পেজের পালা",
-   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-16T10:27:05Z",
-   "story": "0373021f3f",
-   "what": "মেইন পেজের পালা",
-   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-16T10:37:12Z",
    "story": "0373021f3f",
@@ -23210,67 +23225,79 @@
    "story": "81778e82eb",
    "what": "মেইন পেজের পালা",
    "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T20:46:34Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T20:55:51Z",
+   "story": "61297d5dd0",
+   "what": "queued",
+   "why": "বিদ্যুৎ বিভ্রাট | সূত্র 1 | স্কোর 5"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T20:41:40Z",
+   "t": "2026-12-16T20:52:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:41:56Z",
+   "t": "2026-12-16T20:52:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:42:12Z",
+   "t": "2026-12-16T20:52:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:42:28Z",
+   "t": "2026-12-16T20:52:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:42:44Z",
+   "t": "2026-12-16T20:53:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:43:00Z",
+   "t": "2026-12-16T20:53:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:43:16Z",
+   "t": "2026-12-16T20:53:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:43:32Z",
+   "t": "2026-12-16T20:54:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:43:48Z",
+   "t": "2026-12-16T20:54:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:44:04Z",
+   "t": "2026-12-16T20:54:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:44:20Z",
+   "t": "2026-12-16T20:54:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:44:36Z",
+   "t": "2026-12-16T20:55:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:44:52Z",
+   "t": "2026-12-16T20:55:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:45:09Z",
+   "t": "2026-12-16T20:55:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:45:25Z",
+   "t": "2026-12-16T20:56:07Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23558,7 +23585,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T20:46:20Z",
+ "main_next_at": "2026-12-16T20:56:44Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
@@ -23568,97 +23595,6 @@
   "expired": 1
  },
  "events": {
-  "565ca5c9c8": {
-   "tokens": [
-    "কর",
-    "বল"
-   ],
-   "headline": "কোটা না মেধা—স্লোগানের গুরুত্ব বোঝেন না বলেই চাকরিতে বাণিজ্য শুরু করেছেন",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-13T20:39:04Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/pvymjjfn4q",
-    "https://www.ittefaq.com.bd/826235/%E0%A6%AC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%87-%E0%A6%AB%E0%A7%8B%E0%A6%95-%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%80%E0%A6%95%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%BF%E0%A6%89%E0%A6%A1%E0%A7%87%E0%A6%B0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "26f553e607": {
-   "tokens": [
-    "ইর",
-    "কট",
-    "তম",
-    "মল",
-    "শপ",
-    "হত"
-   ],
-   "headline": "জ্বালানিসংকটে ইরানের বৃহত্তম শপিং মলের গ্যাস–সংযোগ বিচ্ছিন্ন",
-   "region": "আন্তর্জাতিক",
-   "category": "অর্থনীতি",
-   "created": "2026-12-13T20:39:04Z",
-   "urls": [
-    "https://www.prothomalo.com/world/middle-east/s680hetg3w",
-    "https://www.ittefaq.com.bd/826205/%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A7%9F%E0%A7%87-%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%87-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "88be3ca91c": {
-   "tokens": [
-    "12",
-    "অগ",
-    "বসতঘ",
-    "বহ",
-    "ভয়",
-    "ড়ল"
-   ],
-   "headline": "রাঙ্গামাটির কেরানী পাহাড়ে ভয়াবহ অগ্নিকাণ্ড, পুড়লো ১২ বসতঘর ও এক দোকান",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-13T20:39:04Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826200/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80-%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%A8"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "836af459f1": {
-   "tokens": [
-    "অব",
-    "আটক",
-    "ওয়",
-    "গর",
-    "ধভ",
-    "পথ",
-    "রত"
-   ],
-   "headline": "সীমান্তে অবৈধভাবে ভারতে যাওয়ার পথে ঘানার নাগরিক আটক",
-   "region": "আন্তর্জাতিক",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-13T20:39:04Z",
-   "urls": [
-    "https://timestodaybd.com/details/সীমান্তে-অবৈধভাবে-ভারতে-যাওয়ার-পথে-ঘানার-নাগরিক-আটক"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "7ff4e64f37": {
-   "tokens": [
-    "চড়",
-    "রল",
-    "লভ"
-   ],
-   "headline": "লাল কার্ড দেখে রেফারিকে চড় মারলেন ভালভার্দে",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "created": "2026-12-13T20:39:04Z",
-   "urls": [
-    "https://www.npbnews.com/sports-news/football/65549"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "5bdcbebec9": {
    "tokens": [
     "দন",
@@ -31254,6 +31190,18 @@
    "created": "2026-12-16T20:25:50Z",
    "urls": [
     "https://timestodaybd.com/details/মা-বাবাকে-দানের-টাকা-দেওয়া-যাবে-কি-ইসলামে-কী-বলা-হয়েছে"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "61297d5dd0": {
+   "tokens": [],
+   "headline": "বিদ্যুৎ বিভ্রাট",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-16T20:55:51Z",
+   "urls": [
+    "https://timestodaybd.com/details/বৃহস্পতিবার-টানা-৮-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যে-এলাকায়"
    ],
    "updates": [],
    "status": "seen"
