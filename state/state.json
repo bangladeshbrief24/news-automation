@@ -20020,7 +20020,7 @@
     }
    ],
    "created": "2026-12-16T04:07:24Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22409,7 +22409,7 @@
    "event_ref": "298666419e",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T11:58:13Z",
+   "wave_at": "2026-12-16T12:08:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22645,18 +22645,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T02:41:17Z",
-   "story": "f1706666c2",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনাম ও প্রথম অনুচ্ছেদে রায়ের দিন ১৪ জানুয়ারি ও বিচারকাজ শেষের কথা বলা হয়েছে, যা মূল সূত্রে নেই।"
-  },
-  {
-   "t": "2026-12-16T02:41:23Z",
-   "story": "f1706666c2",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং এতে 'আমলে গ্রহণ' বলা হয়েছে যা সূত্রে নেই। সূত্রে কেবল অভিযোগপত্র দেওয়ার কথা বলা হয়েছে।; খসড়ায় অনুচ্ছেদের সংখ্যা নির্দিষ্ট সীমার (৭-১১ অনুচ্ছেদ) চেয়ে বেশি রয়েছে।"
-  },
   {
    "t": "2026-12-16T02:41:24Z",
    "story": "f1706666c2",
@@ -24144,67 +24132,79 @@
    "story": "9f51009f18",
    "what": "মেইন পেজের পালা",
    "why": "উত্তর কোরিয়ার ক্ষেপণাস্ত্র → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T12:08:17Z",
+   "story": "9f51009f18",
+   "what": "মেইন পেজের পালা",
+   "why": "উত্তর কোরিয়ার ক্ষেপণাস্ত্র → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T12:14:36Z",
+   "story": "245e07da08",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T12:02:07Z",
+   "t": "2026-12-16T12:11:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:02:24Z",
+   "t": "2026-12-16T12:11:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:03:01Z",
+   "t": "2026-12-16T12:12:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:03:17Z",
+   "t": "2026-12-16T12:12:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:03:33Z",
+   "t": "2026-12-16T12:12:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:03:50Z",
+   "t": "2026-12-16T12:12:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:04:07Z",
+   "t": "2026-12-16T12:13:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:04:23Z",
+   "t": "2026-12-16T12:13:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:04:40Z",
+   "t": "2026-12-16T12:13:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:04:56Z",
+   "t": "2026-12-16T12:14:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:05:12Z",
+   "t": "2026-12-16T12:14:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:05:29Z",
+   "t": "2026-12-16T12:14:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:05:45Z",
+   "t": "2026-12-16T12:14:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:06:01Z",
+   "t": "2026-12-16T12:15:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T12:06:19Z",
+   "t": "2026-12-16T12:15:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24491,7 +24491,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T12:08:14Z",
+ "main_next_at": "2026-12-16T12:18:18Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
