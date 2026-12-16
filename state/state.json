@@ -18847,7 +18847,7 @@
     }
    ],
    "created": "2026-12-15T10:18:55Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -22133,7 +22133,7 @@
     }
    ],
    "created": "2026-12-15T19:59:12Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23216,7 +23216,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T03:12:21Z",
+   "wave_at": "2026-12-16T03:22:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23587,24 +23587,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-15T18:55:27Z",
-   "story": "4a5b910fa0",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় যুবক গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-15T18:58:57Z",
-   "story": "fb37addc52",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা fc7249f28b, মিল 0.44): শরীয়তপুরে নাশকতায় অর্থায়নের অভিযোগে সাবেক উপজেলা চেয়ারম্যান গ্রেপ্তার"
-  },
-  {
-   "t": "2026-12-15T18:58:57Z",
-   "story": "fb37addc52",
-   "what": "queued",
-   "why": "শরীয়তপুরে নাশকতায় অর্থায়নের অভিযোগে সাবেক উপজেলা চেয়ারম্যান গ্রেপ্তার | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-15T18:58:57Z",
    "story": "df12be3cf6",
@@ -25086,13 +25068,27 @@
    "story": "03b0421481",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-16T03:21:51Z",
+   "story": "f75098e8bd",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-16T03:22:23Z",
+   "story": "0373021f3f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-16T03:26:02Z",
+   "story": "8b2e3695ba",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-15T23:58:13Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-15T23:58:29Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25148,6 +25144,10 @@
   {
    "t": "2026-12-16T03:12:22Z",
    "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
+  },
+  {
+   "t": "2026-12-16T03:22:23Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25434,7 +25434,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T03:22:22Z",
+ "main_next_at": "2026-12-16T03:32:23Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
