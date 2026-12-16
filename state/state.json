@@ -7636,32 +7636,6 @@
   }
  },
  "stories": {
-  "bb3b8fb8c9": {
-   "id": "bb3b8fb8c9",
-   "event": "শৈত্যপ্রবাহ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/জেঁকে-বসেছে-শৈত্যপ্রবাহ-বেশি-শীত-যেসব-এলাকায়",
-     "title": "জেঁকে বসেছে শৈত্যপ্রবাহ, বেশি শীত যেসব এলাকায়",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f9c9e5bc-f78f-46d0-93b5-a2afe873eb1e-1wpdi6.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T23:41:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "142536e768": {
    "id": "142536e768",
    "event": "ডেঙ্গু রোগের নিয়ন্ত্রণে ব্যর্থতা",
@@ -18914,7 +18888,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T23:29:21Z",
+   "wave_at": "2026-12-16T23:39:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21034,12 +21008,6 @@
  "decisions": [
   {
    "t": "2026-12-16T11:55:24Z",
-   "story": "0190aefa67",
-   "what": "needs_review",
-   "why": "খুলনায় হামলা | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-16T11:55:24Z",
    "story": "18be87be7a",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা cd0e2cbaa6, মিল 0.42): আরব দেশগুলোর ভবিষ্যৎ"
@@ -22531,67 +22499,73 @@
    "story": "85a1a89b46",
    "what": "অনুমতির জন্য আটকানো",
    "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-16T23:39:25Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T23:32:16Z",
+   "t": "2026-12-16T23:43:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:32:41Z",
+   "t": "2026-12-16T23:44:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:33:09Z",
+   "t": "2026-12-16T23:44:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:33:49Z",
+   "t": "2026-12-16T23:44:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:34:41Z",
+   "t": "2026-12-16T23:44:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:34:57Z",
+   "t": "2026-12-16T23:45:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:35:14Z",
+   "t": "2026-12-16T23:45:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:35:30Z",
+   "t": "2026-12-16T23:45:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:35:47Z",
+   "t": "2026-12-16T23:46:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:36:04Z",
+   "t": "2026-12-16T23:46:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:36:20Z",
+   "t": "2026-12-16T23:46:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:36:37Z",
+   "t": "2026-12-16T23:46:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:36:54Z",
+   "t": "2026-12-16T23:47:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:37:10Z",
+   "t": "2026-12-16T23:47:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T23:37:27Z",
+   "t": "2026-12-16T23:47:45Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22879,7 +22853,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T23:39:22Z",
+ "main_next_at": "2026-12-16T23:49:26Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
