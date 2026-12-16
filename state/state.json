@@ -15915,7 +15915,7 @@
     }
    ],
    "created": "2026-12-16T04:07:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 4,
@@ -15943,7 +15943,7 @@
     }
    ],
    "created": "2026-12-16T04:07:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15969,7 +15969,7 @@
     }
    ],
    "created": "2026-12-16T04:07:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15995,7 +15995,7 @@
     }
    ],
    "created": "2026-12-16T04:07:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16049,7 +16049,7 @@
     }
    ],
    "created": "2026-12-16T04:07:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16136,7 +16136,7 @@
     }
    ],
    "created": "2026-12-16T04:07:24Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16165,7 +16165,7 @@
     }
    ],
    "created": "2026-12-16T04:07:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16714,7 +16714,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/opinion/column/u76u1zsuta",
      "title": "মালয়েশিয়ার দোরগোড়ায় মোসাদ কেন ঘাঁটি গেড়েছে?",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/k4lpksxw/uimage-76.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2Fk4lpksxw%2Fuimage-76.jpg?rect=0%2C66%2C920%2C483&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     },
     {
@@ -16722,7 +16722,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/national/505772",
      "title": "শিশু-কিশোরদের মেধা, জ্ঞান ও প্রযুক্তিতে দক্ষ হওয়ার আহ্বান প্রধানমন্ত্রীর শিশু-কিশোরদের শুধু পাঠ্যবইয়ের মধ্যে জ্ঞান সীমাবদ্ধ না রেখে বিজ্ঞান, আধুনিক প্রযুক্তি, গবেষণা ও উদ্ভাবনে এগিয়ে আসার আহ্বান জানিয়েছেন প্রধানমন্ত্রী...",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/prime-minister-20261216114338.jpg?cid=505772",
      "kind": "news"
     },
     {
@@ -19954,7 +19954,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T19:55:50Z",
+   "wave_at": "2026-12-16T20:05:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21778,12 +21778,6 @@
  "decisions": [
   {
    "t": "2026-12-16T09:54:31Z",
-   "story": "84e1ac1076",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা cc97de5e3a, মিল 0.83): আইপিএলে পাতিরানা"
-  },
-  {
-   "t": "2026-12-16T09:54:31Z",
    "story": "1888496f17",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা 044e7943ed, মিল 0.67): পাকিস্তানে সেনা নিহত"
@@ -23275,67 +23269,73 @@
    "story": "81778e82eb",
    "what": "মেইন পেজের পালা",
    "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-16T20:05:57Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T20:01:49Z",
+   "t": "2026-12-16T20:12:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:02:05Z",
+   "t": "2026-12-16T20:12:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:02:21Z",
+   "t": "2026-12-16T20:12:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:02:38Z",
+   "t": "2026-12-16T20:12:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:02:54Z",
+   "t": "2026-12-16T20:13:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:03:11Z",
+   "t": "2026-12-16T20:13:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:03:27Z",
+   "t": "2026-12-16T20:13:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:03:43Z",
+   "t": "2026-12-16T20:13:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:03:59Z",
+   "t": "2026-12-16T20:14:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:04:15Z",
+   "t": "2026-12-16T20:14:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:04:32Z",
+   "t": "2026-12-16T20:14:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:04:48Z",
+   "t": "2026-12-16T20:14:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:05:05Z",
+   "t": "2026-12-16T20:15:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:05:21Z",
+   "t": "2026-12-16T20:15:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T20:05:37Z",
+   "t": "2026-12-16T20:15:47Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23623,7 +23623,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T20:05:51Z",
+ "main_next_at": "2026-12-16T20:15:59Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
