@@ -19321,7 +19321,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-16T21:17:13Z",
+   "wave_at": "2026-12-16T21:27:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21334,12 +21334,6 @@
   {
    "t": "2026-12-16T10:54:27Z",
    "story": "74d34fae1d",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 9f360de2d5, মিল 0.42): মবের নতুন চেহারা"
-  },
-  {
-   "t": "2026-12-16T10:54:27Z",
-   "story": "74d34fae1d",
    "what": "queued",
    "why": "মবের নতুন চেহারা | সূত্র 1 | স্কোর 5"
   },
@@ -22830,67 +22824,73 @@
    "story": "534067a1e9",
    "what": "queued",
    "why": "কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ নেতা সুজন গ্রেফতার | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-16T21:27:28Z",
+   "story": "81778e82eb",
+   "what": "মেইন পেজের পালা",
+   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-16T21:22:49Z",
+   "t": "2026-12-16T21:32:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:23:05Z",
+   "t": "2026-12-16T21:32:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:23:22Z",
+   "t": "2026-12-16T21:32:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:23:38Z",
+   "t": "2026-12-16T21:32:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:23:54Z",
+   "t": "2026-12-16T21:33:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:24:11Z",
+   "t": "2026-12-16T21:33:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:24:27Z",
+   "t": "2026-12-16T21:33:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:24:43Z",
+   "t": "2026-12-16T21:33:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:25:00Z",
+   "t": "2026-12-16T21:34:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:25:17Z",
+   "t": "2026-12-16T21:34:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:25:33Z",
+   "t": "2026-12-16T21:34:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:25:49Z",
+   "t": "2026-12-16T21:35:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:26:21Z",
+   "t": "2026-12-16T21:35:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:26:38Z",
+   "t": "2026-12-16T21:35:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-16T21:26:54Z",
+   "t": "2026-12-16T21:35:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22929,7 +22929,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-16T18:26:20Z",
+  "llm": "2026-12-16T21:27:29Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -23178,7 +23178,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T21:27:14Z",
+ "main_next_at": "2026-12-16T21:37:30Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
