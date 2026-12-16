@@ -10383,284 +10383,6 @@
   }
  },
  "stories": {
-  "9a1d8e281b": {
-   "id": "9a1d8e281b",
-   "event": "মালদ্বীপের প্রেসিডেন্ট বাংলাদেশ সফর",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/508132/",
-     "title": "জাতীয় স্মৃতিসৌধে শ্রদ্ধা জানালেন মালদ্বীপের প্রেসিডেন্ট মুইজ্জু",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/505214",
-     "title": "প্রধানমন্ত্রীর কার্যালয়ে মালদ্বীপের প্রেসিডেন্ট বাংলাদেশ সফররত মালদ্বীপের প্রেসিডেন্ট মোহাম্মদ মুইজ্জু প্রধানমন্ত্রীর কার্যালয়ে পৌঁছেছেন। সোমবার (১৪ ডিসেম্বর) সকাল ১০টা ১২ মিনিটে রাজধানীর তেজগাঁওয়ে প্রধানমন্ত্রীর কার্যালয়ে...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T04:45:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "02f6aad484": {
-   "id": "02f6aad484",
-   "event": "জিম্মি উদ্ধার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/5t8ri7xv0e",
-     "title": "জিম্মি উদ্ধারে হাল ছাড়েননি বম নেতারা, সাড়া দিচ্ছে না কেএনএফ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-14/k1m3sv90/AUDIO-NEWS-THUMB-UP.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T04:45:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "0dd1d3c49b",
-   "event_link": "related"
-  },
-  "cae158a628": {
-   "id": "cae158a628",
-   "event": "শহীদ বুদ্ধিজীবী স্মৃতিসৌধে শ্রদ্ধা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/opinion/column/abxd54qm1r",
-     "title": "একাত্তরে বুদ্ধিজীবীদের কেন আলাদাভাবে লক্ষ্যবস্তু করা হয়েছিল",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-14/ylccvx5q/masuk-art-WhatsApp-Image-2026-12-13-at-4.49.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826230/%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A7%8D%E0%A6%A8-%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE",
-     "title": "শহীদ বুদ্ধিজীবী হত্যা নিয়ে প্রশ্ন তুললেন মির্জা আব্বাস",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T04:45:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "a670683c87": {
-   "id": "a670683c87",
-   "event": "ক্রিকেট খেলা",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/cricket/brs0ftnw73",
-     "title": "এবার আরেকটি বিশ্ব রেকর্ড সূর্যবংশীর",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-14/r21ar6qw/PTI11-19-2026-000347B-01797215953657K1261797215966554AHln63180257-e6b4-4743-896b-a4e42d638ed6Q6kv.webp",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/football/news-3990051",
-     "title": "গার্দিওলার ১৫ বছরের রেকর্ড ভাঙলেন মরিনহো",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T04:45:25Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "aa5700265e": {
-   "id": "aa5700265e",
-   "event": "চীনে ভূমিকম্প",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/china/075iv68xza",
-     "title": "চীনে ৫.৮ মাত্রার ভূমিকম্পে নিহত ৩৯",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-14/cmkyo1md/earthquake-China-1.avif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T04:45:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b48f08d3eb": {
-   "id": "b48f08d3eb",
-   "event": "ধরে নিয়ে হত্যা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "অপরাধ-আদালত",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/4wwy5svcrg",
-     "title": "ধরে নিয়ে হত্যা, লাশ বেঁধে রাখা হয় নদীতে",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T04:45:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b1c41ac6b1": {
-   "id": "b1c41ac6b1",
-   "event": "আর্সেনাল জয়ী",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826233/%E0%A7%AC-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%AA%E0%A6%B0-%E0%A6%85%E0%A6%AC%E0%A6%B6%E0%A7%87%E0%A6%B7%E0%A7%87-%E0%A6%9C%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%BE-%E0%A6%AA%E0%A7%87%E0%A6%B2-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%B2",
-     "title": "৬ ম্যাচ পর অবশেষে জয়ের দেখা পেল আর্সেনাল",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T04:45:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "7dff7054d3": {
-   "id": "7dff7054d3",
-   "event": "আগুন",
-   "region": "ঢাকা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826232/%E0%A6%9F%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%B2-%E0%A7%AE-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8",
-     "title": "টঙ্গীতে ফার্নিচার মার্কেটে আগুনে পুড়ল ৮ দোকান",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/505213",
-     "title": "মানিব্যাগে ৬৫১ হীরা, শাহজালালে ভারতীয় যাত্রী আটক হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে ভারত থেকে আসা এক যাত্রীর মানিব্যাগ থেকে ৬৫১টি হীরা উদ্ধার করেছে কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T04:45:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "4cabb85228": {
-   "id": "4cabb85228",
-   "event": "আন্তর্জাতিক ঘটনা",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "ittefaq",
-     "name": "ইত্তেফাক",
-     "url": "https://www.ittefaq.com.bd/826231/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80-%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87",
-     "title": "সৌদি আরবের রাজধানী রিয়াদে ড্রোন হামলা চালিয়েছে বিদ্রোহীরা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/football/news-3990046",
-     "title": "স্বপ্নবাজ অগ্রদূতদের গল্প: নারী ফুটবল একাডেমি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-14T04:45:25Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "8829dd74e8",
-   "event_link": "related"
-  },
   "a1f0f20b39": {
    "id": "a1f0f20b39",
    "event": "ফেসবুক ও অন্যান্য সোশ্যাল মিডিয়া হঠাৎ বিভ্রাট",
@@ -18803,7 +18525,8 @@
    },
    "held_at": "2026-12-16T02:41:24Z",
    "review_msg": 1582,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং এতে 'আমলে গ্রহণ' বলা হয়েছে যা সূত্রে নেই। সূত্রে কেবল অভিযোগপত্র দেওয়ার কথা বলা হয়েছে।; খসড়ায় অনুচ্ছেদের সংখ্যা নির্দিষ্ট সীমার (৭-১১ অনুচ্ছেদ) চেয়ে বেশি রয়েছে।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং এতে 'আমলে গ্রহণ' বলা হয়েছে যা সূত্রে নেই। সূত্রে কেবল অভিযোগপত্র দেওয়ার কথা বলা হয়েছে।; খসড়ায় অনুচ্ছেদের সংখ্যা নির্দিষ্ট সীমার (৭-১১ অনুচ্ছেদ) চেয়ে বেশি রয়েছে।",
+   "reminded": true
   },
   "8d976f8389": {
    "id": "8d976f8389",
@@ -19094,7 +18817,8 @@
    },
    "held_at": "2026-12-16T02:42:37Z",
    "review_msg": 1583,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দ সীমার মধ্যে নেই (খসড়া শিরোনাম ৬ শব্দ) এবং স্বাভাবিক শেষ-পদ ও কাঠামোর ব্যত্যয় ঘটেছে।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দ সীমার মধ্যে নেই (খসড়া শিরোনাম ৬ শব্দ) এবং স্বাভাবিক শেষ-পদ ও কাঠামোর ব্যত্যয় ঘটেছে।",
+   "reminded": true
   },
   "8d2ecb4e41": {
    "id": "8d2ecb4e41",
@@ -22746,7 +22470,7 @@
    "event_ref": "d384f520c2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-16T04:33:17Z",
+   "wave_at": "2026-12-16T04:43:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23631,12 +23355,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-16T00:01:09Z",
-   "story": "e7bce30015",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামটি ৭-১১ শব্দের মধ্যে হলেও শেষ‑পদটি অনুমোদিত ক্রিয়া‑শেষ নয়; \"হুমকি\" শব্দটি তালিকাভুক্ত শেষ‑পদের (যেমন \"হুমকি দেয়া\", \"হুমকি করা\") পরিবর্তে ব্যবহার করা হয়েছে।"
-  },
   {
    "t": "2026-12-16T00:03:14Z",
    "story": "e7bce30015",
@@ -25130,13 +24848,15 @@
    "story": "7ed5adbd28",
    "what": "queued",
    "why": "আইপিএল ছেড়ে পিএসএলে লিভিংস্টোন, ৯৭ কোটি টাকার প্রস্তাব করাচির | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-16T04:43:19Z",
+   "story": "0373021f3f",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশের অর্থনৈতিক অগ্রগতি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-16T01:32:37Z",
-   "m": "AI: write: empty draft"
-  },
   {
    "t": "2026-12-16T01:42:43Z",
    "m": "AI: write: empty draft"
@@ -25191,6 +24911,10 @@
   },
   {
    "t": "2026-12-16T04:33:18Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-16T04:43:20Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25477,7 +25201,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-16T04:43:18Z",
+ "main_next_at": "2026-12-16T04:53:20Z",
  "main_last_at": "2026-12-16T02:14:57Z",
  "regional": [],
  "regional_next_at": "2026-12-16T02:33:15Z",
