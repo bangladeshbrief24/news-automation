@@ -21464,7 +21464,7 @@
    "event_ref": "3a3c53797a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-17T10:01:27Z",
+   "wave_at": "2026-12-17T10:11:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21886,12 +21886,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T01:11:38Z",
-   "story": "8d10422db5",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে এবং হাইলাইটের নির্দেশনা অনুসরণ করা হয়নি।"
-  },
   {
    "t": "2026-12-17T01:11:41Z",
    "story": "8d10422db5",
@@ -23385,13 +23379,15 @@
    "story": "d16bd88b65",
    "what": "মেইন পেজের পালা",
    "why": "‘জাবি শিক্ষার্থীকে হত্যার পর ৩ দিন একই ফ্ল্যাটে ছিলেন রুমমেট’ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T10:11:37Z",
+   "story": "d16bd88b65",
+   "what": "মেইন পেজের পালা",
+   "why": "‘জাবি শিক্ষার্থীকে হত্যার পর ৩ দিন একই ফ্ল্যাটে ছিলেন রুমমেট’ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T07:39:24Z",
-   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
-  },
   {
    "t": "2026-12-17T07:49:36Z",
    "m": "AI: no provider with a key is configured"
@@ -23446,6 +23442,10 @@
   },
   {
    "t": "2026-12-17T10:01:27Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T10:11:39Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23735,7 +23735,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T10:11:27Z",
+ "main_next_at": "2026-12-17T10:21:39Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
