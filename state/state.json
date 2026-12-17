@@ -18583,7 +18583,7 @@
     }
    ],
    "created": "2026-12-17T09:51:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20946,7 +20946,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T16:00:11Z",
+   "wave_at": "2026-12-17T16:10:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21832,18 +21832,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-17T08:21:19Z",
-   "story": "b5e562bf82",
-   "what": "queued",
-   "why": "কেরানীগঞ্জে রাতের আঁধারে কৃষিজমির মাটি কাটা | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-17T08:21:19Z",
-   "story": "1542d96415",
-   "what": "queued",
-   "why": "নিলামের ঝুঁকিতে অনন্ত জলিলের কোম্পানি | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-17T08:21:19Z",
    "story": "8e3da3b236",
@@ -23331,67 +23319,79 @@
    "story": "fe22748199",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-17T16:05:59Z",
+   "story": "d16bd88b65",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-17T16:10:23Z",
+   "story": "17baf83efc",
+   "what": "মেইন পেজের পালা",
+   "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-17T16:01:18Z",
+   "t": "2026-12-17T16:12:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:01:35Z",
+   "t": "2026-12-17T16:12:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:01:51Z",
+   "t": "2026-12-17T16:12:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:02:08Z",
+   "t": "2026-12-17T16:12:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:02:24Z",
+   "t": "2026-12-17T16:13:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:02:41Z",
+   "t": "2026-12-17T16:13:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:02:57Z",
+   "t": "2026-12-17T16:13:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:03:13Z",
+   "t": "2026-12-17T16:13:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:03:30Z",
+   "t": "2026-12-17T16:14:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:03:47Z",
+   "t": "2026-12-17T16:14:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:04:05Z",
+   "t": "2026-12-17T16:14:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:04:21Z",
+   "t": "2026-12-17T16:15:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:04:38Z",
+   "t": "2026-12-17T16:15:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:04:54Z",
+   "t": "2026-12-17T16:15:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:05:11Z",
+   "t": "2026-12-17T16:15:51Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23688,7 +23688,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T16:10:12Z",
+ "main_next_at": "2026-12-17T16:20:24Z",
  "main_last_at": "2026-12-17T13:10:33Z",
  "regional": [],
  "regional_next_at": "2026-12-17T14:15:15Z",
