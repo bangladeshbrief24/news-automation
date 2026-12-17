@@ -3663,7 +3663,8 @@
   "https://timestodaybd.com/details/সিরিয়ায়-৪-শান্তিরক্ষী-নিহত-জাতিসংঘ-মহাসচিবের-শোক-প্রকাশ": "2026-12-16T23:26:25Z",
   "https://timestodaybd.com/details/চুরির-সময়-দেখে-ফেলায়-ভাতিজিকে-হত্যা-চাচা-চাচিসহ-গ্রেফতার-৩": "2026-12-16T23:56:37Z",
   "https://www.prothomalo.com/world/middle-east/aon69txnic": "2026-12-17T00:27:01Z",
-  "https://timestodaybd.com/details/মার্কিন-দূতাবাসে-চাকরির-সুযোগ-কর্মস্থল-ঢাকা": "2026-12-17T00:27:11Z"
+  "https://timestodaybd.com/details/মার্কিন-দূতাবাসে-চাকরির-সুযোগ-কর্মস্থল-ঢাকা": "2026-12-17T00:27:11Z",
+  "https://timestodaybd.com/details/আজ-রাজধানীর-যেসব-এলাকার-দোকানপাট-ও-মার্কেট-বন্ধ": "2026-12-17T00:56:54Z"
  },
  "candidates": {
   "9e73254b08": {
@@ -19780,7 +19781,7 @@
    "event_ref": "ebd800bd7b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-17T00:43:49Z",
+   "wave_at": "2026-12-17T00:54:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21211,6 +21212,34 @@
    "held_at": "2026-12-17T00:40:24Z",
    "review_msg": 1657,
    "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামে শব্দসংখ্যা ৭-১১ সীমার বাইরে রয়েছে এবং নির্দিষ্ট সূত্র-কাঠামো (স্থান + কে/কী + ঘটনা + ফলাফল) পুরোপুরি মেনে চলা হয়নি; খসড়ায় সূত্র বহির্ভূত তথ্য যেমন উচ্চপর্যায়ের তদন্তের নির্দেশ যোগ করা হয়েছে যা মূল উৎসে নেই; খসড়ার প্রথম অনুচ্ছেদে ৫ডব্লিউ১এইচ (5W1H) তথ্য যথাযথভাবে বিন্যস্ত হয়নি"
+  },
+  "18a5fc6089": {
+   "id": "18a5fc6089",
+   "event": "রাজধানীর বিভিন্ন এলাকার দোকানপাট ও মার্কেট বন্ধ থাকা",
+   "region": "ঢাকা বিভাগ",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/আজ-রাজধানীর-যেসব-এলাকার-দোকানপাট-ও-মার্কেট-বন্ধ",
+     "title": "আজ রাজধানীর যেসব এলাকার দোকানপাট ও মার্কেট বন্ধ",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/d3651e7e-fb55-4b70-99bb-86e9e765da34-puB58q.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T00:57:00Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "bea0db6daa",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21353,8 +21382,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-17",
-   "req": 57,
-   "tok": 134436,
+   "req": 59,
+   "tok": 138936,
    "cool_until": null
   },
   "cloudflare-gptoss-120b": {
@@ -21388,7 +21417,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-17T00:26:34Z",
+ "last_scan": "2026-12-17T00:56:38Z",
  "last_global_post": "2026-12-17T00:27:53Z",
  "pending_msgs": {
   "151": {
@@ -21442,24 +21471,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-16T14:01:50Z",
-   "story": "9f51009f18",
-   "what": "মেইন পেজের পালা",
-   "why": "উত্তর কোরিয়ার ক্ষেপণাস্ত্র → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-16T14:11:54Z",
-   "story": "9f51009f18",
-   "what": "মেইন পেজের পালা",
-   "why": "উত্তর কোরিয়ার ক্ষেপণাস্ত্র → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-16T14:22:05Z",
-   "story": "9f51009f18",
-   "what": "মেইন পেজের পালা",
-   "why": "উত্তর কোরিয়ার ক্ষেপণাস্ত্র → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-16T14:25:03Z",
    "story": "2d20ecb010",
@@ -22941,13 +22952,27 @@
    "story": "f2c0c32438",
    "what": "মেইন পেজের পালা",
    "why": "মিছিলের প্রস্তুতি নিচ্ছিল কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগ, পুলিশ যাওয়ার পর হামলা, ককটেল বিস্ফোরণ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T00:54:01Z",
+   "story": "f2c0c32438",
+   "what": "মেইন পেজের পালা",
+   "why": "মিছিলের প্রস্তুতি নিচ্ছিল কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগ, পুলিশ যাওয়ার পর হামলা, ককটেল বিস্ফোরণ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T00:57:00Z",
+   "story": "18a5fc6089",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা bea0db6daa, মিল 0.42): রাজধানীর বিভিন্ন এলাকার দোকানপাট ও মার্কেট বন্ধ থাকা"
+  },
+  {
+   "t": "2026-12-17T00:57:00Z",
+   "story": "18a5fc6089",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): রাজধানীর বিভিন্ন এলাকার দোকানপাট ও মার্কেট বন্ধ থাকা"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-16T23:55:49Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-16T23:56:06Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23003,6 +23028,10 @@
   {
    "t": "2026-12-17T00:43:50Z",
    "m": "AI: write: empty draft"
+  },
+  {
+   "t": "2026-12-17T00:54:02Z",
+   "m": "AI: write: empty draft"
   }
  ],
  "source_feeds": {
@@ -23034,7 +23063,8 @@
    "homepage": true,
    "retry_at": "2026-12-17T19:55:46Z"
   },
-  "purbanchal": "https://purbanchal.com/feed/"
+  "purbanchal": "https://purbanchal.com/feed/",
+  "khulnagazette": "https://khulnagazette.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -23290,7 +23320,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T00:53:51Z",
+ "main_next_at": "2026-12-17T01:04:02Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
