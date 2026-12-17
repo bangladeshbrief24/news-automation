@@ -3249,7 +3249,9 @@
   "https://timestodaybd.com/details/প্রথম-বিদেশ-সফরে-আমিরাতে-ইসরায়েলি-পররাষ্ট্রমন্ত্রী": "2026-12-17T20:26:55Z",
   "https://www.npbnews.com/political-news/awami-league/66258": "2026-12-17T20:26:56Z",
   "https://www.prothomalo.com/bangladesh/capital/liyoqbx5eq": "2026-12-17T20:56:58Z",
-  "https://www.prothomalo.com/bangladesh/crime/l1oryihnt1": "2026-12-17T20:56:58Z"
+  "https://www.prothomalo.com/bangladesh/crime/l1oryihnt1": "2026-12-17T20:56:58Z",
+  "https://khulnagazette.com/khulnanchal/508799/": "2026-12-17T21:26:59Z",
+  "https://timestodaybd.com/details/ফিলিস্তিনের-পশ্চিম-তীরের-মসজিদে-ইসরায়েলি-সেটেলারদের-হামলা": "2026-12-17T21:27:13Z"
  },
  "candidates": {
   "ae7adac420": {
@@ -14764,7 +14766,7 @@
     }
    ],
    "created": "2026-12-17T05:20:20Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -14858,7 +14860,7 @@
     }
    ],
    "created": "2026-12-17T05:20:20Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -14886,7 +14888,7 @@
     }
    ],
    "created": "2026-12-17T05:20:20Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21199,11 +21201,63 @@
    "event_ref": "1731e3e48b",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-17T21:13:39Z",
+   "wave_at": "2026-12-17T21:23:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
    "planned_pages": []
+  },
+  "c5a59712a6": {
+   "id": "c5a59712a6",
+   "event": "Piattaforme Casino in Italia: Cos’è una Casino Costruita e Come Giocare",
+   "region": "আন্তর্জাতিক",
+   "category": "প্রযুক্তি",
+   "business": false,
+   "score": 3,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khulnanchal/508799/",
+     "title": "Piattaforme Casino in Italia: Cos’è una Casino Costruita e Come Giocare",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T21:27:18Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "a5ead1e7f8": {
+   "id": "a5ead1e7f8",
+   "event": "ফিলিস্তিনের পশ্চিম তীরের মসজিদে ইসরায়েলি সেটেলারদের হামলা",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ফিলিস্তিনের-পশ্চিম-তীরের-মসজিদে-ইসরায়েলি-সেটেলারদের-হামলা",
+     "title": "ফিলিস্তিনের পশ্চিম তীরের মসজিদে ইসরায়েলি সেটেলারদের হামলা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/33d3cb45-5a43-4ab9-a746-474f837e82bc-xmEmm9.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T21:27:18Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21322,8 +21376,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-17",
-   "req": 39,
-   "tok": 177464,
+   "req": 40,
+   "tok": 180967,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21381,7 +21435,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-17T20:56:44Z",
+ "last_scan": "2026-12-17T21:26:58Z",
  "last_global_post": "2026-12-17T20:01:08Z",
  "pending_msgs": {
   "151": {
@@ -21439,24 +21493,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T12:52:30Z",
-   "story": "fd1d738aea",
-   "what": "queued",
-   "why": "ইউরোপের অভিবাসন-বৈপরীত্য ও বাংলাদেশের তাৎপর্য | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-17T12:52:30Z",
-   "story": "a2d2edbf00",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6c0a52be1a, মিল 0.42): রোকেয়ার চেতনা ও সমতার প্রেরণা ৯ ডিসেম্বর"
-  },
-  {
-   "t": "2026-12-17T12:52:30Z",
-   "story": "a2d2edbf00",
-   "what": "queued",
-   "why": "রোকেয়ার চেতনা ও সমতার প্রেরণা ৯ ডিসেম্বর | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-17T12:52:30Z",
    "story": "a9d18655ca",
@@ -22938,13 +22974,27 @@
    "story": "3f0beb3a4a",
    "what": "মেইন পেজের পালা",
    "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T21:23:50Z",
+   "story": "3f0beb3a4a",
+   "what": "মেইন পেজের পালা",
+   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T21:27:18Z",
+   "story": "c5a59712a6",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): Piattaforme Casino in Italia: Cos’è una Casino Costruita e Come Giocare"
+  },
+  {
+   "t": "2026-12-17T21:27:18Z",
+   "story": "a5ead1e7f8",
+   "what": "queued",
+   "why": "ফিলিস্তিনের পশ্চিম তীরের মসজিদে ইসরায়েলি সেটেলারদের হামলা | সূত্র 1 | স্কোর 7"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T17:52:00Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T18:02:07Z",
    "m": "AI: no provider with a key is configured"
@@ -22999,6 +23049,10 @@
   },
   {
    "t": "2026-12-17T21:13:39Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T21:23:51Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23297,7 +23351,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T21:23:39Z",
+ "main_next_at": "2026-12-17T21:33:51Z",
  "main_last_at": "2026-12-17T19:43:38Z",
  "regional": [],
  "regional_next_at": "2026-12-17T20:07:46Z",
@@ -23307,140 +23361,6 @@
   "expired": 1
  },
  "events": {
-  "87c0704398": {
-   "tokens": [
-    "আদ",
-    "রক",
-    "রণই",
-    "রদ",
-    "হব"
-   ],
-   "headline": "বুদ্ধিজীবীদের আদর্শ ধারণই হবে প্রকৃত শ্রদ্ধা",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "created": "2026-12-14T20:59:01Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/qhxh2obc4l"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "2c34c44f8a": {
-   "tokens": [
-    "জধ",
-    "লপ",
-    "লব",
-    "লর",
-    "সদস",
-    "হত"
-   ],
-   "headline": "রাজধানীতে তেলবাহী লরির ধাক্কায় পুলিশ সদস্য ও বাসের চাপায় হেলপার নিহত",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-14T20:59:01Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/0lkud038eo"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6fca034d99": {
-   "tokens": [
-    "71",
-    "এখন",
-    "জনগণ",
-    "বস",
-    "শক"
-   ],
-   "headline": "’৭১-এর শকুনেরা এখনো জনগণের ওপর হিংস্র থাবা বসাচ্ছে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-14T20:59:01Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/dd9jmsg759"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ac60cdf2c3": {
-   "tokens": [
-    "উৎপ",
-    "ওষ",
-    "ঔষধ",
-    "দন",
-    "নকল",
-    "পদক",
-    "সম",
-    "সরক"
-   ],
-   "headline": "নকল ও ভেজাল ওষুধ উৎপাদন ঠেকাতে সরকারের পদক্ষেপ চায় ঔষধ শিল্প সমিতি",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "created": "2026-12-14T20:59:01Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/f2jlxf9c76",
-    "https://www.prothomalo.com/entertainment/ott/bnace38dyw",
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3990511"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "e0741c6f46": {
-   "tokens": [
-    "করল",
-    "গঙ",
-    "নব",
-    "পদ",
-    "পড়ব",
-    "রত",
-    "য়ন"
-   ],
-   "headline": "গঙ্গার পানি চুক্তি নবায়ন না করলে ভারতও বিপদে পড়বে",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "created": "2026-12-14T20:59:01Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826393/%E0%A6%97%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A6%A8-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A6%93-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A7%9C%E0%A6%AC%E0%A7%87"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "35135b9e03": {
-   "tokens": [
-    "কব",
-    "তর",
-    "রমণ",
-    "সত"
-   ],
-   "headline": "বাংলাদেশের ৩ জেলায় ভ্রমণে সতর্কবার্তা দিল যুক্তরাজ্য",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "created": "2026-12-14T20:59:01Z",
-   "urls": [
-    "https://timestodaybd.com/details/বাংলাদেশের-৩-জেলায়-ভ্রমণে-সতর্কবার্তা-দিল-যুক্তরাজ্য",
-    "https://www.ittefaq.com.bd/826417/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "95c72c5edd": {
-   "tokens": [
-    "এস",
-    "রত",
-    "য়র"
-   ],
-   "headline": "‘ভারত থেকে সংবাদ এসেছে’ শুনেই বিজিবির সাথে পাহাড়ায় স্থানীয়রা",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "created": "2026-12-14T20:59:01Z",
-   "urls": [
-    "https://timestodaybd.com/details/‘ভারত-থেকে-সংবাদ-এসেছে’-শুনেই-বিজিবির-সাথে-পাহাড়ায়-স্থানীয়রা",
-    "https://bangla.thedailystar.net/news/bangladesh/news-3990561",
-    "https://www.prothomalo.com/bangladesh/district/0jtrl3qpn3"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "9766179aeb": {
    "tokens": [
     "999",
@@ -32687,6 +32607,24 @@
    "created": "2026-12-17T20:57:09Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/crime/l1oryihnt1"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "a5ead1e7f8": {
+   "tokens": [
+    "ইস",
+    "পশ",
+    "মল",
+    "মসজ",
+    "রদ"
+   ],
+   "headline": "ফিলিস্তিনের পশ্চিম তীরের মসজিদে ইসরায়েলি সেটেলারদের হামলা",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-17T21:27:18Z",
+   "urls": [
+    "https://timestodaybd.com/details/ফিলিস্তিনের-পশ্চিম-তীরের-মসজিদে-ইসরায়েলি-সেটেলারদের-হামলা"
    ],
    "updates": [],
    "status": "seen"
