@@ -20443,7 +20443,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T17:01:06Z",
+   "wave_at": "2026-12-17T17:11:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21837,12 +21837,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-17T09:51:48Z",
-   "story": "c792ae5df1",
-   "what": "queued",
-   "why": "জিম্মি বিজিবি সদস্যের ভিডিও বার্তা দেখে স্ত্রীর আকুতি, ‘স্বামীকে ফেরত চাই’ | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-17T09:51:48Z",
    "story": "b5edf70fa4",
@@ -23336,13 +23330,15 @@
    "story": "17baf83efc",
    "what": "মেইন পেজের পালা",
    "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T17:11:14Z",
+   "story": "17baf83efc",
+   "what": "মেইন পেজের পালা",
+   "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T16:36:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T16:37:14Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23397,6 +23393,10 @@
   },
   {
    "t": "2026-12-17T17:01:10Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T17:11:16Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23693,7 +23693,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T17:11:10Z",
+ "main_next_at": "2026-12-17T17:21:16Z",
  "main_last_at": "2026-12-17T13:10:33Z",
  "regional": [],
  "regional_next_at": "2026-12-17T14:15:15Z",
