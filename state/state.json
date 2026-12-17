@@ -16616,7 +16616,8 @@
    "review_reason": "সংবেদনশীল: হত্যা",
    "held_at": "2026-12-16T23:34:24Z",
    "review_msg": 1638,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "8bd753275b": {
    "id": "8bd753275b",
@@ -19421,7 +19422,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T01:28:00Z",
+   "wave_at": "2026-12-17T01:38:15Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21738,12 +21739,6 @@
  "decisions": [
   {
    "t": "2026-12-16T15:55:15Z",
-   "story": "8b65f67ad1",
-   "what": "queued",
-   "why": "নিষিদ্ধ আ.লীগ নেত্রী নীনা গাজী গ্রেফতার | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-16T15:55:15Z",
    "story": "378359285b",
    "what": "queued",
    "why": "২৫২ যাত্রী নিয়ে থার্ড টার্মিনাল থেকে ছেড়ে গেল প্রথম ফ্লাইট | সূত্র 1 | স্কোর 4"
@@ -23235,13 +23230,15 @@
    "story": "a84861b648",
    "what": "মেইন পেজের পালা",
    "why": "ভারতের মদদে নাশকতা ও আধিপত্যবাদ রুখে দেওয়ার হুঁশিয়ারি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T01:38:15Z",
+   "story": "a84861b648",
+   "what": "মেইন পেজের পালা",
+   "why": "ভারতের মদদে নাশকতা ও আধিপত্যবাদ রুখে দেওয়ার হুঁশিয়ারি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-16T23:57:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-16T23:57:17Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23296,6 +23293,10 @@
   },
   {
    "t": "2026-12-17T01:28:00Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T01:38:17Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23585,7 +23586,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T01:38:00Z",
+ "main_next_at": "2026-12-17T01:48:17Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
