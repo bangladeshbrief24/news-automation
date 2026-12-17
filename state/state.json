@@ -21187,7 +21187,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/crime/l1oryihnt1",
      "title": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/89g6yqhn/Morpur-Arrest-01.jpeg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2F89g6yqhn%2FMorpur-Arrest-01.jpeg?rect=0%2C121%2C1085%2C570&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -21197,7 +21197,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "1731e3e48b",
-   "event_link": "update"
+   "event_link": "update",
+   "wave": false,
+   "wave_at": "2026-12-17T21:03:27Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   }
  },
  "pages": {
@@ -21433,12 +21439,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T12:52:30Z",
-   "story": "6341e51336",
-   "what": "queued",
-   "why": "ওয়ালটনের প্রতিষ্ঠাতা চেয়ারম্যানের মৃত্যুবার্ষিকী | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-17T12:52:30Z",
    "story": "da4d3ee82f",
@@ -22932,13 +22932,15 @@
    "story": "3f0beb3a4a",
    "what": "queued",
    "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-17T21:03:27Z",
+   "story": "3f0beb3a4a",
+   "what": "মেইন পেজের পালা",
+   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T17:31:33Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T17:41:47Z",
    "m": "AI: no provider with a key is configured"
@@ -22993,6 +22995,10 @@
   },
   {
    "t": "2026-12-17T20:53:19Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T21:03:27Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23291,7 +23297,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T21:03:19Z",
+ "main_next_at": "2026-12-17T21:13:27Z",
  "main_last_at": "2026-12-17T19:43:38Z",
  "regional": [],
  "regional_next_at": "2026-12-17T20:07:46Z",
