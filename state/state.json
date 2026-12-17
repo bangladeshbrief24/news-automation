@@ -18954,7 +18954,7 @@
     }
    ],
    "created": "2026-12-17T15:23:54Z",
-   "status": "approved",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -23244,28 +23244,10 @@
  },
  "main_next_at": "2026-12-17T20:21:59Z",
  "main_last_at": "2026-12-17T19:43:38Z",
- "regional": [
-  {
-   "id": "j59",
-   "sid": "17baf83efc",
-   "headline": "খুলনা বিভাগে ই-বেইলবন্ড সিস্টেমের উদ্বোধন, ৬ জেলা",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_18.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-17T19:43:38Z",
-   "last_at": "2026-12-17T20:01:08Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-17T20:07:46Z",
  "regional_stats": {
-  "done": 57,
+  "done": 58,
   "failed": 0,
   "expired": 1
  },
@@ -33117,16 +33099,6 @@
  "seq_job": 59,
  "regional_recent": [
   {
-   "id": "j44",
-   "sid": "052eda142c",
-   "status": "complete",
-   "done": [
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-14T02:35:31Z"
-  },
-  {
    "id": "j45",
    "sid": "9bdcacceb2",
    "status": "expired",
@@ -33284,6 +33256,17 @@
    ],
    "failed": [],
    "t": "2026-12-17T14:15:28Z"
+  },
+  {
+   "id": "j59",
+   "sid": "17baf83efc",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-17T20:07:59Z"
   }
  ]
 }
