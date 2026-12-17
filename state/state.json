@@ -21548,7 +21548,7 @@
    "event_ref": "80dd8d1759",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-17T11:22:23Z",
+   "wave_at": "2026-12-17T11:32:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22362,12 +22362,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T02:57:20Z",
-   "story": "fe5b252fed",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 155d2f83b6, মিল 0.67): সিরিয়ায় ইসরায়েলের ভয়াবহ হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত"
-  },
   {
    "t": "2026-12-17T02:57:20Z",
    "story": "c05b734120",
@@ -23861,13 +23855,15 @@
    "story": "cb39b787fe",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T11:32:34Z",
+   "story": "cb39b787fe",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T09:00:36Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T09:10:40Z",
    "m": "AI: no provider with a key is configured"
@@ -23922,6 +23918,10 @@
   },
   {
    "t": "2026-12-17T11:22:23Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T11:32:34Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24211,7 +24211,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T11:32:23Z",
+ "main_next_at": "2026-12-17T11:42:34Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
