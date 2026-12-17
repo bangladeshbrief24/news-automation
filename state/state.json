@@ -21572,7 +21572,7 @@
    "event_ref": "80dd8d1759",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-17T12:03:05Z",
+   "wave_at": "2026-12-17T12:13:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22492,12 +22492,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T02:57:20Z",
-   "story": "cb5623f6b4",
-   "what": "queued",
-   "why": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-17T02:57:20Z",
    "story": "6531e91cdb",
@@ -23991,13 +23985,15 @@
    "story": "cb39b787fe",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T12:13:14Z",
+   "story": "cb39b787fe",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T09:41:05Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T09:51:15Z",
    "m": "AI: no provider with a key is configured"
@@ -24052,6 +24048,10 @@
   },
   {
    "t": "2026-12-17T12:03:05Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T12:13:15Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24341,7 +24341,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T12:13:05Z",
+ "main_next_at": "2026-12-17T12:23:15Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
