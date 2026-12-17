@@ -19259,7 +19259,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T19:02:40Z",
+   "wave_at": "2026-12-17T19:12:41Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21389,12 +21389,6 @@
  "decisions": [
   {
    "t": "2026-12-17T10:52:02Z",
-   "story": "ee4c1b106d",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা e4f182b235, মিল 0.75): দ্য ডেইলি স্টার বাংলা বিভিন্ন সংবাদ"
-  },
-  {
-   "t": "2026-12-17T10:52:02Z",
    "story": "db6316b17b",
    "what": "queued",
    "why": "প্রতিরক্ষা সরঞ্জাম ও প্রযুক্তি বিনিময়ে বাংলাদেশ-তুরস্ক সহযোগিতা | সূত্র 1 | স্কোর 7"
@@ -22886,13 +22880,15 @@
    "story": "17baf83efc",
    "what": "মেইন পেজের পালা",
    "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T19:12:41Z",
+   "story": "17baf83efc",
+   "what": "মেইন পেজের পালা",
+   "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T16:40:56Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T16:51:05Z",
    "m": "AI: no provider with a key is configured"
@@ -22947,6 +22943,10 @@
   },
   {
    "t": "2026-12-17T19:02:41Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T19:12:41Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23243,7 +23243,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T19:12:41Z",
+ "main_next_at": "2026-12-17T19:22:41Z",
  "main_last_at": "2026-12-17T13:10:33Z",
  "regional": [],
  "regional_next_at": "2026-12-17T14:15:15Z",
