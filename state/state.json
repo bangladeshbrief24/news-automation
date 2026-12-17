@@ -21929,7 +21929,7 @@
    "event_ref": "80dd8d1759",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-17T11:02:03Z",
+   "wave_at": "2026-12-17T11:12:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22411,12 +22411,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T02:19:14Z",
-   "story": "8d0e831e50",
-   "what": "মেইন পেজের পালা",
-   "why": "অস্ট্রেলিয়া স্বর্ণের প্রায় অর্ধেক বিক্রি করেছে → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-17T02:27:06Z",
    "story": "b7d99478f6",
@@ -23910,13 +23904,15 @@
    "story": "cb39b787fe",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T11:12:13Z",
+   "story": "cb39b787fe",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T08:40:10Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T08:50:20Z",
    "m": "AI: no provider with a key is configured"
@@ -23971,6 +23967,10 @@
   },
   {
    "t": "2026-12-17T11:02:04Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T11:12:13Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24260,7 +24260,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T11:12:04Z",
+ "main_next_at": "2026-12-17T11:22:13Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
