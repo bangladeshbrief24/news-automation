@@ -17404,7 +17404,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T13:57:20Z",
+   "wave_at": "2026-12-17T14:08:42Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -18347,7 +18347,8 @@
     "rajshahi",
     "sylhet",
     "barisal",
-    "chattogram"
+    "chattogram",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_312.html",
    "n_sources": 1,
@@ -18410,7 +18411,8 @@
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122151883652737459",
     "sylhet": "https://www.facebook.com/122135171912812234/posts/122136526634812234",
     "barisal": "https://www.facebook.com/122140620662736288/posts/122142365618736288",
-    "chattogram": "https://www.facebook.com/122140608776789099/posts/122142272258789099"
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122142272258789099",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122139223346883930"
    },
    "ig": {
     "main": "ok"
@@ -21574,7 +21576,7 @@
    "day": "2026-12-17",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-17T14:08:25Z"
+   "cool_until": "2026-12-17T14:14:32Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -21608,8 +21610,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-17",
-   "req": 14,
-   "tok": 18946,
+   "req": 15,
+   "tok": 20303,
    "cool_until": null
   },
   "cohere-command": {
@@ -21620,7 +21622,7 @@
   }
  },
  "last_scan": "2026-12-17T13:52:37Z",
- "last_global_post": "2026-12-17T14:03:39Z",
+ "last_global_post": "2026-12-17T14:09:45Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -21673,24 +21675,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-17T05:42:00Z",
-   "story": "e44939714d",
-   "what": "মেইন পেজের পালা",
-   "why": "৯৯১ গোলের মাইলফলকে রোনালদো, ছুঁলেন হেডে সর্বোচ্চ গোলের বিশ্বরেকর্ড → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-17T05:50:34Z",
-   "story": "381a196b40",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 1f4d6d9b32, মিল 0.39): কুয়েটে তিন দিনব্যাপী আন্তর্জাতিক সম্মেলন শুরু"
-  },
-  {
-   "t": "2026-12-17T05:50:34Z",
-   "story": "381a196b40",
-   "what": "queued",
-   "why": "কুয়েটে তিন দিনব্যাপী আন্তর্জাতিক সম্মেলন শুরু | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-17T05:50:34Z",
    "story": "8df3ab8032",
@@ -23172,13 +23156,27 @@
    "story": "ce232bfba1",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_312.html"
+  },
+  {
+   "t": "2026-12-17T14:08:42Z",
+   "story": "1a6dc464b1",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদি আরবে বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T14:09:33Z",
+   "story": "ce232bfba1",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-17T14:09:43Z",
+   "story": "ce232bfba1",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_312.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T13:37:10Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T13:37:27Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23234,6 +23232,10 @@
   {
    "t": "2026-12-17T13:58:38Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-17T14:08:43Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23512,7 +23514,8 @@
    "যুক্তরাষ্ট্রে নরেন্দ্র মোদির নির্বাচনে সমর্থনের ঘোষণা ট্রাম্পের",
    "ফেনীর কয়েকটি এলাকায় টানা আট ঘণ্টা বিদ্যুৎ বন্ধ",
    "লবণচরায় মাদক বিরোধে ২২ বছরী কলেজছাত্র গুলিবিদ্ধ",
-   "সাতক্ষীরে এমপি আব্দুল খালেক র‍্যালি উদ্বোধন করেন"
+   "সাতক্ষীরে এমপি আব্দুল খালেক র‍্যালি উদ্বোধন করেন",
+   "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -23528,7 +23531,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T14:08:38Z",
+ "main_next_at": "2026-12-17T14:18:43Z",
  "main_last_at": "2026-12-17T13:10:33Z",
  "regional": [
   {
@@ -23536,29 +23539,25 @@
    "sid": "ce232bfba1",
    "headline": "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_312.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
     "khulna",
     "dhaka",
     "rajshahi",
     "sylhet",
     "barisal",
-    "chattogram"
+    "chattogram",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-17T13:10:33Z",
-   "last_at": "2026-12-17T14:03:39Z",
+   "last_at": "2026-12-17T14:09:45Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-17T14:09:31Z",
+ "regional_next_at": "2026-12-17T14:15:15Z",
  "regional_stats": {
   "done": 56,
   "failed": 0,
