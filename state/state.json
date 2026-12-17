@@ -18985,7 +18985,8 @@
    },
    "held_at": "2026-12-17T13:05:47Z",
    "review_msg": 1736,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে ঘটনার ফলাফল (যেমন “হত্যা”) অন্তর্ভুক্ত নেই, যা শিরোনাম নীতিমালার প্রয়োজনীয়তা লঙ্ঘন করে"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে ঘটনার ফলাফল (যেমন “হত্যা”) অন্তর্ভুক্ত নেই, যা শিরোনাম নীতিমালার প্রয়োজনীয়তা লঙ্ঘন করে",
+   "reminded": true
   },
   "bb1472dc28": {
    "id": "bb1472dc28",
@@ -21168,7 +21169,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T14:59:18Z",
+   "wave_at": "2026-12-17T15:09:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21510,12 +21511,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-17T06:52:43Z",
-   "story": "93f0a7273c",
-   "what": "মেইন পেজের পালা",
-   "why": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T07:02:54Z",
    "story": "93f0a7273c",
@@ -23009,67 +23004,73 @@
    "story": "8333566d07",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে আবহাওয়া ও প্রবাসীর উন্নয়নের অবদান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T15:09:28Z",
+   "story": "8333566d07",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে আবহাওয়া ও প্রবাসীর উন্নয়নের অবদান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-17T15:01:35Z",
+   "t": "2026-12-17T15:10:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:01:52Z",
+   "t": "2026-12-17T15:11:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:02:09Z",
+   "t": "2026-12-17T15:11:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:02:25Z",
+   "t": "2026-12-17T15:11:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:02:41Z",
+   "t": "2026-12-17T15:11:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:02:59Z",
+   "t": "2026-12-17T15:12:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:03:15Z",
+   "t": "2026-12-17T15:12:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:03:32Z",
+   "t": "2026-12-17T15:12:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:03:48Z",
+   "t": "2026-12-17T15:13:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:04:07Z",
+   "t": "2026-12-17T15:13:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:04:23Z",
+   "t": "2026-12-17T15:13:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:04:39Z",
+   "t": "2026-12-17T15:13:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:04:56Z",
+   "t": "2026-12-17T15:14:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:05:12Z",
+   "t": "2026-12-17T15:14:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:05:28Z",
+   "t": "2026-12-17T15:14:41Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23366,7 +23367,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T15:09:19Z",
+ "main_next_at": "2026-12-17T15:19:29Z",
  "main_last_at": "2026-12-17T13:10:33Z",
  "regional": [],
  "regional_next_at": "2026-12-17T14:15:15Z",
