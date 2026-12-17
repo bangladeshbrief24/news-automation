@@ -3176,7 +3176,22 @@
   "https://www.dhakapost.com/country/506125": "2026-12-17T16:23:21Z",
   "https://timestodaybd.com/details/ইরানে-স্কুলে-হামলার-প্রতিবাদে-মার্কিন-বিমানবাহিনী-ছাড়লেন-পাইলট": "2026-12-17T16:23:22Z",
   "https://timestodaybd.com/details/শুক্রবার-টানা-১০-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়": "2026-12-17T16:23:22Z",
-  "https://timestodaybd.com/details/আলীগের-থানা-ঘেরাও-কর্মসূচিতে-বাধা-যৌথবাহিনীর-সংঘর্ষ-ককটেল-বিস্ফোরণ": "2026-12-17T16:23:22Z"
+  "https://timestodaybd.com/details/আলীগের-থানা-ঘেরাও-কর্মসূচিতে-বাধা-যৌথবাহিনীর-সংঘর্ষ-ককটেল-বিস্ফোরণ": "2026-12-17T16:23:22Z",
+  "https://khulnagazette.com/international/508777/": "2026-12-17T16:53:13Z",
+  "https://khulnagazette.com/bangladesh/508778/": "2026-12-17T16:53:13Z",
+  "https://khulnagazette.com/international/508774/": "2026-12-17T16:53:13Z",
+  "https://www.prothomalo.com/bangladesh/5noq0adxl0": "2026-12-17T16:53:15Z",
+  "https://www.prothomalo.com/video/entertainment/dqg4x0ozt0": "2026-12-17T16:53:15Z",
+  "https://www.prothomalo.com/world/europe/p6wd6c831g": "2026-12-17T16:53:15Z",
+  "https://www.prothomalo.com/video/bangladesh/bfepn7fnpc": "2026-12-17T16:53:15Z",
+  "https://www.prothomalo.com/video/bangladesh/t0funl23de": "2026-12-17T16:53:15Z",
+  "https://www.prothomalo.com/video/business/ckhy9bs5h1": "2026-12-17T16:53:15Z",
+  "https://www.prothomalo.com/bangladesh/district/a0003cshx4": "2026-12-17T16:53:15Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3991096": "2026-12-17T16:53:21Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3991101": "2026-12-17T16:53:21Z",
+  "https://timestodaybd.com/details/বিদেশে-কার্ডের-মাধ্যমে-লাফিয়ে-বাড়ছে-খরচের-পরিমাণ": "2026-12-17T16:53:28Z",
+  "https://timestodaybd.com/details/জাজিরায়-নিষিদ্ধ-আলীগের-সাথে-সংঘর্ষে-ওসিসহ-আহত-অন্তত-১০": "2026-12-17T16:53:28Z",
+  "https://timestodaybd.com/details/চ্যানেল-আইয়ের-ঘরে-এবিজি-মিডিয়া-কাপের-শিরোপা-সেরা-মাল্টিমিডিয়া-কন্টেন্টের-পুরস্কার-পেলেন-টাইমস-টুডের-ইমরান-হক": "2026-12-17T16:53:28Z"
  },
  "candidates": {
   "3d50f1af05": {
@@ -20307,7 +20322,7 @@
     }
    ],
    "created": "2026-12-17T13:24:11Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20626,7 +20641,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T16:40:53Z",
+   "wave_at": "2026-12-17T16:51:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21707,6 +21722,88 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "c3a8700f38": {
+   "id": "c3a8700f38",
+   "event": "শিরশ্ছেদের শিকার দুই বাংলাদেশির দাফন সম্পন্ন",
+   "region": "খুলনা বিভাগ",
+   "category": "আঞ্চলিক",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/international/508777/",
+     "title": "শিরশ্ছেদের শিকার দুই বাংলাদেশির দাফন সম্পন্ন, কিছুই জানেন না স্বজনেরা",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T16:53:33Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "7eae4e3774",
+   "event_link": "update"
+  },
+  "db57c589d4": {
+   "id": "db57c589d4",
+   "event": "শরীয়তপুরে থানা ঘেরাও ঘিরে আ.লীগের নেতাকর্মীদের সঙ্গে যৌথ বাহিনীর সংঘর্ষ",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/bangladesh/508778/",
+     "title": "শরীয়তপুরে থানা ঘেরাও ঘিরে আ.লীগের নেতাকর্মীদের সঙ্গে যৌথ বাহিনীর সংঘর্ষ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T16:53:33Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "e561589231",
+   "event_link": "related"
+  },
+  "3707198f3f": {
+   "id": "3707198f3f",
+   "event": "শিয়ালের বুদ্ধির পরীক্ষা, সবাইকে পেছনে ফেলল লন্ডনের শিয়াল",
+   "region": "খুলনা বিভাগ",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/international/508774/",
+     "title": "শিয়ালের বুদ্ধির পরীক্ষা, সবাইকে পেছনে ফেলল লন্ডনের শিয়াল",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T16:53:33Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21825,8 +21922,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-17",
-   "req": 32,
-   "tok": 149688,
+   "req": 33,
+   "tok": 153680,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21884,7 +21981,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-17T16:23:00Z",
+ "last_scan": "2026-12-17T16:53:11Z",
  "last_global_post": "2026-12-17T14:09:45Z",
  "pending_msgs": {
   "151": {
@@ -21938,48 +22035,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-17T09:21:58Z",
-   "story": "fc6860849c",
-   "what": "queued",
-   "why": "জামায়াতের ১৯৭১ সালের ভূমিকা ছিল ‘চরম ভুল’ | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-17T09:21:58Z",
-   "story": "e01cbaadee",
-   "what": "queued",
-   "why": "বাংলাদেশকে সাড়ে ৭৯ কোটি ডলার ঋণ দিচ্ছে এডিবি শিক্ষার মানোন্নয়ন, কৃষকের আয় বৃদ্ধি, নিরাপদ পানি ও স্যানিটেশন সুবিধা সম্প্রসারণ এবং যাত্রীবাহী রেলসেবা আধুনিকায়নের লক্ষ্যে বাংলাদেশ সরকার ও... | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-17T09:21:58Z",
-   "story": "4d9151939f",
-   "what": "queued",
-   "why": "দিল্লিকে ‘হাসিনা সিনড্রোম’ থেকে বেরিয়ে আসতে হবে: নাসীরুদ্দীন পাটওয়ারী | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-17T09:21:58Z",
-   "story": "389bb9f7bc",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 8f46cbcbaa, মিল 0.56): গ্রাম বাদ দিয়ে টেকসই উন্নয়ন সম্ভব নয়: রাষ্ট্রপতি"
-  },
-  {
-   "t": "2026-12-17T09:21:58Z",
-   "story": "389bb9f7bc",
-   "what": "queued",
-   "why": "গ্রাম বাদ দিয়ে টেকসই উন্নয়ন সম্ভব নয়: রাষ্ট্রপতি | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-17T09:30:53Z",
-   "story": "ce232bfba1",
-   "what": "মেইন পেজের পালা",
-   "why": "বাড়ি ফেরার পথে ভয়াবহ দুর্ঘটনা, একই পরিবারের ১০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-17T09:41:04Z",
-   "story": "ce232bfba1",
-   "what": "মেইন পেজের পালা",
-   "why": "বাড়ি ফেরার পথে ভয়াবহ দুর্ঘটনা, একই পরিবারের ১০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T09:51:14Z",
    "story": "ce232bfba1",
@@ -23437,13 +23492,51 @@
    "story": "17baf83efc",
    "what": "মেইন পেজের পালা",
    "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T16:46:39Z",
+   "story": "340f37372e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-17T16:51:04Z",
+   "story": "17baf83efc",
+   "what": "মেইন পেজের পালা",
+   "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T16:53:33Z",
+   "story": "c3a8700f38",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা 7eae4e3774, মিল 0.62): শিরশ্ছেদের শিকার দুই বাংলাদেশির দাফন সম্পন্ন"
+  },
+  {
+   "t": "2026-12-17T16:53:33Z",
+   "story": "c3a8700f38",
+   "what": "queued",
+   "why": "শিরশ্ছেদের শিকার দুই বাংলাদেশির দাফন সম্পন্ন | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-17T16:53:33Z",
+   "story": "db57c589d4",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা e561589231, মিল 0.51): শরীয়তপুরে থানা ঘেরাও ঘিরে আ.লীগের নেতাকর্মীদের সঙ্গে যৌথ বাহিনীর সংঘর্ষ"
+  },
+  {
+   "t": "2026-12-17T16:53:33Z",
+   "story": "db57c589d4",
+   "what": "queued",
+   "why": "শরীয়তপুরে থানা ঘেরাও ঘিরে আ.লীগের নেতাকর্মীদের সঙ্গে যৌথ বাহিনীর সংঘর্ষ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-17T16:53:33Z",
+   "story": "3707198f3f",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): শিয়ালের বুদ্ধির পরীক্ষা, সবাইকে পেছনে ফেলল লন্ডনের শিয়াল"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T16:36:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T16:36:41Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23499,6 +23592,10 @@
   {
    "t": "2026-12-17T16:40:56Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T16:51:05Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23536,7 +23633,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-17T13:47:17Z",
+  "llm": "2026-12-17T16:51:05Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -23794,7 +23891,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T16:50:56Z",
+ "main_next_at": "2026-12-17T17:01:06Z",
  "main_last_at": "2026-12-17T13:10:33Z",
  "regional": [],
  "regional_next_at": "2026-12-17T14:15:15Z",
@@ -29418,7 +29515,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-16T15:25:17Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/z18z1pl3cz"
+    "https://www.prothomalo.com/bangladesh/district/z18z1pl3cz",
+    "https://bangla.thedailystar.net/news/bangladesh/news-3991101"
    ],
    "updates": [],
    "status": "seen"
@@ -31808,7 +31906,9 @@
    "category": "রাজনীতি",
    "created": "2026-12-17T09:51:48Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/0obq1qnnz0"
+    "https://www.prothomalo.com/bangladesh/district/0obq1qnnz0",
+    "https://www.prothomalo.com/video/bangladesh/bfepn7fnpc",
+    "https://www.prothomalo.com/video/bangladesh/t0funl23de"
    ],
    "updates": [],
    "status": "seen"
@@ -33689,6 +33789,41 @@
    "created": "2026-12-17T16:23:28Z",
    "urls": [
     "https://timestodaybd.com/details/আলীগের-থানা-ঘেরাও-কর্মসূচিতে-বাধা-যৌথবাহিনীর-সংঘর্ষ-ককটেল-বিস্ফোরণ"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c3a8700f38": {
+   "tokens": [
+    "পন",
+    "ফন",
+    "রশ",
+    "সম"
+   ],
+   "headline": "শিরশ্ছেদের শিকার দুই বাংলাদেশির দাফন সম্পন্ন",
+   "region": "খুলনা বিভাগ",
+   "category": "আঞ্চলিক",
+   "created": "2026-12-17T16:53:33Z",
+   "urls": [
+    "https://khulnagazette.com/international/508777/"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "db57c589d4": {
+   "tokens": [
+    "কর",
+    "ঘর",
+    "শর",
+    "সঙ",
+    "য়তপ"
+   ],
+   "headline": "শরীয়তপুরে থানা ঘেরাও ঘিরে আ.লীগের নেতাকর্মীদের সঙ্গে যৌথ বাহিনীর সংঘর্ষ",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-17T16:53:33Z",
+   "urls": [
+    "https://khulnagazette.com/bangladesh/508778/"
    ],
    "updates": [],
    "status": "seen"
