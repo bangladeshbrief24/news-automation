@@ -3254,7 +3254,9 @@
   "https://timestodaybd.com/details/ফিলিস্তিনের-পশ্চিম-তীরের-মসজিদে-ইসরায়েলি-সেটেলারদের-হামলা": "2026-12-17T21:27:13Z",
   "https://www.dhakapost.com/national/506141": "2026-12-17T21:57:17Z",
   "https://khulnagazette.com/khulnanchal/508800/": "2026-12-17T22:27:34Z",
-  "https://www.npbnews.com/political-news/bnp/66262": "2026-12-17T22:27:49Z"
+  "https://www.npbnews.com/political-news/bnp/66262": "2026-12-17T22:27:49Z",
+  "https://khulnagazette.com/khulnanchal/508801/": "2026-12-17T22:57:32Z",
+  "https://timestodaybd.com/details/সৌদি-আরবের-দক্ষিণ-পশ্চিমাঞ্চলে-সতর্কতা-জারি": "2026-12-17T22:57:40Z"
  },
  "candidates": {
   "ae7adac420": {
@@ -20946,7 +20948,7 @@
    "event_ref": "1731e3e48b",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-17T22:45:14Z",
+   "wave_at": "2026-12-17T22:55:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21088,6 +21090,58 @@
    "n_sources": 1,
    "event_ref": "b0ea19bd50",
    "event_link": "related"
+  },
+  "4c3ab58edd": {
+   "id": "4c3ab58edd",
+   "event": "খুলনা গেজেটে প্রকাশিত পোলিশ ভাষায় লেখা আর্থিক লেনদেন বিষয়ক নিবন্ধ",
+   "region": "খুলনা বিভাগ",
+   "category": "অন্যান্য",
+   "business": true,
+   "score": 2,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khulnanchal/508801/",
+     "title": "Przepływ płatności w praktyce: od wpłaty do wypłaty środków",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T22:58:58Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "f45a2d773f": {
+   "id": "f45a2d773f",
+   "event": "সৌদি আরবের দক্ষিণ-পশ্চিমাঞ্চলে আবহাওয়াজনিত সতর্কতা জারি",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/সৌদি-আরবের-দক্ষিণ-পশ্চিমাঞ্চলে-সতর্কতা-জারি",
+     "title": "সৌদি আরবের দক্ষিণ-পশ্চিমাঞ্চলে সতর্কতা জারি",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a7e3546b-6526-4766-a00c-361b0f6f248b-UUSOGU.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T22:58:58Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21212,8 +21266,8 @@
   },
   "groq-qwen": {
    "day": "2026-12-17",
-   "req": 4,
-   "tok": 21823,
+   "req": 5,
+   "tok": 26449,
    "cool_until": null
   },
   "groq-vision": {
@@ -21248,8 +21302,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-17",
-   "req": 5,
-   "tok": 60014,
+   "req": 6,
+   "tok": 70720,
    "cool_until": "2026-12-17T14:25:30Z"
   },
   "gemini-vision": {
@@ -21265,7 +21319,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-17T22:27:19Z",
+ "last_scan": "2026-12-17T22:57:28Z",
  "last_global_post": "2026-12-17T20:01:08Z",
  "pending_msgs": {
   "151": {
@@ -21323,24 +21377,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T13:07:55Z",
-   "story": "ce232bfba1",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় সূত্রে না থাকা অতিরিক্ত তথ্য যোগ করা হয়েছে (তদন্ত চালু, পরিবারকে সহায়তা, শোকের পরিবেশ, নিরাপত্তা ব্যবস্থা জোরদার করার প্রতিশ্রুতি)।"
-  },
-  {
-   "t": "2026-12-17T13:10:04Z",
-   "story": "ce232bfba1",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-17T13:10:31Z",
-   "story": "ce232bfba1",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_312.html"
-  },
   {
    "t": "2026-12-17T13:18:00Z",
    "story": "ce232bfba1",
@@ -22822,67 +22858,85 @@
    "story": "3f0beb3a4a",
    "what": "মেইন পেজের পালা",
    "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T22:55:19Z",
+   "story": "3f0beb3a4a",
+   "what": "মেইন পেজের পালা",
+   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T22:58:58Z",
+   "story": "4c3ab58edd",
+   "what": "বাদ",
+   "why": "শিরোনামটি পোলিশ ভাষায় এবং এটি বাংলাদেশের সাধারণ পাঠকের জন্য প্রাসঙ্গিক বা বোঝা যায় না; সম্ভবত টেকনিক্যাল এরর বা ভুল কন্টেন্ট।"
+  },
+  {
+   "t": "2026-12-17T22:58:58Z",
+   "story": "f45a2d773f",
+   "what": "queued",
+   "why": "সৌদি আরবের দক্ষিণ-পশ্চিমাঞ্চলে আবহাওয়াজনিত সতর্কতা জারি | সূত্র 1 | স্কোর 4"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-17T22:44:58Z",
+   "t": "2026-12-17T22:54:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:45:14Z",
+   "t": "2026-12-17T22:54:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:45:14Z",
+   "t": "2026-12-17T22:54:48Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:55:04Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:55:19Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:55:20Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:45:30Z",
+   "t": "2026-12-17T22:55:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:45:45Z",
+   "t": "2026-12-17T22:55:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:46:01Z",
+   "t": "2026-12-17T22:56:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:46:17Z",
+   "t": "2026-12-17T22:56:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:46:32Z",
+   "t": "2026-12-17T22:56:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:46:48Z",
+   "t": "2026-12-17T22:56:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:47:04Z",
+   "t": "2026-12-17T22:57:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:47:20Z",
+   "t": "2026-12-17T22:57:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:47:36Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T22:47:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T22:48:07Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T22:48:23Z",
+   "t": "2026-12-17T22:59:14Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23181,7 +23235,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T22:55:14Z",
+ "main_next_at": "2026-12-17T23:05:20Z",
  "main_last_at": "2026-12-17T19:43:38Z",
  "regional": [],
  "regional_next_at": "2026-12-17T20:07:46Z",
@@ -23191,58 +23245,6 @@
   "expired": 1
  },
  "events": {
-  "169347ca39": {
-   "tokens": [
-    "আগ",
-    "গম",
-    "তবত",
-    "দর",
-    "পথচল",
-    "শন"
-   ],
-   "headline": "বেগম রোকেয়ার দর্শন: বাস্তবতা ও আগামীর পথচলা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-14T22:41:30Z",
-   "urls": [
-    "https://nagorik.prothomalo.com/durporobash/vn76uzqcts"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "4f644ccb3a": {
-   "tokens": [
-    "করছ",
-    "বহন"
-   ],
-   "headline": "নিজের পোস্টার নিজেই বহন করছেন প্রার্থী",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-14T22:41:30Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826396/%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%87-%E0%A6%AC%E0%A6%B9%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "fe1db3d39f": {
-   "tokens": [
-    "তর",
-    "মধ",
-    "রত",
-    "সই"
-   ],
-   "headline": "যুক্তরাষ্ট্র-ভারতের মধ্যে বাণিজ্য চুক্তি সই",
-   "region": "আন্তর্জাতিক",
-   "category": "অর্থনীতি",
-   "created": "2026-12-14T22:41:30Z",
-   "urls": [
-    "https://timestodaybd.com/details/যুক্তরাষ্ট্র-ভারতের-মধ্যে-বাণিজ্য-চুক্তি-সই-যে-সুবিধা-পেতে-যাচ্ছে-দুই-দেশ",
-    "https://www.ittefaq.com.bd/826403/%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A7%AB%E0%A7%A6%E0%A7%A6-%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8-%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%AF"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "08301cce92": {
    "tokens": [
     "উন",
@@ -32432,6 +32434,28 @@
    "created": "2026-12-17T22:27:55Z",
    "urls": [
     "https://www.npbnews.com/political-news/bnp/66262"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "f45a2d773f": {
+   "tokens": [
+    "আবহ",
+    "আরব",
+    "ওয",
+    "কত",
+    "চল",
+    "জন",
+    "দক",
+    "পশ",
+    "সত"
+   ],
+   "headline": "সৌদি আরবের দক্ষিণ-পশ্চিমাঞ্চলে আবহাওয়াজনিত সতর্কতা জারি",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "created": "2026-12-17T22:58:58Z",
+   "urls": [
+    "https://timestodaybd.com/details/সৌদি-আরবের-দক্ষিণ-পশ্চিমাঞ্চলে-সতর্কতা-জারি"
    ],
    "updates": [],
    "status": "seen"
