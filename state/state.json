@@ -17149,7 +17149,7 @@
     }
    ],
    "created": "2026-12-16T17:56:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17175,7 +17175,7 @@
     }
    ],
    "created": "2026-12-16T17:56:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17203,7 +17203,7 @@
     }
    ],
    "created": "2026-12-16T17:56:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17348,7 +17348,7 @@
     }
    ],
    "created": "2026-12-16T17:56:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17374,7 +17374,7 @@
     }
    ],
    "created": "2026-12-16T17:56:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17402,7 +17402,7 @@
     }
    ],
    "created": "2026-12-16T17:56:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17428,7 +17428,7 @@
     }
    ],
    "created": "2026-12-16T17:56:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21452,7 +21452,7 @@
      "name": "দ্য ডেইলি স্টার বাংলা",
      "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3990926",
      "title": "‘জাবি শিক্ষার্থীকে হত্যার পর ৩ দিন একই ফ্ল্যাটে ছিলেন রুমমেট’",
-     "image": null,
+     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/%E0%A6%B8%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A6-%E0%A6%9C%E0%A6%BE%E0%A6%AC%E0%A6%BF.png",
      "kind": "news"
     }
    ],
@@ -21462,7 +21462,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "3a3c53797a",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-17T10:01:27Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "bb1472dc28": {
    "id": "bb1472dc28",
@@ -21880,12 +21886,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T01:11:28Z",
-   "story": "8d10422db5",
-   "what": "মেইন পেজের পালা",
-   "why": "গণিতের সমস্যা সমাধান → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T01:11:38Z",
    "story": "8d10422db5",
@@ -23379,13 +23379,15 @@
    "story": "1e382f6c0b",
    "what": "queued",
    "why": "বিদায়ী ভাষণে বাংলাদেশ নিয়ে যা বললেন জাতিসংঘ মহাসচিব | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-17T10:01:27Z",
+   "story": "d16bd88b65",
+   "what": "মেইন পেজের পালা",
+   "why": "‘জাবি শিক্ষার্থীকে হত্যার পর ৩ দিন একই ফ্ল্যাটে ছিলেন রুমমেট’ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T07:29:12Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
-  },
   {
    "t": "2026-12-17T07:39:24Z",
    "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
@@ -23440,6 +23442,10 @@
   },
   {
    "t": "2026-12-17T09:51:15Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T10:01:27Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23729,7 +23735,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T10:01:15Z",
+ "main_next_at": "2026-12-17T10:11:27Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
