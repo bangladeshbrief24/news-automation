@@ -17272,7 +17272,7 @@
     }
    ],
    "created": "2026-12-16T19:55:50Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17300,7 +17300,7 @@
     }
    ],
    "created": "2026-12-16T19:55:50Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17326,7 +17326,7 @@
     }
    ],
    "created": "2026-12-16T19:55:50Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17352,7 +17352,7 @@
     }
    ],
    "created": "2026-12-16T19:55:50Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17380,7 +17380,7 @@
     }
    ],
    "created": "2026-12-16T19:55:50Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17408,7 +17408,7 @@
     }
    ],
    "created": "2026-12-16T19:55:50Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17434,7 +17434,7 @@
     }
    ],
    "created": "2026-12-16T19:55:50Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21572,7 +21572,7 @@
    "event_ref": "80dd8d1759",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-17T11:52:58Z",
+   "wave_at": "2026-12-17T12:03:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22492,12 +22492,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T02:57:20Z",
-   "story": "2b15ebff35",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): ৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী"
-  },
   {
    "t": "2026-12-17T02:57:20Z",
    "story": "cb5623f6b4",
@@ -23991,13 +23985,15 @@
    "story": "cb39b787fe",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T12:03:05Z",
+   "story": "cb39b787fe",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T09:30:54Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T09:41:05Z",
    "m": "AI: no provider with a key is configured"
@@ -24052,6 +24048,10 @@
   },
   {
    "t": "2026-12-17T11:52:58Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T12:03:05Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24341,7 +24341,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T12:02:58Z",
+ "main_next_at": "2026-12-17T12:13:05Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
