@@ -21432,7 +21432,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/world/asia/oqxi6vw0zu",
      "title": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/yx6jlg53/Sara-Duterte.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2Fyx6jlg53%2FSara-Duterte.jpg?rect=0%2C5%2C640%2C336&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -21440,7 +21440,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-17T05:52:10Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "080a9424d4": {
    "id": "080a9424d4",
@@ -21934,12 +21940,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T00:22:50Z",
-   "story": "2487841e71",
-   "what": "মেইন পেজের পালা",
-   "why": "বিএনপির বিজয় র‌্যালি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T00:23:55Z",
    "story": "2487841e71",
@@ -23433,13 +23433,15 @@
    "story": "237ea02796",
    "what": "queued",
    "why": "হোয়াটসঅ্যাপে নতুন সুবিধা, ফোন ধরার আগেই জানা যাবে কলের কারণ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-17T05:52:10Z",
+   "story": "93f0a7273c",
+   "what": "মেইন পেজের পালা",
+   "why": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T02:29:16Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T02:39:38Z",
    "m": "AI: no provider with a key is configured"
@@ -23494,6 +23496,10 @@
   },
   {
    "t": "2026-12-17T05:42:00Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T05:52:10Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23783,7 +23789,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T05:52:00Z",
+ "main_next_at": "2026-12-17T06:02:10Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
