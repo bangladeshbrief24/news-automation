@@ -17097,7 +17097,7 @@
     }
    ],
    "created": "2026-12-16T15:55:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17129,7 +17129,7 @@
     }
    ],
    "created": "2026-12-16T15:55:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17269,7 +17269,7 @@
     }
    ],
    "created": "2026-12-16T15:55:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17297,7 +17297,7 @@
     }
    ],
    "created": "2026-12-16T15:55:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17325,7 +17325,7 @@
     }
    ],
    "created": "2026-12-16T15:55:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17353,7 +17353,7 @@
     }
    ],
    "created": "2026-12-16T15:55:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21077,7 +21077,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "acfe512f61",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-17T07:59:37Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "911fd5b538": {
    "id": "911fd5b538",
@@ -21387,12 +21393,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T00:32:07Z",
-   "story": "7896920fd9",
-   "what": "মেইন পেজের পালা",
-   "why": "শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল উদ্বোধন করলেন রাষ্ট্রপতি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T00:32:16Z",
    "story": "7896920fd9",
@@ -22886,13 +22886,15 @@
    "story": "775443d27b",
    "what": "queued",
    "why": "যে প্রক্রিয়াতেই ফিরুক হাসিনার মৃত্যুদণ্ড কার্যকরে বাধা নেই: চিফ প্রসিকিউটর | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-17T07:59:37Z",
+   "story": "ce232bfba1",
+   "what": "মেইন পেজের পালা",
+   "why": "বাড়ি ফেরার পথে ভয়াবহ দুর্ঘটনা, একই পরিবারের ১০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T04:31:22Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T04:41:24Z",
    "m": "AI: no provider with a key is configured"
@@ -22947,6 +22949,10 @@
   },
   {
    "t": "2026-12-17T07:49:36Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T07:59:37Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23236,7 +23242,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T07:59:36Z",
+ "main_next_at": "2026-12-17T08:09:37Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
