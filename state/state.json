@@ -21432,7 +21432,7 @@
      "name": "দ্য ডেইলি স্টার বাংলা",
      "url": "https://bangla.thedailystar.net/sports/football/news-3990861",
      "title": "৯৯১ গোলের মাইলফলকে রোনালদো, ছুঁলেন হেডে সর্বোচ্চ গোলের বিশ্বরেকর্ড",
-     "image": null,
+     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/ronaldo3.jpg",
      "kind": "news"
     }
    ],
@@ -21442,7 +21442,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "28152f1655",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-17T05:21:40Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "5ef782487f": {
    "id": "5ef782487f",
@@ -21728,12 +21734,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-16T23:19:16Z",
-   "story": "81778e82eb",
-   "what": "মেইন পেজের পালা",
-   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-16T23:26:33Z",
    "story": "b4574e87e0",
@@ -23227,13 +23227,15 @@
    "story": "1f7fe733e0",
    "what": "queued",
    "why": "বিএনপির বিজয় কনসার্টে ‘জয় বাংলা’ স্লোগান, সত্যতা পায়নি পুলিশ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-17T05:21:40Z",
+   "story": "e44939714d",
+   "what": "মেইন পেজের পালা",
+   "why": "৯৯১ গোলের মাইলফলকে রোনালদো, ছুঁলেন হেডে সর্বোচ্চ গোলের বিশ্বরেকর্ড → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T01:58:47Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T02:09:01Z",
    "m": "AI: no provider with a key is configured"
@@ -23288,6 +23290,10 @@
   },
   {
    "t": "2026-12-17T05:11:31Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T05:21:40Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23577,7 +23583,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T05:21:31Z",
+ "main_next_at": "2026-12-17T05:31:40Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
