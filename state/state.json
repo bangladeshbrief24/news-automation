@@ -14435,7 +14435,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -14461,7 +14461,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -14489,7 +14489,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -14515,7 +14515,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -14541,7 +14541,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -14574,7 +14574,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -14600,7 +14600,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -14628,7 +14628,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -14654,7 +14654,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -14682,7 +14682,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -14710,7 +14710,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -14736,7 +14736,7 @@
     }
    ],
    "created": "2026-12-17T04:50:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21026,7 +21026,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T20:31:52Z",
+   "wave_at": "2026-12-17T20:43:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21402,12 +21402,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T12:52:30Z",
-   "story": "aaced7fac5",
-   "what": "queued",
-   "why": "দিল্লির সিংহাসনে বাংলাদেশের ক্ষমতা | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-17T12:52:30Z",
    "story": "ea63d2cc21",
@@ -22901,13 +22895,15 @@
    "story": "44378d66e5",
    "what": "সম্পাদক আপত্তি",
    "why": "শিরোনাম ৭-১১ শব্দের সীমা মেনে আছে তবে শিরোনামের কাঠামো নিয়ম অনুসারে নয়; শিরোনামে ক্রিয়া (যেমন “পাস”) অনুপস্থিত, ফলে ‘স্থান + কে/কী + ঘটনা + ফলাফল’ ফরম্যাট পূরণ হয়নি।"
+  },
+  {
+   "t": "2026-12-17T20:43:08Z",
+   "story": "44378d66e5",
+   "what": "মেইন পেজের পালা",
+   "why": "চীন-রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করছে যুক্তরাষ্ট্র → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T17:11:16Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T17:21:29Z",
    "m": "AI: no provider with a key is configured"
@@ -22962,6 +22958,10 @@
   },
   {
    "t": "2026-12-17T20:32:58Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T20:43:08Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23260,7 +23260,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T20:42:59Z",
+ "main_next_at": "2026-12-17T20:53:08Z",
  "main_last_at": "2026-12-17T19:43:38Z",
  "regional": [],
  "regional_next_at": "2026-12-17T20:07:46Z",
