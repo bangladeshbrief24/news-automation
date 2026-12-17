@@ -16763,7 +16763,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16789,7 +16789,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16815,7 +16815,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16841,7 +16841,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16869,7 +16869,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16961,7 +16961,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16987,7 +16987,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17013,7 +17013,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17039,7 +17039,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17065,7 +17065,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17091,7 +17091,7 @@
     }
    ],
    "created": "2026-12-16T13:30:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21444,7 +21444,7 @@
    "event_ref": "28152f1655",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-17T05:21:40Z",
+   "wave_at": "2026-12-17T05:31:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21734,12 +21734,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-16T23:26:33Z",
-   "story": "b4574e87e0",
-   "what": "queued",
-   "why": "শেখ হাসিনা দেশে ফিরতে রাজি হননি | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-16T23:26:33Z",
    "story": "155d2f83b6",
@@ -23233,13 +23227,15 @@
    "story": "e44939714d",
    "what": "মেইন পেজের পালা",
    "why": "৯৯১ গোলের মাইলফলকে রোনালদো, ছুঁলেন হেডে সর্বোচ্চ গোলের বিশ্বরেকর্ড → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T05:31:50Z",
+   "story": "e44939714d",
+   "what": "মেইন পেজের পালা",
+   "why": "৯৯১ গোলের মাইলফলকে রোনালদো, ছুঁলেন হেডে সর্বোচ্চ গোলের বিশ্বরেকর্ড → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T02:09:01Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T02:19:14Z",
    "m": "AI: no provider with a key is configured"
@@ -23294,6 +23290,10 @@
   },
   {
    "t": "2026-12-17T05:21:40Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T05:31:50Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23583,7 +23583,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T05:31:40Z",
+ "main_next_at": "2026-12-17T05:41:50Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
