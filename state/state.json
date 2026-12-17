@@ -20756,7 +20756,7 @@
    "event_ref": "acfe512f61",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-17T09:00:35Z",
+   "wave_at": "2026-12-17T09:10:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21600,12 +21600,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T00:42:47Z",
-   "story": "c8f67feca5",
-   "what": "ছবি-যাচাই",
-   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
-  },
   {
    "t": "2026-12-17T00:42:47Z",
    "story": "c8f67feca5",
@@ -23099,13 +23093,15 @@
    "story": "ce232bfba1",
    "what": "মেইন পেজের পালা",
    "why": "বাড়ি ফেরার পথে ভয়াবহ দুর্ঘটনা, একই পরিবারের ১০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T09:10:38Z",
+   "story": "ce232bfba1",
+   "what": "মেইন পেজের পালা",
+   "why": "বাড়ি ফেরার পথে ভয়াবহ দুর্ঘটনা, একই পরিবারের ১০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T05:42:00Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T05:52:10Z",
    "m": "AI: no provider with a key is configured"
@@ -23160,6 +23156,10 @@
   },
   {
    "t": "2026-12-17T09:00:36Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T09:10:40Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23449,7 +23449,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T09:10:36Z",
+ "main_next_at": "2026-12-17T09:20:40Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
