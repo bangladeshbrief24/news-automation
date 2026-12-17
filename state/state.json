@@ -3825,7 +3825,21 @@
   "https://timestodaybd.com/details/উৎসবমুখর-পরিবেশে-বিশ্বজুড়ে-বিজয়-দিবস-উদযাপন": "2026-12-17T06:51:02Z",
   "https://timestodaybd.com/details/৯-জেলার-ওপর-দিয়ে-বয়ে-যাচ্ছে-মৃদু-শৈত্যপ্রবাহ": "2026-12-17T06:51:02Z",
   "https://timestodaybd.com/details/ঢাকাসহ-৯-জেলায়-১৩৬-প্লাটুন-বিজিবি-মোতায়েন": "2026-12-17T06:51:02Z",
-  "https://timestodaybd.com/details/৩০-ঘণ্টা-বন্ধ-থাকবে-তিতাস-গ্যাসের-বিল-পরিশোধ": "2026-12-17T06:51:02Z"
+  "https://timestodaybd.com/details/৩০-ঘণ্টা-বন্ধ-থাকবে-তিতাস-গ্যাসের-বিল-পরিশোধ": "2026-12-17T06:51:02Z",
+  "https://www.prothomalo.com/business/corporate/gydtbms3aa": "2026-12-17T07:20:56Z",
+  "https://www.prothomalo.com/world/africa/15p5mimsl0": "2026-12-17T07:20:56Z",
+  "https://www.prothomalo.com/bangladesh/district/fajhzhaz9r": "2026-12-17T07:20:56Z",
+  "https://www.prothomalo.com/video/bangladesh/0792kuvih3": "2026-12-17T07:20:56Z",
+  "https://bangla.thedailystar.net/environment/weather/news-3990906": "2026-12-17T07:20:59Z",
+  "https://bangla.thedailystar.net/international/news-3990901": "2026-12-17T07:20:59Z",
+  "https://www.dhakapost.com/economy/505983": "2026-12-17T07:21:06Z",
+  "https://www.dhakapost.com/mass-media/505986": "2026-12-17T07:21:06Z",
+  "https://timestodaybd.com/details/জাতিসংঘের-ঘাঁটিতে-ইসরায়েলের-ভয়াবহ-হামলা-নিহত-৪-শান্তিরক্ষী": "2026-12-17T07:21:07Z",
+  "https://timestodaybd.com/details/জনবল-নিয়োগ-দেবে-ওয়ালটন-আবেদন-অনলাইনে": "2026-12-17T07:21:07Z",
+  "https://timestodaybd.com/details/হাসিনার-দেশে-ফেরা-নিয়ে-নতুন-তথ্য-দিল-ভারতীয়-মিডিয়া": "2026-12-17T07:21:07Z",
+  "https://timestodaybd.com/details/বিজয়-দিবসের-ফিস্টে-পচা-ডিম-খাবারে-পোকা": "2026-12-17T07:21:07Z",
+  "https://timestodaybd.com/details/নিষিদ্ধ-যুবলীগের-মিছিল-থেকে-আটক-১৭-মাইক্রোবাসে-মিলল-লগি-বৈঠা": "2026-12-17T07:21:07Z",
+  "https://timestodaybd.com/details/কিং’-ট্রেলারে-শাহরুখের-রাজকীয়-চমক-২৪-ঘণ্টাতেই-৭১-মিলিয়ন-ভিউ": "2026-12-17T07:21:07Z"
  },
  "candidates": {
   "36d1fae9ac": {
@@ -21179,7 +21193,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T07:02:54Z",
+   "wave_at": "2026-12-17T07:13:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21594,14 +21608,14 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-17",
-   "req": 0,
-   "tok": 0,
+   "req": 1,
+   "tok": 5121,
    "cool_until": "2026-12-17T07:16:44Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-17",
-   "req": 0,
-   "tok": 0,
+   "req": 1,
+   "tok": 10066,
    "cool_until": "2026-12-17T07:16:44Z"
   },
   "zai-glm-flash": {
@@ -21623,7 +21637,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-17T06:50:48Z",
+ "last_scan": "2026-12-17T07:20:53Z",
  "last_global_post": "2026-12-17T00:27:53Z",
  "pending_msgs": {
   "151": {
@@ -21677,12 +21691,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T00:23:58Z",
-   "story": "2487841e71",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক দলের কর্মসূচি সংক্রান্ত সংবেদনশীল সংবাদ স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়"
-  },
   {
    "t": "2026-12-17T00:25:00Z",
    "story": "9f51009f18",
@@ -23176,13 +23184,15 @@
    "story": "93f0a7273c",
    "what": "মেইন পেজের পালা",
    "why": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T07:13:05Z",
+   "story": "93f0a7273c",
+   "what": "মেইন পেজের পালা",
+   "why": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T02:59:58Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T03:10:13Z",
    "m": "AI: no provider with a key is configured"
@@ -23237,6 +23247,10 @@
   },
   {
    "t": "2026-12-17T07:02:54Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T07:13:05Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23526,7 +23540,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T07:12:54Z",
+ "main_next_at": "2026-12-17T07:23:05Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
@@ -30919,7 +30933,8 @@
    "created": "2026-12-17T03:27:32Z",
    "urls": [
     "https://timestodaybd.com/details/জনবল-নিয়োগ-দেবে-প্রিমিয়ার-ব্যাংক-আবেদন-অনলাইনে",
-    "https://timestodaybd.com/details/চাকরি-দেবে-বিএসআরএম-গ্রুপ-আবেদন-চলছে-অনলাইনে"
+    "https://timestodaybd.com/details/চাকরি-দেবে-বিএসআরএম-গ্রুপ-আবেদন-চলছে-অনলাইনে",
+    "https://timestodaybd.com/details/জনবল-নিয়োগ-দেবে-ওয়ালটন-আবেদন-অনলাইনে"
    ],
    "updates": [],
    "status": "seen"
@@ -31470,7 +31485,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-17T05:50:34Z",
    "urls": [
-    "https://timestodaybd.com/details/কুমিল্লায়-নিষিদ্ধ-যুবদলের-মিছিল-থেকে-আটক-১৭"
+    "https://timestodaybd.com/details/কুমিল্লায়-নিষিদ্ধ-যুবদলের-মিছিল-থেকে-আটক-১৭",
+    "https://timestodaybd.com/details/নিষিদ্ধ-যুবলীগের-মিছিল-থেকে-আটক-১৭-মাইক্রোবাসে-মিলল-লগি-বৈঠা"
    ],
    "updates": [],
    "status": "seen"
