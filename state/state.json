@@ -20451,13 +20451,16 @@
     }
    ],
    "created": "2026-12-17T14:23:46Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "8454e6e1c7",
    "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "held_at": "2026-12-17T16:40:38Z",
+   "review_msg": 1750,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "8333566d07": {
    "id": "8333566d07",
@@ -20623,7 +20626,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T16:30:49Z",
+   "wave_at": "2026-12-17T16:40:53Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21935,18 +21938,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-17T09:21:58Z",
-   "story": "b847cf5b98",
-   "what": "queued",
-   "why": "৫০তম বিসিএসে রিপিট ক্যাডার ও রিচয়েজ বিতর্ক: সমাধান নেই | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-17T09:21:58Z",
-   "story": "14cc64e4f4",
-   "what": "queued",
-   "why": "শরীয়তপুরে বিএনপি নেতার বাড়ির পাশের বসতঘরে হঠাৎ বিস্ফোরণ, চার যুবক আহত | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-17T09:21:58Z",
    "story": "fc6860849c",
@@ -23434,68 +23425,80 @@
    "story": "17baf83efc",
    "what": "মেইন পেজের পালা",
    "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T16:40:38Z",
+   "story": "266ee799b7",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-17T16:40:53Z",
+   "story": "17baf83efc",
+   "what": "মেইন পেজের পালা",
+   "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-17T16:32:13Z",
+   "t": "2026-12-17T16:36:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:32:29Z",
+   "t": "2026-12-17T16:36:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:32:45Z",
+   "t": "2026-12-17T16:36:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:33:02Z",
+   "t": "2026-12-17T16:37:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:33:21Z",
+   "t": "2026-12-17T16:37:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:33:38Z",
+   "t": "2026-12-17T16:37:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:33:55Z",
+   "t": "2026-12-17T16:38:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:34:12Z",
+   "t": "2026-12-17T16:38:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:34:28Z",
+   "t": "2026-12-17T16:38:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:34:44Z",
+   "t": "2026-12-17T16:38:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:35:00Z",
+   "t": "2026-12-17T16:39:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:35:17Z",
+   "t": "2026-12-17T16:39:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:35:33Z",
+   "t": "2026-12-17T16:39:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:35:49Z",
+   "t": "2026-12-17T16:39:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T16:36:06Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-17T16:40:56Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23791,7 +23794,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T16:40:50Z",
+ "main_next_at": "2026-12-17T16:50:56Z",
  "main_last_at": "2026-12-17T13:10:33Z",
  "regional": [],
  "regional_next_at": "2026-12-17T14:15:15Z",
