@@ -5292,74 +5292,6 @@
   }
  },
  "stories": {
-  "7eae4e3774": {
-   "id": "7eae4e3774",
-   "event": "আ.লীগ নেতা পনু মোল্লা গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/awami-league/65944",
-     "title": "কার্যক্রম নিষিদ্ধ আ.লীগ নেতা পনু মোল্লা গ্রেপ্তার",
-     "image": "https://img.npbnews.com/resize/1200x630x2/assets/news_photos/2026/12/16/image-65944-1797370311.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-15T21:59:39Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "54daf9e3a4",
-   "event_link": "update",
-   "wave": false,
-   "wave_at": "2026-12-16T00:47:07Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "দক্ষিণখানে আ.লীগ নেতা পনু মোল্লা গ্রেপ্তার",
-    "highlights": [
-     "দক্ষিণখানে",
-     "গ্রেপ্তার"
-    ],
-    "paragraphs": [
-     "দক্ষিণখান থানা শাখার সাবেক সাধারণ সম্পাদক শফিউদ্দিন মোল্লা (পনু মোল্লা, বয়স ৬০) মঙ্গলবার (১৫ ডিসেম্বর) রাত সাড়ে ১০টায় গৃহে থেকে গ্রেপ্তার হন, পুলিশ গোপন তথ্যের ভিত্তিতে কাজ করেছে।",
-     "পুলিশের বিশেষ দল দক্ষিণখানের কাওলা এলাকার বাসা থেকে পনু মোল্লাকে গ্রেপ্তার করে, পরে তাকে উত্তরা-পূর্ব থানায় স্থানান্তরিত করা হয়।",
-     "পনু মোল্লার বিরুদ্ধে দলীয় কার্যক্রমে অর্থের জোগানদাতার সংশ্লিষ্টতার অভিযোগ রয়েছে, যা গ্রেপ্তারের মূল কারণ হিসেবে উল্লেখ করা হয়েছে।",
-     "ঢাকা মহানগর পুলিশের (ডিএমপি) দক্ষিণখান থানা অফিসার-ইন-চার্জ ফহিম উদ্দিন এশিয়া পোস্ট গ্রেপ্তারের বিষয়টি নিশ্চিত করে জানান, আইনানুগ ব্যবস্থা গ্রহণের প্রক্রিয়া বর্তমানে চলছে।",
-     "ফহিম উদ্দিন এশিয়া পোস্ট আরও জানান, সংশ্লিষ্ট তদন্তের ফলাফল অনুযায়ী পরবর্তী পদক্ষেপ নেওয়া হবে।",
-     "পনু মোল্লা পূর্বে কার্যক্রম নিষিদ্ধ আ.লীগের সদস্য হিসেবে পরিচিত ছিলেন এবং দক্ষিণখান থানা শাখার সাবেক সাধারণ সম্পাদক পদে দায়িত্ব পালন করেছেন।",
-     "বর্তমানে পনু মোল্লা উত্তরা-পূর্ব থানায় আটক আছেন; তার বিরুদ্ধে আরোপিত আইনি প্রক্রিয়ার অগ্রগতি সম্পর্কে পরবর্তী তথ্য প্রকাশিত হলে জানানো হবে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি"
-    ],
-    "hashtags": [
-     "#দক্ষিণখান",
-     "#আওয়ামীলীগ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "labels": [
-    "সর্বশেষ",
-    "আজকের খবর",
-    "জাতীয়",
-    "রাজনীতি",
-    "বাংলাদেশ",
-    "শিরোনাম"
-   ]
-  },
   "eb2014fef2": {
    "id": "eb2014fef2",
    "event": "ইউক্রেন যুদ্ধ বন্ধে পুতিনের পক্ষ নিয়ে ট্রাম্প বললেন ‘ট্যাঙ্গো নাচতে দুজন লাগে’",
@@ -21202,7 +21134,7 @@
    "event_ref": "1731e3e48b",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-17T21:54:29Z",
+   "wave_at": "2026-12-17T22:04:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21523,12 +21455,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T12:58:21Z",
-   "story": "fe22748199",
-   "what": "মেইন পেজের পালা",
-   "why": "দলনিরপেক্ষ না হলে স্থানীয় সরকার নির্বাচনে দেশে ভয়াবহ সহিংসতার আশঙ্কা সুজনের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T12:59:28Z",
    "story": "fe22748199",
@@ -23022,67 +22948,73 @@
    "story": "539019a049",
    "what": "needs_review",
    "why": "সাবেক স্ত্রীর বাসার সামনে শরীরে আগুন দিয়ে যুবকের আত্মহত্যার চেষ্টা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-17T22:04:30Z",
+   "story": "3f0beb3a4a",
+   "what": "মেইন পেজের পালা",
+   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-17T18:52:39Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T19:02:41Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T19:12:41Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T19:22:45Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T20:32:58Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T20:43:08Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T20:53:19Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T21:03:27Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T21:13:39Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T21:23:51Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T21:34:06Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T21:44:17Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T21:54:29Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T21:57:40Z",
+   "t": "2026-12-17T22:05:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T21:57:55Z",
+   "t": "2026-12-17T22:05:18Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:05:34Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:05:49Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:06:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:06:21Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:06:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:06:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:07:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:07:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:07:39Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:07:54Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:08:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:08:26Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T22:08:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23381,7 +23313,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T22:04:29Z",
+ "main_next_at": "2026-12-17T22:14:31Z",
  "main_last_at": "2026-12-17T19:43:38Z",
  "regional": [],
  "regional_next_at": "2026-12-17T20:07:46Z",
