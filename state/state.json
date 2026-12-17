@@ -3256,7 +3256,10 @@
   "https://khulnagazette.com/khulnanchal/508800/": "2026-12-17T22:27:34Z",
   "https://www.npbnews.com/political-news/bnp/66262": "2026-12-17T22:27:49Z",
   "https://khulnagazette.com/khulnanchal/508801/": "2026-12-17T22:57:32Z",
-  "https://timestodaybd.com/details/সৌদি-আরবের-দক্ষিণ-পশ্চিমাঞ্চলে-সতর্কতা-জারি": "2026-12-17T22:57:40Z"
+  "https://timestodaybd.com/details/সৌদি-আরবের-দক্ষিণ-পশ্চিমাঞ্চলে-সতর্কতা-জারি": "2026-12-17T22:57:40Z",
+  "https://khulnagazette.com/khulnanchal/508803/": "2026-12-17T23:27:35Z",
+  "https://khulnagazette.com/khulnanchal/508802/": "2026-12-17T23:27:35Z",
+  "https://timestodaybd.com/details/শিশুদের-আসক্ত-করায়-টিকটককে-টিকটককে-২-বিলিয়ন-ডলার-জরিমানা-ইইউর": "2026-12-17T23:27:44Z"
  },
  "candidates": {
   "ae7adac420": {
@@ -18737,7 +18740,7 @@
     }
    ],
    "created": "2026-12-17T15:23:54Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18986,7 +18989,7 @@
     }
    ],
    "created": "2026-12-17T15:23:55Z",
-   "status": "held_photo",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20948,7 +20951,7 @@
    "event_ref": "1731e3e48b",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-17T23:15:37Z",
+   "wave_at": "2026-12-17T23:25:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21142,6 +21145,58 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "ce991a1d06": {
+   "id": "ce991a1d06",
+   "event": "ক্যাসিনো সংক্রান্ত খবর",
+   "region": "খুলনা বিভাগ",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 2,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khulnanchal/508803/",
+     "title": "Casino Online en España: Mi Análisis Práctico para 2024",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T23:28:47Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "ce83801895": {
+   "id": "ce83801895",
+   "event": "টিকটককে ২ বিলিয়ন ডলার জরিমানা",
+   "region": "আন্তর্জাতিক",
+   "category": "প্রযুক্তি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/শিশুদের-আসক্ত-করায়-টিকটককে-টিকটককে-২-বিলিয়ন-ডলার-জরিমানা-ইইউর",
+     "title": "শিশুদের আসক্ত করায় টিকটককে ২ বিলিয়ন ডলার জরিমানা ইইউর",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/bab058c5-0af9-4e18-beb2-97f7c6486786-lfYnsL.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T23:28:47Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21302,8 +21357,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-17",
-   "req": 6,
-   "tok": 70720,
+   "req": 7,
+   "tok": 80791,
    "cool_until": "2026-12-17T14:25:30Z"
   },
   "gemini-vision": {
@@ -21319,7 +21374,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-17T22:57:28Z",
+ "last_scan": "2026-12-17T23:27:32Z",
  "last_global_post": "2026-12-17T20:01:08Z",
  "pending_msgs": {
   "151": {
@@ -21377,36 +21432,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T13:24:11Z",
-   "story": "6aca4a3e1b",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 8454e6e1c7, মিল 1.00): খুলনা বিভাগে বিভিন্ন ঘটনা"
-  },
-  {
-   "t": "2026-12-17T13:24:11Z",
-   "story": "e6a14430e9",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 80b8510ab4, মিল 1.00): প্রথম আলোর বিভিন্ন খবর"
-  },
-  {
-   "t": "2026-12-17T13:24:11Z",
-   "story": "2864b68a61",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা e4f182b235, মিল 0.75): দ্য ডেইলি স্টার বাংলার খবর"
-  },
-  {
-   "t": "2026-12-17T13:24:11Z",
-   "story": "38859279d7",
-   "what": "queued",
-   "why": "শিক্ষা বিষয়ক তথ্য সংশোধনের সুযোগ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-17T13:24:11Z",
-   "story": "340f37372e",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6f741224ce, মিল 0.42): টাইমস টুডের রাজনৈতিক খবর"
-  },
   {
    "t": "2026-12-17T13:24:11Z",
    "story": "340f37372e",
@@ -22876,67 +22901,97 @@
    "story": "3f0beb3a4a",
    "what": "মেইন পেজের পালা",
    "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T23:22:14Z",
+   "story": "1252dcc5c6",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-17T23:25:40Z",
+   "story": "3f0beb3a4a",
+   "what": "মেইন পেজের পালা",
+   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T23:26:28Z",
+   "story": "1882e5f540",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-17T23:28:47Z",
+   "story": "ce991a1d06",
+   "what": "বাদ",
+   "why": "বিজ্ঞাপনী ও প্রচারমূলক খবর"
+  },
+  {
+   "t": "2026-12-17T23:28:47Z",
+   "story": "ce83801895",
+   "what": "queued",
+   "why": "টিকটককে ২ বিলিয়ন ডলার জরিমানা | সূত্র 1 | স্কোর 5"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-17T23:15:37Z",
+   "t": "2026-12-17T23:24:53Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T23:25:09Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T23:25:25Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T23:25:40Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T23:25:41Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:15:53Z",
+   "t": "2026-12-17T23:25:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:16:09Z",
+   "t": "2026-12-17T23:26:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:16:24Z",
+   "t": "2026-12-17T23:26:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:16:40Z",
+   "t": "2026-12-17T23:26:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:16:56Z",
+   "t": "2026-12-17T23:27:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:17:12Z",
+   "t": "2026-12-17T23:27:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:17:28Z",
+   "t": "2026-12-17T23:27:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:17:43Z",
+   "t": "2026-12-17T23:29:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:17:59Z",
+   "t": "2026-12-17T23:29:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T23:18:15Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T23:18:31Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T23:18:47Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T23:19:02Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-17T23:19:18Z",
+   "t": "2026-12-17T23:29:34Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23235,7 +23290,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T23:25:37Z",
+ "main_next_at": "2026-12-17T23:35:41Z",
  "main_last_at": "2026-12-17T19:43:38Z",
  "regional": [],
  "regional_next_at": "2026-12-17T20:07:46Z",
@@ -23245,42 +23300,6 @@
   "expired": 1
  },
  "events": {
-  "08301cce92": {
-   "tokens": [
-    "উন",
-    "চন",
-    "ডলফ",
-    "রহস"
-   ],
-   "headline": "ডলফিনের দীর্ঘায়ুর রহস্য উন্মোচন",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-14T23:11:42Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826397/%E0%A7%AA%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%A7%E0%A6%B0%E0%A7%87-%E0%A6%97%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%A1%E0%A6%B2%E0%A6%AB%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%81%E0%A6%B0-%E0%A6%B0%E0%A6%B9%E0%A6%B8%E0%A7%8D%E0%A6%AF"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "b35700026f": {
-   "tokens": [
-    "এনএফ",
-    "ডক",
-    "নজন",
-    "নত",
-    "রস",
-    "ষয়"
-   ],
-   "headline": "কেএনএফের হাতে জিম্মি তিনজনের বিষয়ে নতুন বার্তা রেডক্রসের",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-14T23:11:42Z",
-   "urls": [
-    "https://timestodaybd.com/details/কেএনএফের-হাতে-জিম্মি-তিনজনের-বিষয়ে-নতুন-বার্তা-রেডক্রসের"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "142536e768": {
    "tokens": [
     "থত",
@@ -32456,6 +32475,22 @@
    "created": "2026-12-17T22:58:58Z",
    "urls": [
     "https://timestodaybd.com/details/সৌদি-আরবের-দক্ষিণ-পশ্চিমাঞ্চলে-সতর্কতা-জারি"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "ce83801895": {
+   "tokens": [
+    "কটকক",
+    "জর",
+    "ডল"
+   ],
+   "headline": "টিকটককে ২ বিলিয়ন ডলার জরিমানা",
+   "region": "আন্তর্জাতিক",
+   "category": "প্রযুক্তি",
+   "created": "2026-12-17T23:28:47Z",
+   "urls": [
+    "https://timestodaybd.com/details/শিশুদের-আসক্ত-করায়-টিকটককে-টিকটককে-২-বিলিয়ন-ডলার-জরিমানা-ইইউর"
    ],
    "updates": [],
    "status": "seen"
