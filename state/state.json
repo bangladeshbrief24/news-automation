@@ -3685,7 +3685,19 @@
   "https://www.prothomalo.com/lifestyle/obzarjxnfu": "2026-12-17T02:26:54Z",
   "https://www.dhakapost.com/national/505919": "2026-12-17T02:27:00Z",
   "https://timestodaybd.com/details/শীতের-দাপট-কমছেই-না-পঞ্চগড়ে-তাপমাত্রা-৮৬-ডিগ্রি": "2026-12-17T02:27:01Z",
-  "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-হামলায়-এএসপিসহ-আহত-৫": "2026-12-17T02:27:01Z"
+  "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-হামলায়-এএসপিসহ-আহত-৫": "2026-12-17T02:27:01Z",
+  "https://khulnagazette.com/international/508607/": "2026-12-17T02:57:07Z",
+  "https://www.prothomalo.com/sports/football/7o8p7rf3vs": "2026-12-17T02:57:08Z",
+  "https://www.prothomalo.com/opinion/editorial/ddk0e7pcjk": "2026-12-17T02:57:08Z",
+  "https://www.prothomalo.com/opinion/editorial/hgrnmqnrkn": "2026-12-17T02:57:08Z",
+  "https://www.prothomalo.com/bangladesh/district/b87s3kn43c": "2026-12-17T02:57:08Z",
+  "https://www.prothomalo.com/business/world-business/s8w3z3oi25": "2026-12-17T02:57:08Z",
+  "https://www.dhakapost.com/national/505931": "2026-12-17T02:57:14Z",
+  "https://www.dhakapost.com/national/505922": "2026-12-17T02:57:14Z",
+  "https://timestodaybd.com/details/দেশের-বাজারে-আজ-যে-দামে-বিক্রি-হচ্ছে-স্বর্ণ-6": "2026-12-17T02:57:15Z",
+  "https://timestodaybd.com/details/যুক্তরাষ্ট্রে-২-হাজার-৫০০-কোটি-টাকার-এনভিডিয়া-চিপসহ-২-ভারতীয়-গ্রেফতার": "2026-12-17T02:57:15Z",
+  "https://timestodaybd.com/details/স্বাধীনতার-সুফল-পৌঁছে-দিতে-৫৫-বছর-ধরে-কাজ-করছে-জামায়াত-আমির-হামজা": "2026-12-17T02:57:15Z",
+  "https://www.npbnews.com/sports-news/cricket/66001": "2026-12-17T02:57:17Z"
  },
  "candidates": {
   "6aa519832f": {
@@ -15395,7 +15407,7 @@
     }
    ],
    "created": "2026-12-16T10:54:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15421,7 +15433,7 @@
     }
    ],
    "created": "2026-12-16T10:54:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -15513,7 +15525,7 @@
     }
    ],
    "created": "2026-12-16T10:54:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -15593,7 +15605,7 @@
     }
    ],
    "created": "2026-12-16T10:54:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20902,7 +20914,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T02:39:37Z",
+   "wave_at": "2026-12-17T02:49:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21099,6 +21111,196 @@
    "n_sources": 1,
    "event_ref": "63d473ddb8",
    "event_link": "related"
+  },
+  "fe5b252fed": {
+   "id": "fe5b252fed",
+   "event": "সিরিয়ায় ইসরায়েলের ভয়াবহ হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত",
+   "region": "আন্তর্জাতিক",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/international/508607/",
+     "title": "সিরিয়ায় ইসরায়েলের ভয়াবহ হামলা, জাতিসংঘের ৪ শান্তিরক্ষী নিহত",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T02:57:20Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "c05b734120": {
+   "id": "c05b734120",
+   "event": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+   "region": "আন্তর্জাতিক",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 5,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/sports/football/7o8p7rf3vs",
+     "title": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-10-10/euvnxn8c/Solo_puedo_decir_GRACIAS________realmadrid.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T02:57:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "b4574e87e0",
+   "event_link": "related"
+  },
+  "d00dca33aa": {
+   "id": "d00dca33aa",
+   "event": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/opinion/editorial/ddk0e7pcjk",
+     "title": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2020-10/0ecf7067-d7c9-4778-946d-6ab4364b034e/editorial_2.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T02:57:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "0bed15b338",
+   "event_link": "related"
+  },
+  "84f3ef8d51": {
+   "id": "84f3ef8d51",
+   "event": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/opinion/editorial/hgrnmqnrkn",
+     "title": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2020-10/34a1ca18-987b-4031-87a1-629ccd32714a/editorial.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T02:57:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "fa3d13c8d7",
+   "event_link": "related"
+  },
+  "2b15ebff35": {
+   "id": "2b15ebff35",
+   "event": "৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/b87s3kn43c",
+     "title": "৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/pg7qq71q/manikgonjlaboni-1.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T02:57:20Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "963df52b0e",
+   "event_link": "related"
+  },
+  "cb5623f6b4": {
+   "id": "cb5623f6b4",
+   "event": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 6,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/business/world-business/s8w3z3oi25",
+     "title": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-01-31/r3d41u2d/3.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T02:57:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "6531e91cdb": {
+   "id": "6531e91cdb",
+   "event": "বিশ্বে দূষিত শহরের তালিকায় তৃতীয় ঢাকা, বায়ুর মান ‘খুবই অস্বাস্থ্যকর’",
+   "region": "ঢাকা বিভাগ",
+   "category": "স্বাস্থ্য",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/505931",
+     "title": "বিশ্বে দূষিত শহরের তালিকায় তৃতীয় ঢাকা, বায়ুর মান ‘খুবই অস্বাস্থ্যকর’ বাতাসে ক্ষতিকর ধূলিকণার ঘনত্ব বেড়ে যাওয়ায় সারা বিশ্বের মধ্যে সবচেয়ে দূষিত বাতাসের শহরের তালিকায় তৃতীয় অবস্থানে রয়েছে আজ ঢাকা...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-17T02:57:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21217,8 +21419,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-17",
-   "req": 4,
-   "tok": 15682,
+   "req": 5,
+   "tok": 19731,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21276,7 +21478,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-17T02:26:51Z",
+ "last_scan": "2026-12-17T02:57:05Z",
  "last_global_post": "2026-12-17T00:27:53Z",
  "pending_msgs": {
   "151": {
@@ -21330,78 +21532,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-16T17:55:43Z",
-   "story": "81778e82eb",
-   "what": "মেইন পেজের পালা",
-   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "bee7263e0e",
-   "what": "queued",
-   "why": "Ashwood-এ একবার স্থগিত ও তিনটি মূল্য নির্ধারণ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "6499b71324",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 43614d9e51, মিল 0.58): Ashwood-এ প্রকাশনা যাচাই"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "6499b71324",
-   "what": "queued",
-   "why": "Ashwood-এ প্রকাশনা যাচাই | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "390dd7f95e",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 7eae4e3774, মিল 0.60): কুয়েটে মহান বিজয় দিবস উদযাপন"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "390dd7f95e",
-   "what": "queued",
-   "why": "কুয়েটে মহান বিজয় দিবস উদযাপন | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "dd88be37dc",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 3d6b04b282, মিল 0.71): শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "c8f67feca5",
-   "what": "queued",
-   "why": "৭২ অতিরিক্ত পুলিশ সুপার বদলি | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "869501e9ed",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 40c51f9acd, মিল 0.42): যুদ্ধের স্বপ্নের অনুসন্ধান"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "869501e9ed",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): যুদ্ধের স্বপ্নের অনুসন্ধান"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "01a98bb403",
-   "what": "queued",
-   "why": "যশোর ক্রীড়াঙ্গন অভিভাবক শফিকউজ্জামান চলে গেলেন | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-16T17:56:28Z",
-   "story": "1372c63aa6",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 34ec977052, মিল 0.58): বিজয় দিবসের শুভেচ্ছা জানালেন আমিরাত"
-  },
   {
    "t": "2026-12-16T17:56:28Z",
    "story": "1372c63aa6",
@@ -22829,13 +22959,81 @@
    "story": "8d0e831e50",
    "what": "মেইন পেজের পালা",
    "why": "অস্ট্রেলিয়া স্বর্ণের প্রায় অর্ধেক বিক্রি করেছে → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-17T02:49:48Z",
+   "story": "8d0e831e50",
+   "what": "মেইন পেজের পালা",
+   "why": "অস্ট্রেলিয়া স্বর্ণের প্রায় অর্ধেক বিক্রি করেছে → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "fe5b252fed",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 155d2f83b6, মিল 0.67): সিরিয়ায় ইসরায়েলের ভয়াবহ হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "c05b734120",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা b4574e87e0, মিল 0.42): রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "c05b734120",
+   "what": "queued",
+   "why": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "d00dca33aa",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 0bed15b338, মিল 0.44): প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "d00dca33aa",
+   "what": "queued",
+   "why": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "84f3ef8d51",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা fa3d13c8d7, মিল 0.42): মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "84f3ef8d51",
+   "what": "queued",
+   "why": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "2b15ebff35",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 963df52b0e, মিল 0.57): ৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "2b15ebff35",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): ৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "cb5623f6b4",
+   "what": "queued",
+   "why": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-17T02:57:20Z",
+   "story": "6531e91cdb",
+   "what": "queued",
+   "why": "বিশ্বে দূষিত শহরের তালিকায় তৃতীয় ঢাকা, বায়ুর মান ‘খুবই অস্বাস্থ্যকর’ | সূত্র 1 | স্কোর 7"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-16T23:58:58Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-16T23:59:15Z",
    "m": "review-draft: no provider with a key is configured"
@@ -22890,6 +23088,10 @@
   },
   {
    "t": "2026-12-17T02:39:38Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T02:49:49Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23179,7 +23381,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T02:49:38Z",
+ "main_next_at": "2026-12-17T02:59:49Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
@@ -23189,138 +23391,6 @@
   "expired": 1
  },
  "events": {
-  "65e3ec88cf": {
-   "tokens": [
-    "রট",
-    "ড়ল"
-   ],
-   "headline": "বাড়ি ছাড়ল পরিবারটি",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-14T02:45:23Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/k7fq3kaxax"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c043947f09": {
-   "tokens": [
-    "আয়ক",
-    "কদ",
-    "গর",
-    "সরক"
-   ],
-   "headline": "নাগরিকদের কাছ থেকে আয়কর নেয় না সরকার",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-14T02:45:23Z",
-   "urls": [
-    "https://www.prothomalo.com/business/world-business/dc0gi1e0ru"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ef00a4ac3f": {
-   "tokens": [
-    "ইত",
-    "বধ",
-    "যভ",
-    "রক"
-   ],
-   "headline": "বধ্যভূমির রক্তাক্ত ইতিহাস",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-14T02:45:23Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/0mphc5zwr2",
-    "https://www.ittefaq.com.bd/826282/%E0%A6%A5%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A7%A7%E0%A7%AA-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%97-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A6%B0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "cf1d9edffd": {
-   "tokens": [
-    "অন",
-    "ড়ব"
-   ],
-   "headline": "সারাদেশে বাড়বে শীতের অনুভূতি",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-14T02:45:24Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826212/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%AC%E0%A7%87-%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AD%E0%A7%82%E0%A6%A4%E0%A6%BF-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE",
-    "https://www.bondhushava.com/writings/2pjkonko0i",
-    "https://www.prothomalo.com/bangladesh/environment/s6s9sr7ako",
-    "https://timestodaybd.com/details/মিছিল-করে-টুঙ্গিপাড়ায়-কয়-কালকিনি-স্বাধীন",
-    "https://www.npbnews.com/weather-news/65590"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "e966b4131f": {
-   "tokens": [
-    "আম",
-    "রদ",
-    "শহ"
-   ],
-   "headline": "শহীদ বুদ্ধিজীবী স্মৃতিসৌধে জামায়াত আমিরের শ্রদ্ধা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-14T02:45:24Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826209/%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8C%E0%A6%A7%E0%A7%87-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8",
-    "https://timestodaybd.com/details/শহীদ-বুদ্ধিজীবী-স্মৃতিসৌধে-জামায়াত-আমিরের-শ্রদ্ধা",
-    "https://timestodaybd.com/details/শহীদ-বুদ্ধিজীবী-স্মৃতিসৌধে-স্পিকারের-শ্রদ্ধা",
-    "https://www.prothomalo.com/opinion/column/abxd54qm1r",
-    "https://www.ittefaq.com.bd/826230/%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A7%8D%E0%A6%A8-%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE",
-    "https://www.prothomalo.com/politics/v16feneut5",
-    "https://www.prothomalo.com/photo/bangladesh/2ly1sz1nc3",
-    "https://www.dhakapost.com/entertainment/505753",
-    "https://www.prothomalo.com/politics/egq5ne33bu"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "63036d02f8": {
-   "tokens": [
-    "অভ",
-    "ঐক",
-    "তর",
-    "যন",
-    "যবদ",
-    "শব",
-    "ষড়যন"
-   ],
-   "headline": "অভ্যন্তরীণ-বৈদেশিক ষড়যন্ত্র মোকাবিলায় দেশবাসী ঐক্যবদ্ধ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-14T02:45:24Z",
-   "urls": [
-    "https://www.npbnews.com/political-news/bnp/65587"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "1dd2234a3b": {
-   "tokens": [
-    "47",
-    "তল",
-    "বল",
-    "লঙ",
-    "শতক",
-    "হল"
-   ],
-   "headline": "রোহিত-কোহলির শতক বৃথা, ৪৭ বল হাতে রেখেই জিতল শ্রীলঙ্কা",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "created": "2026-12-14T02:45:24Z",
-   "urls": [
-    "https://www.npbnews.com/sports-news/cricket/65557"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "7d224bae78": {
    "tokens": [
     "ছন",
@@ -29463,7 +29533,8 @@
    "category": "অর্থনীতি",
    "created": "2026-12-16T13:30:45Z",
    "urls": [
-    "https://www.npbnews.com/political-news/jamaat-e-islami/66056"
+    "https://www.npbnews.com/political-news/jamaat-e-islami/66056",
+    "https://timestodaybd.com/details/স্বাধীনতার-সুফল-পৌঁছে-দিতে-৫৫-বছর-ধরে-কাজ-করছে-জামায়াত-আমির-হামজা"
    ],
    "updates": [],
    "status": "seen"
@@ -30558,7 +30629,8 @@
    "created": "2026-12-16T23:26:33Z",
    "urls": [
     "https://timestodaybd.com/details/সিরিয়ায়-৪-শান্তিরক্ষী-নিহত-জাতিসংঘ-মহাসচিবের-শোক-প্রকাশ",
-    "https://www.prothomalo.com/world/middle-east/aon69txnic"
+    "https://www.prothomalo.com/world/middle-east/aon69txnic",
+    "https://khulnagazette.com/international/508607/"
    ],
    "updates": [],
    "status": "seen"
@@ -30718,6 +30790,85 @@
    "created": "2026-12-17T02:27:06Z",
    "urls": [
     "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-হামলায়-এএসপিসহ-আহত-৫"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c05b734120": {
+   "tokens": [
+    "নন",
+    "রত"
+   ],
+   "headline": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+   "region": "আন্তর্জাতিক",
+   "category": "বিনোদন",
+   "created": "2026-12-17T02:57:20Z",
+   "urls": [
+    "https://www.prothomalo.com/sports/football/7o8p7rf3vs"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d00dca33aa": {
+   "tokens": [
+    "ধয",
+    "রত",
+    "হব"
+   ],
+   "headline": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-17T02:57:20Z",
+   "urls": [
+    "https://www.prothomalo.com/opinion/editorial/ddk0e7pcjk"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "84f3ef8d51": {
+   "tokens": [
+    "কঠ",
+    "বন",
+    "যবস"
+   ],
+   "headline": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-17T02:57:20Z",
+   "urls": [
+    "https://www.prothomalo.com/opinion/editorial/hgrnmqnrkn"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "cb5623f6b4": {
+   "tokens": [
+    "ইলন",
+    "য়ন"
+   ],
+   "headline": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-17T02:57:20Z",
+   "urls": [
+    "https://www.prothomalo.com/business/world-business/s8w3z3oi25"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "6531e91cdb": {
+   "tokens": [
+    "অস",
+    "বই",
+    "যক",
+    "শহ"
+   ],
+   "headline": "বিশ্বে দূষিত শহরের তালিকায় তৃতীয় ঢাকা, বায়ুর মান ‘খুবই অস্বাস্থ্যকর’",
+   "region": "ঢাকা বিভাগ",
+   "category": "স্বাস্থ্য",
+   "created": "2026-12-17T02:57:20Z",
+   "urls": [
+    "https://www.dhakapost.com/national/505931"
    ],
    "updates": [],
    "status": "seen"
