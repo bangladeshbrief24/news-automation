@@ -19234,7 +19234,8 @@
    "created": "2026-12-17T15:23:54Z",
    "status": "approved",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_18.html",
    "n_sources": 1,
@@ -19291,7 +19292,8 @@
    "photo_source": "খুলনা গেজেট",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797536586/bb24/card-1797536585.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153420121085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153420121085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122132938082692424"
    },
    "ig": {
     "main": "ok"
@@ -21479,7 +21481,7 @@
    "day": "2026-12-17",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-17T19:47:57Z"
+   "cool_until": "2026-12-17T19:57:33Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -21513,8 +21515,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-17",
-   "req": 16,
-   "tok": 21661,
+   "req": 17,
+   "tok": 23019,
    "cool_until": null
   },
   "cohere-command": {
@@ -21525,7 +21527,7 @@
   }
  },
  "last_scan": "2026-12-17T19:23:32Z",
- "last_global_post": "2026-12-17T19:43:38Z",
+ "last_global_post": "2026-12-17T19:52:51Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -21578,18 +21580,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T11:52:42Z",
-   "story": "80b8510ab4",
-   "what": "queued",
-   "why": "প্রথম আলোর বিভিন্ন শিরোনাম | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-17T11:52:42Z",
-   "story": "283b330888",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা e4f182b235, মিল 0.75): দ্য ডেইলি স্টার বাংলার শিরোনাম"
-  },
   {
    "t": "2026-12-17T11:52:42Z",
    "story": "96b851b33d",
@@ -23077,6 +23067,18 @@
    "story": "17baf83efc",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_18.html"
+  },
+  {
+   "t": "2026-12-17T19:52:34Z",
+   "story": "17baf83efc",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-17T19:52:50Z",
+   "story": "17baf83efc",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_18.html"
   }
  ],
  "errors": [
@@ -23280,7 +23282,8 @@
    "লালমনিরহাটের পাটগ্রাম সীমান্তে বাংলাদেশি যুবককে ধরে নিয়ে গেল বিএসএফ",
    "লবণচরায় মাদক বিরোধে ২২ বছরী কলেজছাত্র গুলিবিদ্ধ",
    "সাতক্ষীরে এমপি আব্দুল খালেক র‍্যালি উদ্বোধন করেন",
-   "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু"
+   "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু",
+   "খুলনা বিভাগে ই-বেইলবন্ড সিস্টেমের উদ্বোধন, ৬ জেলা"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -23444,24 +23447,22 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_18.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-17T19:43:38Z",
-   "last_at": null,
+   "last_at": "2026-12-17T19:52:51Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-17T19:52:31Z",
+ "regional_next_at": "2026-12-17T20:00:37Z",
  "regional_stats": {
   "done": 57,
   "failed": 0,
