@@ -16489,7 +16489,7 @@
     }
    ],
    "created": "2026-12-16T13:00:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2
@@ -21256,7 +21256,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T04:51:28Z",
+   "wave_at": "2026-12-17T05:01:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21680,12 +21680,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-16T22:07:58Z",
-   "story": "81778e82eb",
-   "what": "মেইন পেজের পালা",
-   "why": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-16T22:18:04Z",
    "story": "81778e82eb",
@@ -23179,13 +23173,15 @@
    "story": "1a6dc464b1",
    "what": "মেইন পেজের পালা",
    "why": "সৌদি আরবে বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T05:01:30Z",
+   "story": "1a6dc464b1",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদি আরবে বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T01:38:17Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T01:48:30Z",
    "m": "AI: no provider with a key is configured"
@@ -23240,6 +23236,10 @@
   },
   {
    "t": "2026-12-17T04:51:28Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T05:01:30Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23529,7 +23529,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T05:01:28Z",
+ "main_next_at": "2026-12-17T05:11:30Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
