@@ -21179,7 +21179,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T06:52:43Z",
+   "wave_at": "2026-12-17T07:02:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21677,12 +21677,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T00:23:57Z",
-   "story": "2487841e71",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক দলের কর্মসূচি সংক্রান্ত সংবেদনশীল সংবাদ স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়"
-  },
   {
    "t": "2026-12-17T00:23:58Z",
    "story": "2487841e71",
@@ -23176,13 +23170,15 @@
    "story": "93f0a7273c",
    "what": "মেইন পেজের পালা",
    "why": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T07:02:54Z",
+   "story": "93f0a7273c",
+   "what": "মেইন পেজের পালা",
+   "why": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T02:49:49Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T02:59:58Z",
    "m": "AI: no provider with a key is configured"
@@ -23238,6 +23234,10 @@
   {
    "t": "2026-12-17T06:52:43Z",
    "m": "AI: groq-gptoss-120b: HTTP 429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8w7sr60e119f7ddgzep4jb1` service tier `on_demand` on tokens per day (TPD): Li"
+  },
+  {
+   "t": "2026-12-17T07:02:54Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23526,7 +23526,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T07:02:43Z",
+ "main_next_at": "2026-12-17T07:12:54Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
