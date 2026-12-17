@@ -20756,7 +20756,7 @@
    "event_ref": "acfe512f61",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-17T08:50:19Z",
+   "wave_at": "2026-12-17T09:00:35Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21600,12 +21600,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T00:42:43Z",
-   "story": "c8f67feca5",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনাম ৭ থেকে ১১ শব্দের সীমার বাইরে রয়েছে এবং খসড়ার প্রথম বাক্যে 'জাতীয় পর্যায়ে' অতিরিক্ত তথ্য যোগ করা হয়েছে যা সূত্রে নেই।"
-  },
   {
    "t": "2026-12-17T00:42:47Z",
    "story": "c8f67feca5",
@@ -23099,13 +23093,15 @@
    "story": "fc183d9a61",
    "what": "queued",
    "why": "বিজয় দিবসের ফিস্টের খাবার খেয়ে অসুস্থ অর্ধশতাধিক শিক্ষার্থী | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-17T09:00:35Z",
+   "story": "ce232bfba1",
+   "what": "মেইন পেজের পালা",
+   "why": "বাড়ি ফেরার পথে ভয়াবহ দুর্ঘটনা, একই পরিবারের ১০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T05:31:50Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T05:42:00Z",
    "m": "AI: no provider with a key is configured"
@@ -23160,6 +23156,10 @@
   },
   {
    "t": "2026-12-17T08:50:20Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T09:00:36Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23449,7 +23449,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T09:00:20Z",
+ "main_next_at": "2026-12-17T09:10:36Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
