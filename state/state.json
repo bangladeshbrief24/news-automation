@@ -20467,7 +20467,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T07:28:54Z",
+   "wave_at": "2026-12-17T07:39:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21365,7 +21365,7 @@
    "day": "2026-12-17",
    "req": 11,
    "tok": 49316,
-   "cool_until": "2026-12-17T07:16:44Z"
+   "cool_until": "2026-12-17T13:39:24Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-17",
@@ -21446,12 +21446,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T00:27:31Z",
-   "story": "346b8cec47",
-   "what": "মেইন পেজের পালা",
-   "why": "গুলশান থেকে তালিকাভুক্ত শীর্ষ সন্ত্রাসী হান্নান সহযোগীসহ গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T00:27:38Z",
    "story": "346b8cec47",
@@ -22945,13 +22939,15 @@
    "story": "1a6dc464b1",
    "what": "মেইন পেজের পালা",
    "why": "সৌদি আরবে বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T07:39:24Z",
+   "story": "1a6dc464b1",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদি আরবে বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T03:20:26Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T04:21:20Z",
    "m": "AI: no provider with a key is configured"
@@ -23007,6 +23003,10 @@
   {
    "t": "2026-12-17T07:29:12Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-17T07:39:24Z",
+   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
   }
  ],
  "source_feeds": {
@@ -23295,7 +23295,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T07:39:12Z",
+ "main_next_at": "2026-12-17T07:49:24Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
