@@ -5679,34 +5679,6 @@
   }
  },
  "stories": {
-  "14642aa525": {
-   "id": "14642aa525",
-   "event": "খুলনা বিভাগে শিক্ষকদের অবসর ভাতা ও হত্যাকাণ্ডের সংবাদ",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/education/508444/",
-     "title": "এমপিওভুক্ত শিক্ষকদের অবসর ভাতা নিয়ে বড় সুখবর",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-15T15:28:22Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "cb075db1f5",
-   "event_link": "related"
-  },
   "94219a02a5": {
    "id": "94219a02a5",
    "event": "কেএনএফ সদস্য বান্দরবানে সেনা অভিযানে নিহত",
@@ -15791,7 +15763,7 @@
     }
    ],
    "created": "2026-12-16T23:26:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21311,7 +21283,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/bangladesh/508756/",
      "title": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান আইনমন্ত্রীর",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/4-20261217210523.webp",
      "kind": "news"
     }
    ],
@@ -21319,7 +21291,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-17T15:29:45Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "1882e5f540": {
    "id": "1882e5f540",
@@ -21869,12 +21847,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-17T07:51:13Z",
-   "story": "e68f26a822",
-   "what": "queued",
-   "why": "আজকের বিনিময় হার | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-17T07:51:13Z",
    "story": "0142a4ccac",
@@ -23368,67 +23340,73 @@
    "story": "29939c60a2",
    "what": "queued",
    "why": "দেশে ফিরলেই মৃত্যুদণ্ডের শঙ্কা, জাতিসংঘের হস্তক্ষেপ চাইলেন হাসিনা | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-17T15:29:45Z",
+   "story": "17baf83efc",
+   "what": "মেইন পেজের পালা",
+   "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-17T15:20:24Z",
+   "t": "2026-12-17T15:31:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:20:40Z",
+   "t": "2026-12-17T15:31:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:20:57Z",
+   "t": "2026-12-17T15:32:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:21:13Z",
+   "t": "2026-12-17T15:32:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:21:29Z",
+   "t": "2026-12-17T15:32:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:21:48Z",
+   "t": "2026-12-17T15:33:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:22:05Z",
+   "t": "2026-12-17T15:33:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:22:21Z",
+   "t": "2026-12-17T15:33:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:22:37Z",
+   "t": "2026-12-17T15:33:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:22:53Z",
+   "t": "2026-12-17T15:34:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:24:11Z",
+   "t": "2026-12-17T15:34:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:24:27Z",
+   "t": "2026-12-17T15:34:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:24:44Z",
+   "t": "2026-12-17T15:34:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:25:01Z",
+   "t": "2026-12-17T15:35:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T15:25:18Z",
+   "t": "2026-12-17T15:35:29Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23725,7 +23703,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T15:29:35Z",
+ "main_next_at": "2026-12-17T15:39:46Z",
  "main_last_at": "2026-12-17T13:10:33Z",
  "regional": [],
  "regional_next_at": "2026-12-17T14:15:15Z",
