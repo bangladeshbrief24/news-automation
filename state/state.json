@@ -17274,7 +17274,7 @@
     }
    ],
    "created": "2026-12-16T18:26:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17326,7 +17326,7 @@
     }
    ],
    "created": "2026-12-16T18:26:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17412,7 +17412,7 @@
     }
    ],
    "created": "2026-12-16T18:26:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19598,7 +19598,7 @@
     }
    ],
    "created": "2026-12-17T05:20:20Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19804,7 +19804,7 @@
     }
    ],
    "created": "2026-12-17T05:50:34Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21554,7 +21554,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T10:21:54Z",
+   "wave_at": "2026-12-17T10:31:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22056,24 +22056,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T01:27:13Z",
-   "story": "b7c408c155",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d6023df3b4, মিল 0.42): দুইজনকে কবরে শায়িত"
-  },
-  {
-   "t": "2026-12-17T01:27:13Z",
-   "story": "b7c408c155",
-   "what": "queued",
-   "why": "দুইজনকে কবরে শায়িত | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-17T01:27:13Z",
-   "story": "44d8f3c468",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা d033d213f5, মিল 0.67): বিচার দিই কিনা প্রশ্ন"
-  },
   {
    "t": "2026-12-17T01:27:13Z",
    "story": "58f25ecf57",
@@ -23555,13 +23537,27 @@
    "story": "fe22748199",
    "what": "মেইন পেজের পালা",
    "why": "দলনিরপেক্ষ না হলে স্থানীয় সরকার নির্বাচনে দেশে ভয়াবহ সহিংসতার আশঙ্কা সুজনের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T10:25:06Z",
+   "story": "93f0a7273c",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-17T10:28:00Z",
+   "story": "e44939714d",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-17T10:31:57Z",
+   "story": "fe22748199",
+   "what": "মেইন পেজের পালা",
+   "why": "দলনিরপেক্ষ না হলে স্থানীয় সরকার নির্বাচনে দেশে ভয়াবহ সহিংসতার আশঙ্কা সুজনের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T07:59:37Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T08:09:44Z",
    "m": "AI: no provider with a key is configured"
@@ -23617,6 +23613,10 @@
   {
    "t": "2026-12-17T10:21:54Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T10:31:57Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23654,7 +23654,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-17T07:29:12Z",
+  "llm": "2026-12-17T10:31:57Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -23905,7 +23905,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T10:31:54Z",
+ "main_next_at": "2026-12-17T10:41:58Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
