@@ -21134,7 +21134,7 @@
    "event_ref": "1731e3e48b",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-17T22:04:30Z",
+   "wave_at": "2026-12-17T22:14:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21455,12 +21455,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T12:59:28Z",
-   "story": "fe22748199",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম ৭-১১ শব্দের মধ্যে নয় (মাত্র ৫ শব্দ) এবং সূত্রে উল্লেখিত স্থান‑বর্ণনা অনুপস্থিত; শিরোনামের কাঠামো (স্থান + কে/কী + ঘটনা + ফলাফল) অনুসরণ করে না"
-  },
   {
    "t": "2026-12-17T13:01:33Z",
    "story": "fe22748199",
@@ -22954,67 +22948,73 @@
    "story": "3f0beb3a4a",
    "what": "মেইন পেজের পালা",
    "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T22:14:44Z",
+   "story": "3f0beb3a4a",
+   "what": "মেইন পেজের পালা",
+   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-17T22:05:02Z",
+   "t": "2026-12-17T22:15:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:05:18Z",
+   "t": "2026-12-17T22:15:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:05:34Z",
+   "t": "2026-12-17T22:15:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:05:49Z",
+   "t": "2026-12-17T22:16:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:06:05Z",
+   "t": "2026-12-17T22:16:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:06:21Z",
+   "t": "2026-12-17T22:16:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:06:36Z",
+   "t": "2026-12-17T22:16:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:06:52Z",
+   "t": "2026-12-17T22:17:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:07:07Z",
+   "t": "2026-12-17T22:17:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:07:23Z",
+   "t": "2026-12-17T22:17:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:07:39Z",
+   "t": "2026-12-17T22:17:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:07:54Z",
+   "t": "2026-12-17T22:18:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:08:11Z",
+   "t": "2026-12-17T22:18:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:08:26Z",
+   "t": "2026-12-17T22:18:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-17T22:08:42Z",
+   "t": "2026-12-17T22:18:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23313,7 +23313,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T22:14:31Z",
+ "main_next_at": "2026-12-17T22:24:44Z",
  "main_last_at": "2026-12-17T19:43:38Z",
  "regional": [],
  "regional_next_at": "2026-12-17T20:07:46Z",
