@@ -21554,7 +21554,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-17T10:31:57Z",
+   "wave_at": "2026-12-17T10:41:59Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22056,12 +22056,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T01:27:13Z",
-   "story": "58f25ecf57",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা d43a623c3b, মিল 0.62): চকবোর্ড ব্যবহার অব্যাহত"
-  },
   {
    "t": "2026-12-17T01:27:13Z",
    "story": "78587c4b11",
@@ -23555,13 +23549,15 @@
    "story": "fe22748199",
    "what": "মেইন পেজের পালা",
    "why": "দলনিরপেক্ষ না হলে স্থানীয় সরকার নির্বাচনে দেশে ভয়াবহ সহিংসতার আশঙ্কা সুজনের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T10:41:59Z",
+   "story": "fe22748199",
+   "what": "মেইন পেজের পালা",
+   "why": "দলনিরপেক্ষ না হলে স্থানীয় সরকার নির্বাচনে দেশে ভয়াবহ সহিংসতার আশঙ্কা সুজনের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T08:09:44Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T08:20:00Z",
    "m": "AI: no provider with a key is configured"
@@ -23616,6 +23612,10 @@
   },
   {
    "t": "2026-12-17T10:31:57Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T10:41:59Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23905,7 +23905,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T10:41:58Z",
+ "main_next_at": "2026-12-17T10:51:59Z",
  "main_last_at": "2026-12-17T00:13:56Z",
  "regional": [],
  "regional_next_at": "2026-12-17T00:34:16Z",
