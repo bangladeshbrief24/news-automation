@@ -21199,7 +21199,7 @@
    "event_ref": "1731e3e48b",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-17T21:03:27Z",
+   "wave_at": "2026-12-17T21:13:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21439,12 +21439,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-17T12:52:30Z",
-   "story": "da4d3ee82f",
-   "what": "queued",
-   "why": "মজলুম জননেতা মওলানা ভাসানী | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-17T12:52:30Z",
    "story": "fd1d738aea",
@@ -22938,13 +22932,15 @@
    "story": "3f0beb3a4a",
    "what": "মেইন পেজের পালা",
    "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-17T21:13:39Z",
+   "story": "3f0beb3a4a",
+   "what": "মেইন পেজের পালা",
+   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T17:41:47Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T17:52:00Z",
    "m": "AI: no provider with a key is configured"
@@ -22999,6 +22995,10 @@
   },
   {
    "t": "2026-12-17T21:03:27Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-17T21:13:39Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23297,7 +23297,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-17T21:13:27Z",
+ "main_next_at": "2026-12-17T21:23:39Z",
  "main_last_at": "2026-12-17T19:43:38Z",
  "regional": [],
  "regional_next_at": "2026-12-17T20:07:46Z",
