@@ -21579,7 +21579,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T16:33:27Z",
+   "wave_at": "2026-12-18T16:43:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22805,12 +22805,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T06:43:56Z",
-   "story": "7d820f1253",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় বাস খাদে পড়ে শিশুসহ ১১ যাত্রী গুরুতর আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-18T06:54:09Z",
    "story": "7d820f1253",
@@ -24304,67 +24298,73 @@
    "story": "3b378b3fbf",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা 9ebb7d4d9f, মিল 0.75): বিভিন্ন বিনোদন ও খেলাধুলা"
+  },
+  {
+   "t": "2026-12-18T16:43:29Z",
+   "story": "718c2c00e4",
+   "what": "মেইন পেজের পালা",
+   "why": "জাপানে ৭.২ মাত্রার শক্তিশালী ভূমিকম্পের আঘাত → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T16:36:11Z",
+   "t": "2026-12-18T16:46:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:36:27Z",
+   "t": "2026-12-18T16:47:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:36:43Z",
+   "t": "2026-12-18T16:47:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:37:01Z",
+   "t": "2026-12-18T16:47:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:37:17Z",
+   "t": "2026-12-18T16:47:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:37:33Z",
+   "t": "2026-12-18T16:48:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:37:49Z",
+   "t": "2026-12-18T16:48:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:38:05Z",
+   "t": "2026-12-18T16:48:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:38:21Z",
+   "t": "2026-12-18T16:49:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:38:37Z",
+   "t": "2026-12-18T16:49:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:38:53Z",
+   "t": "2026-12-18T16:49:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:39:09Z",
+   "t": "2026-12-18T16:49:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:39:25Z",
+   "t": "2026-12-18T16:50:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:39:41Z",
+   "t": "2026-12-18T16:50:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:39:57Z",
+   "t": "2026-12-18T16:50:38Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24682,7 +24682,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T16:43:27Z",
+ "main_next_at": "2026-12-18T16:53:30Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
