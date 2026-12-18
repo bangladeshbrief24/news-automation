@@ -6057,68 +6057,6 @@
   }
  },
  "stories": {
-  "695d39b371": {
-   "id": "695d39b371",
-   "event": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/docgm4pps9",
-     "title": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2F2834cwd5%2F6.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T21:56:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "ec775db51b",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-17T00:26:14Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "ভারতের খনিতে বিস্ফোরণে হতাহতের ঘটনায় বাংলাদেশের শোক প্রকাশ",
-    "highlights": [
-     "ভারতের",
-     "শোক প্রকাশ"
-    ],
-    "paragraphs": [
-     "ভারতের পশ্চিমবঙ্গের একটি কয়লা খনিতে ঘটে যাওয়া বিস্ফোরণের ঘটনায় হতাহতের মর্মান্তিক পরিস্থিতির সৃষ্টি হওয়ায় গভীর শোক প্রকাশ করেছে বাংলাদেশ সরকার।",
-     "প্রতিবেশী দেশের এই দুর্ঘটনা ও প্রাণহানির খবরে বাংলাদেশের পক্ষ থেকে কূটনৈতিক চ্যানেলে আনুষ্ঠানিকভাবে শোকবার্তা পাঠানো হয়েছে।",
-     "বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির ভারতের পররাষ্ট্রমন্ত্রী এস জয়শঙ্করকে একটি আনুষ্ঠানিক শোক বার্তা পাঠিয়েছেন।",
-     "শোকবার্তায় পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির উল্লেখ করেন যে আসানসোলের কয়লা খনিতে সংঘটিত বিস্ফোরণে প্রাণহানির খবরে তিনি গভীরভাবে শোকাহত।",
-     "প্রতিমন্ত্রী তার বার্তায় বাংলাদেশ সরকার ও জনগণের পাশাপাশি নিজের পক্ষ থেকেও শোকাহত পরিবারগুলোর প্রতি গভীর সমবেদনা জানিয়েছেন।",
-     "পাশাপাশি এই মর্মান্তিক দুর্ঘটনায় ক্ষতিগ্রস্ত হওয়া সকল মানুষের প্রতি আন্তরিক সহানুভূতি ও সহমর্মিতা প্রকাশ করেছেন তিনি।"
-    ],
-    "topic_labels": [
-     "আন্তর্জাতিক"
-    ],
-    "hashtags": [
-     "#বাংলাদেশব্রিফ২৪",
-     "#বাংলাদেশ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-17T00:26:19Z",
-   "review_msg": 1645,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭ থেকে ১১ শব্দের মধ্যে হতে হবে এবং নির্দিষ্ট বিন্যাস (স্থান + কে/কী + ঘটনা + ফলাফল) অনুসরণ করতে হবে।",
-   "reminded": true
-  },
   "e4f182b235": {
    "id": "e4f182b235",
    "event": "হাইল হাওর ফুলে ঢাকা",
@@ -17660,7 +17598,7 @@
     }
    ],
    "created": "2026-12-18T05:59:54Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17686,7 +17624,7 @@
     }
    ],
    "created": "2026-12-18T05:59:54Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17764,7 +17702,7 @@
     }
    ],
    "created": "2026-12-18T05:59:54Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17792,7 +17730,7 @@
     }
    ],
    "created": "2026-12-18T05:59:54Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18598,7 +18536,7 @@
     }
    ],
    "created": "2026-12-18T07:33:34Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21508,7 +21446,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T21:47:58Z",
+   "wave_at": "2026-12-18T21:58:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22559,18 +22497,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T09:31:45Z",
-   "story": "06cb0e8ef3",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-18T09:40:04Z",
-   "story": "30375b442c",
-   "what": "মেইন পেজের পালা",
-   "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-18T09:50:07Z",
    "story": "30375b442c",
@@ -24058,67 +23984,79 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T21:58:01Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T22:03:43Z",
+   "story": "215b9f7069",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T21:49:52Z",
+   "t": "2026-12-18T21:59:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:50:09Z",
+   "t": "2026-12-18T22:00:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:50:25Z",
+   "t": "2026-12-18T22:00:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:50:41Z",
+   "t": "2026-12-18T22:00:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:50:57Z",
+   "t": "2026-12-18T22:01:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:51:13Z",
+   "t": "2026-12-18T22:01:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:51:30Z",
+   "t": "2026-12-18T22:01:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:51:46Z",
+   "t": "2026-12-18T22:01:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:52:02Z",
+   "t": "2026-12-18T22:02:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:52:18Z",
+   "t": "2026-12-18T22:02:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:52:35Z",
+   "t": "2026-12-18T22:02:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:52:51Z",
+   "t": "2026-12-18T22:02:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:53:08Z",
+   "t": "2026-12-18T22:03:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:53:24Z",
+   "t": "2026-12-18T22:03:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:53:40Z",
+   "t": "2026-12-18T22:03:45Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24436,7 +24374,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T21:57:58Z",
+ "main_next_at": "2026-12-18T22:08:02Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
