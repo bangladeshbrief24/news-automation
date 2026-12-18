@@ -16494,7 +16494,7 @@
     }
    ],
    "created": "2026-12-17T10:52:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16522,7 +16522,7 @@
     }
    ],
    "created": "2026-12-17T10:52:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16614,7 +16614,7 @@
     }
    ],
    "created": "2026-12-17T10:52:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16640,7 +16640,7 @@
     }
    ],
    "created": "2026-12-17T10:52:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16696,7 +16696,7 @@
     }
    ],
    "created": "2026-12-17T10:52:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16722,7 +16722,7 @@
     }
    ],
    "created": "2026-12-17T10:52:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16748,7 +16748,7 @@
     }
    ],
    "created": "2026-12-17T10:52:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16800,7 +16800,7 @@
     }
    ],
    "created": "2026-12-17T10:52:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17364,7 +17364,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T02:39:21Z",
+   "wave_at": "2026-12-18T02:49:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21006,7 +21006,8 @@
    "planned_pages": [],
    "held_at": "2026-12-18T00:48:37Z",
    "review_msg": 1790,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "43e38d59a5": {
    "id": "43e38d59a5",
@@ -21301,7 +21302,8 @@
    },
    "held_at": "2026-12-18T00:47:34Z",
    "review_msg": 1789,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক সংঘর্ষ বা রাজনৈতিক ব্যক্তির আটকের খবর সংবেদনশীল হওয়ায় এই সংবাদ স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয় (sensitive=true নীতিমালার আওতায়)।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক সংঘর্ষ বা রাজনৈতিক ব্যক্তির আটকের খবর সংবেদনশীল হওয়ায় এই সংবাদ স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয় (sensitive=true নীতিমালার আওতায়)।",
+   "reminded": true
   },
   "f4649fee5c": {
    "id": "f4649fee5c",
@@ -22807,12 +22809,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-17T19:52:34Z",
-   "story": "17baf83efc",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: ঠিক (checked)"
-  },
-  {
    "t": "2026-12-17T19:52:50Z",
    "story": "17baf83efc",
    "what": "পোস্ট",
@@ -24305,13 +24301,15 @@
    "story": "b0ea19bd50",
    "what": "মেইন পেজের পালা",
    "why": "ট্রাম্পের এপস্টিন ফাইল প্রকাশ বিল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T02:49:29Z",
+   "story": "b0ea19bd50",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রাম্পের এপস্টিন ফাইল প্রকাশ বিল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T23:56:19Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T23:56:35Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24366,6 +24364,10 @@
   },
   {
    "t": "2026-12-18T02:39:21Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T02:49:29Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24680,7 +24682,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T02:49:22Z",
+ "main_next_at": "2026-12-18T02:59:29Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [],
  "regional_next_at": "2026-12-18T02:34:07Z",
