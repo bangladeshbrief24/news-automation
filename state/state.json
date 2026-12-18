@@ -3767,7 +3767,10 @@
   "https://www.dhakapost.com/national/506309": "2026-12-18T19:36:15Z",
   "https://www.dhakapost.com/national/506308": "2026-12-18T19:36:15Z",
   "https://timestodaybd.com/details/গাজায়-নতুন-পুলিশ-বাহিনীতে-নিয়োগ-আবেদন-করেছেন-৩-লাখ-ফিলিস্তিনি": "2026-12-18T19:36:16Z",
-  "https://www.npbnews.com/political-news/awami-league/66380": "2026-12-18T19:36:17Z"
+  "https://www.npbnews.com/political-news/awami-league/66380": "2026-12-18T19:36:17Z",
+  "https://www.prothomalo.com/bangladesh/capital/xyms9308b8": "2026-12-18T20:06:22Z",
+  "https://www.dhakapost.com/national/506310": "2026-12-18T20:06:30Z",
+  "https://timestodaybd.com/details/মা-নেই-বাবা-প্রতিবন্ধী;-দিনমজুরের-কাজ-করে-কনস্টেবল-হলেন-রাসেল": "2026-12-18T20:06:32Z"
  },
  "candidates": {
   "4a41e13107": {
@@ -21722,7 +21725,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T19:56:36Z",
+   "wave_at": "2026-12-18T20:06:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22323,6 +22326,86 @@
    "n_sources": 1,
    "event_ref": "1731e3e48b",
    "event_link": "related"
+  },
+  "803178ab16": {
+   "id": "803178ab16",
+   "event": "অধ্যাপক মাহবুব উল্লাহ ও স্যামসন এইচ চৌধুরীকে সম্মাননা",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/capital/xyms9308b8",
+     "title": "অধ্যাপক মাহবুব উল্লাহ ও স্যামসন এইচ চৌধুরীকে সম্মাননা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/eh59kw3o/bonikbarta.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T20:06:38Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "115ada64a6": {
+   "id": "115ada64a6",
+   "event": "চট্টগ্রামে পাখিদের জন্য কৃত্রিম বাসা নির্মাণ",
+   "region": "চট্টগ্রাম বিভাগ",
+   "category": "আঞ্চলিক",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/506310",
+     "title": "জীববৈচিত্র্য রক্ষায় ব্যতিক্রমী উদ্যোগ চট্টগ্রামে সড়কের গাছে বসছে পাখিদের জন্য কৃত্রিম বাসা নগরীর জীববৈচিত্র্য সংরক্ষণ ও পাখিদের নিরাপদ আবাসস্থল নিশ্চিত করতে ব্যতিক্রমী উদ্যোগ নিয়েছে চট্টগ্রাম সিটি করপোরেশন (চসিক)। এর অংশ হিসেবে...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T20:06:38Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "14e0cbe57a": {
+   "id": "14e0cbe57a",
+   "event": "মা নেই, বাবা প্রতিবন্ধী; দিনমজুরের কাজ করে কনস্টেবল হলেন রাসেল",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/মা-নেই-বাবা-প্রতিবন্ধী;-দিনমজুরের-কাজ-করে-কনস্টেবল-হলেন-রাসেল",
+     "title": "মা নেই, বাবা প্রতিবন্ধী; দিনমজুরের কাজ করে কনস্টেবল হলেন রাসেল",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f11b6bf1-9c9d-4247-930f-71de472e6381-DoKz1p.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T20:06:38Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "d4d678b13c",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22441,8 +22524,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
-   "req": 34,
-   "tok": 150034,
+   "req": 35,
+   "tok": 153644,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22500,7 +22583,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T19:36:06Z",
+ "last_scan": "2026-12-18T20:06:19Z",
  "last_global_post": "2026-12-18T13:07:05Z",
  "pending_msgs": {
   "151": {
@@ -22574,36 +22657,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T08:40:36Z",
-   "story": "c54b408278",
-   "what": "পোস্ট",
-   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_529.html"
-  },
-  {
-   "t": "2026-12-18T08:48:03Z",
-   "story": "c54b408278",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-18T08:48:12Z",
-   "story": "c54b408278",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_529.html"
-  },
-  {
-   "t": "2026-12-18T08:49:17Z",
-   "story": "30375b442c",
-   "what": "মেইন পেজের পালা",
-   "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T08:59:26Z",
-   "story": "30375b442c",
-   "what": "মেইন পেজের পালা",
-   "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-18T09:05:31Z",
    "story": "da8f87f7cb",
@@ -24073,67 +24126,97 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T20:06:38Z",
+   "story": "803178ab16",
+   "what": "queued",
+   "why": "অধ্যাপক মাহবুব উল্লাহ ও স্যামসন এইচ চৌধুরীকে সম্মাননা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-18T20:06:38Z",
+   "story": "115ada64a6",
+   "what": "queued",
+   "why": "চট্টগ্রামে পাখিদের জন্য কৃত্রিম বাসা নির্মাণ | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-18T20:06:38Z",
+   "story": "14e0cbe57a",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা d4d678b13c, মিল 0.46): মা নেই, বাবা প্রতিবন্ধী; দিনমজুরের কাজ করে কনস্টেবল হলেন রাসেল"
+  },
+  {
+   "t": "2026-12-18T20:06:38Z",
+   "story": "14e0cbe57a",
+   "what": "queued",
+   "why": "মা নেই, বাবা প্রতিবন্ধী; দিনমজুরের কাজ করে কনস্টেবল হলেন রাসেল | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-18T20:06:38Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T19:57:58Z",
+   "t": "2026-12-18T20:08:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:58:15Z",
+   "t": "2026-12-18T20:09:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:58:31Z",
+   "t": "2026-12-18T20:09:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:58:47Z",
+   "t": "2026-12-18T20:09:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:59:04Z",
+   "t": "2026-12-18T20:09:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:59:20Z",
+   "t": "2026-12-18T20:10:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:59:37Z",
+   "t": "2026-12-18T20:10:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:59:53Z",
+   "t": "2026-12-18T20:10:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:00:09Z",
+   "t": "2026-12-18T20:11:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:00:26Z",
+   "t": "2026-12-18T20:11:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:00:42Z",
+   "t": "2026-12-18T20:11:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:00:58Z",
+   "t": "2026-12-18T20:11:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:01:15Z",
+   "t": "2026-12-18T20:12:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:01:31Z",
+   "t": "2026-12-18T20:12:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:01:48Z",
+   "t": "2026-12-18T20:12:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24451,7 +24534,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T20:06:37Z",
+ "main_next_at": "2026-12-18T20:16:38Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
@@ -24461,103 +24544,6 @@
   "expired": 1
  },
  "events": {
-  "93bc1a8043": {
-   "tokens": [
-    "আহ",
-    "গব",
-    "রপত",
-    "লদ",
-    "ষণ",
-    "সহয"
-   ],
-   "headline": "বাংলাদেশ-মালদ্বীপের যৌথ গবেষণা ও সহযোগিতা বাড়ানোর আহ্বান রাষ্ট্রপতির",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-15T19:59:12Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/i3gpx4kx2i"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "41b49f564e": {
-   "tokens": [
-    "এল",
-    "ওয়",
-    "পত",
-    "সব"
-   ],
-   "headline": "ফিরে এল লাল-সবুজ পতাকা পাওয়ার দিন",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-15T19:59:12Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/3adwyvtil5"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "dd7374da3a": {
-   "tokens": [
-    "ইর",
-    "একত",
-    "মস",
-    "লয়"
-   ],
-   "headline": "একতা কাপুরের বালাজি টেলিফিল্মসের কার্যালয়ের বাইরে গুলি",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-15T19:59:12Z",
-   "urls": [
-    "https://www.prothomalo.com/entertainment/bollywood/w3ksemvvuo"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "8b2e3695ba": {
-   "tokens": [
-    "অভ",
-    "তর",
-    "দলবদ",
-    "ধর",
-    "পশ",
-    "বব",
-    "মবঙ",
-    "মশ",
-    "লম",
-    "লয়",
-    "ষণ"
-   ],
-   "headline": "পশ্চিমবঙ্গে বাংলাদেশি তরুণীকে দলবদ্ধ ধর্ষণের অভিযোগ, বিচারের দাবিতে ঢাকা বিশ্ববিদ্যালয়ে মশালমিছিল",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-15T19:59:12Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/4414k1foov"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "83341c2b43": {
-   "tokens": [
-    "ইসল",
-    "ঐক",
-    "জর",
-    "বভ",
-    "মত",
-    "রশ",
-    "সব"
-   ],
-   "headline": "সার্বভৌমত্বের প্রশ্নে সবার ঐক‍্য জরুরি: নাহিদ ইসলাম",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-15T19:59:12Z",
-   "urls": [
-    "https://timestodaybd.com/details/সার্বভৌমত্বের-প্রশ্নে-সবার-ঐক্য-জরুরি-নাহিদ-ইসলাম"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "8d9318a14f": {
    "tokens": [
     "86",
@@ -34730,6 +34716,63 @@
    "created": "2026-12-18T19:36:21Z",
    "urls": [
     "https://www.npbnews.com/political-news/awami-league/66380"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "803178ab16": {
+   "tokens": [
+    "অধ",
+    "উল",
+    "এইচ",
+    "নন",
+    "পক",
+    "মসন",
+    "সম",
+    "হব"
+   ],
+   "headline": "অধ্যাপক মাহবুব উল্লাহ ও স্যামসন এইচ চৌধুরীকে সম্মাননা",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-18T20:06:38Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/capital/xyms9308b8"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "115ada64a6": {
+   "tokens": [
+    "চট",
+    "জন",
+    "টগ"
+   ],
+   "headline": "চট্টগ্রামে পাখিদের জন্য কৃত্রিম বাসা নির্মাণ",
+   "region": "চট্টগ্রাম বিভাগ",
+   "category": "আঞ্চলিক",
+   "created": "2026-12-18T20:06:38Z",
+   "urls": [
+    "https://www.dhakapost.com/national/506310"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "14e0cbe57a": {
+   "tokens": [
+    "কনস",
+    "কর",
+    "নমজ",
+    "বন",
+    "বল",
+    "রত",
+    "হল"
+   ],
+   "headline": "মা নেই, বাবা প্রতিবন্ধী; দিনমজুরের কাজ করে কনস্টেবল হলেন রাসেল",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-18T20:06:38Z",
+   "urls": [
+    "https://timestodaybd.com/details/মা-নেই-বাবা-প্রতিবন্ধী;-দিনমজুরের-কাজ-করে-কনস্টেবল-হলেন-রাসেল"
    ],
    "updates": [],
    "status": "seen"
