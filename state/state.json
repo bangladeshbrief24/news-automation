@@ -18223,7 +18223,7 @@
     }
    ],
    "created": "2026-12-17T17:23:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18379,7 +18379,7 @@
     }
    ],
    "created": "2026-12-17T17:23:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20121,7 +20121,7 @@
     }
    ],
    "created": "2026-12-18T00:58:13Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21598,7 +21598,7 @@
    "event_ref": "14b2bdd504",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T09:09:40Z",
+   "wave_at": "2026-12-18T09:19:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21685,7 +21685,7 @@
     }
    ],
    "created": "2026-12-18T05:00:33Z",
-   "status": "held_photo",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -22095,7 +22095,7 @@
     }
    ],
    "created": "2026-12-18T05:59:54Z",
-   "status": "held_photo",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24057,30 +24057,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-18T02:26:32Z",
-   "story": "65fd852058",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_287.html"
-  },
-  {
-   "t": "2026-12-18T02:28:44Z",
-   "story": "a5ace13d11",
-   "what": "queued",
-   "why": "বিজয়ের বহুস্বর, স্মৃতিতে একাত্তর | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-18T02:28:44Z",
-   "story": "bd454626e9",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 9d5845073a, মিল 0.58): ভারত–পাকিস্তানের প্রিয় প্রতিপক্ষ শ্রীলঙ্কা, বাংলাদেশের কারা"
-  },
-  {
-   "t": "2026-12-18T02:28:44Z",
-   "story": "bd454626e9",
-   "what": "queued",
-   "why": "ভারত–পাকিস্তানের প্রিয় প্রতিপক্ষ শ্রীলঙ্কা, বাংলাদেশের কারা | সূত্র 1 | স্কোর 5"
-  },
-  {
    "t": "2026-12-18T02:28:44Z",
    "story": "388fdd134d",
    "what": "queued",
@@ -25555,68 +25531,92 @@
    "story": "30375b442c",
    "what": "মেইন পেজের পালা",
    "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T09:17:14Z",
+   "story": "6669e71f15",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T09:19:50Z",
+   "story": "30375b442c",
+   "what": "মেইন পেজের পালা",
+   "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T09:20:06Z",
+   "story": "3dab9c93ca",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T09:23:16Z",
+   "story": "1c7057a59f",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T06:33:47Z",
-   "m": "AI: groq-gptoss-120b: HTTP 429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8w7sr60e119f7ddgzep4jb1` service tier `on_demand` on tokens per day (TPD): Li"
+   "t": "2026-12-18T09:20:07Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T06:44:00Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-18T09:20:22Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T06:54:12Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-18T09:20:38Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T07:04:17Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-18T09:20:54Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T07:15:17Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-18T09:21:10Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T07:28:50Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-18T09:21:25Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T07:40:27Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-18T09:21:41Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T07:52:10Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-18T09:21:57Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T08:02:48Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-18T09:22:13Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T08:13:29Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-18T09:22:28Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T08:24:00Z",
-   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+   "t": "2026-12-18T09:22:44Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T08:39:04Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-18T09:23:00Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T08:49:18Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-18T09:23:16Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T08:59:27Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-18T09:23:32Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:09:40Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-18T09:23:47Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25932,7 +25932,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T09:19:40Z",
+ "main_next_at": "2026-12-18T09:29:50Z",
  "main_last_at": "2026-12-18T08:30:22Z",
  "regional": [],
  "regional_next_at": "2026-12-18T08:55:38Z",
