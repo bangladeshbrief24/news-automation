@@ -21323,7 +21323,8 @@
    "created": "2026-12-17T19:23:50Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html",
    "n_sources": 1,
@@ -21387,7 +21388,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797554994/bb24/card-1797554993.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153434755085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153434755085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122132953136692424"
    },
    "ig": {
     "main": "ok"
@@ -22311,7 +22313,7 @@
    "day": "2026-12-18",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-18T01:18:27Z"
+   "cool_until": "2026-12-18T01:29:05Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22345,8 +22347,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-18",
-   "req": 11,
-   "tok": 14930,
+   "req": 12,
+   "tok": 16286,
    "cool_until": null
   },
   "cohere-command": {
@@ -22357,7 +22359,7 @@
   }
  },
  "last_scan": "2026-12-18T00:57:53Z",
- "last_global_post": "2026-12-18T01:13:41Z",
+ "last_global_post": "2026-12-18T01:24:26Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22414,18 +22416,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-17T17:23:38Z",
-   "story": "adae2014fe",
-   "what": "queued",
-   "why": "থানা ঘেরাওয়ের চেষ্টা কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের, সাউন্ড গ্রেনেড ছুড়ে ছত্রভঙ্গ করল আইনশৃঙ্খলা বাহিনী | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-17T17:23:38Z",
-   "story": "dcb1f4275e",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 14cc64e4f4, মিল 0.47): শরীয়তপুরে পরিত্যক্ত ঘরে বিস্ফোরণে আহত তরুণ মারা গেছেন, জানাল পুলিশ"
-  },
   {
    "t": "2026-12-17T17:23:38Z",
    "story": "dcb1f4275e",
@@ -23913,6 +23903,18 @@
    "story": "5d0d025dea",
    "what": "মেইন পেজের পালা",
    "why": "মেডিকেল ভর্তি পরীক্ষায় সিসি ক্যামেরা বন্ধ রাখার নির্দেশ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T01:24:06Z",
+   "story": "bec17caa3a",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-18T01:24:25Z",
+   "story": "bec17caa3a",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html"
   }
  ],
  "errors": [
@@ -24118,7 +24120,8 @@
    "সাতক্ষীরে এমপি আব্দুল খালেক র‍্যালি উদ্বোধন করেন",
    "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু",
    "খুলনা বিভাগে ই-বেইলবন্ড সিস্টেমের উদ্বোধন, ৬ জেলা",
-   "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস"
+   "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস",
+   "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -24289,10 +24292,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "national"
-    },
-    {
      "page": "dhaka",
      "kind": "national"
     },
@@ -24317,11 +24316,13 @@
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-18T00:50:19Z",
-   "last_at": null,
+   "last_at": "2026-12-18T01:24:26Z",
    "status": "queued",
    "error": ""
   },
@@ -24349,7 +24350,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-18T01:23:33Z",
+ "regional_next_at": "2026-12-18T01:30:25Z",
  "regional_stats": {
   "done": 59,
   "failed": 0,
