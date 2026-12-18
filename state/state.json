@@ -6039,120 +6039,6 @@
   }
  },
  "stories": {
-  "2717d52d1b": {
-   "id": "2717d52d1b",
-   "event": "কেএনএফে জিম্মি বিজিবি সদস্যের ভিডিও বার্তা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "অপরাধ-আদালত ও সশস্ত্র সংঘাত সম্পর্কিত",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/tyik150d2n",
-     "title": "‘টেনশন করিয়ো না, সুস্থ আছি, ভালো আছি’, কেএনএফের হাতে জিম্মি বিজিবি সদস্যের ভিডিও বার্তা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/f4m8epgr/WhatsApp-Image-2026-12-17-at-12.25.58-AM.jpeg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/505905",
-     "title": "জিম্মি বিজিবি সদস্যের ভিডিও বার্তা প্রকাশ, উদ্ধারের আকুতি বান্দরবানে সশস্ত্র সংগঠন কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) হাতে জিম্মি থাকা বর্ডার গার্ড বাংলাদেশের (বিজিবি) সদস্য মোফাজ্জলের একটি ভিডিও বার্তা...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T18:56:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "3bacaa57c7": {
-   "id": "3bacaa57c7",
-   "event": "লরিচাপায় অটোরিকশার ৩ যাত্রী নিহত",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/505908",
-     "title": "ওভারটেক করতে গিয়ে লরিচাপায় অটোরিকশার ৩ যাত্রী নিহত কুমিল্লা-সিলেট মহাসড়কের ব্রাহ্মণবাড়িয়ায় লরি চাপায় ব্যাটারিচালিত অটোরিকশার তিন যাত্রী নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও দুইজন। বুধবার (১৬...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T18:56:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "af1b1e8fbd": {
-   "id": "af1b1e8fbd",
-   "event": "শৈত্যপ্রবাহ ও তাপমাত্রা নিয়ে নতুন পূর্বাভাস",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/যে-১০-জেলায়-অব্যাহত-থাকবে-শৈত্যপ্রবাহ-তাপমাত্রা-নিয়ে-নতুন-পূর্বাভাস",
-     "title": "যে ১০ জেলায় অব্যাহত থাকবে শৈত্যপ্রবাহ, তাপমাত্রা নিয়ে নতুন পূর্বাভাস",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/860ad19c-85ca-49a2-be41-2d723084d025-FPuxbn.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T18:56:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "80dd8d1759": {
-   "id": "80dd8d1759",
-   "event": "২ মিনিটের ভিডিওতে প্রধানমন্ত্রীর সাথে সাক্ষাতের সুযোগ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/২-মিনিটের-ভিডিওতেই-মিলতে-পারে-প্রধানমন্ত্রীর-সাথে-সাক্ষাতের-সুযোগ-আবেদন-যেভাবে",
-     "title": "২ মিনিটের ভিডিওতেই মিলতে পারে প্রধানমন্ত্রীর সাথে সাক্ষাতের সুযোগ, আবেদন যেভাবে",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/c2e93446-1ae4-415d-ace1-74df556aa7b9-4avp3y.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T18:56:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "3e73691d3a",
-   "event_link": "related"
-  },
   "3def572cd5": {
    "id": "3def572cd5",
    "event": "বিজয় দিবসের কনসার্ট ও স্মরণ অনুষ্ঠান",
@@ -16716,7 +16602,7 @@
     }
    ],
    "created": "2026-12-18T02:59:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -16766,7 +16652,7 @@
     }
    ],
    "created": "2026-12-18T02:59:55Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 3,
@@ -16795,7 +16681,7 @@
     }
    ],
    "created": "2026-12-18T02:59:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16847,7 +16733,7 @@
     }
    ],
    "created": "2026-12-18T02:59:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16873,7 +16759,7 @@
     }
    ],
    "created": "2026-12-18T02:59:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16951,7 +16837,7 @@
     }
    ],
    "created": "2026-12-18T02:59:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19130,16 +19016,53 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/world/india/dqvbmdp9au",
      "title": "আসামে বেছে বেছে মুসলিমদের ঘরবাড়ি ভাঙছে রাজ্যের বিজেপি সরকার",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/hn9mbmls/A-house-owned.png",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-18%2Fhn9mbmls%2FA-house-owned.png?rect=0%2C38%2C907%2C476&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
    "created": "2026-12-18T07:33:34Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
+   "draft": {
+    "headline": "গৌহাটি হাইকোর্টে ৭৩টি মুসলিম পরিবারের ঘরবাড়ি ভেঙে দেওয়া বেআইনি ঘোষিত",
+    "highlights": [
+     "গৌহাটি",
+     "৭৩টি"
+    ],
+    "paragraphs": [
+     "গৌহাটি হাইকোর্ট গত সেপ্টেম্বর রায় দিয়ে ৭৩টি মুসলিম পরিবারের ঘরবাড়ি ভেঙে দেওয়া বেআইনি ও অনুমোদনহীন বলে ঘোষণা করেছে, উচ্ছেদের আদেশ চ্যালেঞ্জের জন্য ১৫ দিনের সময় দেওয়া হয়েছে।",
+     "আদালত নির্দেশ করেছে যে উচ্ছেদের আদেশে প্রয়োজনীয় আইনি প্রক্রিয়া অনুসরণ করা হয়নি, ফলে সংবিধানিক অধিকার লঙ্ঘন হয়েছে।",
+     "আইনবিশেষজ্ঞরা উল্লেখ করেন যে ভারতের সংবিধানের ধারা ১৪, ১৫ ও ২১ সমতা, ধর্মভিত্তিক বৈষম্য নিষেধ এবং মৌলিক জীবনের অধিকার নিশ্চিত করে, এবং উল্লিখিত উচ্ছেদ এই ধারাগুলোর লঙ্ঘন হতে পারে।",
+     "আইনজীবী ভূঁইয়া জানান, সরকার পুনর্বাসনের কোনো পরিকল্পনা না করায় আক্রান্ত পরিবারগুলো রাস্তায় ঘুমাতে বা অস্থায়ী শিবিরে থাকতে বাধ্য হচ্ছে, যেখানে খাবার, পানীয় জল ও নারীর নিরাপত্তা নিশ্চিত করার কোনো ব্যবস্থা নেই।",
+     "ভূঁইয়ার মতে, উচ্ছেদ অভিযানের ফলে পরিবারগুলোকে 'পশুর মতো জীবনযাপন' করতে হচ্ছে এবং শিশুরা শিক্ষার ধারাবাহিকতা হারিয়ে ফেলেছে।",
+     "হাইকোর্টের রায়ের পর আদালত সরকারকে দ্রুত পদক্ষেপ নিয়ে উল্লিখিত ৭৩টি পরিবারকে পুনর্বাসন ও মৌলিক সেবা প্রদান করার আদেশ দিয়েছে।"
+    ],
+    "topic_labels": [
+     "আন্তর্জাতিক",
+     "রাজনীতি",
+     "বাংলাদেশ"
+    ],
+    "hashtags": [
+     "#গৌহাটি",
+     "#উচ্ছেদ"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "labels": [
+    "সর্বশেষ",
+    "আজকের খবর",
+    "আন্তর্জাতিক",
+    "রাজনীতি",
+    "বাংলাদেশ",
+    "শিরোনাম"
+   ],
+   "held_at": "2026-12-18T19:03:38Z",
+   "review_msg": 1876,
+   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
   },
   "6e05a9fc40": {
    "id": "6e05a9fc40",
@@ -22007,7 +21930,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T18:45:12Z",
+   "wave_at": "2026-12-18T18:55:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22496,8 +22419,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-18",
-   "req": 49,
-   "tok": 163616,
+   "req": 54,
+   "tok": 179099,
    "cool_until": "2026-12-18T18:57:57Z"
   },
   "mistral-small": {
@@ -22641,24 +22564,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T08:27:07Z",
-   "story": "928a7e960f",
-   "what": "মেইন পেজের পালা",
-   "why": "মাছ ধরার জালে মোড়ানো ছিল ব্যাগ, ভেতরে মিলল ২৫ কোটি টাকার মাদক, বিমানবন্দরে জুতার মধ্যে ৭ কোটি টাকার সোনার বার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T08:27:34Z",
-   "story": "928a7e960f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে সূত্রে না থাকা তথ্য (২৫ কোটি টাকার মাদক) অন্তর্ভুক্ত করা হয়েছে; খসড়ায় সূত্রে না থাকা তথ্য (ফরেনসিক বিশ্লেষণ, মাদকের অবশিষ্টাংশ, গ্রেফতার না হওয়া, ২৫ কোটি মূল্য, অবৈধ পণ্য ইত্যাদি) যোগ করা হয়েছে; মাদকের চালানকে নিশ্চিত তথ্য হিসেবে উপস্থাপন করা হয়েছে (মাদক চালানের অংশ বলে অনুমান); বিবরণ"
-  },
-  {
-   "t": "2026-12-18T08:28:12Z",
-   "story": "928a7e960f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "Draft contains speculative statements not present in the source (e.g., “মাদক চালানের অংশ বলে অনুমান করা হচ্ছে”), additional details about arrests, investigations, and coordination that are absent from the source, and extra commentary on future measures."
-  },
   {
    "t": "2026-12-18T08:28:12Z",
    "story": "928a7e960f",
@@ -24140,68 +24045,86 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T18:55:23Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T19:01:32Z",
+   "story": "215b9f7069",
+   "what": "সম্পাদক আপত্তি",
+   "why": "খসড়ায় আন্তর্জাতিক মানবাধিকার সংস্থার আহ্বান ও বাস্তবায়ন পরিকল্পনা প্রকাশের তথ্য সূত্রে নেই; খসড়ায় 'এখনো কোনো বাস্তবায়ন পরিকল্পনা প্রকাশিত হয়নি' বাক্যটি সূত্রে উল্লেখ নেই"
+  },
+  {
+   "t": "2026-12-18T19:03:38Z",
+   "story": "215b9f7069",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T18:48:08Z",
+   "t": "2026-12-18T18:56:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:48:24Z",
+   "t": "2026-12-18T18:56:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:48:40Z",
+   "t": "2026-12-18T18:56:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:48:56Z",
+   "t": "2026-12-18T18:57:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:49:12Z",
+   "t": "2026-12-18T18:57:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:49:28Z",
+   "t": "2026-12-18T18:57:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:49:44Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-18T18:58:03Z",
+   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-18T18:50:00Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-18T18:58:19Z",
+   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-18T18:50:17Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-18T18:58:35Z",
+   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-18T18:50:33Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-18T18:58:51Z",
+   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-18T18:50:49Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-18T18:59:07Z",
+   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-18T18:51:05Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-18T18:59:22Z",
+   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-18T18:51:21Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-18T18:59:38Z",
+   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-18T18:51:37Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-18T18:59:54Z",
+   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-18T18:51:53Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-18T19:00:12Z",
+   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
   }
  ],
  "source_feeds": {
@@ -24518,7 +24441,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T18:55:13Z",
+ "main_next_at": "2026-12-18T19:05:24Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
