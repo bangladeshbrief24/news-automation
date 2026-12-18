@@ -22817,7 +22817,7 @@
    "event_ref": "2fa9a10231",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T06:32:48Z",
+   "wave_at": "2026-12-18T06:43:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23461,12 +23461,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-18T00:49:39Z",
-   "story": "bec17caa3a",
-   "what": "মেইন পেজের পালা",
-   "why": "গাজার নতুন পুলিশ বাহিনীকে প্রশিক্ষণ দেবে মিশর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-18T00:49:43Z",
    "story": "bec17caa3a",
@@ -24960,13 +24954,15 @@
    "story": "7d820f1253",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় বাস খাদে পড়ে শিশুসহ ১১ যাত্রী গুরুতর আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T06:43:56Z",
+   "story": "7d820f1253",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় বাস খাদে পড়ে শিশুসহ ১১ যাত্রী গুরুতর আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-18T06:18:25Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
-  },
   {
    "t": "2026-12-18T06:18:41Z",
    "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
@@ -25022,6 +25018,10 @@
   {
    "t": "2026-12-18T06:33:47Z",
    "m": "AI: groq-gptoss-120b: HTTP 429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8w7sr60e119f7ddgzep4jb1` service tier `on_demand` on tokens per day (TPD): Li"
+  },
+  {
+   "t": "2026-12-18T06:44:00Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25335,7 +25335,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T06:43:47Z",
+ "main_next_at": "2026-12-18T06:54:00Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [],
  "regional_next_at": "2026-12-18T02:34:07Z",
