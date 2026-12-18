@@ -17035,7 +17035,7 @@
     }
    ],
    "created": "2026-12-17T11:52:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17153,7 +17153,8 @@
    },
    "held_at": "2026-12-18T01:47:31Z",
    "review_msg": 1806,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়ম বা সূত্রের মূল বিষয়ের সঙ্গে সঠিকভাবে সংগতিপূর্ণ নয়।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়ম বা সূত্রের মূল বিষয়ের সঙ্গে সঠিকভাবে সংগতিপূর্ণ নয়।",
+   "reminded": true
   },
   "b0ea19bd50": {
    "id": "b0ea19bd50",
@@ -20814,7 +20815,7 @@
     }
    ],
    "created": "2026-12-17T19:23:50Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21084,7 +21085,7 @@
     }
    ],
    "created": "2026-12-17T19:53:59Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22433,7 +22434,7 @@
    "event_ref": "6669e71f15",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T03:40:43Z",
+   "wave_at": "2026-12-18T03:50:51Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22900,24 +22901,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-17T21:44:17Z",
-   "story": "3f0beb3a4a",
-   "what": "মেইন পেজের পালা",
-   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-17T21:54:12Z",
-   "story": "5a11d1114a",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-17T21:54:29Z",
-   "story": "3f0beb3a4a",
-   "what": "মেইন পেজের পালা",
-   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T21:57:24Z",
    "story": "539019a049",
@@ -24399,13 +24382,27 @@
    "story": "a5ead1e7f8",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T03:47:41Z",
+   "story": "463de34b56",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T03:48:45Z",
+   "story": "37d0627f57",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T03:50:51Z",
+   "story": "f5510e2a92",
+   "what": "মেইন পেজের পালা",
+   "why": "হরমুজে ইরানের হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-18T01:12:07Z",
-   "m": "AI: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
-  },
   {
    "t": "2026-12-18T01:23:30Z",
    "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
@@ -24460,6 +24457,10 @@
   },
   {
    "t": "2026-12-18T03:40:44Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T03:50:53Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24774,7 +24775,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T03:50:44Z",
+ "main_next_at": "2026-12-18T04:00:53Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [],
  "regional_next_at": "2026-12-18T02:34:07Z",
