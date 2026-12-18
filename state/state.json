@@ -18378,7 +18378,7 @@
     }
    ],
    "created": "2026-12-17T18:23:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18406,7 +18406,7 @@
     }
    ],
    "created": "2026-12-17T18:23:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18432,7 +18432,7 @@
     }
    ],
    "created": "2026-12-17T18:23:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18458,7 +18458,7 @@
     }
    ],
    "created": "2026-12-17T18:23:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18486,7 +18486,7 @@
     }
    ],
    "created": "2026-12-17T18:23:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18512,7 +18512,7 @@
     }
    ],
    "created": "2026-12-17T18:23:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18540,7 +18540,7 @@
     }
    ],
    "created": "2026-12-17T18:23:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23670,7 +23670,7 @@
    "event_ref": "b452063582",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T10:10:17Z",
+   "wave_at": "2026-12-18T10:20:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23918,12 +23918,6 @@
   "n": 5
  },
  "decisions": [
-  {
-   "t": "2026-12-18T02:28:44Z",
-   "story": "33a9ef2e31",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 388fdd134d, মিল 0.62): রেমিট্যান্স হিরোদের বিপদে পাশে দাঁড়াবে কে"
-  },
   {
    "t": "2026-12-18T02:28:44Z",
    "story": "d3a847f702",
@@ -25417,67 +25411,73 @@
    "story": "1840bc305e",
    "what": "মেইন পেজের পালা",
    "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T10:20:21Z",
+   "story": "1840bc305e",
+   "what": "মেইন পেজের পালা",
+   "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T10:10:18Z",
+   "t": "2026-12-18T10:20:22Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:10:33Z",
+   "t": "2026-12-18T10:20:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:10:49Z",
+   "t": "2026-12-18T10:20:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:11:05Z",
+   "t": "2026-12-18T10:21:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:11:21Z",
+   "t": "2026-12-18T10:21:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:11:37Z",
+   "t": "2026-12-18T10:21:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:11:53Z",
+   "t": "2026-12-18T10:21:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:12:08Z",
+   "t": "2026-12-18T10:22:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:12:24Z",
+   "t": "2026-12-18T10:22:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:12:40Z",
+   "t": "2026-12-18T10:22:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:12:56Z",
+   "t": "2026-12-18T10:23:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:13:12Z",
+   "t": "2026-12-18T10:23:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:13:27Z",
+   "t": "2026-12-18T10:23:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:13:43Z",
+   "t": "2026-12-18T10:23:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:13:59Z",
+   "t": "2026-12-18T10:24:04Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25794,7 +25794,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T10:20:18Z",
+ "main_next_at": "2026-12-18T10:30:22Z",
  "main_last_at": "2026-12-18T08:30:22Z",
  "regional": [],
  "regional_next_at": "2026-12-18T08:55:38Z",
