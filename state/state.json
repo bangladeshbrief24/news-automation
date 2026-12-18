@@ -3444,7 +3444,20 @@
   "https://bangla.thedailystar.net/sports/cricket/news-3991196": "2026-12-18T07:32:42Z",
   "https://bangla.thedailystar.net/culture/art-design/photograph/news-3991191": "2026-12-18T07:32:42Z",
   "https://timestodaybd.com/details/রাবির-প্রশাসনিক-ভবনের-সামনে-‘লজ্জ্বাজনক-কাজ’-করার-হুঁশিয়ারি-আম্মারের": "2026-12-18T07:32:48Z",
-  "https://timestodaybd.com/details/কেউ-আপনাকে-নিয়ন্ত্রণ-করতে-চাইছেন-কি-না-বুঝবেন-যেভাবে": "2026-12-18T07:32:48Z"
+  "https://timestodaybd.com/details/কেউ-আপনাকে-নিয়ন্ত্রণ-করতে-চাইছেন-কি-না-বুঝবেন-যেভাবে": "2026-12-18T07:32:48Z",
+  "https://khulnagazette.com/international/508869/": "2026-12-18T08:03:11Z",
+  "https://khulnagazette.com/bangladesh/508866/": "2026-12-18T08:03:11Z",
+  "https://khulnagazette.com/khela/508863/": "2026-12-18T08:03:11Z",
+  "https://khulnagazette.com/international/508861/": "2026-12-18T08:03:11Z",
+  "https://www.prothomalo.com/world/usa/bo5jwp27m2": "2026-12-18T08:03:12Z",
+  "https://www.prothomalo.com/technology/r4a4ra9uls": "2026-12-18T08:03:12Z",
+  "https://www.prothomalo.com/fun/teempctw5x": "2026-12-18T08:03:12Z",
+  "https://www.prothomalo.com/fun/orleaj3qqb": "2026-12-18T08:03:12Z",
+  "https://www.prothomalo.com/business/world-business/2y5pi0aq0e": "2026-12-18T08:03:12Z",
+  "https://bangla.thedailystar.net/life-living/fashion-beauty/news-3991206": "2026-12-18T08:03:14Z",
+  "https://bangla.thedailystar.net/sports/football/news-3991211": "2026-12-18T08:03:14Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3991201": "2026-12-18T08:03:14Z",
+  "https://timestodaybd.com/details/Dean-Award-পাচ্ছেন-Bondi-Pathshala-এর-প্রতিষ্ঠাতা-Abdur-Rahman": "2026-12-18T08:03:21Z"
  },
  "candidates": {
   "02a3f33788": {
@@ -23174,7 +23187,7 @@
    "event_ref": "0932683938",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T07:50:37Z",
+   "wave_at": "2026-12-18T08:02:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23389,14 +23402,14 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-18",
-   "req": 13,
-   "tok": 62246,
+   "req": 15,
+   "tok": 73489,
    "cool_until": "2026-12-18T07:12:07Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-18",
-   "req": 2,
-   "tok": 22218,
+   "req": 3,
+   "tok": 32036,
    "cool_until": "2026-12-18T07:28:18Z"
   },
   "zai-glm-flash": {
@@ -23418,7 +23431,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T07:32:36Z",
+ "last_scan": "2026-12-18T08:03:08Z",
  "last_global_post": "2026-12-18T02:26:34Z",
  "pending_msgs": {
   "151": {
@@ -23484,12 +23497,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-18T01:28:19Z",
-   "story": "7a729f4b24",
-   "what": "queued",
-   "why": "ব্যথায় কখন ঠান্ডা, কখন গরম সেঁক? ভুল পদ্ধতিতে বাড়তে পারে বিপদ | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-18T01:28:19Z",
    "story": "fc2163e279",
@@ -24983,13 +24990,15 @@
    "story": "e9e8959b00",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T08:02:11Z",
+   "story": "928a7e960f",
+   "what": "মেইন পেজের পালা",
+   "why": "মাছ ধরার জালে মোড়ানো ছিল ব্যাগ, ভেতরে মিলল ২৫ কোটি টাকার মাদক, বিমানবন্দরে জুতার মধ্যে ৭ কোটি টাকার সোনার বার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-18T06:23:41Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
-  },
   {
    "t": "2026-12-18T06:23:57Z",
    "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
@@ -25044,6 +25053,10 @@
   },
   {
    "t": "2026-12-18T07:52:10Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-18T08:02:48Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
@@ -25358,7 +25371,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T08:02:10Z",
+ "main_next_at": "2026-12-18T08:12:48Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [],
  "regional_next_at": "2026-12-18T02:34:07Z",
@@ -28300,7 +28313,8 @@
    "category": "প্রযুক্তি",
    "created": "2026-12-16T12:28:45Z",
    "urls": [
-    "https://bangla.thedailystar.net/international/news-3990721"
+    "https://bangla.thedailystar.net/international/news-3990721",
+    "https://www.prothomalo.com/fun/orleaj3qqb"
    ],
    "updates": [],
    "status": "seen"
@@ -35234,7 +35248,8 @@
    "category": "অন্যান্য",
    "created": "2026-12-18T07:02:53Z",
    "urls": [
-    "https://www.dhakapost.com/national/506184"
+    "https://www.dhakapost.com/national/506184",
+    "https://khulnagazette.com/bangladesh/508866/"
    ],
    "updates": [],
    "status": "seen"
