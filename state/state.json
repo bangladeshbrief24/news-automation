@@ -16629,7 +16629,7 @@
     }
    ],
    "created": "2026-12-17T11:22:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16655,7 +16655,7 @@
     }
    ],
    "created": "2026-12-17T11:22:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16681,7 +16681,7 @@
     }
    ],
    "created": "2026-12-17T11:22:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16707,7 +16707,7 @@
     }
    ],
    "created": "2026-12-17T11:22:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16733,7 +16733,7 @@
     }
    ],
    "created": "2026-12-17T11:22:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16759,7 +16759,7 @@
     }
    ],
    "created": "2026-12-17T11:22:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16785,7 +16785,7 @@
     }
    ],
    "created": "2026-12-17T11:22:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16811,7 +16811,7 @@
     }
    ],
    "created": "2026-12-17T11:22:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16839,7 +16839,7 @@
     }
    ],
    "created": "2026-12-17T11:22:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18886,7 +18886,8 @@
    },
    "held_at": "2026-12-18T01:22:25Z",
    "review_msg": 1799,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামটি ৭-১১ শব্দের মধ্যে হতে হবে এবং নির্দিষ্ট শেষ-পদ থাকতে হবে। খসড়া শিরোনামে কোনো নির্দিষ্ট শেষ-পদ (যেমন- ফিরেছেন বা আগমন) নেই।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামটি ৭-১১ শব্দের মধ্যে হতে হবে এবং নির্দিষ্ট শেষ-পদ থাকতে হবে। খসড়া শিরোনামে কোনো নির্দিষ্ট শেষ-পদ (যেমন- ফিরেছেন বা আগমন) নেই।",
+   "reminded": true
   },
   "4f23c192d7": {
    "id": "4f23c192d7",
@@ -22265,7 +22266,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/international/508809/",
      "title": "হরমুজে ৮ তেলবাহী জাহাজে ইরানের হামলা, নিখোঁজ-হতাহত অনেকে",
-     "image": "https://khulnagazette.com/wp-content/themes/news/assets/img/kg-home-image.jpg",
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/untitled-1-1797559156-2.jpg",
      "kind": "news"
     },
     {
@@ -22285,7 +22286,7 @@
    "event_ref": "6669e71f15",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T03:09:58Z",
+   "wave_at": "2026-12-18T03:20:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22752,12 +22753,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-17T20:27:35Z",
-   "story": "8333566d07",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে আবহাওয়া ও প্রবাসীর উন্নয়নের অবদান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T20:28:41Z",
    "story": "8333566d07",
@@ -24251,13 +24246,15 @@
    "story": "3f0beb3a4a",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T03:20:13Z",
+   "story": "f5510e2a92",
+   "what": "মেইন পেজের পালা",
+   "why": "হরমুজে ইরানের হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T23:57:07Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T23:57:22Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24312,6 +24309,10 @@
   },
   {
    "t": "2026-12-18T03:09:58Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T03:20:14Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24626,7 +24627,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T03:19:58Z",
+ "main_next_at": "2026-12-18T03:30:14Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [],
  "regional_next_at": "2026-12-18T02:34:07Z",
