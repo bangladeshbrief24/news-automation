@@ -3778,7 +3778,8 @@
   "https://timestodaybd.com/details/হাসিনার-হেলিকপ্টার-অবতরণ-ঠেকাতে-মাঠে-মাঠে-বাঁশ-পুঁতেছে-বিজিবি": "2026-12-18T21:36:45Z",
   "https://www.prothomalo.com/bangladesh/v97p2vazp1": "2026-12-18T22:37:01Z",
   "https://www.prothomalo.com/world/usa/5epd5rdjpr": "2026-12-18T23:07:15Z",
-  "https://bangla.thedailystar.net/sports/cricket/news-3991356": "2026-12-18T23:07:16Z"
+  "https://bangla.thedailystar.net/sports/cricket/news-3991356": "2026-12-18T23:07:16Z",
+  "https://timestodaybd.com/details/চাকরি-হচ্ছে-না-আমল-করুন-এই-দোয়াগুলো": "2026-12-18T23:37:23Z"
  },
  "candidates": {
   "4a41e13107": {
@@ -21286,7 +21287,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T23:28:43Z",
+   "wave_at": "2026-12-18T23:38:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22168,6 +22169,34 @@
    "n_sources": 1,
    "event_ref": "98e2c42e9b",
    "event_link": "related"
+  },
+  "70b3ed39f1": {
+   "id": "70b3ed39f1",
+   "event": "চাকরি হচ্ছে না? আমল করুন এই দোয়াগুলো",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/চাকরি-হচ্ছে-না-আমল-করুন-এই-দোয়াগুলো",
+     "title": "চাকরি হচ্ছে না? আমল করুন এই দোয়াগুলো",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e039262c-ce49-435c-ac44-d7bad0d1fa58-hDAKCI.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T23:37:29Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "b05e374760",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22286,8 +22315,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
-   "req": 40,
-   "tok": 170367,
+   "req": 41,
+   "tok": 173664,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22345,7 +22374,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T23:07:12Z",
+ "last_scan": "2026-12-18T23:37:12Z",
  "last_global_post": "2026-12-18T13:07:05Z",
  "pending_msgs": {
   "151": {
@@ -22419,24 +22448,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T11:11:14Z",
-   "story": "1840bc305e",
-   "what": "মেইন পেজের পালা",
-   "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T11:21:22Z",
-   "story": "1840bc305e",
-   "what": "মেইন পেজের পালা",
-   "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T11:28:19Z",
-   "story": "928a7e960f",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-18T11:31:32Z",
    "story": "1840bc305e",
@@ -23918,67 +23929,85 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T23:37:29Z",
+   "story": "70b3ed39f1",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা b05e374760, মিল 0.50): চাকরি হচ্ছে না? আমল করুন এই দোয়াগুলো"
+  },
+  {
+   "t": "2026-12-18T23:37:29Z",
+   "story": "70b3ed39f1",
+   "what": "queued",
+   "why": "চাকরি হচ্ছে না? আমল করুন এই দোয়াগুলো | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-18T23:38:50Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T23:30:55Z",
+   "t": "2026-12-18T23:41:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:31:12Z",
+   "t": "2026-12-18T23:41:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:31:28Z",
+   "t": "2026-12-18T23:41:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:31:44Z",
+   "t": "2026-12-18T23:41:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:32:01Z",
+   "t": "2026-12-18T23:42:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:32:17Z",
+   "t": "2026-12-18T23:42:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:32:33Z",
+   "t": "2026-12-18T23:42:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:32:49Z",
+   "t": "2026-12-18T23:42:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:33:06Z",
+   "t": "2026-12-18T23:43:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:33:22Z",
+   "t": "2026-12-18T23:43:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:33:38Z",
+   "t": "2026-12-18T23:43:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:33:54Z",
+   "t": "2026-12-18T23:44:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:34:11Z",
+   "t": "2026-12-18T23:44:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:34:27Z",
+   "t": "2026-12-18T23:44:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:34:43Z",
+   "t": "2026-12-18T23:44:49Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24296,7 +24325,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T23:38:44Z",
+ "main_next_at": "2026-12-18T23:48:51Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
@@ -24306,28 +24335,6 @@
   "expired": 1
  },
  "events": {
-  "8a635ecbb5": {
-   "tokens": [
-    "আস",
-    "উদ",
-    "কয়ল",
-    "খন",
-    "নস",
-    "মরদ",
-    "রণ"
-   ],
-   "headline": "আসানসোলে কয়লাখনিতে বিস্ফোরণে আরও চার মরদেহ উদ্ধার",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-15T23:30:12Z",
-   "urls": [
-    "https://www.prothomalo.com/world/india/hnw788mdxt",
-    "https://www.prothomalo.com/world/india/f6qc3g0uhp",
-    "https://www.prothomalo.com/world/india/e2dsjrtu5b"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "0151a34bc3": {
    "tokens": [
     "15",
@@ -34529,6 +34536,22 @@
    "created": "2026-12-18T23:07:27Z",
    "urls": [
     "https://bangla.thedailystar.net/sports/cricket/news-3991356"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "70b3ed39f1": {
+   "tokens": [
+    "আমল",
+    "কর",
+    "হচ"
+   ],
+   "headline": "চাকরি হচ্ছে না? আমল করুন এই দোয়াগুলো",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-18T23:37:29Z",
+   "urls": [
+    "https://timestodaybd.com/details/চাকরি-হচ্ছে-না-আমল-করুন-এই-দোয়াগুলো"
    ],
    "updates": [],
    "status": "seen"
