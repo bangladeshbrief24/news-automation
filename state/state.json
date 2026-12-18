@@ -6054,32 +6054,6 @@
   }
  },
  "stories": {
-  "61297d5dd0": {
-   "id": "61297d5dd0",
-   "event": "বিদ্যুৎ বিভ্রাট",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বৃহস্পতিবার-টানা-৮-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যে-এলাকায়",
-     "title": "বৃহস্পতিবার টানা ৮ ঘণ্টা বিদ্যুৎ থাকবে না যে এলাকায়",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e353f458-68b4-4226-a55a-aecf78cb1090-Ki2CSq.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T20:55:51Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "3a3c53797a": {
    "id": "3a3c53797a",
    "event": "রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’",
@@ -17335,7 +17309,7 @@
     }
    ],
    "created": "2026-12-18T05:00:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17453,7 +17427,7 @@
     }
    ],
    "created": "2026-12-18T05:00:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17479,7 +17453,7 @@
     }
    ],
    "created": "2026-12-18T05:00:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17593,7 +17567,7 @@
     }
    ],
    "created": "2026-12-18T05:00:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17619,7 +17593,7 @@
     }
    ],
    "created": "2026-12-18T05:00:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17645,7 +17619,7 @@
     }
    ],
    "created": "2026-12-18T05:00:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21586,7 +21560,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T20:47:19Z",
+   "wave_at": "2026-12-18T20:57:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22572,12 +22546,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T09:05:31Z",
-   "story": "0ca180d083",
-   "what": "needs_review",
-   "why": "জুমার নামাজ শেষে ওসমান হাদির কবর জিয়ারতে মানুষের ঢল | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-18T09:05:31Z",
    "story": "bda7b152db",
@@ -24071,67 +24039,73 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T20:57:29Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T20:48:25Z",
+   "t": "2026-12-18T20:59:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:48:42Z",
+   "t": "2026-12-18T20:59:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:48:58Z",
+   "t": "2026-12-18T20:59:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:49:15Z",
+   "t": "2026-12-18T20:59:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:49:31Z",
+   "t": "2026-12-18T21:00:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:49:48Z",
+   "t": "2026-12-18T21:00:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:50:04Z",
+   "t": "2026-12-18T21:00:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:50:21Z",
+   "t": "2026-12-18T21:01:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:50:37Z",
+   "t": "2026-12-18T21:01:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:50:54Z",
+   "t": "2026-12-18T21:01:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:51:10Z",
+   "t": "2026-12-18T21:01:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:51:26Z",
+   "t": "2026-12-18T21:02:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:51:43Z",
+   "t": "2026-12-18T21:02:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:51:59Z",
+   "t": "2026-12-18T21:02:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:52:16Z",
+   "t": "2026-12-18T21:02:57Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24449,7 +24423,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T20:57:20Z",
+ "main_next_at": "2026-12-18T21:07:30Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
