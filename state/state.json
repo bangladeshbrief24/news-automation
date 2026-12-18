@@ -21638,7 +21638,8 @@
    },
    "held_at": "2026-12-18T12:45:57Z",
    "review_msg": 1861,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় সময়ের বর্ণনা সূত্রের সঙ্গে মেলে না (সূত্রে 'বিকেল সাড়ে ১১টা', খসড়ায় 'দুপুরে')"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় সময়ের বর্ণনা সূত্রের সঙ্গে মেলে না (সূত্রে 'বিকেল সাড়ে ১১টা', খসড়ায় 'দুপুরে')",
+   "reminded": true
   },
   "6409e26473": {
    "id": "6409e26473",
@@ -21735,7 +21736,8 @@
    },
    "held_at": "2026-12-18T12:48:09Z",
    "review_msg": 1862,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 1200; সূত্রে হুবহু নেই এমন উদ্ধৃতি: সৈকতে তিনটি ছোট শিশুর নিথর দেহ পড়ে থাকতে দেখেছি; আ"
+   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 1200; সূত্রে হুবহু নেই এমন উদ্ধৃতি: সৈকতে তিনটি ছোট শিশুর নিথর দেহ পড়ে থাকতে দেখেছি; আ",
+   "reminded": true
   },
   "8705ca5eed": {
    "id": "8705ca5eed",
@@ -22544,7 +22546,7 @@
    "event_ref": "e9e8959b00",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T14:37:06Z",
+   "wave_at": "2026-12-18T14:47:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22828,12 +22830,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T05:00:33Z",
-   "story": "d06e864234",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 3916b35550, মিল 0.42): মোস্তাফিজের শেষ ওভারের জাদু, রোমাঞ্চকর জয়ে টিকে রইল দুবাই"
-  },
   {
    "t": "2026-12-18T05:00:33Z",
    "story": "d06e864234",
@@ -24327,67 +24323,73 @@
    "story": "84a042fb32",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে দুই পক্ষের সংঘর্ষে নিহত ১, আহত ৫ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T14:47:23Z",
+   "story": "84a042fb32",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে দুই পক্ষের সংঘর্ষে নিহত ১, আহত ৫ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T14:36:02Z",
+   "t": "2026-12-18T14:46:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:36:18Z",
+   "t": "2026-12-18T14:46:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:36:34Z",
+   "t": "2026-12-18T14:46:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:36:50Z",
+   "t": "2026-12-18T14:46:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:37:06Z",
+   "t": "2026-12-18T14:47:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:37:10Z",
+   "t": "2026-12-18T14:47:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T14:47:28Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:37:26Z",
+   "t": "2026-12-18T14:47:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:37:42Z",
+   "t": "2026-12-18T14:48:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:37:58Z",
+   "t": "2026-12-18T14:48:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:38:14Z",
+   "t": "2026-12-18T14:48:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:38:29Z",
+   "t": "2026-12-18T14:48:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:38:45Z",
+   "t": "2026-12-18T14:49:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:39:01Z",
+   "t": "2026-12-18T14:49:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:39:17Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-18T14:39:33Z",
+   "t": "2026-12-18T14:49:41Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24705,7 +24707,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T14:47:10Z",
+ "main_next_at": "2026-12-18T14:57:28Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
