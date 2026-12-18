@@ -3761,7 +3761,13 @@
   "https://www.dhakapost.com/national/506307": "2026-12-18T19:06:06Z",
   "https://www.dhakapost.com/national/506262": "2026-12-18T19:06:06Z",
   "https://timestodaybd.com/details/‘আম্মু-আমাকে-বাঁচাও’-বলে-ফোন-হাসপাতালে-গিয়ে-মা-দেখলেন-মেয়ে-আর-নেই": "2026-12-18T19:06:07Z",
-  "https://timestodaybd.com/details/এমসি-কলেজ-ছাত্রাবাসে-হামলা-ছাত্রদলের-দুই-নেতার-বিরুদ্ধে-অভিযোগ": "2026-12-18T19:06:07Z"
+  "https://timestodaybd.com/details/এমসি-কলেজ-ছাত্রাবাসে-হামলা-ছাত্রদলের-দুই-নেতার-বিরুদ্ধে-অভিযোগ": "2026-12-18T19:06:07Z",
+  "https://www.prothomalo.com/bangladesh/crime/lmerbwl4v2": "2026-12-18T19:36:09Z",
+  "https://www.prothomalo.com/bangladesh/cl52v0g151": "2026-12-18T19:36:09Z",
+  "https://www.dhakapost.com/national/506309": "2026-12-18T19:36:15Z",
+  "https://www.dhakapost.com/national/506308": "2026-12-18T19:36:15Z",
+  "https://timestodaybd.com/details/গাজায়-নতুন-পুলিশ-বাহিনীতে-নিয়োগ-আবেদন-করেছেন-৩-লাখ-ফিলিস্তিনি": "2026-12-18T19:36:16Z",
+  "https://www.npbnews.com/political-news/awami-league/66380": "2026-12-18T19:36:17Z"
  },
  "candidates": {
   "4a41e13107": {
@@ -21934,7 +21940,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T19:25:58Z",
+   "wave_at": "2026-12-18T19:36:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22399,6 +22405,142 @@
    "n_sources": 1,
    "event_ref": "95f4cc69b7",
    "event_link": "related"
+  },
+  "5839f87ea8": {
+   "id": "5839f87ea8",
+   "event": "ঢাকায় দোকানে গুলি করে মুখোশধারী সন্ত্রাসীরা হামলা",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/lmerbwl4v2",
+     "title": "দোকানে ঢুকে ‘তোদের এত বড় সাহস’ বলেই কম্পিউটারে গুলি করে মুখোশ পরা দুই সন্ত্রাসী",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-21/lepnfseg/%E0%A7%A8.avif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T19:36:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "8705ca5eed",
+   "event_link": "related"
+  },
+  "24d542e325": {
+   "id": "24d542e325",
+   "event": "হাতিরঝিলে ইন্টারনেট অফিসে মুখোশধারী গুলি চালনা",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/506309",
+     "title": "হাতিরঝিলে ইন্টারনেট অফিসে মুখোশধারীদের গুলি রাজধানীর হাতিরঝিলে একটি ইন্টারনেট সার্ভিস প্রোভাইডারের (আইএসপি) অফিসে ঢুকে ৩ থেকে ৪ রাউন্ড গুলি ছুড়েছে মুখোশধারী দুর্বৃত্তরা...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T19:36:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "c8ad6e316d": {
+   "id": "c8ad6e316d",
+   "event": "পল্লবীতে পার্কিং করা বাসে আগুন",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/506308",
+     "title": "পল্লবীতে পার্কিং করা বাসে আগুন",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T19:36:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "9bea1249f0": {
+   "id": "9bea1249f0",
+   "event": "গাজায় নতুন পুলিশ বাহিনীতে ৩ লাখ ফিলিস্তিনির আবেদন",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/গাজায়-নতুন-পুলিশ-বাহিনীতে-নিয়োগ-আবেদন-করেছেন-৩-লাখ-ফিলিস্তিনি",
+     "title": "গাজায় নতুন পুলিশ বাহিনীতে নিয়োগ, আবেদন করেছেন ৩ লাখ ফিলিস্তিনি",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/6c2728b2-c67e-4916-8204-78c9c135da80-neKwhS.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T19:36:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "859a41bd78",
+   "event_link": "related"
+  },
+  "5ce9d2f02b": {
+   "id": "5ce9d2f02b",
+   "event": "নাশকতার অভিযোগে নিষিদ্ধ আ.লীগের দেড় লক্ষাধিক নেতাকর্মীর তালিকা",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/political-news/awami-league/66380",
+     "title": "নাশকতার অভিযোগে নিষিদ্ধ আ.লীগের দেড় লক্ষাধিক নেতাকর্মীর তালিকা",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T19:36:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "1731e3e48b",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22517,8 +22659,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
-   "req": 33,
-   "tok": 146158,
+   "req": 34,
+   "tok": 150034,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22576,7 +22718,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T19:05:51Z",
+ "last_scan": "2026-12-18T19:36:06Z",
  "last_global_post": "2026-12-18T13:07:05Z",
  "pending_msgs": {
   "151": {
@@ -22650,60 +22792,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "f6bcee2f81",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d3a847f702, মিল 0.46): বিশ্বের প্রথম বেগুনি স্বর্ণমুদ্রা হাতে পেলেন সৌদি যুবরাজ"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "f6bcee2f81",
-   "what": "queued",
-   "why": "বিশ্বের প্রথম বেগুনি স্বর্ণমুদ্রা হাতে পেলেন সৌদি যুবরাজ | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "7ae9c06b91",
-   "what": "queued",
-   "why": "বৃদ্ধকে বাইসাইকেলে বেঁধে পেটালেন বাজারের ইজারাদার, ভিডিও ভাইরাল | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "76d2e3e27d",
-   "what": "queued",
-   "why": "শাহজালালে বিমানকর্মীর জুতায় লুকানো ৪০ সোনার বার উদ্ধার | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "ad86e1d94f",
-   "what": "queued",
-   "why": "দেশের গণমাধ্যমের পরিস্থিতিতে ভালো মানুষের কাজ করা কঠিন: ইশরাক | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "df72b996b8",
-   "what": "queued",
-   "why": "পেপার মিল থেকে ২০২৭ শিক্ষাবর্ষের ৮ টন পাঠ্যবই জব্দ | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "c4acdf6192",
-   "what": "queued",
-   "why": "রমজানে বাংলাদেশে আসতে চান কনটেন্ট ক্রিয়েটর দাউদ কিম | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "d8232bd198",
-   "what": "queued",
-   "why": "পেরুতে পাহাড়ধসে নিহত ১৯, নিখোঁজ ১৩ | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "77fbe8400c",
-   "what": "queued",
-   "why": "ওসমান হাদি ধ্বংসের নয়, গঠনের রাজনীতি চেয়েছিলেন: আখতার | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-18T08:39:04Z",
    "story": "30375b442c",
@@ -24149,67 +24237,121 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T19:36:21Z",
+   "story": "5839f87ea8",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 8705ca5eed, মিল 0.42): ঢাকায় দোকানে গুলি করে মুখোশধারী সন্ত্রাসীরা হামলা"
+  },
+  {
+   "t": "2026-12-18T19:36:21Z",
+   "story": "5839f87ea8",
+   "what": "queued",
+   "why": "ঢাকায় দোকানে গুলি করে মুখোশধারী সন্ত্রাসীরা হামলা | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-18T19:36:21Z",
+   "story": "24d542e325",
+   "what": "queued",
+   "why": "হাতিরঝিলে ইন্টারনেট অফিসে মুখোশধারী গুলি চালনা | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-18T19:36:21Z",
+   "story": "c8ad6e316d",
+   "what": "queued",
+   "why": "পল্লবীতে পার্কিং করা বাসে আগুন | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-18T19:36:21Z",
+   "story": "9bea1249f0",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 859a41bd78, মিল 0.50): গাজায় নতুন পুলিশ বাহিনীতে ৩ লাখ ফিলিস্তিনির আবেদন"
+  },
+  {
+   "t": "2026-12-18T19:36:21Z",
+   "story": "9bea1249f0",
+   "what": "queued",
+   "why": "গাজায় নতুন পুলিশ বাহিনীতে ৩ লাখ ফিলিস্তিনির আবেদন | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-18T19:36:21Z",
+   "story": "5ce9d2f02b",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 1731e3e48b, মিল 0.53): নাশকতার অভিযোগে নিষিদ্ধ আ.লীগের দেড় লক্ষাধিক নেতাকর্মীর তালিকা"
+  },
+  {
+   "t": "2026-12-18T19:36:21Z",
+   "story": "5ce9d2f02b",
+   "what": "queued",
+   "why": "নাশকতার অভিযোগে নিষিদ্ধ আ.লীগের দেড় লক্ষাধিক নেতাকর্মীর তালিকা | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-18T19:36:21Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T19:28:26Z",
+   "t": "2026-12-18T19:38:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:28:42Z",
+   "t": "2026-12-18T19:38:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:28:58Z",
+   "t": "2026-12-18T19:39:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:29:15Z",
+   "t": "2026-12-18T19:39:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:29:31Z",
+   "t": "2026-12-18T19:39:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:29:47Z",
+   "t": "2026-12-18T19:39:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:30:04Z",
+   "t": "2026-12-18T19:40:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:30:20Z",
+   "t": "2026-12-18T19:40:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:30:37Z",
+   "t": "2026-12-18T19:40:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:30:53Z",
+   "t": "2026-12-18T19:41:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:31:09Z",
+   "t": "2026-12-18T19:41:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:31:26Z",
+   "t": "2026-12-18T19:41:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:31:42Z",
+   "t": "2026-12-18T19:41:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:31:59Z",
+   "t": "2026-12-18T19:42:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:32:15Z",
+   "t": "2026-12-18T19:42:21Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24527,7 +24669,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T19:35:58Z",
+ "main_next_at": "2026-12-18T19:46:22Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
@@ -34720,6 +34862,92 @@
    "created": "2026-12-18T19:06:12Z",
    "urls": [
     "https://timestodaybd.com/details/‘আম্মু-আমাকে-বাঁচাও’-বলে-ফোন-হাসপাতালে-গিয়ে-মা-দেখলেন-মেয়ে-আর-নেই"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "5839f87ea8": {
+   "tokens": [
+    "কর",
+    "মল",
+    "শধ",
+    "সন"
+   ],
+   "headline": "ঢাকায় দোকানে গুলি করে মুখোশধারী সন্ত্রাসীরা হামলা",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-18T19:36:21Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/crime/lmerbwl4v2"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "24d542e325": {
+   "tokens": [
+    "অফ",
+    "ইন",
+    "রঝ",
+    "রন",
+    "লন",
+    "শধ"
+   ],
+   "headline": "হাতিরঝিলে ইন্টারনেট অফিসে মুখোশধারী গুলি চালনা",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-18T19:36:21Z",
+   "urls": [
+    "https://www.dhakapost.com/national/506309"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c8ad6e316d": {
+   "tokens": [
+    "আগ",
+    "কর",
+    "পল",
+    "লব"
+   ],
+   "headline": "পল্লবীতে পার্কিং করা বাসে আগুন",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-18T19:36:21Z",
+   "urls": [
+    "https://www.dhakapost.com/national/506308"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "9bea1249f0": {
+   "tokens": [
+    "আব",
+    "দন",
+    "নত"
+   ],
+   "headline": "গাজায় নতুন পুলিশ বাহিনীতে ৩ লাখ ফিলিস্তিনির আবেদন",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-18T19:36:21Z",
+   "urls": [
+    "https://timestodaybd.com/details/গাজায়-নতুন-পুলিশ-বাহিনীতে-নিয়োগ-আবেদন-করেছেন-৩-লাখ-ফিলিস্তিনি"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "5ce9d2f02b": {
+   "tokens": [
+    "অভ",
+    "কর",
+    "লক",
+    "শকত"
+   ],
+   "headline": "নাশকতার অভিযোগে নিষিদ্ধ আ.লীগের দেড় লক্ষাধিক নেতাকর্মীর তালিকা",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-18T19:36:21Z",
+   "urls": [
+    "https://www.npbnews.com/political-news/awami-league/66380"
    ],
    "updates": [],
    "status": "seen"
