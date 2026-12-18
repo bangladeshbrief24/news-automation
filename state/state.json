@@ -5684,147 +5684,6 @@
   }
  },
  "stories": {
-  "6fdbf3fde2": {
-   "id": "6fdbf3fde2",
-   "event": "মুক্তিযুদ্ধের স্মরণ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/free-thinking/508532/",
-     "title": "মুক্তিযুদ্ধের গৌরবগাঁথা এমএম সিটি কলেজ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T11:24:58Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "85a1a89b46": {
-   "id": "85a1a89b46",
-   "event": "চাঁদা না পেয়ে ফার্মেসি মালিক খুন",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "হত্যা",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/khulna/508528/",
-     "title": "চাঁদা না পেয়ে ফার্মেসি মালিক খুন, মূল অভিযুক্ত ‘চ্যাতা রাব্বি’ গ্রেপ্তার",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/03/গ্রেপ্তার-2026-711x400.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T11:24:58Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: হত্যা",
-   "held_at": "2026-12-16T23:34:24Z",
-   "review_msg": 1638,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "8bd753275b": {
-   "id": "8bd753275b",
-   "event": "থার্ড টার্মিনালে বিমানের কার্যক্রম শুরু",
-   "region": "খুলনা বিভাগ",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/508523/",
-     "title": "আজ থেকে শুরু থার্ড টার্মিনালে বিমানের কার্যক্রম",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T11:24:58Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "25a9edf41e": {
-   "id": "25a9edf41e",
-   "event": "বিভিন্ন বিষয়ের খবর",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/politics/9eaxtlcq94",
-     "title": "পাকিস্তানকে ক্ষমা চাইতে বাধ্য করার আহ্বান জাতীয় পার্টির",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/912dqmvh/Jatio-Party.jfif",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3990701",
-     "title": "আগামীর বাংলাদেশের সবচেয়ে বড় শক্তি তরুণদের মেধা, জ্ঞান, দক্ষতা ও দেশপ্রেম: প্রধানমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/505834",
-     "title": "কেএনএফ সংশ্লিষ্টতার মামলায় জামিন পাওয়া তিন বন্দির মুক্তি",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বাংলাদেশকে-পানি-দেওয়া-ভারতের-দায়িত্ব-নয়-বিহারের-উপমুখ্যমন্ত্রী",
-     "title": "বাংলাদেশকে পানি দেওয়া ভারতের দায়িত্ব নয়: বিহারের উপমুখ্যমন্ত্রী",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/c0e71e49-5598-46ac-b499-8aba3a4adc15-gIFrEx.webp",
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/jamaat-e-islami/66032",
-     "title": "অরোরার কাছে পাকিস্তানিদের আত্মসমর্পণ বাংলাদেশের মুক্তিযুদ্ধকে অসম্মান: মিয়া গোলাম পরওয়ার",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T11:24:58Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 5
-  },
   "0190aefa67": {
    "id": "0190aefa67",
    "event": "খুলনায় হামলা",
@@ -18758,7 +18617,7 @@
     }
    ],
    "created": "2026-12-17T19:23:50Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23512,7 +23371,7 @@
    "event_ref": "b452063582",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T11:11:14Z",
+   "wave_at": "2026-12-18T11:21:22Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23794,12 +23653,6 @@
   "n": 5
  },
  "decisions": [
-  {
-   "t": "2026-12-18T02:59:55Z",
-   "story": "c85c5fdfe5",
-   "what": "needs_review",
-   "why": "ওসমান হাদি হত্যা মামলা | সূত্র 3 | স্কোর 8"
-  },
   {
    "t": "2026-12-18T02:59:55Z",
    "story": "cc632beaa7",
@@ -25293,67 +25146,73 @@
    "story": "1840bc305e",
    "what": "মেইন পেজের পালা",
    "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T11:21:22Z",
+   "story": "1840bc305e",
+   "what": "মেইন পেজের পালা",
+   "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T11:12:03Z",
+   "t": "2026-12-18T11:22:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:12:19Z",
+   "t": "2026-12-18T11:22:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:12:35Z",
+   "t": "2026-12-18T11:22:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:12:51Z",
+   "t": "2026-12-18T11:23:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:13:07Z",
+   "t": "2026-12-18T11:23:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:13:23Z",
+   "t": "2026-12-18T11:23:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:13:38Z",
+   "t": "2026-12-18T11:23:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:13:54Z",
+   "t": "2026-12-18T11:24:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:14:10Z",
+   "t": "2026-12-18T11:24:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:14:26Z",
+   "t": "2026-12-18T11:24:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:14:42Z",
+   "t": "2026-12-18T11:24:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:14:58Z",
+   "t": "2026-12-18T11:25:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:15:14Z",
+   "t": "2026-12-18T11:25:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:15:30Z",
+   "t": "2026-12-18T11:25:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T11:15:46Z",
+   "t": "2026-12-18T11:25:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25670,7 +25529,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T11:21:15Z",
+ "main_next_at": "2026-12-18T11:31:24Z",
  "main_last_at": "2026-12-18T08:30:22Z",
  "regional": [],
  "regional_next_at": "2026-12-18T08:55:38Z",
