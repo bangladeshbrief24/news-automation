@@ -21505,7 +21505,7 @@
     }
    ],
    "created": "2026-12-18T16:05:52Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21934,7 +21934,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T19:05:34Z",
+   "wave_at": "2026-12-18T19:15:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22650,18 +22650,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "e3ade61967",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা ff4f2fa30b, মিল 0.43): তাঁর সিনেমা আয় করেছে ১ লাখ ৩৪ হাজার কোটি টাকা"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "e3ade61967",
-   "what": "queued",
-   "why": "তাঁর সিনেমা আয় করেছে ১ লাখ ৩৪ হাজার কোটি টাকা | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-18T08:33:37Z",
    "story": "4918ab1410",
@@ -24149,67 +24137,79 @@
    "story": "17c157a48b",
    "what": "queued",
    "why": "‘আম্মু, আমাকে বাঁচাও’ বলে ফোন, হাসপাতালে গিয়ে মা দেখলেন মেয়ে আর নেই | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-18T19:11:58Z",
+   "story": "14ddafbf02",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T19:15:50Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T19:07:33Z",
+   "t": "2026-12-18T19:18:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:07:49Z",
+   "t": "2026-12-18T19:18:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:08:06Z",
+   "t": "2026-12-18T19:18:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:08:22Z",
+   "t": "2026-12-18T19:19:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:08:39Z",
+   "t": "2026-12-18T19:19:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:08:55Z",
+   "t": "2026-12-18T19:19:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:09:11Z",
+   "t": "2026-12-18T19:19:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:09:27Z",
+   "t": "2026-12-18T19:20:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:09:44Z",
+   "t": "2026-12-18T19:20:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:10:00Z",
+   "t": "2026-12-18T19:20:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:10:16Z",
+   "t": "2026-12-18T19:21:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:10:32Z",
+   "t": "2026-12-18T19:21:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:10:49Z",
+   "t": "2026-12-18T19:21:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:11:05Z",
+   "t": "2026-12-18T19:21:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:11:21Z",
+   "t": "2026-12-18T19:22:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24527,7 +24527,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T19:15:35Z",
+ "main_next_at": "2026-12-18T19:25:50Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
