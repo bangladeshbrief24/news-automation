@@ -17756,7 +17756,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17898,7 +17898,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18058,7 +18058,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18084,7 +18084,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18110,7 +18110,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18138,7 +18138,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18164,7 +18164,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18190,7 +18190,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18216,7 +18216,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21446,7 +21446,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T22:18:08Z",
+   "wave_at": "2026-12-18T22:28:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22497,12 +22497,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T10:03:55Z",
-   "story": "a0578a0d47",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা f1706666c2, মিল 0.46): খুলনা বিভাগে দুই দিনের মধ্যে এমবিবিএস-বিডিএস ভর্তি পরীক্ষার ফল প্রকাশ"
-  },
   {
    "t": "2026-12-18T10:03:55Z",
    "story": "a0578a0d47",
@@ -23996,67 +23990,73 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T22:28:11Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T22:20:02Z",
+   "t": "2026-12-18T22:29:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:20:18Z",
+   "t": "2026-12-18T22:30:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:20:35Z",
+   "t": "2026-12-18T22:30:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:20:51Z",
+   "t": "2026-12-18T22:30:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:21:07Z",
+   "t": "2026-12-18T22:30:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:21:23Z",
+   "t": "2026-12-18T22:31:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:21:39Z",
+   "t": "2026-12-18T22:31:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:21:56Z",
+   "t": "2026-12-18T22:31:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:22:12Z",
+   "t": "2026-12-18T22:31:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:22:28Z",
+   "t": "2026-12-18T22:32:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:22:44Z",
+   "t": "2026-12-18T22:32:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:23:00Z",
+   "t": "2026-12-18T22:32:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:23:17Z",
+   "t": "2026-12-18T22:33:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:23:33Z",
+   "t": "2026-12-18T22:33:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:23:49Z",
+   "t": "2026-12-18T22:33:36Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24373,7 +24373,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T22:28:08Z",
+ "main_next_at": "2026-12-18T22:38:11Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
