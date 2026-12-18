@@ -3757,7 +3757,11 @@
   "https://www.prothomalo.com/bangladesh/oydbnxihbi": "2026-12-18T18:35:46Z",
   "https://www.prothomalo.com/sports/cricket/a1d2jxuro8": "2026-12-18T18:35:46Z",
   "https://timestodaybd.com/details/সাবেক-স্ত্রীকে-ধর্ষণচেষ্টার-অভিযোগ-মাদ্রাসা-পরিচালকের-বিরুদ্ধে-প্রতিষ্ঠানে-ভাঙচুর": "2026-12-18T18:35:57Z",
-  "https://www.npbnews.com/sports-news/football/66272": "2026-12-18T18:36:03Z"
+  "https://www.npbnews.com/sports-news/football/66272": "2026-12-18T18:36:03Z",
+  "https://www.dhakapost.com/national/506307": "2026-12-18T19:06:06Z",
+  "https://www.dhakapost.com/national/506262": "2026-12-18T19:06:06Z",
+  "https://timestodaybd.com/details/‘আম্মু-আমাকে-বাঁচাও’-বলে-ফোন-হাসপাতালে-গিয়ে-মা-দেখলেন-মেয়ে-আর-নেই": "2026-12-18T19:06:07Z",
+  "https://timestodaybd.com/details/এমসি-কলেজ-ছাত্রাবাসে-হামলা-ছাত্রদলের-দুই-নেতার-বিরুদ্ধে-অভিযোগ": "2026-12-18T19:06:07Z"
  },
  "candidates": {
   "4a41e13107": {
@@ -19762,7 +19766,7 @@
      "name": "এনপিবি নিউজ",
      "url": "https://www.npbnews.com/political-news/66299",
      "title": "‘আমি ওয়াজ কোরুনীদের একজন, কী কথাটা ঠিক না বেঠিক?’ ফজলুর রহমান",
-     "image": null,
+     "image": "https://img.npbnews.com/resize/1200x630x2/assets/news_photos/2026/12/18/image-66299-1797584614.webp",
      "kind": "news"
     }
    ],
@@ -21930,7 +21934,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T18:55:23Z",
+   "wave_at": "2026-12-18T19:05:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22313,6 +22317,88 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "96ac179c1f": {
+   "id": "96ac179c1f",
+   "event": "আত্মশুদ্ধি ও পথচলার সঠিক দিশা পেতে নৈতিক কম্পাস প্রয়োজন",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/506307",
+     "title": "আত্মশুদ্ধি ও পথচলার সঠিক দিশা পেতে নৈতিক কম্পাস প্রয়োজন: অর্থমন্ত্রী অর্থ ও পরিকল্পনা মন্ত্রী আমীর খসরু মাহমুদ চৌধুরী বলেছেন, সমাজের ইঁদুরদৌড়ের মাঝে আত্মশুদ্ধি ও পথচলার সঠিক দিশা পেতে আমাদের...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T19:06:12Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "503b2c0ba5": {
+   "id": "503b2c0ba5",
+   "event": "হাদি হত্যা মামলায় ৩০২ ধারা না থাকার বিষয়টি খতিয়ে দেখা হচ্ছে",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/506262",
+     "title": "হাদি হত্যা মামলায় ৩০২ ধারা না থাকার বিষয়টি খতিয়ে দেখা হচ্ছে : আইনমন্ত্রী",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T19:06:12Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "c85c5fdfe5",
+   "event_link": "related"
+  },
+  "17c157a48b": {
+   "id": "17c157a48b",
+   "event": "‘আম্মু, আমাকে বাঁচাও’ বলে ফোন, হাসপাতালে গিয়ে মা দেখলেন মেয়ে আর নেই",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/‘আম্মু-আমাকে-বাঁচাও’-বলে-ফোন-হাসপাতালে-গিয়ে-মা-দেখলেন-মেয়ে-আর-নেই",
+     "title": "‘আম্মু, আমাকে বাঁচাও’ বলে ফোন, হাসপাতালে গিয়ে মা দেখলেন মেয়ে আর নেই",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/95cb5a94-9e6a-44aa-aff8-c9c2d9f36a13-jViDVK.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T19:06:12Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "95f4cc69b7",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22419,8 +22505,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-18",
-   "req": 54,
-   "tok": 179099,
+   "req": 56,
+   "tok": 186302,
    "cool_until": "2026-12-18T18:57:57Z"
   },
   "mistral-small": {
@@ -22431,8 +22517,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
-   "req": 32,
-   "tok": 142701,
+   "req": 33,
+   "tok": 146158,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22490,7 +22576,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T18:35:42Z",
+ "last_scan": "2026-12-18T19:05:51Z",
  "last_global_post": "2026-12-18T13:07:05Z",
  "pending_msgs": {
   "151": {
@@ -22564,48 +22650,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T08:28:12Z",
-   "story": "928a7e960f",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: Draft contains speculative statements not present in the source (e.g., “মাদক চালানের অংশ বলে অনুমান করা হচ্ছে”), additional details about arrests, investigations, and coordination that are absent from the source, and extra commentary on future measures."
-  },
-  {
-   "t": "2026-12-18T08:29:15Z",
-   "story": "c54b408278",
-   "what": "মেইন পেজের পালা",
-   "why": "নিখোঁজের ১৪ দিন পর রান্নাঘরের গর্ত থেকে শিশু উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T08:29:50Z",
-   "story": "c54b408278",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-18T08:30:20Z",
-   "story": "c54b408278",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_529.html"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "ce0b541704",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 849fc89e01, মিল 0.67): নাহিদ রানা স্বস্তির খবর"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "e3d6496e6f",
-   "what": "queued",
-   "why": "বিদেশে পুরোনো পোশাকের বাজার বড় হচ্ছে, বাংলাদেশের জন্য বার্তা কী | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-18T08:33:37Z",
-   "story": "21f4bf2a8c",
-   "what": "queued",
-   "why": "রাজস্থানে আবার মুখ পুড়ল বিজেপির, ৪ জেলা পরিষদ হাতছাড়া | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-18T08:33:37Z",
    "story": "e3ade61967",
@@ -24063,68 +24107,110 @@
    "story": "215b9f7069",
    "what": "অনুমতির জন্য আটকানো",
    "why": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+  },
+  {
+   "t": "2026-12-18T19:05:01Z",
+   "story": "bda7b152db",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনাম ৭-১১ শব্দের মধ্যে আছে তবে সংবাদ স্বাভাবিক শেষ‑পদ (যেমন ‘নিহত’, ‘মৃত্যু’, ‘দগ্ধ’ ইত্যাদি) ব্যবহার করা হয়নি; শিরোনামে ফলাফল নির্দেশক শব্দ অনুপস্থিত, যা শিরোনাম‑নীতিমালার লঙ্ঘন।"
+  },
+  {
+   "t": "2026-12-18T19:05:34Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T19:06:12Z",
+   "story": "96ac179c1f",
+   "what": "queued",
+   "why": "আত্মশুদ্ধি ও পথচলার সঠিক দিশা পেতে নৈতিক কম্পাস প্রয়োজন | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-18T19:06:12Z",
+   "story": "503b2c0ba5",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা c85c5fdfe5, মিল 0.48): হাদি হত্যা মামলায় ৩০২ ধারা না থাকার বিষয়টি খতিয়ে দেখা হচ্ছে"
+  },
+  {
+   "t": "2026-12-18T19:06:12Z",
+   "story": "503b2c0ba5",
+   "what": "queued",
+   "why": "হাদি হত্যা মামলায় ৩০২ ধারা না থাকার বিষয়টি খতিয়ে দেখা হচ্ছে | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-18T19:06:12Z",
+   "story": "17c157a48b",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 95f4cc69b7, মিল 0.39): ‘আম্মু, আমাকে বাঁচাও’ বলে ফোন, হাসপাতালে গিয়ে মা দেখলেন মেয়ে আর নেই"
+  },
+  {
+   "t": "2026-12-18T19:06:12Z",
+   "story": "17c157a48b",
+   "what": "queued",
+   "why": "‘আম্মু, আমাকে বাঁচাও’ বলে ফোন, হাসপাতালে গিয়ে মা দেখলেন মেয়ে আর নেই | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T18:56:27Z",
+   "t": "2026-12-18T19:07:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:56:43Z",
+   "t": "2026-12-18T19:07:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:56:59Z",
+   "t": "2026-12-18T19:08:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:57:15Z",
+   "t": "2026-12-18T19:08:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:57:31Z",
+   "t": "2026-12-18T19:08:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:57:47Z",
+   "t": "2026-12-18T19:08:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:58:03Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
+   "t": "2026-12-18T19:09:11Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:58:19Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
+   "t": "2026-12-18T19:09:27Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:58:35Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
+   "t": "2026-12-18T19:09:44Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:58:51Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
+   "t": "2026-12-18T19:10:00Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:59:07Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
+   "t": "2026-12-18T19:10:16Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:59:22Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
+   "t": "2026-12-18T19:10:32Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:59:38Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
+   "t": "2026-12-18T19:10:49Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:59:54Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
+   "t": "2026-12-18T19:11:05Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T19:00:12Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
+   "t": "2026-12-18T19:11:21Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24441,7 +24527,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T19:05:24Z",
+ "main_next_at": "2026-12-18T19:15:35Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
@@ -24451,48 +24537,6 @@
   "expired": 1
  },
  "events": {
-  "fb37addc52": {
-   "tokens": [
-    "অভ",
-    "অর",
-    "উপজ",
-    "রম",
-    "শকত",
-    "শর",
-    "য়তপ",
-    "য়ন"
-   ],
-   "headline": "শরীয়তপুরে নাশকতায় অর্থায়নের অভিযোগে সাবেক উপজেলা চেয়ারম্যান গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-15T18:58:57Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/crime/vgdva2tai4"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "df12be3cf6": {
-   "tokens": [
-    "আজম",
-    "গচ",
-    "জব",
-    "পত",
-    "ফটক",
-    "যঙ",
-    "রধ"
-   ],
-   "headline": "জবির প্রধান ফটকে ব্যঙ্গচিত্রে গোলাম আজম, পাশে পাকিস্তানের পতাকা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-15T18:58:57Z",
-   "urls": [
-    "https://timestodaybd.com/details/জবির-প্রধান-ফটকে-ব্যঙ্গচিত্রে-গোলাম-আজম-পাশে-পাকিস্তানের-পতাকা",
-    "https://bangla.thedailystar.net/youth/education/campus/news-3990601"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "93bc1a8043": {
    "tokens": [
     "আহ",
@@ -25416,7 +25460,8 @@
    "urls": [
     "https://www.dhakapost.com/sports/505775",
     "https://khulnagazette.com/international/508557/",
-    "https://timestodaybd.com/details/আগামীকাল-থেকে-লম্বা-ছুটিতে-যাচ্ছে-দেশের-সব-কলেজ-খুলবে-কবে"
+    "https://timestodaybd.com/details/আগামীকাল-থেকে-লম্বা-ছুটিতে-যাচ্ছে-দেশের-সব-কলেজ-খুলবে-কবে",
+    "https://timestodaybd.com/details/এমসি-কলেজ-ছাত্রাবাসে-হামলা-ছাত্রদলের-দুই-নেতার-বিরুদ্ধে-অভিযোগ"
    ],
    "updates": [],
    "status": "seen"
@@ -34619,6 +34664,62 @@
    "created": "2026-12-18T18:36:08Z",
    "urls": [
     "https://timestodaybd.com/details/সাবেক-স্ত্রীকে-ধর্ষণচেষ্টার-অভিযোগ-মাদ্রাসা-পরিচালকের-বিরুদ্ধে-প্রতিষ্ঠানে-ভাঙচুর"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "96ac179c1f": {
+   "tokens": [
+    "আত",
+    "কম",
+    "জন",
+    "পথচল",
+    "মশ",
+    "রয়",
+    "সঠ"
+   ],
+   "headline": "আত্মশুদ্ধি ও পথচলার সঠিক দিশা পেতে নৈতিক কম্পাস প্রয়োজন",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-18T19:06:12Z",
+   "urls": [
+    "https://www.dhakapost.com/national/506307"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "503b2c0ba5": {
+   "tokens": [
+    "302",
+    "খত",
+    "মল",
+    "ষয়ট",
+    "হচ",
+    "হত"
+   ],
+   "headline": "হাদি হত্যা মামলায় ৩০২ ধারা না থাকার বিষয়টি খতিয়ে দেখা হচ্ছে",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-18T19:06:12Z",
+   "urls": [
+    "https://www.dhakapost.com/national/506262"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "17c157a48b": {
+   "tokens": [
+    "আম",
+    "খল",
+    "বল",
+    "সপ"
+   ],
+   "headline": "‘আম্মু, আমাকে বাঁচাও’ বলে ফোন, হাসপাতালে গিয়ে মা দেখলেন মেয়ে আর নেই",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-18T19:06:12Z",
+   "urls": [
+    "https://timestodaybd.com/details/‘আম্মু-আমাকে-বাঁচাও’-বলে-ফোন-হাসপাতালে-গিয়ে-মা-দেখলেন-মেয়ে-আর-নেই"
    ],
    "updates": [],
    "status": "seen"
