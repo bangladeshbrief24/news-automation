@@ -3775,7 +3775,8 @@
   "https://timestodaybd.com/details/জামালপুরে-আজহারীর-মাহফিল-ঘিরে-ব্যাপক-আয়োজন-২০-লাখ-মানুষের-সমাগমের-আশা": "2026-12-18T20:36:30Z",
   "https://timestodaybd.com/details/নিষিদ্ধ-ছাত্রলীগ-নেতাকে-ছাড়াতে-পুলিশের-সাথে-বিএনপি-নেতার-বাগ্বিতণ্ডা": "2026-12-18T21:06:44Z",
   "https://www.dhakapost.com/country/506313": "2026-12-18T21:36:44Z",
-  "https://timestodaybd.com/details/হাসিনার-হেলিকপ্টার-অবতরণ-ঠেকাতে-মাঠে-মাঠে-বাঁশ-পুঁতেছে-বিজিবি": "2026-12-18T21:36:45Z"
+  "https://timestodaybd.com/details/হাসিনার-হেলিকপ্টার-অবতরণ-ঠেকাতে-মাঠে-মাঠে-বাঁশ-পুঁতেছে-বিজিবি": "2026-12-18T21:36:45Z",
+  "https://www.prothomalo.com/bangladesh/v97p2vazp1": "2026-12-18T22:37:01Z"
  },
  "candidates": {
   "4a41e13107": {
@@ -21446,7 +21447,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T22:28:11Z",
+   "wave_at": "2026-12-18T22:38:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22246,6 +22247,32 @@
    "n_sources": 2,
    "event_ref": "f6096b75d3",
    "event_link": "related"
+  },
+  "a0a91c7f87": {
+   "id": "a0a91c7f87",
+   "event": "সাবেক আইজিপি বাহারুল আলমের স্বীকারোক্তি",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/v97p2vazp1",
+     "title": "এই ধ্বংসযজ্ঞ ঠেকাতে পারিনি, স্বীকার করতে দ্বিধা নেই: সাবেক আইজিপি বাহারুল আলম",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/rd87lcwa/Baharul-AlamEx-IGPProthomalo.PNG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T22:37:16Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22364,8 +22391,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
-   "req": 38,
-   "tok": 163784,
+   "req": 39,
+   "tok": 167033,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22423,7 +22450,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T22:06:47Z",
+ "last_scan": "2026-12-18T22:36:57Z",
  "last_global_post": "2026-12-18T13:07:05Z",
  "pending_msgs": {
   "151": {
@@ -22497,18 +22524,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T10:03:55Z",
-   "story": "a0578a0d47",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-18T10:03:55Z",
-   "story": "1840bc305e",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা b452063582, মিল 0.53): ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু"
-  },
   {
    "t": "2026-12-18T10:03:55Z",
    "story": "1840bc305e",
@@ -23996,67 +24011,79 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T22:37:16Z",
+   "story": "a0a91c7f87",
+   "what": "queued",
+   "why": "সাবেক আইজিপি বাহারুল আলমের স্বীকারোক্তি | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-18T22:38:21Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T22:29:49Z",
+   "t": "2026-12-18T22:40:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:30:05Z",
+   "t": "2026-12-18T22:40:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:30:22Z",
+   "t": "2026-12-18T22:41:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:30:38Z",
+   "t": "2026-12-18T22:41:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:30:54Z",
+   "t": "2026-12-18T22:41:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:31:10Z",
+   "t": "2026-12-18T22:41:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:31:27Z",
+   "t": "2026-12-18T22:42:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:31:43Z",
+   "t": "2026-12-18T22:42:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:31:59Z",
+   "t": "2026-12-18T22:42:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:32:15Z",
+   "t": "2026-12-18T22:42:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:32:31Z",
+   "t": "2026-12-18T22:43:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:32:48Z",
+   "t": "2026-12-18T22:43:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:33:04Z",
+   "t": "2026-12-18T22:43:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:33:20Z",
+   "t": "2026-12-18T22:44:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T22:33:36Z",
+   "t": "2026-12-18T22:44:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24089,7 +24116,8 @@
    "homepage": true,
    "retry_at": "2026-12-19T20:36:35Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/",
+  "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -24373,7 +24401,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T22:38:11Z",
+ "main_next_at": "2026-12-18T22:48:22Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
@@ -24383,84 +24411,6 @@
   "expired": 1
  },
  "events": {
-  "7eae4e3774": {
-   "tokens": [
-    "পন"
-   ],
-   "headline": "আ.লীগ নেতা পনু মোল্লা গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-15T21:59:39Z",
-   "urls": [
-    "https://www.npbnews.com/political-news/awami-league/65944",
-    "https://khulnagazette.com/free-thinking/508542/",
-    "https://bangla.thedailystar.net/business/news-3990941",
-    "https://khulnagazette.com/it/508783/"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "eb2014fef2": {
-   "tokens": [
-    "ইউক",
-    "চত",
-    "জন",
-    "পক",
-    "বন",
-    "বলল"
-   ],
-   "headline": "ইউক্রেন যুদ্ধ বন্ধে পুতিনের পক্ষ নিয়ে ট্রাম্প বললেন ‘ট্যাঙ্গো নাচতে দুজন লাগে’",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-15T22:29:52Z",
-   "urls": [
-    "https://www.prothomalo.com/world/usa/z3dib4ckbb"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "40c51f9acd": {
-   "tokens": [
-    "অন",
-    "আব",
-    "ইর",
-    "উপ",
-    "কট",
-    "কর",
-    "জয়",
-    "বস",
-    "সন",
-    "হল"
-   ],
-   "headline": "আবাসন সংকটে হলের বাইরে, বিজয় দিবসের খাবারেও উপেক্ষিত অনাবাসিকরা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-15T22:29:52Z",
-   "urls": [
-    "https://timestodaybd.com/details/আবাসন-সংকটে-হলের-বাইরে-বিজয়-দিবসের-খাবারেও-উপেক্ষিত-অনাবাসিকরা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ea1cf61dde": {
-   "tokens": [
-    "আওয",
-    "আত",
-    "পন",
-    "মগ",
-    "যক",
-    "রম"
-   ],
-   "headline": "আত্মগোপনে থাকা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের দুই নেতা গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-15T22:29:52Z",
-   "urls": [
-    "https://www.npbnews.com/political-news/awami-league/65946"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "8a635ecbb5": {
    "tokens": [
     "আস",
@@ -34634,6 +34584,21 @@
    "created": "2026-12-18T21:06:51Z",
    "urls": [
     "https://timestodaybd.com/details/নিষিদ্ধ-ছাত্রলীগ-নেতাকে-ছাড়াতে-পুলিশের-সাথে-বিএনপি-নেতার-বাগ্বিতণ্ডা"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "a0a91c7f87": {
+   "tokens": [
+    "আইজ",
+    "আলম"
+   ],
+   "headline": "সাবেক আইজিপি বাহারুল আলমের স্বীকারোক্তি",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-18T22:37:16Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/v97p2vazp1"
    ],
    "updates": [],
    "status": "seen"
