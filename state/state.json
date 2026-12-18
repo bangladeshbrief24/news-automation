@@ -3776,7 +3776,9 @@
   "https://timestodaybd.com/details/নিষিদ্ধ-ছাত্রলীগ-নেতাকে-ছাড়াতে-পুলিশের-সাথে-বিএনপি-নেতার-বাগ্বিতণ্ডা": "2026-12-18T21:06:44Z",
   "https://www.dhakapost.com/country/506313": "2026-12-18T21:36:44Z",
   "https://timestodaybd.com/details/হাসিনার-হেলিকপ্টার-অবতরণ-ঠেকাতে-মাঠে-মাঠে-বাঁশ-পুঁতেছে-বিজিবি": "2026-12-18T21:36:45Z",
-  "https://www.prothomalo.com/bangladesh/v97p2vazp1": "2026-12-18T22:37:01Z"
+  "https://www.prothomalo.com/bangladesh/v97p2vazp1": "2026-12-18T22:37:01Z",
+  "https://www.prothomalo.com/world/usa/5epd5rdjpr": "2026-12-18T23:07:15Z",
+  "https://bangla.thedailystar.net/sports/cricket/news-3991356": "2026-12-18T23:07:16Z"
  },
  "candidates": {
   "4a41e13107": {
@@ -21380,7 +21382,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T22:58:29Z",
+   "wave_at": "2026-12-18T23:08:32Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22206,6 +22208,62 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "11e84fe45d": {
+   "id": "11e84fe45d",
+   "event": "চতুর্থ সন্তানের বাবা হলেন মার্ক জাকারবার্গ",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/usa/5epd5rdjpr",
+     "title": "চতুর্থ সন্তানের বাবা হলেন মার্ক জাকারবার্গ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/389jo1uy/mark-zuckerberg.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T23:07:27Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "7cc61960df",
+   "event_link": "related"
+  },
+  "4c70fc7bbb": {
+   "id": "4c70fc7bbb",
+   "event": "সাকিবের এনওসি নিয়ে এখন থেকে সরকারের নির্দেশনাই মানবে বিসিবি",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/sports/cricket/news-3991356",
+     "title": "সাকিবের এনওসি নিয়ে এখন থেকে সরকারের নির্দেশনাই মানবে বিসিবি",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T23:07:27Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "98e2c42e9b",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22324,8 +22382,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
-   "req": 39,
-   "tok": 167033,
+   "req": 40,
+   "tok": 170367,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22383,7 +22441,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T22:36:57Z",
+ "last_scan": "2026-12-18T23:07:12Z",
  "last_global_post": "2026-12-18T13:07:05Z",
  "pending_msgs": {
   "151": {
@@ -22457,36 +22515,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T10:20:21Z",
-   "story": "1840bc305e",
-   "what": "মেইন পেজের পালা",
-   "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T10:27:31Z",
-   "story": "7d820f1253",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-18T10:30:27Z",
-   "story": "1840bc305e",
-   "what": "মেইন পেজের পালা",
-   "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T10:33:59Z",
-   "story": "6409e26473",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-18T10:40:36Z",
-   "story": "1840bc305e",
-   "what": "মেইন পেজের পালা",
-   "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-18T10:50:45Z",
    "story": "1840bc305e",
@@ -23956,67 +23984,97 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T23:07:27Z",
+   "story": "11e84fe45d",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 7cc61960df, মিল 0.42): চতুর্থ সন্তানের বাবা হলেন মার্ক জাকারবার্গ"
+  },
+  {
+   "t": "2026-12-18T23:07:27Z",
+   "story": "11e84fe45d",
+   "what": "queued",
+   "why": "চতুর্থ সন্তানের বাবা হলেন মার্ক জাকারবার্গ | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-18T23:07:27Z",
+   "story": "4c70fc7bbb",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 98e2c42e9b, মিল 0.39): সাকিবের এনওসি নিয়ে এখন থেকে সরকারের নির্দেশনাই মানবে বিসিবি"
+  },
+  {
+   "t": "2026-12-18T23:07:27Z",
+   "story": "4c70fc7bbb",
+   "what": "queued",
+   "why": "সাকিবের এনওসি নিয়ে এখন থেকে সরকারের নির্দেশনাই মানবে বিসিবি | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-18T23:08:32Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T23:00:40Z",
+   "t": "2026-12-18T23:10:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:00:56Z",
+   "t": "2026-12-18T23:10:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:01:13Z",
+   "t": "2026-12-18T23:11:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:01:29Z",
+   "t": "2026-12-18T23:11:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:01:45Z",
+   "t": "2026-12-18T23:11:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:02:01Z",
+   "t": "2026-12-18T23:12:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:02:18Z",
+   "t": "2026-12-18T23:12:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:02:34Z",
+   "t": "2026-12-18T23:12:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:02:50Z",
+   "t": "2026-12-18T23:12:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:03:06Z",
+   "t": "2026-12-18T23:13:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:03:23Z",
+   "t": "2026-12-18T23:13:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:03:39Z",
+   "t": "2026-12-18T23:13:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:03:55Z",
+   "t": "2026-12-18T23:13:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:04:12Z",
+   "t": "2026-12-18T23:14:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T23:04:28Z",
+   "t": "2026-12-18T23:14:30Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24334,7 +24392,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T23:08:30Z",
+ "main_next_at": "2026-12-18T23:18:33Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
@@ -34532,6 +34590,41 @@
    "created": "2026-12-18T22:37:16Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/v97p2vazp1"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "11e84fe45d": {
+   "tokens": [
+    "চত",
+    "রব",
+    "সন",
+    "হল"
+   ],
+   "headline": "চতুর্থ সন্তানের বাবা হলেন মার্ক জাকারবার্গ",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-18T23:07:27Z",
+   "urls": [
+    "https://www.prothomalo.com/world/usa/5epd5rdjpr"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "4c70fc7bbb": {
+   "tokens": [
+    "এখন",
+    "এনওস",
+    "নব",
+    "শন",
+    "সরক"
+   ],
+   "headline": "সাকিবের এনওসি নিয়ে এখন থেকে সরকারের নির্দেশনাই মানবে বিসিবি",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-18T23:07:27Z",
+   "urls": [
+    "https://bangla.thedailystar.net/sports/cricket/news-3991356"
    ],
    "updates": [],
    "status": "seen"
