@@ -5314,148 +5314,6 @@
   }
  },
  "stories": {
-  "e5415c88cd": {
-   "id": "e5415c88cd",
-   "event": "টিভিতে আজকের অনুষ্ঠান প্রচার",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 2,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/yrfq923j6w",
-     "title": "আজ টিভিতে যা দেখবেন (১৬ ডিসেম্বর ২০২৬)",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/d9038esr/WhatsApp-Image-2025-09-07-at-18.49.36c164e40f.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T01:34:49Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "700c7eed11": {
-   "id": "700c7eed11",
-   "event": "মহান বিজয় দিবস ও ইতিহাসের বিভিন্ন ঘটনা স্মরণ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 8,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/photo/bangladesh/abjm1ftd5x",
-     "title": "সংগ্রাম শেষে বিজয়ের উল্লাস",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বাংলাদেশ-স্বাধীন-হওয়াসহ-ইতিহাসের-এই-দিনে-যা-ঘটেছিল",
-     "title": "বাংলাদেশ স্বাধীন হওয়াসহ ইতিহাসের এই দিনে যা ঘটেছিল",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/c4124fe3-b134-496f-b7b0-3bb5d349d6e1-nahjRC.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T01:34:49Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "5b3369ea6d",
-   "event_link": "related"
-  },
-  "e3ad43f64f": {
-   "id": "e3ad43f64f",
-   "event": "প্রাচীন বিস্ময়কর উদ্ভাবন নিয়ে প্রতিবেদন প্রকাশ",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 2,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.kishoralo.com/feature/abxnmydjb3",
-     "title": "সময়ের গর্ভে হারিয়ে যাওয়া প্রাচীন ৭ বিস্ময়কর উদ্ভাবন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-09/ppk2jwz6/04.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T01:34:49Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "df397b78c4": {
-   "id": "df397b78c4",
-   "event": "স্বর্ণের আজকের বাজারদর প্রকাশ",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/যে-দামে-বিক্রি-হচ্ছে-স্বর্ণ-গহনা",
-     "title": "আজ যে দামে বিক্রি হচ্ছে স্বর্ণ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4572c577-2ec9-4ea3-a8d5-fec0053cd9de-zAzB0J.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T01:34:49Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "87c0704398",
-   "event_link": "related"
-  },
-  "a84045dcc1": {
-   "id": "a84045dcc1",
-   "event": "রাজধানীর মার্কেট বন্ধের সাপ্তাহিক তালিকা",
-   "region": "ঢাকা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বুধবার-রাজধানীর-যেসব-এলাকায়-মার্কেট-দোকান-বন্ধ",
-     "title": "বুধবার রাজধানীর যেসব এলাকায় মার্কেট বন্ধ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/d159083a-3cdd-4f93-a4bd-b02c1b13e8da-BiiJ0O.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T01:34:49Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "762010dcfc": {
    "id": "762010dcfc",
    "event": "জনযুদ্ধের অশ্রুত আখ্যান",
@@ -21333,7 +21191,8 @@
    "posted_pages": [
     "main",
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html",
    "n_sources": 1,
@@ -21399,7 +21258,8 @@
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153434755085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122132953136692424",
-    "dhaka": "https://www.facebook.com/122140110062772872/posts/122141663852772872"
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122141663852772872",
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122151964934737459"
    },
    "ig": {
     "main": "ok"
@@ -22352,7 +22212,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "07571ddc49",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-18T01:33:34Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   }
  },
  "pages": {
@@ -22485,7 +22351,7 @@
    "day": "2026-12-18",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-18T01:35:42Z"
+   "cool_until": "2026-12-18T01:42:30Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22497,7 +22363,7 @@
    "day": "2026-12-18",
    "req": 87,
    "tok": 209185,
-   "cool_until": "2026-12-18T01:28:30Z"
+   "cool_until": "2026-12-18T01:38:36Z"
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-18",
@@ -22519,8 +22385,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-18",
-   "req": 13,
-   "tok": 17642,
+   "req": 14,
+   "tok": 18998,
    "cool_until": null
   },
   "cohere-command": {
@@ -22531,7 +22397,7 @@
   }
  },
  "last_scan": "2026-12-18T01:28:03Z",
- "last_global_post": "2026-12-18T01:30:56Z",
+ "last_global_post": "2026-12-18T01:37:45Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22588,24 +22454,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-17T17:53:40Z",
-   "story": "6c6c72f3ae",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা e01cbaadee, মিল 0.38): এবিজি মিডিয়া কাপ ২০২৬ সমাপ্তি"
-  },
-  {
-   "t": "2026-12-17T17:53:40Z",
-   "story": "6c6c72f3ae",
-   "what": "queued",
-   "why": "এবিজি মিডিয়া কাপ ২০২৬ সমাপ্তি | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-17T18:02:06Z",
-   "story": "17baf83efc",
-   "what": "মেইন পেজের পালা",
-   "why": "দুর্নীতিমুক্ত ও জনআস্থার বিচারব্যবস্থা গড়ে তোলার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T18:12:13Z",
    "story": "17baf83efc",
@@ -24087,13 +23935,27 @@
    "story": "bec17caa3a",
    "what": "পোস্ট",
    "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html"
+  },
+  {
+   "t": "2026-12-18T01:33:34Z",
+   "story": "52cd490bdc",
+   "what": "মেইন পেজের পালা",
+   "why": "দেশের বাজারে আজ যে দামে বিক্রি হচ্ছে স্বর্ণ → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-18T01:37:32Z",
+   "story": "bec17caa3a",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-18T01:37:44Z",
+   "story": "bec17caa3a",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T23:54:45Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T23:55:00Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24148,6 +24010,10 @@
   },
   {
    "t": "2026-12-18T01:23:30Z",
+   "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
+  },
+  {
+   "t": "2026-12-18T01:33:36Z",
    "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
   }
  ],
@@ -24331,7 +24197,8 @@
    "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা",
    "রাশিয়ায় বড়দিন ও নববর্ষে ছয় দিন যুদ্ধবিরতি ঘোষণা",
    "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু",
-   "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস"
+   "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস",
+   "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই"
   ],
   "sylhet": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -24455,7 +24322,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T01:33:30Z",
+ "main_next_at": "2026-12-18T01:43:36Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [
   {
@@ -24464,10 +24331,6 @@
    "headline": "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html",
    "pending": [
-    {
-     "page": "rajshahi",
-     "kind": "national"
-    },
     {
      "page": "sylhet",
      "kind": "national"
@@ -24487,12 +24350,13 @@
    ],
    "done": [
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-18T00:50:19Z",
-   "last_at": "2026-12-18T01:30:56Z",
+   "last_at": "2026-12-18T01:37:45Z",
    "status": "queued",
    "error": ""
   },
@@ -24520,7 +24384,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-18T01:37:28Z",
+ "regional_next_at": "2026-12-18T01:47:24Z",
  "regional_stats": {
   "done": 59,
   "failed": 0,
