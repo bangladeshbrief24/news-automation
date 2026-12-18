@@ -3518,7 +3518,21 @@
   "https://timestodaybd.com/details/প্রবাসীদের-জন্য-আসছে-‘প্রবাসী-কার্ড’": "2026-12-18T10:03:50Z",
   "https://timestodaybd.com/details/এবার-গায়ক-গুরু-রনধাওয়ার-বাড়িতে-গুলিবর্ষণ": "2026-12-18T10:03:50Z",
   "https://timestodaybd.com/details/নতুন-দায়িত্ব-পেলেন-এমপি-তুলি": "2026-12-18T10:03:50Z",
-  "https://timestodaybd.com/details/হালান্ডকে-পেতে-মরিয়া-বার্সা-নিজের-পায়েই-কুড়াল-মারছেন-লাপোর্তা": "2026-12-18T10:03:50Z"
+  "https://timestodaybd.com/details/হালান্ডকে-পেতে-মরিয়া-বার্সা-নিজের-পায়েই-কুড়াল-মারছেন-লাপোর্তা": "2026-12-18T10:03:50Z",
+  "https://khulnagazette.com/khela/508906/": "2026-12-18T10:33:43Z",
+  "https://khulnagazette.com/entertainment/508894/": "2026-12-18T10:33:43Z",
+  "https://khulnagazette.com/international/508898/": "2026-12-18T10:33:43Z",
+  "https://www.prothomalo.com/sports/cricket/bideshi-lig-saakibke-chaadd-ptr-nyy": "2026-12-18T10:33:45Z",
+  "https://www.prothomalo.com/bangladesh/district/410abvqk08": "2026-12-18T10:33:45Z",
+  "https://www.prothomalo.com/lifestyle/relation/npz17rk9rd": "2026-12-18T10:33:45Z",
+  "https://bangla.thedailystar.net/news/bangladesh/accident-fire/news-3991231": "2026-12-18T10:33:46Z",
+  "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3991236": "2026-12-18T10:33:46Z",
+  "https://www.dhakapost.com/international/506218": "2026-12-18T10:33:53Z",
+  "https://timestodaybd.com/details/২০-মিনিটে-যাওয়া-যাবে-ঢাকা-থেকে-গাজীপুর": "2026-12-18T10:33:54Z",
+  "https://timestodaybd.com/details/সরকারি-কর্মীদের-বিয়ের-ছুটি-১০-দিন-বাড়ল-মাতৃত্বকালীন-সুবিধাও": "2026-12-18T10:33:54Z",
+  "https://timestodaybd.com/details/রাজধানী-থেকে-যুবলীগের-প্রেসিডিয়াম-সদস্য-খালেদ-শওকত-গ্রেফতার": "2026-12-18T10:33:54Z",
+  "https://timestodaybd.com/details/গোপালগঞ্জে-যান-চলাচল-স্বাভাবিক": "2026-12-18T10:33:54Z",
+  "https://www.npbnews.com/political-news/ncp/66308": "2026-12-18T10:33:55Z"
  },
  "candidates": {
   "697e08c10b": {
@@ -22136,7 +22150,7 @@
     }
    ],
    "created": "2026-12-18T06:32:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23001,7 +23015,8 @@
    },
    "held_at": "2026-12-18T08:28:12Z",
    "review_msg": 1851,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: Draft contains speculative statements not present in the source (e.g., “মাদক চালানের অংশ বলে অনুমান করা হচ্ছে”), additional details about arrests, investigations, and coordination that are absent from the source, and extra commentary on future measures."
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: Draft contains speculative statements not present in the source (e.g., “মাদক চালানের অংশ বলে অনুমান করা হচ্ছে”), additional details about arrests, investigations, and coordination that are absent from the source, and extra commentary on future measures.",
+   "reminded": true
   },
   "ae95f948c1": {
    "id": "ae95f948c1",
@@ -23670,11 +23685,45 @@
    "event_ref": "b452063582",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T10:20:21Z",
+   "wave_at": "2026-12-18T10:30:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
    "planned_pages": []
+  },
+  "6409e26473": {
+   "id": "6409e26473",
+   "event": "সাকিবকে বিদেশি লিগে খেলতে ছাড়পত্র নয়",
+   "region": "জাতীয়",
+   "category": "খেলাধুলা",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khela/508906/",
+     "title": "সাকিবকে আর বিদেশি লিগে খেলতে ছাড়পত্র নয়, সরকারের নির্দেশ",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/sports/cricket/bideshi-lig-saakibke-chaadd-ptr-nyy",
+     "title": "বিদেশি লিগ: সাকিবকে ছাড়পত্র নয়",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/irsiyw4p/682727519180780792713155951375513648800550909n.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T10:33:59Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2
   }
  },
  "pages": {
@@ -23793,8 +23842,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
-   "req": 20,
-   "tok": 88571,
+   "req": 21,
+   "tok": 92379,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23852,7 +23901,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T10:03:39Z",
+ "last_scan": "2026-12-18T10:33:39Z",
  "last_global_post": "2026-12-18T08:48:13Z",
  "pending_msgs": {
   "151": {
@@ -23918,24 +23967,6 @@
   "n": 5
  },
  "decisions": [
-  {
-   "t": "2026-12-18T02:28:44Z",
-   "story": "d3a847f702",
-   "what": "queued",
-   "why": "আজকের দিনে স্বাধীন বাংলাদেশে ঢাবিতে প্রথম সমাবর্তন অনুষ্ঠিত হয় | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-18T02:29:16Z",
-   "story": "b0ea19bd50",
-   "what": "মেইন পেজের পালা",
-   "why": "ট্রাম্পের এপস্টিন ফাইল প্রকাশ বিল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T02:39:21Z",
-   "story": "b0ea19bd50",
-   "what": "মেইন পেজের পালা",
-   "why": "ট্রাম্পের এপস্টিন ফাইল প্রকাশ বিল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-18T02:49:29Z",
    "story": "b0ea19bd50",
@@ -25417,67 +25448,85 @@
    "story": "1840bc305e",
    "what": "মেইন পেজের পালা",
    "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T10:27:31Z",
+   "story": "7d820f1253",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T10:30:27Z",
+   "story": "1840bc305e",
+   "what": "মেইন পেজের পালা",
+   "why": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T10:33:59Z",
+   "story": "6409e26473",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T10:20:22Z",
+   "t": "2026-12-18T10:30:27Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T10:30:28Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:20:38Z",
+   "t": "2026-12-18T10:30:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:20:54Z",
+   "t": "2026-12-18T10:31:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:21:09Z",
+   "t": "2026-12-18T10:31:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:21:25Z",
+   "t": "2026-12-18T10:31:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:21:41Z",
+   "t": "2026-12-18T10:31:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:21:57Z",
+   "t": "2026-12-18T10:32:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:22:13Z",
+   "t": "2026-12-18T10:32:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:22:29Z",
+   "t": "2026-12-18T10:32:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:22:44Z",
+   "t": "2026-12-18T10:32:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:23:01Z",
+   "t": "2026-12-18T10:33:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:23:16Z",
+   "t": "2026-12-18T10:33:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:23:32Z",
+   "t": "2026-12-18T10:33:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T10:23:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-18T10:24:04Z",
+   "t": "2026-12-18T10:34:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25794,7 +25843,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T10:30:22Z",
+ "main_next_at": "2026-12-18T10:40:28Z",
  "main_last_at": "2026-12-18T08:30:22Z",
  "regional": [],
  "regional_next_at": "2026-12-18T08:55:38Z",
