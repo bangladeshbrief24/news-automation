@@ -5402,66 +5402,6 @@
   }
  },
  "stories": {
-  "c0848cd81f": {
-   "id": "c0848cd81f",
-   "event": "ব্লারি এফেক্টে ১০ তারকার ঝাপসা লুক",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.haal.fashion/celeb/look/v47skhkj38",
-     "title": "ট্রেন্ডি ব্লারি এফেক্টের ঝাপসা লুকে মেতে আছেন ১০ তারকা, কয়জনকে চিনতে পারছেন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/z71ejb1p/blur3445.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T08:58:11Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "1b6099a4d4": {
-   "id": "1b6099a4d4",
-   "event": "ফ্যাসিবাদ ও সহিংসতা নিয়ে জামায়াত আমিরের মন্তব্য",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/politics/news-3990646",
-     "title": "ক্ষমতায় থাকলে ফ্যাসিবাদ, বাইরে থাকলে সহিংসতা করে আ. লীগ: জামায়াত আমির",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/পালিয়ে-যাওয়া-ফ্যাসিস্টকে-প্রতিবেশী-দেশ-লালন-পালন-করছে-জামায়াত-আমির",
-     "title": "পালিয়ে যাওয়া ফ্যাসিস্টকে প্রতিবেশী দেশ লালন-পালন করছে: জামায়াত আমির",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/89fec52a-76b0-4507-a7e6-3e91761c16b8-t902cj.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T08:58:11Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "d5a2bc267d": {
    "id": "d5a2bc267d",
    "event": "শফিকুর রহমানের বিরুদ্ধে যুবকদের লড়াইয়ের হুমকি",
@@ -18035,7 +17975,7 @@
     }
    ],
    "created": "2026-12-17T16:53:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21694,7 +21634,7 @@
    "event_ref": "14b2bdd504",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T08:39:04Z",
+   "wave_at": "2026-12-18T08:49:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22025,7 +21965,7 @@
     }
    ],
    "created": "2026-12-18T05:00:33Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -23962,12 +23902,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-18T01:48:38Z",
-   "story": "b0ea19bd50",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামটি ‘স্থান + কে/কী + ঘটনা + ফলাফল’ কাঠামো অনুসরণ করেনি; ‘যুক্তরাষ্ট্রে জেফরি এপস্টিন–সংক্রান্ত নথি প্রকাশের বিলে ট্রাম্পের ভেটো’ শিরোনামে ‘স্থান’ ও ‘ঘটনা’ স্পষ্টভাবে আলাদা হয়নি।"
-  },
-  {
    "t": "2026-12-18T01:56:27Z",
    "story": "bec17caa3a",
    "what": "ছবি-যাচাই",
@@ -25460,13 +25394,15 @@
    "story": "c54b408278",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_529.html"
+  },
+  {
+   "t": "2026-12-18T08:49:17Z",
+   "story": "30375b442c",
+   "what": "মেইন পেজের পালা",
+   "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-18T06:27:59Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
-  },
   {
    "t": "2026-12-18T06:28:17Z",
    "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
@@ -25522,6 +25458,10 @@
   {
    "t": "2026-12-18T08:39:04Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T08:49:18Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25559,7 +25499,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-18T05:48:09Z",
+  "llm": "2026-12-18T08:49:18Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -25837,30 +25777,12 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T08:49:04Z",
+ "main_next_at": "2026-12-18T08:59:19Z",
  "main_last_at": "2026-12-18T08:30:22Z",
- "regional": [
-  {
-   "id": "j63",
-   "sid": "c54b408278",
-   "headline": "ময়মনসিংহে ১৪ দিন পর রান্নাঘরের গর্তে শিশু উদ্ধার",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_529.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-18T08:30:22Z",
-   "last_at": "2026-12-18T08:48:13Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-18T08:55:38Z",
  "regional_stats": {
-  "done": 61,
+  "done": 62,
   "failed": 0,
   "expired": 1
  },
@@ -36349,16 +36271,6 @@
  "seq_job": 63,
  "regional_recent": [
   {
-   "id": "j48",
-   "sid": "264409bff7",
-   "status": "complete",
-   "done": [
-    "business"
-   ],
-   "failed": [],
-   "t": "2026-12-15T01:47:44Z"
-  },
-  {
    "id": "j49",
    "sid": "2bb03b02d5",
    "status": "complete",
@@ -36526,6 +36438,17 @@
    ],
    "failed": [],
    "t": "2026-12-18T02:34:17Z"
+  },
+  {
+   "id": "j63",
+   "sid": "c54b408278",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-18T08:55:47Z"
   }
  ]
 }
