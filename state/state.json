@@ -16633,7 +16633,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16695,7 +16695,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16727,7 +16727,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16753,7 +16753,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16779,7 +16779,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16805,7 +16805,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16833,7 +16833,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16859,7 +16859,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16885,7 +16885,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16913,7 +16913,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16941,7 +16941,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16969,7 +16969,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16995,7 +16995,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17023,7 +17023,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17049,7 +17049,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17075,7 +17075,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17101,7 +17101,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17129,7 +17129,7 @@
     }
    ],
    "created": "2026-12-17T12:52:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22371,7 +22371,7 @@
    "event_ref": "75160e72d2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T04:41:27Z",
+   "wave_at": "2026-12-18T04:51:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22452,11 +22452,14 @@
     }
    ],
    "created": "2026-12-18T03:59:35Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
-   "review_reason": "সংবেদনশীল: অপরাধ-আদালত"
+   "review_reason": "সংবেদনশীল: অপরাধ-আদালত",
+   "held_at": "2026-12-18T04:53:24Z",
+   "review_msg": 1839,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "857d208c34": {
    "id": "857d208c34",
@@ -23064,24 +23067,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-18T00:24:04Z",
-   "story": "44378d66e5",
-   "what": "পোস্ট",
-   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_104.html"
-  },
-  {
-   "t": "2026-12-18T00:26:13Z",
-   "story": "9d5845073a",
-   "what": "মেইন পেজের পালা",
-   "why": "ট্রাম্পের ভেটো বাতিলের পক্ষে রায় প্রতিনিধি পরিষদের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T00:26:16Z",
-   "story": "9d5845073a",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে হতে হবে (বর্তমান শিরোনাম ৯ শব্দ হলেও হাইলাইটের নিয়ম মানা হয়নি এবং খসড়ায় অতিরিক্ত তথ্য যোগ করা হয়েছে)। আল-জাজিরার বরাতে ৪১৫-৫ ভোটের কথা বলা হলেও পরবর্তী প্যারায় ৩৪২ জন পক্ষে ভোট দেওয়ার কথা বলা হয়েছে যা সাংঘর্ষিক এবং প্রথম আলোর সূত্রের সঙ্গে হুবহু মিলছে না।"
-  },
   {
    "t": "2026-12-18T00:26:18Z",
    "story": "9d5845073a",
@@ -24563,67 +24548,85 @@
    "story": "8072c5986f",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T04:47:41Z",
+   "story": "08d88ee203",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T04:51:29Z",
+   "story": "06cb0e8ef3",
+   "what": "মেইন পেজের পালা",
+   "why": "মাদারীপুরে মোটরসাইকেলে এসে কার্যক্রম নিষিদ্ধ যুবলীগের নেতাকে গুলি → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T04:53:24Z",
+   "story": "e9e8959b00",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T04:42:33Z",
+   "t": "2026-12-18T04:53:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:42:50Z",
+   "t": "2026-12-18T04:53:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:43:06Z",
+   "t": "2026-12-18T04:54:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:43:22Z",
+   "t": "2026-12-18T04:54:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:43:39Z",
+   "t": "2026-12-18T04:54:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:43:56Z",
+   "t": "2026-12-18T04:55:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:44:13Z",
+   "t": "2026-12-18T04:55:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:44:29Z",
+   "t": "2026-12-18T04:55:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:44:45Z",
+   "t": "2026-12-18T04:55:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:45:02Z",
+   "t": "2026-12-18T04:56:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:45:19Z",
+   "t": "2026-12-18T04:56:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:45:35Z",
+   "t": "2026-12-18T04:56:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:45:52Z",
+   "t": "2026-12-18T04:56:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:46:08Z",
+   "t": "2026-12-18T04:57:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:46:26Z",
+   "t": "2026-12-18T04:57:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24937,7 +24940,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T04:51:27Z",
+ "main_next_at": "2026-12-18T05:01:30Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [],
  "regional_next_at": "2026-12-18T02:34:07Z",
