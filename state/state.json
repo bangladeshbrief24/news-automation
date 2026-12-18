@@ -21759,7 +21759,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T16:01:44Z",
+   "wave_at": "2026-12-18T16:13:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22413,12 +22413,21 @@
     }
    ],
    "created": "2026-12-18T16:05:52Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "2f1624c3d6",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-18T16:11:55Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-18T16:11:57Z",
+   "review_msg": 1873,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "6b9b3bee86": {
    "id": "6b9b3bee86",
@@ -22812,24 +22821,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T06:32:48Z",
-   "story": "14378a43f6",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): ফক্সের হাত থেকে বিশ্বকাপ নিয়ে গেল নেটফ্লিক্স"
-  },
-  {
-   "t": "2026-12-18T06:32:48Z",
-   "story": "54039e7ed2",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): চেনা মুখ, বদলে যাওয়া ফুটবল-দুনিয়া"
-  },
-  {
-   "t": "2026-12-18T06:32:48Z",
-   "story": "9561998d11",
-   "what": "queued",
-   "why": "বাস টার্মিনাল স্থানান্তর নয় শুধু, প্রয়োজন যানজটের স্থায়ী সমাধান কাজী মো. সাইফুন নেওয়াজ | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-18T06:32:48Z",
    "story": "cec3ffb54e",
@@ -24311,67 +24302,85 @@
    "story": "f84635eb48",
    "what": "queued",
    "why": "ডেপুটি হাইকমিশনার প্রীতির ঢাকা ফেরার নির্দেশ | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-18T16:11:55Z",
+   "story": "14ddafbf02",
+   "what": "মেইন পেজের পালা",
+   "why": "ইউনিয়ন পরিষদ নির্বাচন স্থগিত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T16:11:57Z",
+   "story": "14ddafbf02",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-18T16:13:07Z",
+   "story": "718c2c00e4",
+   "what": "মেইন পেজের পালা",
+   "why": "জাপানে ৭.২ মাত্রার শক্তিশালী ভূমিকম্পের আঘাত → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T16:06:40Z",
+   "t": "2026-12-18T16:16:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:06:56Z",
+   "t": "2026-12-18T16:17:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:07:12Z",
+   "t": "2026-12-18T16:17:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:07:28Z",
+   "t": "2026-12-18T16:17:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:07:45Z",
+   "t": "2026-12-18T16:17:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:08:00Z",
+   "t": "2026-12-18T16:18:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:08:17Z",
+   "t": "2026-12-18T16:18:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:08:33Z",
+   "t": "2026-12-18T16:18:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:08:49Z",
+   "t": "2026-12-18T16:19:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:09:05Z",
+   "t": "2026-12-18T16:19:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:09:21Z",
+   "t": "2026-12-18T16:19:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:09:37Z",
+   "t": "2026-12-18T16:19:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:09:55Z",
+   "t": "2026-12-18T16:20:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:10:11Z",
+   "t": "2026-12-18T16:20:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:10:29Z",
+   "t": "2026-12-18T16:20:38Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24689,7 +24698,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T16:11:44Z",
+ "main_next_at": "2026-12-18T16:23:08Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
