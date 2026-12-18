@@ -5402,58 +5402,6 @@
   }
  },
  "stories": {
-  "d5a2bc267d": {
-   "id": "d5a2bc267d",
-   "event": "শফিকুর রহমানের বিরুদ্ধে যুবকদের লড়াইয়ের হুমকি",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/jamaat-e-islami/66007",
-     "title": "যুবকরা তৈরি হও, আরেকবার লড়াই হবে: শফিকুর রহমান",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T08:59:12Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d9ae80fb61": {
-   "id": "d9ae80fb61",
-   "event": "মেসির এমএলএসে নতুন ইতিহাস গড়ার কৃতিত্ব",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/sports-news/football/65966",
-     "title": "এখনো অপ্রতিরোধ্য মেসি, এমএলএসে গড়লেন নতুন ইতিহাস",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T08:59:12Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "84e1ac1076": {
    "id": "84e1ac1076",
    "event": "আইপিএলে পাতিরানা",
@@ -21634,7 +21582,7 @@
    "event_ref": "14b2bdd504",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T08:49:17Z",
+   "wave_at": "2026-12-18T08:59:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23902,12 +23850,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-18T01:56:27Z",
-   "story": "bec17caa3a",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
    "t": "2026-12-18T01:56:39Z",
    "story": "bec17caa3a",
    "what": "পোস্ট",
@@ -25400,13 +25342,15 @@
    "story": "30375b442c",
    "what": "মেইন পেজের পালা",
    "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T08:59:26Z",
+   "story": "30375b442c",
+   "what": "মেইন পেজের পালা",
+   "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-18T06:28:17Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
-  },
   {
    "t": "2026-12-18T06:28:33Z",
    "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
@@ -25461,6 +25405,10 @@
   },
   {
    "t": "2026-12-18T08:49:18Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T08:59:27Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25777,7 +25725,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T08:59:19Z",
+ "main_next_at": "2026-12-18T09:09:27Z",
  "main_last_at": "2026-12-18T08:30:22Z",
  "regional": [],
  "regional_next_at": "2026-12-18T08:55:38Z",
