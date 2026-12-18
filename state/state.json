@@ -20171,7 +20171,7 @@
     }
    ],
    "created": "2026-12-18T04:29:56Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "bangladeshbrief"
@@ -23021,7 +23021,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T13:05:28Z",
+   "wave_at": "2026-12-18T13:15:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23510,7 +23510,7 @@
    "day": "2026-12-18",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-18T13:12:07Z"
+   "cool_until": "2026-12-19T01:12:12Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
@@ -23647,12 +23647,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T04:29:56Z",
-   "story": "30375b442c",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 14b2bdd504, মিল 0.46): এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার"
-  },
   {
    "t": "2026-12-18T04:29:56Z",
    "story": "30375b442c",
@@ -25146,67 +25140,73 @@
    "story": "30375b442c",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_351.html"
+  },
+  {
+   "t": "2026-12-18T13:15:40Z",
+   "story": "62287d1623",
+   "what": "মেইন পেজের পালা",
+   "why": "হিলি সীমান্তে ভারতীয় পতাকা হাতে অবস্থান, বাংলাদেশি যুবক আটক → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T13:03:03Z",
+   "t": "2026-12-18T13:13:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:03:19Z",
+   "t": "2026-12-18T13:14:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:03:35Z",
+   "t": "2026-12-18T13:14:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:03:51Z",
+   "t": "2026-12-18T13:14:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:04:07Z",
+   "t": "2026-12-18T13:14:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:04:23Z",
+   "t": "2026-12-18T13:15:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:04:56Z",
+   "t": "2026-12-18T13:15:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:05:12Z",
+   "t": "2026-12-18T13:15:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:05:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-18T13:05:30Z",
+   "t": "2026-12-18T13:15:41Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:05:46Z",
+   "t": "2026-12-18T13:15:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:06:02Z",
+   "t": "2026-12-18T13:16:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:06:17Z",
+   "t": "2026-12-18T13:16:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:06:33Z",
+   "t": "2026-12-18T13:16:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T13:06:49Z",
+   "t": "2026-12-18T13:17:00Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T13:17:16Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25524,29 +25524,12 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T13:15:30Z",
+ "main_next_at": "2026-12-18T13:25:41Z",
  "main_last_at": "2026-12-18T12:58:30Z",
- "regional": [
-  {
-   "id": "j64",
-   "sid": "30375b442c",
-   "headline": "ঢাকায় ইনকিলাব মঞ্চের আহ্বায়ক হাদির হত্যার তদন্ত এখনও শেষ হয়নি",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_351.html",
-   "pending": [],
-   "done": [
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-18T12:58:30Z",
-   "last_at": "2026-12-18T13:07:05Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
  "regional_stats": {
-  "done": 62,
+  "done": 63,
   "failed": 0,
   "expired": 1
  },
@@ -36268,22 +36251,6 @@
  "seq_job": 64,
  "regional_recent": [
   {
-   "id": "j49",
-   "sid": "2bb03b02d5",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-15T02:40:26Z"
-  },
-  {
    "id": "j50",
    "sid": "a786968466",
    "status": "complete",
@@ -36446,6 +36413,16 @@
    ],
    "failed": [],
    "t": "2026-12-18T08:55:47Z"
+  },
+  {
+   "id": "j64",
+   "sid": "30375b442c",
+   "status": "complete",
+   "done": [
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-18T13:12:44Z"
   }
  ]
 }
