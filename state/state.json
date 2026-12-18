@@ -5825,34 +5825,6 @@
   }
  },
  "stories": {
-  "48ca5f3289": {
-   "id": "48ca5f3289",
-   "event": "খুলনা বিভাগে বিজয় দিবস উদযাপন",
-   "region": "খুলনা বিভাগ",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/khulna/508585/",
-     "title": "খুবিতে মহান বিজয় দিবস উদযাপিত",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T16:56:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "7eae4e3774",
-   "event_link": "related"
-  },
   "c42993a73a": {
    "id": "c42993a73a",
    "event": "শাহজালালের তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট, কী অনুভূতি যাত্রীদের?",
@@ -21579,7 +21551,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T16:43:29Z",
+   "wave_at": "2026-12-18T16:53:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22805,12 +22777,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T06:54:09Z",
-   "story": "7d820f1253",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় বাস খাদে পড়ে শিশুসহ ১১ যাত্রী গুরুতর আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-18T07:02:53Z",
    "story": "94fce5f9b1",
@@ -24304,67 +24270,73 @@
    "story": "718c2c00e4",
    "what": "মেইন পেজের পালা",
    "why": "জাপানে ৭.২ মাত্রার শক্তিশালী ভূমিকম্পের আঘাত → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T16:53:34Z",
+   "story": "718c2c00e4",
+   "what": "মেইন পেজের পালা",
+   "why": "জাপানে ৭.২ মাত্রার শক্তিশালী ভূমিকম্পের আঘাত → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T16:46:56Z",
+   "t": "2026-12-18T16:57:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:47:11Z",
+   "t": "2026-12-18T16:57:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:47:27Z",
+   "t": "2026-12-18T16:57:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:47:43Z",
+   "t": "2026-12-18T16:57:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:47:59Z",
+   "t": "2026-12-18T16:58:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:48:15Z",
+   "t": "2026-12-18T16:58:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:48:31Z",
+   "t": "2026-12-18T16:58:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:48:47Z",
+   "t": "2026-12-18T16:58:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:49:02Z",
+   "t": "2026-12-18T16:59:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:49:18Z",
+   "t": "2026-12-18T16:59:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:49:34Z",
+   "t": "2026-12-18T16:59:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:49:50Z",
+   "t": "2026-12-18T16:59:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:50:06Z",
+   "t": "2026-12-18T17:00:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:50:22Z",
+   "t": "2026-12-18T17:00:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T16:50:38Z",
+   "t": "2026-12-18T17:00:46Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24682,7 +24654,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T16:53:30Z",
+ "main_next_at": "2026-12-18T17:03:37Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
