@@ -3770,7 +3770,9 @@
   "https://www.npbnews.com/political-news/awami-league/66380": "2026-12-18T19:36:17Z",
   "https://www.prothomalo.com/bangladesh/capital/xyms9308b8": "2026-12-18T20:06:22Z",
   "https://www.dhakapost.com/national/506310": "2026-12-18T20:06:30Z",
-  "https://timestodaybd.com/details/মা-নেই-বাবা-প্রতিবন্ধী;-দিনমজুরের-কাজ-করে-কনস্টেবল-হলেন-রাসেল": "2026-12-18T20:06:32Z"
+  "https://timestodaybd.com/details/মা-নেই-বাবা-প্রতিবন্ধী;-দিনমজুরের-কাজ-করে-কনস্টেবল-হলেন-রাসেল": "2026-12-18T20:06:32Z",
+  "https://www.prothomalo.com/bangladesh/bw2um4kfmr": "2026-12-18T20:36:22Z",
+  "https://timestodaybd.com/details/জামালপুরে-আজহারীর-মাহফিল-ঘিরে-ব্যাপক-আয়োজন-২০-লাখ-মানুষের-সমাগমের-আশা": "2026-12-18T20:36:30Z"
  },
  "candidates": {
   "4a41e13107": {
@@ -21584,7 +21586,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T20:26:57Z",
+   "wave_at": "2026-12-18T20:37:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22265,6 +22267,60 @@
    "n_sources": 1,
    "event_ref": "d4d678b13c",
    "event_link": "related"
+  },
+  "d8866bae8d": {
+   "id": "d8866bae8d",
+   "event": "প্রথম আলোয় হামলাকারীদের বেশির ভাগ শনাক্ত হয়নি",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/bw2um4kfmr",
+     "title": "প্রথম আলোয় হামলাকারীদের বেশির ভাগ শনাক্ত হয়নি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/z1rw8y42/Capture.PNG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T20:36:38Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "80b8510ab4",
+   "event_link": "update"
+  },
+  "a0ded688b2": {
+   "id": "a0ded688b2",
+   "event": "জামালপুরে আজহারীর মাহফিল ঘিরে ব্যাপক আয়োজন, ২০ লাখ মানুষের সমাগমের আশা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/জামালপুরে-আজহারীর-মাহফিল-ঘিরে-ব্যাপক-আয়োজন-২০-লাখ-মানুষের-সমাগমের-আশা",
+     "title": "জামালপুরে আজহারীর মাহফিল ঘিরে ব্যাপক আয়োজন, ২০ লাখ মানুষের সমাগমের আশা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/1c7cac28-1cf4-4358-abdf-0f5464c8ebf5-j2McBz.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T20:36:38Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22383,8 +22439,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
-   "req": 35,
-   "tok": 153644,
+   "req": 36,
+   "tok": 156979,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22442,7 +22498,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T20:06:19Z",
+ "last_scan": "2026-12-18T20:36:20Z",
  "last_global_post": "2026-12-18T13:07:05Z",
  "pending_msgs": {
   "151": {
@@ -22516,30 +22572,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T09:05:31Z",
-   "story": "258d394563",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): বিশ্বের তৃতীয় শীর্ষ ধনী এখন মার্ক জাকারবার্গ"
-  },
-  {
-   "t": "2026-12-18T09:05:31Z",
-   "story": "a8299805d6",
-   "what": "queued",
-   "why": "ফ্র্যাঞ্চাইজি ক্রিকেটে সাকিবকে এনওসি না দেওয়া ও তেলের দাম কমেছে | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-18T09:05:31Z",
-   "story": "e29a130205",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): বিশ্ববিদ্যালয়ের হলে ঘুমন্ত শিক্ষার্থীর মৃত্যু ও স্বামীকে যে মিথ্যাগুলো বলবেন না"
-  },
-  {
-   "t": "2026-12-18T09:05:31Z",
-   "story": "1ee5c25f17",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা 80dd8d1759, মিল 0.43): প্রধানমন্ত্রীর দিল্লি সফর-গঙ্গা চুক্তি নিয়ে নতুন তথ্য ও কোহলিকে ১০০ সেঞ্চুরির স্বপ্ন দেখানো"
-  },
   {
    "t": "2026-12-18T09:05:31Z",
    "story": "1ee5c25f17",
@@ -24015,67 +24047,91 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T20:36:38Z",
+   "story": "d8866bae8d",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা 80b8510ab4, মিল 0.70): প্রথম আলোয় হামলাকারীদের বেশির ভাগ শনাক্ত হয়নি"
+  },
+  {
+   "t": "2026-12-18T20:36:38Z",
+   "story": "d8866bae8d",
+   "what": "queued",
+   "why": "প্রথম আলোয় হামলাকারীদের বেশির ভাগ শনাক্ত হয়নি | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-18T20:36:38Z",
+   "story": "a0ded688b2",
+   "what": "queued",
+   "why": "জামালপুরে আজহারীর মাহফিল ঘিরে ব্যাপক আয়োজন, ২০ লাখ মানুষের সমাগমের আশা | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-18T20:37:10Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T20:29:09Z",
+   "t": "2026-12-18T20:39:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:29:25Z",
+   "t": "2026-12-18T20:39:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:29:41Z",
+   "t": "2026-12-18T20:39:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:29:58Z",
+   "t": "2026-12-18T20:40:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:30:14Z",
+   "t": "2026-12-18T20:40:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:30:30Z",
+   "t": "2026-12-18T20:40:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:30:47Z",
+   "t": "2026-12-18T20:41:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:31:06Z",
+   "t": "2026-12-18T20:41:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:31:22Z",
+   "t": "2026-12-18T20:41:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:31:38Z",
+   "t": "2026-12-18T20:41:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:31:55Z",
+   "t": "2026-12-18T20:42:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:32:11Z",
+   "t": "2026-12-18T20:42:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:32:28Z",
+   "t": "2026-12-18T20:42:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:32:44Z",
+   "t": "2026-12-18T20:42:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:33:01Z",
+   "t": "2026-12-18T20:43:11Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24106,7 +24162,7 @@
   },
   "rumorscanner": {
    "homepage": true,
-   "retry_at": "2026-12-18T20:27:00Z"
+   "retry_at": "2026-12-19T20:36:35Z"
   },
   "khulnagazette": "https://khulnagazette.com/feed/",
   "purbanchal": "https://purbanchal.com/feed/"
@@ -24393,7 +24449,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T20:36:57Z",
+ "main_next_at": "2026-12-18T20:47:11Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
@@ -24403,40 +24459,6 @@
   "expired": 1
  },
  "events": {
-  "8d9318a14f": {
-   "tokens": [
-    "86",
-    "অব",
-    "নজ",
-    "পদ",
-    "সম"
-   ],
-   "headline": "বেনজীরের স্ত্রী ও দুই মেয়ের ‘৮৬ কোটি টাকার অবৈধ সম্পদ’",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-15T20:29:27Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/k9mbygtxfg"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c23733c4f5": {
-   "tokens": [
-    "উপহ",
-    "তদ",
-    "ভক"
-   ],
-   "headline": "মেসি ভক্তদের জার্সি উপহার দিচ্ছেন",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "created": "2026-12-15T20:29:27Z",
-   "urls": [
-    "https://www.npbnews.com/sports-news/65813"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "7eae4e3774": {
    "tokens": [
     "পন"
@@ -34632,6 +34654,47 @@
    "created": "2026-12-18T20:06:38Z",
    "urls": [
     "https://timestodaybd.com/details/মা-নেই-বাবা-প্রতিবন্ধী;-দিনমজুরের-কাজ-করে-কনস্টেবল-হলেন-রাসেল"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d8866bae8d": {
+   "tokens": [
+    "আল",
+    "মল",
+    "রথম",
+    "শন",
+    "হয়ন"
+   ],
+   "headline": "প্রথম আলোয় হামলাকারীদের বেশির ভাগ শনাক্ত হয়নি",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-18T20:36:38Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/bw2um4kfmr"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "a0ded688b2": {
+   "tokens": [
+    "20",
+    "আজহ",
+    "আশ",
+    "আয়",
+    "গম",
+    "জন",
+    "পক",
+    "লপ",
+    "সম",
+    "হফ"
+   ],
+   "headline": "জামালপুরে আজহারীর মাহফিল ঘিরে ব্যাপক আয়োজন, ২০ লাখ মানুষের সমাগমের আশা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-18T20:36:38Z",
+   "urls": [
+    "https://timestodaybd.com/details/জামালপুরে-আজহারীর-মাহফিল-ঘিরে-ব্যাপক-আয়োজন-২০-লাখ-মানুষের-সমাগমের-আশা"
    ],
    "updates": [],
    "status": "seen"
