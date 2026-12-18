@@ -21804,7 +21804,8 @@
    "planned_pages": [],
    "held_at": "2026-12-18T16:11:57Z",
    "review_msg": 1873,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "6b9b3bee86": {
    "id": "6b9b3bee86",
@@ -22218,7 +22219,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T18:04:46Z",
+   "wave_at": "2026-12-18T18:15:02Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22718,12 +22719,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T07:33:34Z",
-   "story": "928a7e960f",
-   "what": "queued",
-   "why": "মাছ ধরার জালে মোড়ানো ছিল ব্যাগ, ভেতরে মিলল ২৫ কোটি টাকার মাদক, বিমানবন্দরে জুতার মধ্যে ৭ কোটি টাকার সোনার বার | সূত্র 2 | স্কোর 7"
-  },
   {
    "t": "2026-12-18T07:33:34Z",
    "story": "ae95f948c1",
@@ -24217,67 +24212,73 @@
    "story": "d003ac0df3",
    "what": "queued",
    "why": "জিয়া উদ্যানে প্রবেশে বাধা, পুরোনো ছবি শেয়ার | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-18T18:15:02Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T18:07:51Z",
+   "t": "2026-12-18T18:17:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:08:06Z",
+   "t": "2026-12-18T18:17:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:08:22Z",
+   "t": "2026-12-18T18:17:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:08:38Z",
+   "t": "2026-12-18T18:17:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:08:54Z",
+   "t": "2026-12-18T18:18:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:09:10Z",
+   "t": "2026-12-18T18:18:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:09:26Z",
+   "t": "2026-12-18T18:18:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:09:42Z",
+   "t": "2026-12-18T18:19:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:09:58Z",
+   "t": "2026-12-18T18:19:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:10:14Z",
+   "t": "2026-12-18T18:19:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:10:30Z",
+   "t": "2026-12-18T18:19:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:10:46Z",
+   "t": "2026-12-18T18:20:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:11:02Z",
+   "t": "2026-12-18T18:20:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:11:18Z",
+   "t": "2026-12-18T18:20:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T18:11:34Z",
+   "t": "2026-12-18T18:20:51Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24595,7 +24596,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T18:14:48Z",
+ "main_next_at": "2026-12-18T18:25:03Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
