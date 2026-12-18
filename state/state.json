@@ -3274,7 +3274,9 @@
   "https://www.prothomalo.com/sports/97vzmyhqv8": "2026-12-18T01:28:06Z",
   "https://www.prothomalo.com/entertainment/o3ea4r74q6": "2026-12-18T01:28:06Z",
   "https://timestodaybd.com/details/দেশের-বাজারে-আজ-যে-দামে-বিক্রি-হচ্ছে-স্বর": "2026-12-18T01:28:14Z",
-  "https://timestodaybd.com/details/আজ-টানা-১০-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলা": "2026-12-18T01:28:14Z"
+  "https://timestodaybd.com/details/আজ-টানা-১০-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলা": "2026-12-18T01:28:14Z",
+  "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-সাবেক-এমপি-তুহিন-গ্রেফতার": "2026-12-18T01:58:29Z",
+  "https://www.npbnews.com/religion-news/islam/66268": "2026-12-18T01:58:31Z"
  },
  "candidates": {
   "ae7adac420": {
@@ -17516,7 +17518,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T01:48:35Z",
+   "wave_at": "2026-12-18T01:58:49Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21297,7 +21299,8 @@
     "dhaka",
     "rajshahi",
     "sylhet",
-    "barisal"
+    "barisal",
+    "chattogram"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html",
    "n_sources": 1,
@@ -21366,7 +21369,8 @@
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122141663852772872",
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122151964934737459",
     "sylhet": "https://www.facebook.com/122135171912812234/posts/122136571088812234",
-    "barisal": "https://www.facebook.com/122140620662736288/posts/122142425438736288"
+    "barisal": "https://www.facebook.com/122140620662736288/posts/122142425438736288",
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122142332720789099"
    },
    "ig": {
     "main": "ok"
@@ -21728,7 +21732,8 @@
    },
    "held_at": "2026-12-18T00:01:33Z",
    "review_msg": 1769,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 30"
+   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 30",
+   "reminded": true
   },
   "13bd995213": {
    "id": "13bd995213",
@@ -22487,7 +22492,7 @@
    "day": "2026-12-18",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-18T02:01:26Z"
+   "cool_until": "2026-12-18T02:09:18Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22521,8 +22526,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-18",
-   "req": 16,
-   "tok": 21710,
+   "req": 17,
+   "tok": 23066,
    "cool_until": null
   },
   "cohere-command": {
@@ -22532,8 +22537,8 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T01:28:03Z",
- "last_global_post": "2026-12-18T01:56:40Z",
+ "last_scan": "2026-12-18T01:58:15Z",
+ "last_global_post": "2026-12-18T02:04:32Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22590,24 +22595,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-17T18:53:41Z",
-   "story": "65fd852058",
-   "what": "queued",
-   "why": "সাবেক সচিব আবু আলম শহীদ খান আটক | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-17T18:53:41Z",
-   "story": "24abdecc63",
-   "what": "queued",
-   "why": "রাজনীতি করতে দেশে ফিরেছেন মীর সোহেল, আছেন গোপালগঞ্জে | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-17T18:53:58Z",
-   "story": "5a11d1114a",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-17T19:02:40Z",
    "story": "17baf83efc",
@@ -24089,13 +24076,27 @@
    "story": "bec17caa3a",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html"
+  },
+  {
+   "t": "2026-12-18T01:58:49Z",
+   "story": "b0ea19bd50",
+   "what": "মেইন পেজের পালা",
+   "why": "ট্রাম্পের এপস্টিন ফাইল প্রকাশ বিল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T02:04:22Z",
+   "story": "bec17caa3a",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-18T02:04:31Z",
+   "story": "bec17caa3a",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-17T23:55:16Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-17T23:55:32Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24150,6 +24151,10 @@
   },
   {
    "t": "2026-12-18T01:48:38Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T01:58:49Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24389,7 +24394,8 @@
    "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা",
    "রাশিয়ায় বড়দিন ও নববর্ষে ছয় দিন যুদ্ধবিরতি ঘোষণা",
    "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু",
-   "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস"
+   "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস",
+   "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই"
   ],
   "bangladeshbrief": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -24460,7 +24466,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T01:58:38Z",
+ "main_next_at": "2026-12-18T02:08:49Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [
   {
@@ -24469,10 +24475,6 @@
    "headline": "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_431.html",
    "pending": [
-    {
-     "page": "chattogram",
-     "kind": "national"
-    },
     {
      "page": "bangladeshbrief",
      "kind": "any"
@@ -24483,12 +24485,13 @@
     "dhaka",
     "rajshahi",
     "sylhet",
-    "barisal"
+    "barisal",
+    "chattogram"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-18T00:50:19Z",
-   "last_at": "2026-12-18T01:56:40Z",
+   "last_at": "2026-12-18T02:04:32Z",
    "status": "queued",
    "error": ""
   },
@@ -24516,7 +24519,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-18T02:04:15Z",
+ "regional_next_at": "2026-12-18T02:13:13Z",
  "regional_stats": {
   "done": 59,
   "failed": 0,
@@ -28708,7 +28711,8 @@
     "https://timestodaybd.com/details/শীর্ষ-সন্ত্রাসী-হান্নান-ও-তার-ভাইসহ-গ্রেফতার-৩",
     "https://timestodaybd.com/details/চুরির-সময়-দেখে-ফেলায়-ভাতিজিকে-হত্যা-চাচা-চাচিসহ-গ্রেফতার-৩",
     "https://timestodaybd.com/details/কাতার-থেকে-দেশে-ফিরেই-বিমানবন্দরে-ছাত্রলীগ-নেতা-গ্রেফতার",
-    "https://timestodaybd.com/details/মালয়েশিয়ায়-জাল-পাসপোর্ট-তৈরির-অভিযোগে-বাংলাদেশি-গ্রেফতার"
+    "https://timestodaybd.com/details/মালয়েশিয়ায়-জাল-পাসপোর্ট-তৈরির-অভিযোগে-বাংলাদেশি-গ্রেফতার",
+    "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-সাবেক-এমপি-তুহিন-গ্রেফতার"
    ],
    "updates": [],
    "status": "seen"
@@ -29480,7 +29484,8 @@
    "category": "আঞ্চলিক",
    "created": "2026-12-17T01:57:11Z",
    "urls": [
-    "https://www.npbnews.com/religion-news/islam/66111"
+    "https://www.npbnews.com/religion-news/islam/66111",
+    "https://www.npbnews.com/religion-news/islam/66268"
    ],
    "updates": [],
    "status": "seen"
