@@ -21603,7 +21603,7 @@
    "event_ref": "14b2bdd504",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T09:29:54Z",
+   "wave_at": "2026-12-18T09:40:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24064,12 +24064,6 @@
  "decisions": [
   {
    "t": "2026-12-18T02:28:44Z",
-   "story": "d7cd147789",
-   "what": "queued",
-   "why": "দেশ নিয়ে একসময় আশাবাদী ছিলাম… এখন অনেক কথা শুনে চোখে পানি আসে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-18T02:28:44Z",
    "story": "f37033175d",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 79b27bf405, মিল 0.53): শীত আর শৈত্যপ্রবাহের পার্থক্য কী, কীভাবে বুঝবেন?"
@@ -25561,67 +25555,73 @@
    "story": "06cb0e8ef3",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T09:40:04Z",
+   "story": "30375b442c",
+   "what": "মেইন পেজের পালা",
+   "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T09:29:54Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-18T09:30:10Z",
+   "t": "2026-12-18T09:41:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:30:26Z",
+   "t": "2026-12-18T09:42:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:30:42Z",
+   "t": "2026-12-18T09:42:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:30:58Z",
+   "t": "2026-12-18T09:42:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:31:13Z",
+   "t": "2026-12-18T09:42:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:31:29Z",
+   "t": "2026-12-18T09:43:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:31:46Z",
+   "t": "2026-12-18T09:43:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:32:01Z",
+   "t": "2026-12-18T09:43:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:32:17Z",
+   "t": "2026-12-18T09:44:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:32:33Z",
+   "t": "2026-12-18T09:44:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:32:49Z",
+   "t": "2026-12-18T09:44:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:33:05Z",
+   "t": "2026-12-18T09:44:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:33:20Z",
+   "t": "2026-12-18T09:45:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T09:33:36Z",
+   "t": "2026-12-18T09:45:21Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T09:45:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25938,7 +25938,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T09:39:54Z",
+ "main_next_at": "2026-12-18T09:50:05Z",
  "main_last_at": "2026-12-18T08:30:22Z",
  "regional": [],
  "regional_next_at": "2026-12-18T08:55:38Z",
