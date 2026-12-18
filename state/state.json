@@ -18705,7 +18705,7 @@
     }
    ],
    "created": "2026-12-17T15:53:50Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -22567,7 +22567,7 @@
    "event_ref": "75160e72d2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T04:10:57Z",
+   "wave_at": "2026-12-18T04:21:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22970,18 +22970,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-17T23:35:56Z",
-   "story": "3f0beb3a4a",
-   "what": "মেইন পেজের পালা",
-   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-17T23:46:02Z",
-   "story": "3f0beb3a4a",
-   "what": "মেইন পেজের পালা",
-   "why": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
   {
    "t": "2026-12-17T23:56:03Z",
    "story": "3f0beb3a4a",
@@ -24469,67 +24457,79 @@
    "story": "ecac16efc0",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-18T04:21:13Z",
+   "story": "06cb0e8ef3",
+   "what": "মেইন পেজের পালা",
+   "why": "মাদারীপুরে মোটরসাইকেলে এসে কার্যক্রম নিষিদ্ধ যুবলীগের নেতাকে গুলি → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T04:22:38Z",
+   "story": "4ed80a39a3",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T04:12:52Z",
+   "t": "2026-12-18T04:22:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:13:09Z",
+   "t": "2026-12-18T04:23:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:13:25Z",
+   "t": "2026-12-18T04:23:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:13:41Z",
+   "t": "2026-12-18T04:23:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:13:58Z",
+   "t": "2026-12-18T04:24:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:14:14Z",
+   "t": "2026-12-18T04:24:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:14:31Z",
+   "t": "2026-12-18T04:24:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:14:47Z",
+   "t": "2026-12-18T04:24:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:15:03Z",
+   "t": "2026-12-18T04:25:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:15:19Z",
+   "t": "2026-12-18T04:25:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:15:36Z",
+   "t": "2026-12-18T04:25:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:15:52Z",
+   "t": "2026-12-18T04:25:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:16:08Z",
+   "t": "2026-12-18T04:26:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:16:25Z",
+   "t": "2026-12-18T04:26:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T04:16:41Z",
+   "t": "2026-12-18T04:26:45Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24844,7 +24844,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T04:20:58Z",
+ "main_next_at": "2026-12-18T04:31:13Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [],
  "regional_next_at": "2026-12-18T02:34:07Z",
