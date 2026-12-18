@@ -5966,172 +5966,6 @@
   }
  },
  "stories": {
-  "5b524c50b3": {
-   "id": "5b524c50b3",
-   "event": "কলেজে দীর্ঘ ছুটি",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/international/508557/",
-     "title": "বিয়ে করলেই মিলবে ১০ দিনের ছুটি",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/আগামীকাল-থেকে-লম্বা-ছুটিতে-যাচ্ছে-দেশের-সব-কলেজ-খুলবে-কবে",
-     "title": "আগামীকাল থেকে লম্বা ছুটিতে যাচ্ছে দেশের সব কলেজ, খুলবে কবে",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/2419b6e0-6fa1-408b-9405-c5094d525bab-4zIZXO.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T14:55:06Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "963df52b0e": {
-   "id": "963df52b0e",
-   "event": "নাহিদ রানার দাম ২ কোটি থেকে ১৫ কোটি",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/cricket/owf3fuzbo9",
-     "title": "২ কোটি থেকে ১৫ কোটি, যেভাবে তরতর করে বাড়ল নাহিদ রানার দাম",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/j2cb6dj2/HZqMEmVbgAASsYc.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T14:55:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "0151a34bc3",
-   "event_link": "related"
-  },
-  "48af53f68b": {
-   "id": "48af53f68b",
-   "event": "‘ওরা ১১ জন’ নির্মাণের গল্প",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/w9z116bb2r",
-     "title": "মুক্তিযুদ্ধের কালজয়ী সিনেমা ‘ওরা ১১ জন’ নির্মাণের গল্প শোনালেন সোহেল রানা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/zs9i34ov/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T14:55:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "598826ad64": {
-   "id": "598826ad64",
-   "event": "তৃতীয় টার্মিনাল হবে আঞ্চলিক বিমান চলাচল কেন্দ্র",
-   "region": "জাতীয়",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/aviation/505882",
-     "title": "তৃতীয় টার্মিনাল হবে আঞ্চলিক বিমান চলাচলের কেন্দ্র পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির বলেছেন, হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনালকে দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার গুরুত্বপূর্ণ বিমান চলাচলকেন্দ্র হিসেবে গড়ে...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T14:55:06Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "6a1f9ec315": {
-   "id": "6a1f9ec315",
-   "event": "বঙ্গভবনে জামায়াতের কেন্দ্রীয় নেতারা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বিজয়-দিবসের-সংবর্ধনায়-বঙ্গভবনে-জামায়াতের-কেন্দ্রীয়-নেতারা",
-     "title": "বিজয় দিবসের সংবর্ধনায় বঙ্গভবনে জামায়াতের কেন্দ্রীয় নেতারা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/17d1fac2-5b50-49b9-ab76-f2611a5b9b52-qKYfRS.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T14:55:06Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "a8f0d36b9f": {
-   "id": "a8f0d36b9f",
-   "event": "যৌথ বাহিনীর ওপর আ.লীগের হামলা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/যৌথ-বাহিনীর-ওপর-নিষিদ্ধ-আলীগের-হামলা-৪-গাড়ি-ভাঙচুর",
-     "title": "যৌথ বাহিনীর ওপর নিষিদ্ধ আ.লীগের হামলা, ৪ গাড়ি ভাঙচুর",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/ecf88f0d-f9d5-4e3d-878d-1da62676067f-nrHcnl.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-16T14:55:06Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "81778e82eb": {
    "id": "81778e82eb",
    "event": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি",
@@ -21805,7 +21639,8 @@
     "জাতীয়",
     "বাংলাদেশ"
    ],
-   "held_at": "2026-12-18T12:52:40Z"
+   "held_at": "2026-12-18T12:52:40Z",
+   "reminded": true
   },
   "f9da69e5af": {
    "id": "f9da69e5af",
@@ -22006,7 +21841,8 @@
     "আন্তর্জাতিক",
     "রাজনীতি"
    ],
-   "held_at": "2026-12-18T12:50:26Z"
+   "held_at": "2026-12-18T12:50:26Z",
+   "reminded": true
   },
   "641cdc3a90": {
    "id": "641cdc3a90",
@@ -22546,7 +22382,7 @@
    "event_ref": "e9e8959b00",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T14:47:23Z",
+   "wave_at": "2026-12-18T14:57:31Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22830,12 +22666,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T05:00:33Z",
-   "story": "d06e864234",
-   "what": "queued",
-   "why": "মোস্তাফিজের শেষ ওভারের জাদু, রোমাঞ্চকর জয়ে টিকে রইল দুবাই | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-18T05:00:33Z",
    "story": "31ab64fd26",
@@ -24329,67 +24159,73 @@
    "story": "84a042fb32",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে দুই পক্ষের সংঘর্ষে নিহত ১, আহত ৫ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T14:57:31Z",
+   "story": "84a042fb32",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে দুই পক্ষের সংঘর্ষে নিহত ১, আহত ৫ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T14:46:01Z",
+   "t": "2026-12-18T14:55:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:46:17Z",
+   "t": "2026-12-18T14:55:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:46:33Z",
+   "t": "2026-12-18T14:55:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:46:50Z",
+   "t": "2026-12-18T14:56:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:47:06Z",
+   "t": "2026-12-18T14:56:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:47:23Z",
+   "t": "2026-12-18T14:56:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:47:28Z",
+   "t": "2026-12-18T14:56:59Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T14:57:15Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T14:57:31Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T14:57:34Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:47:47Z",
+   "t": "2026-12-18T14:57:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:48:03Z",
+   "t": "2026-12-18T14:58:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:48:20Z",
+   "t": "2026-12-18T14:58:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:48:36Z",
+   "t": "2026-12-18T14:58:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T14:48:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-18T14:49:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-18T14:49:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-18T14:49:41Z",
+   "t": "2026-12-18T14:58:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24428,7 +24264,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-18T11:51:46Z",
+  "llm": "2026-12-18T14:57:34Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -24707,7 +24543,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T14:57:28Z",
+ "main_next_at": "2026-12-18T15:07:35Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
