@@ -3263,7 +3263,10 @@
   "https://timestodaybd.com/details/বৈদেশিক-মুদ্রার-রিজার্ভ-৩৪-বিলিয়ন-ডলার-ছাড়াল": "2026-12-17T23:58:37Z",
   "https://khulnagazette.com/khulnanchal/508805/": "2026-12-18T00:27:44Z",
   "https://khulnagazette.com/khulnanchal/508804/": "2026-12-18T00:27:44Z",
-  "https://timestodaybd.com/details/আসামকে-‘দ্বিতীয়-ফিলিস্তিন’-বললেন-কংগ্রেস-বিধায়ক": "2026-12-18T00:33:32Z"
+  "https://timestodaybd.com/details/আসামকে-‘দ্বিতীয়-ফিলিস্তিন’-বললেন-কংগ্রেস-বিধায়ক": "2026-12-18T00:33:32Z",
+  "https://khulnagazette.com/khulnanchal/508807/": "2026-12-18T00:57:54Z",
+  "https://khulnagazette.com/khulnanchal/508806/": "2026-12-18T00:57:54Z",
+  "https://timestodaybd.com/details/যুদ্ধ-শুরুর-পর-এক-দিনে-সর্বোচ্চ-আট-তেলবাহী-জাহাজে-ইরানের-হামলা": "2026-12-18T00:58:06Z"
  },
  "candidates": {
   "ae7adac420": {
@@ -15696,7 +15699,7 @@
     }
    ],
    "created": "2026-12-17T08:51:25Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15722,7 +15725,7 @@
     }
    ],
    "created": "2026-12-17T08:51:25Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15748,7 +15751,7 @@
     }
    ],
    "created": "2026-12-17T08:51:25Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15774,7 +15777,7 @@
     }
    ],
    "created": "2026-12-17T08:51:25Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15826,7 +15829,7 @@
     }
    ],
    "created": "2026-12-17T08:51:25Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21132,7 +21135,8 @@
     "khulna",
     "dhaka",
     "rajshahi",
-    "sylhet"
+    "sylhet",
+    "barisal"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_104.html",
    "n_sources": 1,
@@ -21192,7 +21196,8 @@
     "khulna": "https://www.facebook.com/122131623278692424/posts/122132950166692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122141659082772872",
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122151961880737459",
-    "sylhet": "https://www.facebook.com/122135171912812234/posts/122136568526812234"
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122136568526812234",
+    "barisal": "https://www.facebook.com/122140620662736288/posts/122142421832736288"
    },
    "ig": {
     "main": "ok"
@@ -21996,6 +22001,87 @@
    "n_sources": 1,
    "event_ref": "b722e822ea",
    "event_link": "related"
+  },
+  "b3f107139a": {
+   "id": "b3f107139a",
+   "event": "স্ক্যান্ডিনেভিয়ান অনলাইন ক্যাসিনো শিল্প বিশ্লেষণ",
+   "region": "খুলনা বিভাগ",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 1,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khulnanchal/508807/",
+     "title": "En praktisk guide för att börja spela casino online",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T00:58:13Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "6bd7ed7604": {
+   "id": "6bd7ed7604",
+   "event": "অ্যাশউড সংক্রান্ত বিলম্ব ও মূল্যের বিষয়",
+   "region": "খুলনা বিভাগ",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 1,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khulnanchal/508806/",
+     "title": "One Postponement at Ashwood and Three Prices to Untangle",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T00:58:13Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "6669e71f15": {
+   "id": "6669e71f15",
+   "event": "যুদ্ধ শুরুর পর এক দিনে সর্বোচ্চ আট তেলবাহী জাহাজে ইরানের হামলা",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "আন্তর্জাতিক সংঘাত ও সামরিক হামলা",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/যুদ্ধ-শুরুর-পর-এক-দিনে-সর্বোচ্চ-আট-তেলবাহী-জাহাজে-ইরানের-হামলা",
+     "title": "যুদ্ধ শুরুর পর এক দিনে সর্বোচ্চ আট তেলবাহী জাহাজে ইরানের হামলা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/95783b5d-28a8-481a-bfbc-f1165c5c8c20-YiZ3W0.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T00:58:13Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "28152f1655",
+   "event_link": "related",
+   "review_reason": "সংবেদনশীল: আন্তর্জাতিক সংঘাত ও সামরিক হামলা"
   }
  },
  "pages": {
@@ -22128,7 +22214,7 @@
    "day": "2026-12-18",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-18T00:54:47Z"
+   "cool_until": "2026-12-18T01:03:15Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22138,8 +22224,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-18",
-   "req": 73,
-   "tok": 178254,
+   "req": 74,
+   "tok": 180891,
    "cool_until": null
   },
   "cloudflare-gptoss-120b": {
@@ -22162,8 +22248,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-18",
-   "req": 7,
-   "tok": 9505,
+   "req": 8,
+   "tok": 10862,
    "cool_until": null
   },
   "cohere-command": {
@@ -22173,8 +22259,8 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T00:27:43Z",
- "last_global_post": "2026-12-18T00:50:34Z",
+ "last_scan": "2026-12-18T00:57:53Z",
+ "last_global_post": "2026-12-18T00:58:31Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22231,42 +22317,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-17T16:23:28Z",
-   "story": "4ffabad61f",
-   "what": "queued",
-   "why": "যেভাবে ঢাকাই সিনেমার নায়ক হন ‘মেগাস্টার’ উজ্জ্বল | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-17T16:23:28Z",
-   "story": "e561589231",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা b9e85b42ed, মিল 0.39): শরীয়তপুরে আ. লীগের নেতাকর্মীদের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ"
-  },
-  {
-   "t": "2026-12-17T16:23:28Z",
-   "story": "e561589231",
-   "what": "queued",
-   "why": "শরীয়তপুরে আ. লীগের নেতাকর্মীদের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-17T16:23:28Z",
-   "story": "7bcfc01243",
-   "what": "queued",
-   "why": "ইরানে স্কুলে হামলার প্রতিবাদে মার্কিন বিমানবাহিনী ছাড়লেন পাইলট | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-17T16:23:28Z",
-   "story": "61522db477",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 79b27bf405, মিল 0.48): শুক্রবার টানা ১০ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়"
-  },
-  {
-   "t": "2026-12-17T16:23:28Z",
-   "story": "61522db477",
-   "what": "queued",
-   "why": "শুক্রবার টানা ১০ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায় | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-17T16:23:28Z",
    "story": "00f08ddb4c",
@@ -23730,6 +23780,42 @@
    "story": "44378d66e5",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_104.html"
+  },
+  {
+   "t": "2026-12-18T00:58:13Z",
+   "story": "b3f107139a",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 13bd995213, মিল 1.00): স্ক্যান্ডিনেভিয়ান অনলাইন ক্যাসিনো শিল্প বিশ্লেষণ"
+  },
+  {
+   "t": "2026-12-18T00:58:13Z",
+   "story": "6bd7ed7604",
+   "what": "বাদ",
+   "why": "বিদেশি ভাষার অপ্রাসঙ্গিক সংবাদ"
+  },
+  {
+   "t": "2026-12-18T00:58:13Z",
+   "story": "6669e71f15",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 28152f1655, মিল 0.60): যুদ্ধ শুরুর পর এক দিনে সর্বোচ্চ আট তেলবাহী জাহাজে ইরানের হামলা"
+  },
+  {
+   "t": "2026-12-18T00:58:13Z",
+   "story": "6669e71f15",
+   "what": "needs_review",
+   "why": "যুদ্ধ শুরুর পর এক দিনে সর্বোচ্চ আট তেলবাহী জাহাজে ইরানের হামলা | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-18T00:58:16Z",
+   "story": "44378d66e5",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-18T00:58:30Z",
+   "story": "44378d66e5",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_104.html"
   }
  ],
  "errors": [
@@ -23823,7 +23909,8 @@
    "homepage": true,
    "retry_at": "2026-12-18T20:27:00Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/",
+  "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -24003,7 +24090,8 @@
    "ফেনীর পরশুরাম সীমান্তে অবৈধভাবে ভারতে গমনকারী ঘানার নাগরিক গ্রেপ্তার",
    "রাঙামাটি, খাগড়াছড়ি, বান্দরবান জেলায় ভ্রমণ সতর্কতা",
    "রাশিয়ায় বড়দিন ও নববর্ষে ছয় দিন যুদ্ধবিরতি ঘোষণা",
-   "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু"
+   "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু",
+   "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস"
   ],
   "chattogram": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -24102,10 +24190,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_104.html",
    "pending": [
     {
-     "page": "barisal",
-     "kind": "national"
-    },
-    {
      "page": "chattogram",
      "kind": "national"
     },
@@ -24118,12 +24202,13 @@
     "khulna",
     "dhaka",
     "rajshahi",
-    "sylhet"
+    "sylhet",
+    "barisal"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-18T00:15:24Z",
-   "last_at": "2026-12-18T00:50:34Z",
+   "last_at": "2026-12-18T00:58:31Z",
    "status": "queued",
    "error": ""
   },
@@ -24171,65 +24256,13 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-18T00:57:44Z",
+ "regional_next_at": "2026-12-18T01:06:01Z",
  "regional_stats": {
   "done": 58,
   "failed": 0,
   "expired": 1
  },
  "events": {
-  "142536e768": {
-   "tokens": [
-    "থত",
-    "যর",
-    "রণ"
-   ],
-   "headline": "ডেঙ্গু রোগের নিয়ন্ত্রণে ব্যর্থতা",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "created": "2026-12-15T00:13:23Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826398/%E0%A7%A8%E0%A7%AC-%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BF-%E0%A6%A1%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%81"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "54daf9e3a4": {
-   "tokens": [
-    "কল",
-    "ঘণ",
-    "পন",
-    "বন"
-   ],
-   "headline": "টানা ৮ ঘণ্টা বিদ্যুৎ বন্ধের পরিকল্পনা",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "created": "2026-12-15T00:13:23Z",
-   "urls": [
-    "https://timestodaybd.com/details/যেসব-এলাকায়-টানা-৮-ঘণ্টা-বিদ্যুৎ-থাকবে-না-আজ-1"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6e0aaa7e55": {
-   "tokens": [
-    "500",
-    "উদ",
-    "ওয়",
-    "রথম",
-    "সম",
-    "ৎকন"
-   ],
-   "headline": "দেশে প্রথম বার সমুদ্রে ৫০০ মেগাওয়াট বায়ু বিদ্যুৎকন্দ্র নির্মাণের উদ্যোগ",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-15T00:43:35Z",
-   "urls": [
-    "https://www.ittefaq.com.bd/826399/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%87-%E0%A7%AB%E0%A7%A6%E0%A7%A6-%E0%A6%AE%E0%A7%87%E0%A6%97%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%9F-%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%81"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "97cc983ca3": {
    "tokens": [
     "20",
@@ -33306,7 +33339,8 @@
    "category": "প্রযুক্তি",
    "created": "2026-12-17T22:27:55Z",
    "urls": [
-    "https://khulnagazette.com/khulnanchal/508800/"
+    "https://khulnagazette.com/khulnanchal/508800/",
+    "https://khulnagazette.com/khulnanchal/508807/"
    ],
    "updates": [],
    "status": "seen"
@@ -33384,6 +33418,24 @@
    "created": "2026-12-18T00:00:09Z",
    "urls": [
     "https://timestodaybd.com/details/বৈদেশিক-মুদ্রার-রিজার্ভ-৩৪-বিলিয়ন-ডলার-ছাড়াল"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "6669e71f15": {
+   "tokens": [
+    "আট",
+    "ইর",
+    "মল",
+    "লব",
+    "সর"
+   ],
+   "headline": "যুদ্ধ শুরুর পর এক দিনে সর্বোচ্চ আট তেলবাহী জাহাজে ইরানের হামলা",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "created": "2026-12-18T00:58:13Z",
+   "urls": [
+    "https://timestodaybd.com/details/যুদ্ধ-শুরুর-পর-এক-দিনে-সর্বোচ্চ-আট-তেলবাহী-জাহাজে-ইরানের-হামলা"
    ],
    "updates": [],
    "status": "seen"
