@@ -3772,7 +3772,8 @@
   "https://www.dhakapost.com/national/506310": "2026-12-18T20:06:30Z",
   "https://timestodaybd.com/details/মা-নেই-বাবা-প্রতিবন্ধী;-দিনমজুরের-কাজ-করে-কনস্টেবল-হলেন-রাসেল": "2026-12-18T20:06:32Z",
   "https://www.prothomalo.com/bangladesh/bw2um4kfmr": "2026-12-18T20:36:22Z",
-  "https://timestodaybd.com/details/জামালপুরে-আজহারীর-মাহফিল-ঘিরে-ব্যাপক-আয়োজন-২০-লাখ-মানুষের-সমাগমের-আশা": "2026-12-18T20:36:30Z"
+  "https://timestodaybd.com/details/জামালপুরে-আজহারীর-মাহফিল-ঘিরে-ব্যাপক-আয়োজন-২০-লাখ-মানুষের-সমাগমের-আশা": "2026-12-18T20:36:30Z",
+  "https://timestodaybd.com/details/নিষিদ্ধ-ছাত্রলীগ-নেতাকে-ছাড়াতে-পুলিশের-সাথে-বিএনপি-নেতার-বাগ্বিতণ্ডা": "2026-12-18T21:06:44Z"
  },
  "candidates": {
   "4a41e13107": {
@@ -18692,7 +18693,8 @@
    ],
    "held_at": "2026-12-18T19:03:38Z",
    "review_msg": 1876,
-   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
+   "reminded": true
   },
   "6e05a9fc40": {
    "id": "6e05a9fc40",
@@ -21560,7 +21562,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T20:57:29Z",
+   "wave_at": "2026-12-18T21:07:41Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22295,6 +22297,35 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "0ec6be8968": {
+   "id": "0ec6be8968",
+   "event": "বিএনপি নেতার সাথে পুলিশের বাগ্‌বিতণ্ডা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/নিষিদ্ধ-ছাত্রলীগ-নেতাকে-ছাড়াতে-পুলিশের-সাথে-বিএনপি-নেতার-বাগ্বিতণ্ডা",
+     "title": "নিষিদ্ধ ছাত্রলীগ নেতাকে ছাড়াতে পুলিশের সাথে বিএনপি নেতার বাগ্‌বিতণ্ডা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4b4b6a99-b047-436f-85e3-2be4448d673d-UsX8B9.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-18T21:06:51Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "2487841e71",
+   "event_link": "related",
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ"
   }
  },
  "pages": {
@@ -22413,8 +22444,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-18",
-   "req": 36,
-   "tok": 156979,
+   "req": 37,
+   "tok": 160349,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22472,7 +22503,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-18T20:36:20Z",
+ "last_scan": "2026-12-18T21:06:33Z",
  "last_global_post": "2026-12-18T13:07:05Z",
  "pending_msgs": {
   "151": {
@@ -22546,24 +22577,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T09:05:31Z",
-   "story": "bda7b152db",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 81ffd932fe, মিল 0.48): ফজলুর রহমানের বক্তব্য ও ইশরাকের বিরুদ্ধে অভিযোগ"
-  },
-  {
-   "t": "2026-12-18T09:05:31Z",
-   "story": "bda7b152db",
-   "what": "needs_review",
-   "why": "ফজলুর রহমানের বক্তব্য ও ইশরাকের বিরুদ্ধে অভিযোগ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-18T09:09:40Z",
-   "story": "30375b442c",
-   "what": "মেইন পেজের পালা",
-   "why": "এক বছরেও শেষ হয়নি তদন্ত, শুরু হয়নি বিচার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-18T09:17:14Z",
    "story": "6669e71f15",
@@ -24045,67 +24058,85 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T21:06:51Z",
+   "story": "0ec6be8968",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 2487841e71, মিল 0.42): বিএনপি নেতার সাথে পুলিশের বাগ্‌বিতণ্ডা"
+  },
+  {
+   "t": "2026-12-18T21:06:51Z",
+   "story": "0ec6be8968",
+   "what": "needs_review",
+   "why": "বিএনপি নেতার সাথে পুলিশের বাগ্‌বিতণ্ডা | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-18T21:07:41Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T20:59:08Z",
+   "t": "2026-12-18T21:09:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:59:24Z",
+   "t": "2026-12-18T21:09:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:59:40Z",
+   "t": "2026-12-18T21:09:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:59:57Z",
+   "t": "2026-12-18T21:10:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:00:13Z",
+   "t": "2026-12-18T21:10:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:00:30Z",
+   "t": "2026-12-18T21:10:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:00:46Z",
+   "t": "2026-12-18T21:10:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:01:02Z",
+   "t": "2026-12-18T21:11:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:01:19Z",
+   "t": "2026-12-18T21:11:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:01:35Z",
+   "t": "2026-12-18T21:11:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:01:51Z",
+   "t": "2026-12-18T21:12:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:02:08Z",
+   "t": "2026-12-18T21:12:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:02:24Z",
+   "t": "2026-12-18T21:12:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:02:40Z",
+   "t": "2026-12-18T21:12:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T21:02:57Z",
+   "t": "2026-12-18T21:13:09Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24144,7 +24175,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-18T18:04:47Z",
+  "llm": "2026-12-18T21:07:42Z",
   "job:j45": "2026-12-14T13:40:31Z"
  },
  "waves": [],
@@ -24423,7 +24454,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T21:07:30Z",
+ "main_next_at": "2026-12-18T21:17:42Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
@@ -34669,6 +34700,21 @@
    "created": "2026-12-18T20:36:38Z",
    "urls": [
     "https://timestodaybd.com/details/জামালপুরে-আজহারীর-মাহফিল-ঘিরে-ব্যাপক-আয়োজন-২০-লাখ-মানুষের-সমাগমের-আশা"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "0ec6be8968": {
+   "tokens": [
+    "এনপ",
+    "তণ"
+   ],
+   "headline": "বিএনপি নেতার সাথে পুলিশের বাগ্‌বিতণ্ডা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-18T21:06:51Z",
+   "urls": [
+    "https://timestodaybd.com/details/নিষিদ্ধ-ছাত্রলীগ-নেতাকে-ছাড়াতে-পুলিশের-সাথে-বিএনপি-নেতার-বাগ্বিতণ্ডা"
    ],
    "updates": [],
    "status": "seen"
