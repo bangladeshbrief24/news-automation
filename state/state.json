@@ -21725,7 +21725,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-18T20:06:38Z",
+   "wave_at": "2026-12-18T20:16:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22657,12 +22657,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-18T09:05:31Z",
-   "story": "da8f87f7cb",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা fd1d738aea, মিল 0.39): এসআরবি'র অভিযানে অস্ত্রসহ ২ সন্ত্রাসী গ্রেপ্তার"
-  },
   {
    "t": "2026-12-18T09:05:31Z",
    "story": "da8f87f7cb",
@@ -24156,67 +24150,73 @@
    "story": "fe66153f90",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T20:16:47Z",
+   "story": "fe66153f90",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-18T20:08:50Z",
+   "t": "2026-12-18T20:18:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:09:06Z",
+   "t": "2026-12-18T20:19:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:09:23Z",
+   "t": "2026-12-18T20:19:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:09:39Z",
+   "t": "2026-12-18T20:19:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:09:55Z",
+   "t": "2026-12-18T20:20:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:10:12Z",
+   "t": "2026-12-18T20:20:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:10:28Z",
+   "t": "2026-12-18T20:20:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:10:45Z",
+   "t": "2026-12-18T20:20:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:11:01Z",
+   "t": "2026-12-18T20:21:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:11:17Z",
+   "t": "2026-12-18T20:21:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:11:34Z",
+   "t": "2026-12-18T20:21:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:11:50Z",
+   "t": "2026-12-18T20:21:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:12:06Z",
+   "t": "2026-12-18T20:22:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:12:23Z",
+   "t": "2026-12-18T20:22:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-18T20:12:39Z",
+   "t": "2026-12-18T20:22:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24534,7 +24534,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T20:16:38Z",
+ "main_next_at": "2026-12-18T20:26:47Z",
  "main_last_at": "2026-12-18T12:58:30Z",
  "regional": [],
  "regional_next_at": "2026-12-18T13:12:33Z",
