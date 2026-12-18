@@ -22636,7 +22636,7 @@
    "event_ref": "2fa9a10231",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-18T07:04:13Z",
+   "wave_at": "2026-12-18T07:14:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23451,8 +23451,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-18",
-   "req": 0,
-   "tok": 0,
+   "req": 1,
+   "tok": 5326,
    "cool_until": "2026-12-18T07:12:07Z"
   },
   "cloudflare-llama70b": {
@@ -23546,12 +23546,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-18T01:06:25Z",
-   "story": "44378d66e5",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_104.html"
-  },
   {
    "t": "2026-12-18T01:09:51Z",
    "story": "52e20cd810",
@@ -25045,13 +25039,15 @@
    "story": "7d820f1253",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় বাস খাদে পড়ে শিশুসহ ১১ যাত্রী গুরুতর আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-18T07:14:26Z",
+   "story": "7d820f1253",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় বাস খাদে পড়ে শিশুসহ ১১ যাত্রী গুরুতর আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-18T06:20:26Z",
-   "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
-  },
   {
    "t": "2026-12-18T06:20:42Z",
    "m": "review-draft: groq-gptoss-120b: request too large for its per-minute limit"
@@ -25107,6 +25103,10 @@
   {
    "t": "2026-12-18T07:04:17Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-18T07:15:17Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
  "source_feeds": {
@@ -25420,7 +25420,7 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ"
   ]
  },
- "main_next_at": "2026-12-18T07:14:17Z",
+ "main_next_at": "2026-12-18T07:25:17Z",
  "main_last_at": "2026-12-18T01:02:02Z",
  "regional": [],
  "regional_next_at": "2026-12-18T02:34:07Z",
