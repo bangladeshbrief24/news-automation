@@ -23257,18 +23257,21 @@
     }
    ],
    "created": "2026-12-19T04:39:27Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "b27755dcb5",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-19T05:47:10Z",
+   "wave_at": "2026-12-19T05:57:31Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-19T05:57:56Z",
+   "review_msg": 1956,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "b780abda5e": {
    "id": "b780abda5e",
@@ -23291,12 +23294,21 @@
     }
    ],
    "created": "2026-12-19T04:39:27Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "2ee2c9fc14",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-19T05:58:59Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-19T05:59:14Z",
+   "review_msg": 1957,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "69775e0702": {
    "id": "69775e0702",
@@ -23314,7 +23326,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/khela/509024/",
      "title": "‘শান্তিতে ঘুমান,’ বললেন শোকসন্তপ্ত রোনালদো",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/ronaldo.jpg",
      "kind": "news"
     }
    ],
@@ -23324,7 +23336,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "fb56680d58",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-19T06:00:16Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "47ed89d6cd": {
    "id": "47ed89d6cd",
@@ -24034,36 +24052,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-19T01:08:08Z",
-   "story": "c80b7b3371",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-19T01:08:20Z",
-   "story": "c80b7b3371",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_19.html"
-  },
-  {
-   "t": "2026-12-19T01:09:10Z",
-   "story": "e0b05119c6",
-   "what": "বাদ",
-   "why": "বিজ্ঞাপন বা লাইফস্টাইল ফিচার"
-  },
-  {
-   "t": "2026-12-19T01:09:10Z",
-   "story": "ba121080cb",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা e561589231, মিল 0.50): দূষিত বায়ু কীভাবে শরীরের ক্ষতি করে"
-  },
-  {
-   "t": "2026-12-19T01:09:10Z",
-   "story": "ba121080cb",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): দূষিত বায়ু কীভাবে শরীরের ক্ষতি করে"
-  },
   {
    "t": "2026-12-19T01:09:10Z",
    "story": "ab4bfb79ff",
@@ -25533,67 +25521,97 @@
    "story": "ed25548a7d",
    "what": "মেইন পেজের পালা",
    "why": "কোহলিকে পিএসএলে নেওয়ার বড় অঙ্কের প্রস্তাব → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T05:57:31Z",
+   "story": "ed25548a7d",
+   "what": "মেইন পেজের পালা",
+   "why": "কোহলিকে পিএসএলে নেওয়ার বড় অঙ্কের প্রস্তাব → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T05:57:56Z",
+   "story": "ed25548a7d",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-19T05:58:59Z",
+   "story": "b780abda5e",
+   "what": "মেইন পেজের পালা",
+   "why": "এনওসি নিয়ে দুঃসংবাদ, সাকিবের মন্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T05:59:14Z",
+   "story": "b780abda5e",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-19T06:00:16Z",
+   "story": "69775e0702",
+   "what": "মেইন পেজের পালা",
+   "why": "রোনালদোর ‘শান্তিতে ঘুমান’ বার্তা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T05:48:50Z",
+   "t": "2026-12-19T05:58:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:49:05Z",
+   "t": "2026-12-19T05:58:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:49:21Z",
+   "t": "2026-12-19T05:59:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:49:37Z",
+   "t": "2026-12-19T05:59:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:49:52Z",
+   "t": "2026-12-19T06:00:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:50:08Z",
+   "t": "2026-12-19T06:00:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:50:23Z",
+   "t": "2026-12-19T06:00:38Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T06:00:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:50:39Z",
+   "t": "2026-12-19T06:01:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:50:55Z",
+   "t": "2026-12-19T06:01:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:51:10Z",
+   "t": "2026-12-19T06:01:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:51:27Z",
+   "t": "2026-12-19T06:01:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:51:43Z",
+   "t": "2026-12-19T06:02:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:51:59Z",
+   "t": "2026-12-19T06:02:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T05:52:14Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T05:52:30Z",
+   "t": "2026-12-19T06:02:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25927,7 +25945,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T05:57:16Z",
+ "main_next_at": "2026-12-19T06:10:38Z",
  "main_last_at": "2026-12-19T01:44:36Z",
  "regional": [],
  "regional_next_at": "2026-12-19T02:52:38Z",
