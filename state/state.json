@@ -16816,7 +16816,7 @@
     }
    ],
    "created": "2026-12-18T23:07:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22222,7 +22222,7 @@
    "event_ref": "8705ca5eed",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-19T14:51:41Z",
+   "wave_at": "2026-12-19T15:01:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22666,12 +22666,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T05:26:48Z",
-   "story": "ed25548a7d",
-   "what": "মেইন পেজের পালা",
-   "why": "কোহলিকে পিএসএলে নেওয়ার বড় অঙ্কের প্রস্তাব → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-19T05:37:06Z",
    "story": "ed25548a7d",
@@ -24165,67 +24159,73 @@
    "story": "fbb6ebea39",
    "what": "মেইন পেজের পালা",
    "why": "ডিবির ওপর হামলা করে আসামি ছিনতাই, আটক ৬ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T15:01:48Z",
+   "story": "fbb6ebea39",
+   "what": "মেইন পেজের পালা",
+   "why": "ডিবির ওপর হামলা করে আসামি ছিনতাই, আটক ৬ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T14:55:24Z",
+   "t": "2026-12-19T15:05:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:55:40Z",
+   "t": "2026-12-19T15:05:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:55:56Z",
+   "t": "2026-12-19T15:06:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:56:13Z",
+   "t": "2026-12-19T15:06:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:56:29Z",
+   "t": "2026-12-19T15:06:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:56:45Z",
+   "t": "2026-12-19T15:06:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:57:00Z",
+   "t": "2026-12-19T15:07:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:57:16Z",
+   "t": "2026-12-19T15:07:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:57:32Z",
+   "t": "2026-12-19T15:07:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:57:48Z",
+   "t": "2026-12-19T15:07:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:58:04Z",
+   "t": "2026-12-19T15:08:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:58:20Z",
+   "t": "2026-12-19T15:08:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:58:36Z",
+   "t": "2026-12-19T15:08:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:58:52Z",
+   "t": "2026-12-19T15:08:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:59:07Z",
+   "t": "2026-12-19T15:09:12Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24560,7 +24560,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T15:01:42Z",
+ "main_next_at": "2026-12-19T15:11:49Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
