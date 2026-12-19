@@ -3336,7 +3336,10 @@
   "https://www.dhakapost.com/economy/506477": "2026-12-19T18:12:49Z",
   "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-লকডাউন-ঘিরে-সংঘর্ষ-নিহত-বেড়ে-৭": "2026-12-19T18:12:50Z",
   "https://timestodaybd.com/details/কনসার্ট-ঘিরে-বিএনপি-ছাত্রদলের-সংঘর্ষ-আহত-অন্তত-১৫": "2026-12-19T18:12:50Z",
-  "https://timestodaybd.com/details/ভারতে-পলাতক-কার্যক্রম-নিষিদ্ধ-আলীগ-নেতাদের-মন্তব্য-হাস্যকর": "2026-12-19T18:12:50Z"
+  "https://timestodaybd.com/details/ভারতে-পলাতক-কার্যক্রম-নিষিদ্ধ-আলীগ-নেতাদের-মন্তব্য-হাস্যকর": "2026-12-19T18:12:50Z",
+  "https://www.prothomalo.com/bangladesh/district/eax52vnaz6": "2026-12-19T18:42:51Z",
+  "https://www.prothomalo.com/world/middle-east/i895co73iq": "2026-12-19T18:42:51Z",
+  "https://www.prothomalo.com/photo/bangladesh/kip5oih1aw": "2026-12-19T18:42:51Z"
  },
  "candidates": {
   "680441542c": {
@@ -15373,7 +15376,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15399,7 +15402,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15425,7 +15428,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -15453,7 +15456,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -15481,7 +15484,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15572,7 +15575,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -15600,7 +15603,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -15628,7 +15631,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -15656,7 +15659,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15710,7 +15713,7 @@
     }
    ],
    "created": "2026-12-19T02:44:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21353,6 +21356,90 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 2
+  },
+  "80cf531a41": {
+   "id": "80cf531a41",
+   "event": "রিকশায় দুর্ঘটনায় মৃত দেহ পাওয়া",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/eax52vnaz6",
+     "title": "যে রিকশায় কাটত রাত, সেই রিকশায় পড়েছিল নিথর দেহ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/frribxz6/bbaria.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T18:43:10Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "ac749ea741",
+   "event_link": "related"
+  },
+  "e650b3678a": {
+   "id": "e650b3678a",
+   "event": "যুক্তরাষ্ট্র ইসরায়েলকে ৭০০ কোটি ডলার অস্ত্র সরবরাহ",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/middle-east/i895co73iq",
+     "title": "ইসরায়েলকে ৭০০ কোটি ডলারের অস্ত্র দিচ্ছে যুক্তরাষ্ট্র",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/q1cl1uyg/U.S.-Senator-Jeanne-Shaheen.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T18:43:10Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "48dfa50267",
+   "event_link": "related"
+  },
+  "87b278b264": {
+   "id": "87b278b264",
+   "event": "‘আলো: ২’ শিল্প প্রদর্শনীতে আগুনের স্মৃতি ও প্রতিবাদ",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/photo/bangladesh/kip5oih1aw",
+     "title": "আগুনের স্মৃতি, শিল্পের ভাষায় প্রতিবাদ ‘আলো: ২’",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T18:43:10Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "1baa5381a8",
+   "event_link": "update"
   }
  },
  "pages": {
@@ -21471,8 +21558,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-19",
-   "req": 34,
-   "tok": 157477,
+   "req": 35,
+   "tok": 161139,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21530,7 +21617,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-19T18:12:38Z",
+ "last_scan": "2026-12-19T18:42:48Z",
  "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
@@ -21604,42 +21691,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T09:33:41Z",
-   "story": "6ad02250cb",
-   "what": "মেইন পেজের পালা",
-   "why": "অপহৃত বিএনপি নেতার ছেলের আকুতি → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "513eab64b1",
-   "what": "queued",
-   "why": "মুক্তিযুদ্ধে ভারত সাহায্য না করলে স্বাধীন হতে পারতাম না, এটা বিশ্বাস করি না: জামায়াত আমির | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "8d6ec144aa",
-   "what": "queued",
-   "why": "হামলার পেছনে রাষ্ট্রীয় পৃষ্ঠপোষকতা ছিল | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "f5a12a7d07",
-   "what": "queued",
-   "why": "রিপলি’স বিলিভ ইট অর নট! | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "8a3bf92c4b",
-   "what": "queued",
-   "why": "সাবেক প্রেমিকের স্ত্রী শুভশ্রীর প্রশংসায় মিমি, শাশুড়িকে নিয়ে দেখলেন সিনেমা | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "2178d520bf",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা e30adcc0d9, মিল 0.42): চাঁদ কি একসময় উল্টে গিয়েছিল"
-  },
   {
    "t": "2026-12-19T09:40:41Z",
    "story": "2178d520bf",
@@ -23103,68 +23154,104 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T18:43:10Z",
+   "story": "80cf531a41",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা ac749ea741, মিল 0.50): রিকশায় দুর্ঘটনায় মৃত দেহ পাওয়া"
+  },
+  {
+   "t": "2026-12-19T18:43:10Z",
+   "story": "80cf531a41",
+   "what": "queued",
+   "why": "রিকশায় দুর্ঘটনায় মৃত দেহ পাওয়া | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-19T18:43:10Z",
+   "story": "e650b3678a",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 48dfa50267, মিল 0.56): যুক্তরাষ্ট্র ইসরায়েলকে ৭০০ কোটি ডলার অস্ত্র সরবরাহ"
+  },
+  {
+   "t": "2026-12-19T18:43:10Z",
+   "story": "e650b3678a",
+   "what": "queued",
+   "why": "যুক্তরাষ্ট্র ইসরায়েলকে ৭০০ কোটি ডলার অস্ত্র সরবরাহ | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-19T18:43:10Z",
+   "story": "87b278b264",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা 1baa5381a8, মিল 0.42): ‘আলো: ২’ শিল্প প্রদর্শনীতে আগুনের স্মৃতি ও প্রতিবাদ"
+  },
+  {
+   "t": "2026-12-19T18:43:10Z",
+   "story": "87b278b264",
+   "what": "queued",
+   "why": "‘আলো: ২’ শিল্প প্রদর্শনীতে আগুনের স্মৃতি ও প্রতিবাদ | সূত্র 1 | স্কোর 4"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T18:37:43Z",
+   "t": "2026-12-19T18:46:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:38:00Z",
+   "t": "2026-12-19T18:46:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:38:16Z",
+   "t": "2026-12-19T18:47:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:38:32Z",
+   "t": "2026-12-19T18:47:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:38:49Z",
+   "t": "2026-12-19T18:47:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:39:05Z",
+   "t": "2026-12-19T18:48:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:39:22Z",
+   "t": "2026-12-19T18:48:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:39:38Z",
+   "t": "2026-12-19T18:48:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:39:55Z",
+   "t": "2026-12-19T18:48:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:40:11Z",
+   "t": "2026-12-19T18:49:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:40:27Z",
+   "t": "2026-12-19T18:49:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:40:44Z",
+   "t": "2026-12-19T18:49:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:41:00Z",
+   "t": "2026-12-19T18:49:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:41:21Z",
+   "t": "2026-12-19T18:50:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:41:22Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-19T18:50:31Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23190,7 +23277,7 @@
   },
   "npbnews": {
    "homepage": true,
-   "retry_at": "2026-12-19T18:36:02Z"
+   "retry_at": "2026-12-20T18:43:05Z"
   },
   "rumorscanner": {
    "homepage": true,
@@ -23509,219 +23596,6 @@
   "expired": 1
  },
  "events": {
-  "bee7263e0e": {
-   "tokens": [
-    "ashwood",
-    "একব",
-    "থগ",
-    "নট",
-    "রণ"
-   ],
-   "headline": "Ashwood-এ একবার স্থগিত ও তিনটি মূল্য নির্ধারণ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T17:56:28Z",
-   "urls": [
-    "https://khulnagazette.com/khulnanchal/508603/"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6499b71324": {
-   "tokens": [
-    "ashwood",
-    "রক",
-    "শন"
-   ],
-   "headline": "Ashwood-এ প্রকাশনা যাচাই",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T17:56:28Z",
-   "urls": [
-    "https://khulnagazette.com/khulnanchal/508600/"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "390dd7f95e": {
-   "tokens": [
-    "উদয",
-    "জয",
-    "পন",
-    "বস",
-    "মহ"
-   ],
-   "headline": "কুয়েটে মহান বিজয় দিবস উদযাপন",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T17:56:28Z",
-   "urls": [
-    "https://khulnagazette.com/khulnanchal/khulna/508592/",
-    "https://www.prothomalo.com/video/bangladesh/khstqj11zm",
-    "https://trust.prothomalo.com/activities/alor-school/a02h7dzsz4"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c8f67feca5": {
-   "tokens": [
-    "72",
-    "অত",
-    "বদল"
-   ],
-   "headline": "৭২ অতিরিক্ত পুলিশ সুপার বদলি",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-16T17:56:28Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/yl3ts6n8b6"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "01a98bb403": {
-   "tokens": [
-    "অভ",
-    "কউজ",
-    "গন",
-    "চল",
-    "বক",
-    "যশ",
-    "শফ"
-   ],
-   "headline": "যশোর ক্রীড়াঙ্গন অভিভাবক শফিকউজ্জামান চলে গেলেন",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T17:56:28Z",
-   "urls": [
-    "https://www.prothomalo.com/sports/other-sports/7q1ekawbkw"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "1372c63aa6": {
-   "tokens": [
-    "আম",
-    "জয",
-    "বস"
-   ],
-   "headline": "বিজয় দিবসের শুভেচ্ছা জানালেন আমিরাত",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T17:56:28Z",
-   "urls": [
-    "https://www.dhakapost.com/national/505906"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c44aa01509": {
-   "tokens": [
-    "উজ",
-    "ফর",
-    "শপ"
-   ],
-   "headline": "ডিসি ফরিদা দেশপ্রেমে উজ্জীবিত",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T17:56:28Z",
-   "urls": [
-    "https://www.dhakapost.com/national/505874"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "5d1b84f5af": {
-   "tokens": [
-    "টওয়",
-    "শক"
-   ],
-   "headline": "নাসীরুদ্দীন পাটওয়ারীর শক্তি",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T17:56:28Z",
-   "urls": [
-    "https://timestodaybd.com/details/নাসীরুদ্দীন-পাটওয়ারীর-একমাত্র-শক্তি-ঢাকা-দক্ষিণের-সাধারণ-জনগণ-হাসনাত-আব্দুল্লাহ"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "b88c6ea32a": {
-   "tokens": [
-    "এআই",
-    "ওপ",
-    "কর",
-    "নএআইয়",
-    "ভরত",
-    "মর"
-   ],
-   "headline": "ওপেনএআইয়ের এআই নির্ভরতা না করার পরামর্শ",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "created": "2026-12-16T18:26:19Z",
-   "urls": [
-    "https://www.prothomalo.com/technology/aeywb0cese"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "41a667ed25": {
-   "tokens": [
-    "কর",
-    "লস",
-    "সব"
-   ],
-   "headline": "লস অ্যাঞ্জেলেসে লাল-সবুজের এক টুকরো বাংলাদেশ",
-   "region": "আন্তর্জাতিক",
-   "category": "বিনোদন",
-   "created": "2026-12-16T18:26:19Z",
-   "urls": [
-    "https://www.prothomalo.com/world/rzl64y4v6x"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "346b8cec47": {
-   "tokens": [
-    "লশ",
-    "সন",
-    "সহ",
-    "সহয"
-   ],
-   "headline": "গুলশান থেকে তালিকাভুক্ত শীর্ষ সন্ত্রাসী হান্নান সহযোগীসহ গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-16T18:26:19Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3990831",
-    "https://www.prothomalo.com/bangladesh/crime/p97euypudx"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "789036e878": {
-   "tokens": [
-    "15",
-    "কর",
-    "থল",
-    "নত",
-    "বড়",
-    "মক",
-    "মস",
-    "রণ",
-    "রদবদল"
-   ],
-   "headline": "পুলিশে বড় রদবদল, ১৫ কর্মকর্তার নতুন কর্মস্থল নির্ধারণ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-16T18:26:19Z",
-   "urls": [
-    "https://timestodaybd.com/details/পুলিশে-বড়-রদবদল-১৫-কর্মকর্তার-নতুন-কর্মস্থল-নির্ধারণ",
-    "https://timestodaybd.com/details/মার্কিন-দূতাবাসে-চাকরির-সুযোগ-কর্মস্থল-ঢাকা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "3bacaa57c7": {
    "tokens": [
     "অট",
@@ -34721,6 +34595,60 @@
    "created": "2026-12-19T17:42:46Z",
    "urls": [
     "https://timestodaybd.com/details/ডিএমপির-১৫-সহকারী-পুলিশ-কমিশনারকে-একযোগে-বদলি"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "80cf531a41": {
+   "tokens": [
+    "ওয়",
+    "কশ",
+    "ঘটন"
+   ],
+   "headline": "রিকশায় দুর্ঘটনায় মৃত দেহ পাওয়া",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-19T18:43:10Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/eax52vnaz6"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "e650b3678a": {
+   "tokens": [
+    "700",
+    "অস",
+    "ইস",
+    "ডল",
+    "তর",
+    "লক",
+    "সরব"
+   ],
+   "headline": "যুক্তরাষ্ট্র ইসরায়েলকে ৭০০ কোটি ডলার অস্ত্র সরবরাহ",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-19T18:43:10Z",
+   "urls": [
+    "https://www.prothomalo.com/world/middle-east/i895co73iq"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "87b278b264": {
+   "tokens": [
+    "আগ",
+    "আল",
+    "রত",
+    "রদ",
+    "শন"
+   ],
+   "headline": "‘আলো: ২’ শিল্প প্রদর্শনীতে আগুনের স্মৃতি ও প্রতিবাদ",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-19T18:43:10Z",
+   "urls": [
+    "https://www.prothomalo.com/photo/bangladesh/kip5oih1aw"
    ],
    "updates": [],
    "status": "seen"
