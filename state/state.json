@@ -20699,7 +20699,7 @@
     }
    ],
    "created": "2026-12-19T10:12:55Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22352,7 +22352,7 @@
    "event_ref": "8705ca5eed",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-19T13:50:39Z",
+   "wave_at": "2026-12-19T14:00:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22587,7 +22587,7 @@
    "day": "2026-12-19",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-19T14:04:16Z"
+   "cool_until": "2026-12-20T02:04:31Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-19",
@@ -22724,18 +22724,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T05:09:29Z",
-   "story": "5f8d0dfd8d",
-   "what": "queued",
-   "why": "এ প্রতীতি তীব্র হচ্ছে—অপরাধ করে পার পাওয়া যায় | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-19T05:09:29Z",
-   "story": "4d1fa78541",
-   "what": "queued",
-   "why": "ম্যারাডোনার মৃত্যু কি চিকিৎসকদের অবহেলায়, রায় মঙ্গলবার | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-19T05:09:29Z",
    "story": "7e265cc1aa",
@@ -24223,67 +24211,79 @@
    "story": "fbb6ebea39",
    "what": "মেইন পেজের পালা",
    "why": "ডিবির ওপর হামলা করে আসামি ছিনতাই, আটক ৬ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T14:00:47Z",
+   "story": "fbb6ebea39",
+   "what": "মেইন পেজের পালা",
+   "why": "ডিবির ওপর হামলা করে আসামি ছিনতাই, আটক ৬ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T14:05:53Z",
+   "story": "78a2d7dd33",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T13:54:55Z",
+   "t": "2026-12-19T14:05:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:55:11Z",
+   "t": "2026-12-19T14:05:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:55:26Z",
+   "t": "2026-12-19T14:05:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:55:42Z",
+   "t": "2026-12-19T14:05:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:55:58Z",
+   "t": "2026-12-19T14:06:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:56:14Z",
+   "t": "2026-12-19T14:06:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:56:30Z",
+   "t": "2026-12-19T14:06:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:56:46Z",
+   "t": "2026-12-19T14:06:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:57:02Z",
+   "t": "2026-12-19T14:07:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:57:18Z",
+   "t": "2026-12-19T14:07:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:57:34Z",
+   "t": "2026-12-19T14:07:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:57:50Z",
+   "t": "2026-12-19T14:08:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:58:06Z",
+   "t": "2026-12-19T14:08:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:58:22Z",
+   "t": "2026-12-19T14:08:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:58:38Z",
+   "t": "2026-12-19T14:08:49Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24619,7 +24619,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T14:00:40Z",
+ "main_next_at": "2026-12-19T14:10:48Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
