@@ -3353,7 +3353,8 @@
   "https://timestodaybd.com/details/কাগজের-মিল-থেকে-সরকারি-পাঠ্যবই-উদ্ধারের-ঘটনায়-গ্রেফতার-৬": "2026-12-19T20:18:55Z",
   "https://www.npbnews.com/political-news/66536": "2026-12-19T20:18:56Z",
   "https://timestodaybd.com/details/হেফাজত-আমিরকে-দেখতে-হাসপাতালে-এনসিপির-নেতারা": "2026-12-19T20:49:03Z",
-  "https://timestodaybd.com/details/রাজধানীতে-নিষিদ্ধ-যুবলীগ-নেতা-গ্রেফতার": "2026-12-19T20:49:03Z"
+  "https://timestodaybd.com/details/রাজধানীতে-নিষিদ্ধ-যুবলীগ-নেতা-গ্রেফতার": "2026-12-19T20:49:03Z",
+  "https://khulnagazette.com/khulnanchal/509149/": "2026-12-19T21:13:29Z"
  },
  "candidates": {
   "680441542c": {
@@ -19716,7 +19717,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T21:09:20Z",
+   "wave_at": "2026-12-19T21:19:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20965,6 +20966,32 @@
    "n_sources": 1,
    "event_ref": "34c98dd833",
    "event_link": "related"
+  },
+  "e1276f8953": {
+   "id": "e1276f8953",
+   "event": "WinningDay Casino: Oficjalna Strona, Bonusy i Bezpieczna Gra",
+   "region": "খুলনা বিভাগ",
+   "category": "বিনোদন",
+   "business": true,
+   "score": 3,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khulnanchal/509149/",
+     "title": "WinningDay Casino: Oficjalna Strona, Bonusy i Bezpieczna Gra",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T21:19:20Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21083,8 +21110,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-19",
-   "req": 39,
-   "tok": 175485,
+   "req": 40,
+   "tok": 178853,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21142,7 +21169,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-19T20:43:15Z",
+ "last_scan": "2026-12-19T21:13:28Z",
  "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
@@ -21216,18 +21243,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T10:12:55Z",
-   "story": "d024dec320",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 62287d1623, মিল 0.39): আইন-ন্যায় ও সাংস্কৃতিক প্রতিষ্ঠান নিয়ে জাতীয় বক্তব্য"
-  },
-  {
-   "t": "2026-12-19T10:12:55Z",
-   "story": "d024dec320",
-   "what": "queued",
-   "why": "আইন-ন্যায় ও সাংস্কৃতিক প্রতিষ্ঠান নিয়ে জাতীয় বক্তব্য | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-19T10:12:55Z",
    "story": "40cdd709e5",
@@ -22715,67 +22730,79 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T21:19:20Z",
+   "story": "e1276f8953",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): WinningDay Casino: Oficjalna Strona, Bonusy i Bezpieczna Gra"
+  },
+  {
+   "t": "2026-12-19T21:19:38Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T21:08:48Z",
+   "t": "2026-12-19T21:12:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:09:04Z",
+   "t": "2026-12-19T21:12:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:09:20Z",
+   "t": "2026-12-19T21:12:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:09:21Z",
+   "t": "2026-12-19T21:13:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T21:13:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T21:19:38Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T21:19:39Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:09:38Z",
+   "t": "2026-12-19T21:19:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:09:54Z",
+   "t": "2026-12-19T21:20:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:10:11Z",
+   "t": "2026-12-19T21:20:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:10:27Z",
+   "t": "2026-12-19T21:20:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:10:43Z",
+   "t": "2026-12-19T21:20:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:10:59Z",
+   "t": "2026-12-19T21:21:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:11:16Z",
+   "t": "2026-12-19T21:21:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:11:32Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T21:11:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T21:12:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T21:12:20Z",
+   "t": "2026-12-19T21:21:49Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23110,7 +23137,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T21:19:21Z",
+ "main_next_at": "2026-12-19T21:29:39Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
