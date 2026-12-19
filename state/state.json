@@ -17624,7 +17624,7 @@
     }
    ],
    "created": "2026-12-18T20:36:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22681,7 +22681,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T12:19:53Z",
+   "wave_at": "2026-12-19T12:29:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23099,12 +23099,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T04:10:13Z",
-   "story": "80259b83de",
-   "what": "queued",
-   "why": "সংবিধানে ‘আল্লাহর’ পরিবর্তে ‘সৃষ্টিকর্তা’ শব্দ বসিয়েছিল কার্যক্রম নিষিদ্ধ আ.লীগ | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-19T04:16:01Z",
    "story": "00d81b5028",
@@ -24598,67 +24592,73 @@
    "story": "3b1dbc109a",
    "what": "মেইন পেজের পালা",
    "why": "কেবল নেতানিয়াহু নয়, গোটা ইসরায়েল যেভাবে অপরাধী → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T12:29:55Z",
+   "story": "3b1dbc109a",
+   "what": "মেইন পেজের পালা",
+   "why": "কেবল নেতানিয়াহু নয়, গোটা ইসরায়েল যেভাবে অপরাধী → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T12:24:06Z",
+   "t": "2026-12-19T12:34:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:24:22Z",
+   "t": "2026-12-19T12:34:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:24:37Z",
+   "t": "2026-12-19T12:34:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:24:53Z",
+   "t": "2026-12-19T12:34:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:25:09Z",
+   "t": "2026-12-19T12:35:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:25:25Z",
+   "t": "2026-12-19T12:35:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:25:41Z",
+   "t": "2026-12-19T12:35:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:25:56Z",
+   "t": "2026-12-19T12:35:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:26:12Z",
+   "t": "2026-12-19T12:36:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:26:28Z",
+   "t": "2026-12-19T12:36:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:26:44Z",
+   "t": "2026-12-19T12:36:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:27:00Z",
+   "t": "2026-12-19T12:37:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:27:15Z",
+   "t": "2026-12-19T12:37:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:27:31Z",
+   "t": "2026-12-19T12:37:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:27:47Z",
+   "t": "2026-12-19T12:37:50Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24993,7 +24993,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T12:29:53Z",
+ "main_next_at": "2026-12-19T12:39:55Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
