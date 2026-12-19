@@ -16121,7 +16121,7 @@
     }
    ],
    "created": "2026-12-19T05:09:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16147,7 +16147,7 @@
     }
    ],
    "created": "2026-12-19T05:09:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16173,7 +16173,7 @@
     }
    ],
    "created": "2026-12-19T05:09:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16199,7 +16199,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16227,7 +16227,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16253,7 +16253,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16281,7 +16281,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16307,7 +16307,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16335,7 +16335,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16361,7 +16361,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16387,7 +16387,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16415,7 +16415,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16441,7 +16441,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16467,7 +16467,7 @@
     }
    ],
    "created": "2026-12-19T05:09:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19716,7 +19716,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T20:59:15Z",
+   "wave_at": "2026-12-19T21:09:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21218,12 +21218,6 @@
  "decisions": [
   {
    "t": "2026-12-19T10:12:55Z",
-   "story": "db0c96d781",
-   "what": "queued",
-   "why": "বিভিন্ন বিষয়ে জাতীয় ও আন্তর্জাতিক খবর | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-19T10:12:55Z",
    "story": "d024dec320",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 62287d1623, মিল 0.39): আইন-ন্যায় ও সাংস্কৃতিক প্রতিষ্ঠান নিয়ে জাতীয় বক্তব্য"
@@ -22715,67 +22709,73 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T21:09:20Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T20:58:42Z",
+   "t": "2026-12-19T21:08:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:58:59Z",
+   "t": "2026-12-19T21:09:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:59:15Z",
+   "t": "2026-12-19T21:09:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:59:16Z",
+   "t": "2026-12-19T21:09:21Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:59:32Z",
+   "t": "2026-12-19T21:09:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:59:50Z",
+   "t": "2026-12-19T21:09:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:00:06Z",
+   "t": "2026-12-19T21:10:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:00:22Z",
+   "t": "2026-12-19T21:10:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:00:38Z",
+   "t": "2026-12-19T21:10:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:00:54Z",
+   "t": "2026-12-19T21:10:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:01:11Z",
+   "t": "2026-12-19T21:11:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:01:27Z",
+   "t": "2026-12-19T21:11:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:01:43Z",
+   "t": "2026-12-19T21:11:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:01:59Z",
+   "t": "2026-12-19T21:12:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:02:16Z",
+   "t": "2026-12-19T21:12:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23110,7 +23110,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T21:09:16Z",
+ "main_next_at": "2026-12-19T21:19:21Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
