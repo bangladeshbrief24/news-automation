@@ -21728,7 +21728,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T15:58:40Z",
+   "wave_at": "2026-12-19T16:08:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21984,12 +21984,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T06:52:15Z",
-   "story": "75c42413d6",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং সূত্রে উল্লেখিত কোনো স্থান অন্তর্ভুক্ত করে না; শিরোনামে সূত্রের মূল তথ্য (সময়, স্থান) সঠিকভাবে প্রতিফলিত হয়নি"
-  },
   {
    "t": "2026-12-19T06:52:15Z",
    "story": "69775e0702",
@@ -23483,67 +23477,73 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T16:08:43Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T15:55:56Z",
+   "t": "2026-12-19T16:06:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:56:13Z",
+   "t": "2026-12-19T16:06:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:56:29Z",
+   "t": "2026-12-19T16:06:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:56:45Z",
+   "t": "2026-12-19T16:07:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:57:02Z",
+   "t": "2026-12-19T16:07:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:57:18Z",
+   "t": "2026-12-19T16:07:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:57:35Z",
+   "t": "2026-12-19T16:07:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:57:51Z",
+   "t": "2026-12-19T16:08:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:58:08Z",
+   "t": "2026-12-19T16:08:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:58:24Z",
+   "t": "2026-12-19T16:08:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:58:40Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T15:58:42Z",
+   "t": "2026-12-19T16:08:44Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:59:09Z",
+   "t": "2026-12-19T16:09:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:59:29Z",
+   "t": "2026-12-19T16:09:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:59:45Z",
+   "t": "2026-12-19T16:09:33Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T16:09:49Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23879,7 +23879,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T16:08:42Z",
+ "main_next_at": "2026-12-19T16:18:44Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
