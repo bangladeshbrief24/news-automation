@@ -17778,7 +17778,7 @@
     }
    ],
    "created": "2026-12-18T19:36:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17804,7 +17804,7 @@
     }
    ],
    "created": "2026-12-18T19:36:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19401,7 +19401,7 @@
     }
    ],
    "created": "2026-12-19T03:09:12Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20998,7 +20998,7 @@
     }
    ],
    "created": "2026-12-19T07:40:02Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22058,7 +22058,7 @@
    "event_ref": "f9a7b308ce",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-19T11:18:47Z",
+   "wave_at": "2026-12-19T11:28:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22928,24 +22928,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T03:23:15Z",
-   "story": "e48b9058a0",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-19T03:25:23Z",
-   "story": "00d81b5028",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদিতে দুই দিনের ব্যবধানে ফের বিদ্যুৎকেন্দ্রে হামলা → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T03:35:39Z",
-   "story": "00d81b5028",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদিতে দুই দিনের ব্যবধানে ফের বিদ্যুৎকেন্দ্রে হামলা → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-19T03:40:47Z",
    "story": "4b96ab7ae3",
@@ -24427,67 +24409,85 @@
    "story": "00d81b5028",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-19T11:28:57Z",
+   "story": "db0c96d781",
+   "what": "মেইন পেজের পালা",
+   "why": "বিভিন্ন বিষয়ে জাতীয় ও আন্তর্জাতিক খবর → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-19T11:33:44Z",
+   "story": "9c1085460b",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-19T11:35:21Z",
+   "story": "4a2dd38db7",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T11:23:20Z",
+   "t": "2026-12-19T11:33:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:23:36Z",
+   "t": "2026-12-19T11:33:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:23:52Z",
+   "t": "2026-12-19T11:34:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:24:08Z",
+   "t": "2026-12-19T11:34:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:24:24Z",
+   "t": "2026-12-19T11:34:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:24:40Z",
+   "t": "2026-12-19T11:34:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:24:56Z",
+   "t": "2026-12-19T11:35:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:25:12Z",
+   "t": "2026-12-19T11:35:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:25:28Z",
+   "t": "2026-12-19T11:35:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:25:44Z",
+   "t": "2026-12-19T11:35:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:26:00Z",
+   "t": "2026-12-19T11:36:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:26:15Z",
+   "t": "2026-12-19T11:36:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:26:31Z",
+   "t": "2026-12-19T11:36:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:26:47Z",
+   "t": "2026-12-19T11:36:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:27:03Z",
+   "t": "2026-12-19T11:37:14Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24823,7 +24823,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T11:28:47Z",
+ "main_next_at": "2026-12-19T11:38:57Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
