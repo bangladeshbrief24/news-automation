@@ -21113,7 +21113,8 @@
    "planned_pages": [],
    "held_at": "2026-12-19T11:05:44Z",
    "review_msg": 1981,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "4e40b44049": {
    "id": "4e40b44049",
@@ -22182,7 +22183,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T12:50:04Z",
+   "wave_at": "2026-12-19T13:00:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22642,12 +22643,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T04:23:00Z",
-   "story": "98b8665116",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-19T04:24:04Z",
    "story": "988e44e13d",
@@ -24141,67 +24136,73 @@
    "story": "3b1dbc109a",
    "what": "মেইন পেজের পালা",
    "why": "কেবল নেতানিয়াহু নয়, গোটা ইসরায়েল যেভাবে অপরাধী → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T13:00:04Z",
+   "story": "3b1dbc109a",
+   "what": "মেইন পেজের পালা",
+   "why": "কেবল নেতানিয়াহু নয়, গোটা ইসরায়েল যেভাবে অপরাধী → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T12:53:46Z",
+   "t": "2026-12-19T13:04:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:54:02Z",
+   "t": "2026-12-19T13:04:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:54:18Z",
+   "t": "2026-12-19T13:05:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:54:34Z",
+   "t": "2026-12-19T13:05:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:54:50Z",
+   "t": "2026-12-19T13:05:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:55:05Z",
+   "t": "2026-12-19T13:05:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:55:21Z",
+   "t": "2026-12-19T13:06:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:55:37Z",
+   "t": "2026-12-19T13:06:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:55:53Z",
+   "t": "2026-12-19T13:06:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:56:09Z",
+   "t": "2026-12-19T13:06:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:56:25Z",
+   "t": "2026-12-19T13:07:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:56:40Z",
+   "t": "2026-12-19T13:07:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:56:56Z",
+   "t": "2026-12-19T13:07:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:57:12Z",
+   "t": "2026-12-19T13:08:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T12:57:28Z",
+   "t": "2026-12-19T13:08:17Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24537,7 +24538,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T13:00:04Z",
+ "main_next_at": "2026-12-19T13:10:04Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
