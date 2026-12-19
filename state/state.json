@@ -21092,7 +21092,8 @@
    "created": "2026-12-18T16:05:52Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_632.html",
    "n_sources": 2,
@@ -21144,7 +21145,8 @@
    "photo_source": "খুলনা গেজেট",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797642117/bb24/card-1797642117.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153526555085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153526555085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133048464692424"
    },
    "ig": {
     "main": "ok"
@@ -23575,7 +23577,7 @@
    "day": "2026-12-19",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-19T01:56:55Z"
+   "cool_until": "2026-12-19T02:05:14Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -23609,8 +23611,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-19",
-   "req": 18,
-   "tok": 24428,
+   "req": 19,
+   "tok": 25767,
    "cool_until": null
   },
   "cohere-command": {
@@ -23621,7 +23623,7 @@
   }
  },
  "last_scan": "2026-12-19T01:38:40Z",
- "last_global_post": "2026-12-19T01:52:07Z",
+ "last_global_post": "2026-12-19T02:00:28Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -23694,18 +23696,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-18T17:24:12Z",
-   "story": "718c2c00e4",
-   "what": "মেইন পেজের পালা",
-   "why": "জাপানে ৭.২ মাত্রার শক্তিশালী ভূমিকম্পের আঘাত → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2026-12-18T17:34:24Z",
-   "story": "718c2c00e4",
-   "what": "মেইন পেজের পালা",
-   "why": "জাপানে ৭.২ মাত্রার শক্তিশালী ভূমিকম্পের আঘাত → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-18T17:35:48Z",
    "story": "a3212dd3bf",
@@ -25193,6 +25183,18 @@
    "story": "a0ded688b2",
    "what": "অনুমতির জন্য আটকানো",
    "why": "কড়া সম্পাদকের আপত্তি: সংবাদের গঠন (উল্টো পিরামিড) ও অনুচ্ছেদ বিন্যাস মানা হয়নি, এক লাইনে অনেকগুলো ছোট অনুচ্ছেদ দেওয়া হয়েছে।"
+  },
+  {
+   "t": "2026-12-19T02:00:16Z",
+   "story": "6b9b3bee86",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-19T02:00:27Z",
+   "story": "6b9b3bee86",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_632.html"
   }
  ],
  "errors": [
@@ -25405,7 +25407,8 @@
    "ময়মনসিংহে ১৪ দিন পর রান্নাঘরের গর্তে শিশু উদ্ধার",
    "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা",
    "জাপানের উত্তরাঞ্চলীয় উপকূলে ৭ দশমিক ২ মাত্রার ভূমিকম্প আঘাত",
-   "রূপসায় হাত ও পায়ের কব্জি বিচ্ছিন্ন যুবক উদ্ধার"
+   "রূপসায় হাত ও পায়ের কব্জি বিচ্ছিন্ন যুবক উদ্ধার",
+   "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে বেগম খালেদা জিয়ার ম্যুরাল উন্মোচন"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -25592,19 +25595,17 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_632.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-19T01:02:20Z",
-   "last_at": null,
+   "last_at": "2026-12-19T02:00:28Z",
    "status": "queued",
    "error": ""
   },
@@ -25674,7 +25675,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-19T01:59:42Z",
+ "regional_next_at": "2026-12-19T02:07:55Z",
  "regional_stats": {
   "done": 65,
   "failed": 1,
