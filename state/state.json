@@ -3346,7 +3346,12 @@
   "https://timestodaybd.com/details/আজহারীর-মাহফিলে-মোবাইল-স্বর্ণালংকার-চুরি-নারীসহ-আটক-৯": "2026-12-19T19:15:09Z",
   "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu": "2026-12-19T19:43:54Z",
   "https://www.prothomalo.com/bangladesh/7q086kwmt4": "2026-12-19T19:43:54Z",
-  "https://timestodaybd.com/details/মাদকের-টাকার-জন্য-ঘরে-ভাঙচুর-বাবার-অভিযোগে-ছেলের-কারাদণ্ড": "2026-12-19T19:44:03Z"
+  "https://timestodaybd.com/details/মাদকের-টাকার-জন্য-ঘরে-ভাঙচুর-বাবার-অভিযোগে-ছেলের-কারাদণ্ড": "2026-12-19T19:44:03Z",
+  "https://www.prothomalo.com/bangladesh/crime/8iai72hrde": "2026-12-19T20:18:51Z",
+  "https://www.prothomalo.com/bangladesh/6iiyh6se0s": "2026-12-19T20:18:51Z",
+  "https://www.prothomalo.com/bangladesh/yrkykn5nlj": "2026-12-19T20:18:51Z",
+  "https://timestodaybd.com/details/কাগজের-মিল-থেকে-সরকারি-পাঠ্যবই-উদ্ধারের-ঘটনায়-গ্রেফতার-৬": "2026-12-19T20:18:55Z",
+  "https://www.npbnews.com/political-news/66536": "2026-12-19T20:18:56Z"
  },
  "candidates": {
   "680441542c": {
@@ -19801,7 +19806,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T20:02:43Z",
+   "wave_at": "2026-12-19T20:12:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20934,6 +20939,94 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "275de97aff": {
+   "id": "275de97aff",
+   "event": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/8iai72hrde",
+     "title": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/কাগজের-মিল-থেকে-সরকারি-পাঠ্যবই-উদ্ধারের-ঘটনায়-গ্রেফতার-৬",
+     "title": "কাগজের মিল থেকে সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেফতার ৬",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/73663e7f-e0f2-4809-a46f-7c82f51cce58-zeERpq.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T20:19:00Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2,
+   "event_ref": "a5b4f3f9a1",
+   "event_link": "update"
+  },
+  "4b253157a4": {
+   "id": "4b253157a4",
+   "event": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/6iiyh6se0s",
+     "title": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/5202ir04/AbdulRahimKhan.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T20:19:00Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "6af7a2554a": {
+   "id": "6af7a2554a",
+   "event": "‘আলো ২’ অতীত, বর্তমান ও ভবিষ্যতের প্রতিচ্ছবি",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/yrkykn5nlj",
+     "title": "‘আলো ২’ অতীত, বর্তমান ও ভবিষ্যতের প্রতিচ্ছবি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/u8dtydz5/Capture.PNG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T20:19:00Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21052,8 +21145,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-19",
-   "req": 37,
-   "tok": 168462,
+   "req": 38,
+   "tok": 172204,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21111,7 +21204,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-19T19:43:02Z",
+ "last_scan": "2026-12-19T20:13:07Z",
  "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
@@ -21185,36 +21278,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T09:43:49Z",
-   "story": "d33fbcf2e0",
-   "what": "মেইন পেজের পালা",
-   "why": "স্বাস্থ্যবিমা প্রতিষ্ঠানের সিইওকে হত্যার দায়ে সেই মানজিওনের ৩৫ বছরের কারাদণ্ড → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T09:45:24Z",
-   "story": "53d42c7f4b",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-19T09:48:51Z",
-   "story": "7aea5b4c72",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-19T09:52:25Z",
-   "story": "75c42413d6",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-19T09:53:50Z",
-   "story": "d33fbcf2e0",
-   "what": "মেইন পেজের পালা",
-   "why": "স্বাস্থ্যবিমা প্রতিষ্ঠানের সিইওকে হত্যার দায়ে সেই মানজিওনের ৩৫ বছরের কারাদণ্ড → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-19T10:03:55Z",
    "story": "d33fbcf2e0",
@@ -22684,67 +22747,97 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T20:12:50Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T20:19:00Z",
+   "story": "275de97aff",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা a5b4f3f9a1, মিল 0.50): গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬"
+  },
+  {
+   "t": "2026-12-19T20:19:00Z",
+   "story": "275de97aff",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-19T20:19:00Z",
+   "story": "4b253157a4",
+   "what": "queued",
+   "why": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-19T20:19:00Z",
+   "story": "6af7a2554a",
+   "what": "queued",
+   "why": "‘আলো ২’ অতীত, বর্তমান ও ভবিষ্যতের প্রতিচ্ছবি | সূত্র 1 | স্কোর 4"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T20:08:04Z",
+   "t": "2026-12-19T20:12:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:08:22Z",
+   "t": "2026-12-19T20:12:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:08:38Z",
+   "t": "2026-12-19T20:12:51Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T20:13:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:08:54Z",
+   "t": "2026-12-19T20:19:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:09:11Z",
+   "t": "2026-12-19T20:19:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:09:27Z",
+   "t": "2026-12-19T20:19:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:09:44Z",
+   "t": "2026-12-19T20:20:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:10:01Z",
+   "t": "2026-12-19T20:20:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:10:18Z",
+   "t": "2026-12-19T20:20:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:10:35Z",
+   "t": "2026-12-19T20:20:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:10:52Z",
+   "t": "2026-12-19T20:21:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:11:09Z",
+   "t": "2026-12-19T20:21:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:11:25Z",
+   "t": "2026-12-19T20:21:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:11:42Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T20:11:58Z",
+   "t": "2026-12-19T20:22:02Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23079,7 +23172,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T20:12:45Z",
+ "main_next_at": "2026-12-19T20:22:51Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
@@ -23089,125 +23182,6 @@
   "expired": 1
  },
  "events": {
-  "64a0168155": {
-   "tokens": [
-    "নদণ",
-    "লন"
-   ],
-   "headline": "টার্মিনাল নির্মাণ ও পরিচালনা মানদণ্ড",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-16T19:55:50Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/u33u6xmg37"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "1a9fd8cc2d": {
-   "tokens": [
-    "আমল",
-    "লস",
-    "হওয"
-   ],
-   "headline": "পুলসিরাত দ্রুত পার হওয়ার ৫ আমল",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "created": "2026-12-16T19:55:50Z",
-   "urls": [
-    "https://www.prothomalo.com/religion/islam/no8ppdbkb1"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "f60cd9ff53": {
-   "tokens": [
-    "উত",
-    "এসএফ",
-    "খনন",
-    "জন",
-    "হটল"
-   ],
-   "headline": "বাংকার খনন উত্তেজনা, বিএসএফ পিছু হটলো",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-16T19:55:50Z",
-   "urls": [
-    "https://timestodaybd.com/details/সীমান্তে-বাংকার-খনন-নিয়ে-উত্তেজনা-বিজিবির-বাধায়-পিছু-হটলো-বিএসএফ"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "358cf9fbc4": {
-   "tokens": [
-    "এনপ",
-    "রহণ"
-   ],
-   "headline": "বিএনপি নেতার সালাম গ্রহণ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-16T19:55:50Z",
-   "urls": [
-    "https://timestodaybd.com/details/‘আমি-এমপির-প্রতিনিধি-আমিই-প্রধান-অতিথি’-বলে-সালাম-গ্রহণ-বিএনপি-নেতার"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6c8421eca7": {
-   "tokens": [
-    "আস",
-    "খন",
-    "ঘটন",
-    "নস",
-    "রত"
-   ],
-   "headline": "ভারতের আসানসোলে খনি দুর্ঘটনা",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-16T19:55:50Z",
-   "urls": [
-    "https://timestodaybd.com/details/ভারতের-আসানসোলে-খনি-দুর্ঘটনায়-প্রাণহানি-বাংলাদেশের-শোক-প্রকাশ",
-    "https://www.dhakapost.com/national/505919"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "b4d575981a": {
-   "tokens": [
-    "আস",
-    "ইয",
-    "সজ",
-    "হম"
-   ],
-   "headline": "আসিফ মাহমুদ সজীব ভূঁইয়া",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-16T19:55:50Z",
-   "urls": [
-    "https://www.npbnews.com/political-news/66094"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "79b27bf405": {
-   "tokens": [
-    "10",
-    "যপ",
-    "রব"
-   ],
-   "headline": "১০ জেলায় শৈত্যপ্রবাহ",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "created": "2026-12-16T19:55:50Z",
-   "urls": [
-    "https://www.npbnews.com/weather-news/65989",
-    "https://www.npbnews.com/weather-news/66096",
-    "https://timestodaybd.com/details/১০-জেলায়-শৈত্যপ্রবাহ-আরও-পাঁচ-দিন-থাকতে-পারে-শীতের-দাপট",
-    "https://khulnagazette.com/khulnanchal/chuadanga/509017/"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "f68face7fd": {
    "tokens": [
     "12",
@@ -29906,7 +29880,8 @@
    "created": "2026-12-18T15:06:32Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/district/tsn7m33mg5",
-    "https://timestodaybd.com/details/বিএনপির-বহিষ্কৃত-নেতার-নেতৃত্বে-জামায়াতে-যোগ-দিলেন-দুই-শতাধিক-নেতাকর্মী"
+    "https://timestodaybd.com/details/বিএনপির-বহিষ্কৃত-নেতার-নেতৃত্বে-জামায়াতে-যোগ-দিলেন-দুই-শতাধিক-নেতাকর্মী",
+    "https://www.npbnews.com/political-news/66536"
    ],
    "updates": [],
    "status": "seen"
@@ -34216,6 +34191,44 @@
    "created": "2026-12-19T19:44:09Z",
    "urls": [
     "https://timestodaybd.com/details/মাদকের-টাকার-জন্য-ঘরে-ভাঙচুর-বাবার-অভিযোগে-ছেলের-কারাদণ্ড"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "4b253157a4": {
+   "tokens": [
+    "আবদ",
+    "কব",
+    "রহ",
+    "য়র"
+   ],
+   "headline": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-19T20:19:00Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/6iiyh6se0s"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "6af7a2554a": {
+   "tokens": [
+    "অত",
+    "আল",
+    "ছব",
+    "তম",
+    "বর",
+    "ভব",
+    "যত",
+    "রত"
+   ],
+   "headline": "‘আলো ২’ অতীত, বর্তমান ও ভবিষ্যতের প্রতিচ্ছবি",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-19T20:19:00Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/yrkykn5nlj"
    ],
    "updates": [],
    "status": "seen"
