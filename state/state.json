@@ -17795,7 +17795,7 @@
     }
    ],
    "created": "2026-12-18T19:06:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22300,16 +22300,19 @@
     }
    ],
    "created": "2026-12-19T10:12:55Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T10:54:36Z",
+   "wave_at": "2026-12-19T11:05:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-19T11:05:44Z",
+   "review_msg": 1981,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "4e40b44049": {
    "id": "4e40b44049",
@@ -22356,7 +22359,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/technology/cyberworld/w9f5v3s21q",
      "title": "জিমেইলের ‘সেন্ড অ্যাজ’–সুবিধা বন্ধের সিদ্ধান্ত থেকে সরে এল গুগল",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/lxj862ux/gmail.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-19%2Flxj862ux%2Fgmail.jpg?rect=0%2C30%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -22366,7 +22369,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "f9a7b308ce",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-19T11:07:07Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "d024dec320": {
    "id": "d024dec320",
@@ -23012,24 +23021,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T03:05:15Z",
-   "story": "00d81b5028",
-   "what": "মেইন পেজের পালা",
-   "why": "সৌদিতে দুই দিনের ব্যবধানে ফের বিদ্যুৎকেন্দ্রে হামলা → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T03:08:08Z",
-   "story": "1ee5c25f17",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-19T03:09:12Z",
-   "story": "4a2dd38db7",
-   "what": "queued",
-   "why": "দেশের সার্বভৌমত্বের হুমকি কেএনএফ | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-19T03:09:12Z",
    "story": "bb51c8edcb",
@@ -24511,67 +24502,85 @@
    "story": "78a2d7dd33",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে আগুনে বাড়ি ও সম্পদ নষ্ট, কুষ্টিয়ায় ওয়ান শুটার গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T11:05:19Z",
+   "story": "78a2d7dd33",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে আগুনে বাড়ি ও সম্পদ নষ্ট, কুষ্টিয়ায় ওয়ান শুটার গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T11:05:44Z",
+   "story": "78a2d7dd33",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-19T11:07:07Z",
+   "story": "db0c96d781",
+   "what": "মেইন পেজের পালা",
+   "why": "বিভিন্ন বিষয়ে জাতীয় ও আন্তর্জাতিক খবর → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T10:51:23Z",
+   "t": "2026-12-19T10:58:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:51:39Z",
+   "t": "2026-12-19T10:59:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:51:56Z",
+   "t": "2026-12-19T10:59:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:52:13Z",
+   "t": "2026-12-19T11:00:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:52:29Z",
+   "t": "2026-12-19T11:01:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:52:46Z",
+   "t": "2026-12-19T11:01:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:53:04Z",
+   "t": "2026-12-19T11:02:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:53:22Z",
+   "t": "2026-12-19T11:03:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:53:41Z",
+   "t": "2026-12-19T11:03:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:54:04Z",
+   "t": "2026-12-19T11:04:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:54:36Z",
+   "t": "2026-12-19T11:05:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:55:03Z",
+   "t": "2026-12-19T11:06:25Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T11:07:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T11:07:07Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:55:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T10:56:26Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T10:57:06Z",
+   "t": "2026-12-19T11:07:29Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24907,7 +24916,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T11:05:03Z",
+ "main_next_at": "2026-12-19T11:17:07Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
