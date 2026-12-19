@@ -21905,7 +21905,7 @@
     }
    ],
    "created": "2026-12-19T04:39:27Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21943,7 +21943,7 @@
     }
    ],
    "created": "2026-12-19T04:39:27Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22613,7 +22613,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T08:51:19Z",
+   "wave_at": "2026-12-19T09:01:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23184,8 +23184,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-19",
-   "req": 19,
-   "tok": 84227,
+   "req": 20,
+   "tok": 89667,
    "cool_until": "2026-12-19T08:04:16Z"
   },
   "cloudflare-llama70b": {
@@ -23287,24 +23287,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T01:57:09Z",
-   "story": "2ee2c9fc14",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি রাজনৈতিক সংঘর্ষ বা বিতর্কিত রাজনৈতিক মন্তব্যের সঙ্গে সম্পর্কিত বিধায় নির্দেশিকা অনুযায়ী স্বয়ংক্রিয়ভাবে ছাপার অযোগ্য (sensitive=true)।; খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়ম মেনে চললেও মূল সংবাদে রাজনৈতিক বিতর্ক থাকায় এটি প্রকাশযোগ্য নয়।"
-  },
-  {
-   "t": "2026-12-19T01:57:11Z",
-   "story": "2ee2c9fc14",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংঘর্ষ/অভিযোগ বা নির্বাচন-বিতর্ক সংক্রান্ত সংবেদনশীল খবর হওয়ায় সংবাদটি স্বয়ংক্রিয়ভাবে ছাপার অযোগ্য (sensitive=true)"
-  },
-  {
-   "t": "2026-12-19T01:57:11Z",
-   "story": "2ee2c9fc14",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক সংঘর্ষ/অভিযোগ বা নির্বাচন-বিতর্ক সংক্রান্ত সংবেদনশীল খবর হওয়ায় সংবাদটি স্বয়ংক্রিয়ভাবে ছাপার অযোগ্য (sensitive=true)"
-  },
   {
    "t": "2026-12-19T01:58:13Z",
    "story": "4c70fc7bbb",
@@ -24786,13 +24768,27 @@
    "story": "6ad02250cb",
    "what": "মেইন পেজের পালা",
    "why": "অপহৃত বিএনপি নেতার ছেলের আকুতি → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T08:57:57Z",
+   "story": "ed25548a7d",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-19T08:59:16Z",
+   "story": "b780abda5e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-19T09:01:57Z",
+   "story": "6ad02250cb",
+   "what": "মেইন পেজের পালা",
+   "why": "অপহৃত বিএনপি নেতার ছেলের আকুতি → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T07:07:36Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T07:07:52Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24847,6 +24843,10 @@
   },
   {
    "t": "2026-12-19T08:51:53Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-19T09:02:38Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
@@ -25181,7 +25181,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T09:01:53Z",
+ "main_next_at": "2026-12-19T09:12:38Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
