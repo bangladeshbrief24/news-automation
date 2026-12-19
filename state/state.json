@@ -16246,7 +16246,7 @@
     }
    ],
    "created": "2026-12-19T07:40:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16279,7 +16279,7 @@
     }
    ],
    "created": "2026-12-19T07:40:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16376,7 +16376,7 @@
     }
    ],
    "created": "2026-12-19T07:40:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16402,7 +16402,7 @@
     }
    ],
    "created": "2026-12-19T07:40:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16454,7 +16454,7 @@
     }
    ],
    "created": "2026-12-19T07:40:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16480,7 +16480,7 @@
     }
    ],
    "created": "2026-12-19T07:40:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16506,7 +16506,7 @@
     }
    ],
    "created": "2026-12-19T07:40:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19365,7 +19365,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T23:31:40Z",
+   "wave_at": "2026-12-19T23:41:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20975,12 +20975,6 @@
  "decisions": [
   {
    "t": "2026-12-19T10:40:39Z",
-   "story": "170774e90a",
-   "what": "needs_review",
-   "why": "মধ্যরাতে আটক নিষিদ্ধ ছাত্রলীগ নেতাকে ছাড়াতে থানায় বান্ধবী, বিতর্কিত সাংবাদিককে চাকরিচ্যুত করল দ্য নিউজ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-19T10:40:39Z",
    "story": "06437bbb07",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 0ef1091f0f, মিল 0.50): সৌদিতে জরুরি সতর্কতা জারি"
@@ -22472,67 +22466,73 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T23:41:47Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T23:30:18Z",
+   "t": "2026-12-19T23:40:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:30:34Z",
+   "t": "2026-12-19T23:40:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:30:51Z",
+   "t": "2026-12-19T23:40:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:31:07Z",
+   "t": "2026-12-19T23:41:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:31:24Z",
+   "t": "2026-12-19T23:41:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:31:40Z",
+   "t": "2026-12-19T23:41:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:31:41Z",
+   "t": "2026-12-19T23:41:49Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:31:57Z",
+   "t": "2026-12-19T23:42:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:32:14Z",
+   "t": "2026-12-19T23:42:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:32:30Z",
+   "t": "2026-12-19T23:42:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:32:47Z",
+   "t": "2026-12-19T23:42:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:33:04Z",
+   "t": "2026-12-19T23:43:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:33:20Z",
+   "t": "2026-12-19T23:43:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:33:36Z",
+   "t": "2026-12-19T23:43:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:33:53Z",
+   "t": "2026-12-19T23:43:59Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22868,7 +22868,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T23:41:41Z",
+ "main_next_at": "2026-12-19T23:51:49Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
