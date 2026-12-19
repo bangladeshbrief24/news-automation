@@ -22425,7 +22425,7 @@
    "event_ref": "1a6dc464b1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-19T07:12:24Z",
+   "wave_at": "2026-12-19T07:22:36Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23608,7 +23608,7 @@
     }
    ],
    "created": "2026-12-19T04:39:27Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -24429,12 +24429,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-19T01:23:55Z",
-   "story": "988e44e13d",
-   "what": "মেইন পেজের পালা",
-   "why": "পিএসএল থেকে ১০২ কোটি টাকাই অগ্রিম পেয়ে গেছেন মার্শ → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-19T01:23:59Z",
    "story": "988e44e13d",
@@ -25928,13 +25922,15 @@
    "story": "69775e0702",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_611.html"
+  },
+  {
+   "t": "2026-12-19T07:22:36Z",
+   "story": "00d81b5028",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে দুই দিনের ব্যবধানে ফের বিদ্যুৎকেন্দ্রে হামলা → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T07:05:13Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T07:05:29Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25989,6 +25985,10 @@
   },
   {
    "t": "2026-12-19T07:12:25Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T07:22:37Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26322,30 +26322,12 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T07:22:25Z",
+ "main_next_at": "2026-12-19T07:32:37Z",
  "main_last_at": "2026-12-19T06:56:57Z",
- "regional": [
-  {
-   "id": "j72",
-   "sid": "69775e0702",
-   "headline": "লিসবনে রোনালদো জুডিট সুসার মৃত্যুর শোক প্রকাশে শোকসন্তপ্ত",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_611.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-19T06:56:57Z",
-   "last_at": "2026-12-19T07:12:38Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-19T07:18:53Z",
  "regional_stats": {
-  "done": 69,
+  "done": 70,
   "failed": 1,
   "expired": 1
  },
@@ -37614,17 +37596,6 @@
  "seq_job": 72,
  "regional_recent": [
   {
-   "id": "j57",
-   "sid": "81778e82eb",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-17T00:34:19Z"
-  },
-  {
    "id": "j58",
    "sid": "ce232bfba1",
    "status": "complete",
@@ -37794,6 +37765,17 @@
    ],
    "failed": [],
    "t": "2026-12-19T02:52:51Z"
+  },
+  {
+   "id": "j72",
+   "sid": "69775e0702",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-19T07:18:56Z"
   }
  ]
 }
