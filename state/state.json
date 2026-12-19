@@ -19622,7 +19622,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T21:40:05Z",
+   "wave_at": "2026-12-19T21:50:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21074,7 +21074,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-19T21:13:28Z",
+ "last_scan": "2026-12-19T21:43:42Z",
  "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
@@ -21148,12 +21148,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T10:12:55Z",
-   "story": "c4d017d0ac",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 080a9424d4, মিল 0.42): খেলা ও চাকরির আনুষ্ঠানিক ঘোষণা"
-  },
   {
    "t": "2026-12-19T10:12:55Z",
    "story": "c4d017d0ac",
@@ -22647,67 +22641,73 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T21:50:17Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T21:39:15Z",
+   "t": "2026-12-19T21:49:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:39:32Z",
+   "t": "2026-12-19T21:49:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:39:48Z",
+   "t": "2026-12-19T21:50:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:40:05Z",
+   "t": "2026-12-19T21:50:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:40:06Z",
+   "t": "2026-12-19T21:50:18Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:40:22Z",
+   "t": "2026-12-19T21:50:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:40:39Z",
+   "t": "2026-12-19T21:50:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:40:56Z",
+   "t": "2026-12-19T21:51:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:41:12Z",
+   "t": "2026-12-19T21:51:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:41:29Z",
+   "t": "2026-12-19T21:51:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:41:45Z",
+   "t": "2026-12-19T21:51:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:42:02Z",
+   "t": "2026-12-19T21:52:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:42:18Z",
+   "t": "2026-12-19T21:52:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:42:34Z",
+   "t": "2026-12-19T21:52:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T21:42:51Z",
+   "t": "2026-12-19T21:53:04Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22740,7 +22740,8 @@
    "homepage": true,
    "retry_at": "2026-12-20T20:49:08Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/",
+  "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -23042,7 +23043,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T21:50:06Z",
+ "main_next_at": "2026-12-19T22:00:18Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
