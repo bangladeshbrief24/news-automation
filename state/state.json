@@ -16791,7 +16791,7 @@
     }
    ],
    "created": "2026-12-18T22:37:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22223,7 +22223,7 @@
    "event_ref": "8705ca5eed",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-19T14:21:14Z",
+   "wave_at": "2026-12-19T14:31:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22667,12 +22667,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T05:09:29Z",
-   "story": "e93330741c",
-   "what": "queued",
-   "why": "গাজা থেকে ইসরায়েলি সেনা প্রত্যাহারের সময় জানালেন আইজেনকোট | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-19T05:09:29Z",
    "story": "0608202c04",
@@ -24166,67 +24160,73 @@
    "story": "fbb6ebea39",
    "what": "মেইন পেজের পালা",
    "why": "ডিবির ওপর হামলা করে আসামি ছিনতাই, আটক ৬ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T14:31:25Z",
+   "story": "fbb6ebea39",
+   "what": "মেইন পেজের পালা",
+   "why": "ডিবির ওপর হামলা করে আসামি ছিনতাই, আটক ৬ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T14:25:32Z",
+   "t": "2026-12-19T14:34:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:25:48Z",
+   "t": "2026-12-19T14:34:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:26:04Z",
+   "t": "2026-12-19T14:35:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:26:20Z",
+   "t": "2026-12-19T14:35:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:26:36Z",
+   "t": "2026-12-19T14:35:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:26:52Z",
+   "t": "2026-12-19T14:35:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:27:08Z",
+   "t": "2026-12-19T14:36:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:27:24Z",
+   "t": "2026-12-19T14:36:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:27:40Z",
+   "t": "2026-12-19T14:36:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:27:56Z",
+   "t": "2026-12-19T14:37:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:28:11Z",
+   "t": "2026-12-19T14:37:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:28:27Z",
+   "t": "2026-12-19T14:37:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:28:43Z",
+   "t": "2026-12-19T14:37:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:28:59Z",
+   "t": "2026-12-19T14:38:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T14:29:15Z",
+   "t": "2026-12-19T14:38:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24562,7 +24562,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T14:31:16Z",
+ "main_next_at": "2026-12-19T14:41:25Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
