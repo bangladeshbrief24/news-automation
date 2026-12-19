@@ -6097,196 +6097,6 @@
   }
  },
  "stories": {
-  "fe5b252fed": {
-   "id": "fe5b252fed",
-   "event": "সিরিয়ায় ইসরায়েলের ভয়াবহ হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত",
-   "region": "আন্তর্জাতিক",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/international/508607/",
-     "title": "সিরিয়ায় ইসরায়েলের ভয়াবহ হামলা, জাতিসংঘের ৪ শান্তিরক্ষী নিহত",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T02:57:20Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "c05b734120": {
-   "id": "c05b734120",
-   "event": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
-   "region": "আন্তর্জাতিক",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/football/7o8p7rf3vs",
-     "title": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-10-10/euvnxn8c/Solo_puedo_decir_GRACIAS________realmadrid.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T02:57:20Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "b4574e87e0",
-   "event_link": "related"
-  },
-  "d00dca33aa": {
-   "id": "d00dca33aa",
-   "event": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/opinion/editorial/ddk0e7pcjk",
-     "title": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2020-10/0ecf7067-d7c9-4778-946d-6ab4364b034e/editorial_2.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T02:57:20Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "0bed15b338",
-   "event_link": "related"
-  },
-  "84f3ef8d51": {
-   "id": "84f3ef8d51",
-   "event": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/opinion/editorial/hgrnmqnrkn",
-     "title": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2020-10/34a1ca18-987b-4031-87a1-629ccd32714a/editorial.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T02:57:20Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "fa3d13c8d7",
-   "event_link": "related"
-  },
-  "2b15ebff35": {
-   "id": "2b15ebff35",
-   "event": "৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/b87s3kn43c",
-     "title": "৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/pg7qq71q/manikgonjlaboni-1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T02:57:20Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "963df52b0e",
-   "event_link": "related"
-  },
-  "cb5623f6b4": {
-   "id": "cb5623f6b4",
-   "event": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/world-business/s8w3z3oi25",
-     "title": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-01-31/r3d41u2d/3.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T02:57:20Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "6531e91cdb": {
-   "id": "6531e91cdb",
-   "event": "বিশ্বে দূষিত শহরের তালিকায় তৃতীয় ঢাকা, বায়ুর মান ‘খুবই অস্বাস্থ্যকর’",
-   "region": "ঢাকা বিভাগ",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/505931",
-     "title": "বিশ্বে দূষিত শহরের তালিকায় তৃতীয় ঢাকা, বায়ুর মান ‘খুবই অস্বাস্থ্যকর’ বাতাসে ক্ষতিকর ধূলিকণার ঘনত্ব বেড়ে যাওয়ায় সারা বিশ্বের মধ্যে সবচেয়ে দূষিত বাতাসের শহরের তালিকায় তৃতীয় অবস্থানে রয়েছে আজ ঢাকা...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T02:57:20Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "c0d5d48cd9": {
    "id": "c0d5d48cd9",
    "event": "খুলনা বিভাগে নড়াইলে ৭১ ও বীরশ্রেষ্ঠ নূর মোহাম্মদ শেখ",
@@ -19303,7 +19113,8 @@
    },
    "held_at": "2026-12-19T00:51:31Z",
    "review_msg": 1892,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: সেনা/বিজিবি/জাতীয় নিরাপত্তা সংক্রান্ত দাবি রয়েছে যা সংবেদনশীল নিয়মের আওতায় স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: সেনা/বিজিবি/জাতীয় নিরাপত্তা সংক্রান্ত দাবি রয়েছে যা সংবেদনশীল নিয়মের আওতায় স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য।",
+   "reminded": true
   },
   "75bddd0887": {
    "id": "75bddd0887",
@@ -19363,7 +19174,8 @@
    },
    "held_at": "2026-12-19T00:52:41Z",
    "review_msg": 1893,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 142"
+   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 142",
+   "reminded": true
   },
   "5884980300": {
    "id": "5884980300",
@@ -19592,7 +19404,8 @@
    },
    "held_at": "2026-12-19T00:53:51Z",
    "review_msg": 1895,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে হতে হবে। খসড়ার শিরোনামটি ১২ শব্দের।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে হতে হবে। খসড়ার শিরোনামটি ১২ শব্দের।",
+   "reminded": true
   },
   "321fe08910": {
    "id": "321fe08910",
@@ -19667,7 +19480,7 @@
     }
    ],
    "created": "2026-12-18T13:04:40Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -20328,7 +20141,8 @@
    },
    "held_at": "2026-12-19T00:50:21Z",
    "review_msg": 1891,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় এমন কিছু তথ্য যোগ করা হয়েছে যা মূল সূত্রে নেই, যেমন 'রাজস্ব ভাগাভাগির চুক্তির আওতায় পরিচালিত হচ্ছিল'।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় এমন কিছু তথ্য যোগ করা হয়েছে যা মূল সূত্রে নেই, যেমন 'রাজস্ব ভাগাভাগির চুক্তির আওতায় পরিচালিত হচ্ছিল'।",
+   "reminded": true
   },
   "57ce009b78": {
    "id": "57ce009b78",
@@ -23727,7 +23541,7 @@
    "event_ref": "1a6dc464b1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-19T02:45:11Z",
+   "wave_at": "2026-12-19T02:55:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24149,12 +23963,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-18T19:46:28Z",
-   "story": "fe66153f90",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনার ফাঁসি কার্যকরে আইনগত বাধা নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-18T19:56:36Z",
    "story": "fe66153f90",
@@ -25648,13 +25456,15 @@
    "story": "00d81b5028",
    "what": "মেইন পেজের পালা",
    "why": "সৌদিতে দুই দিনের ব্যবধানে ফের বিদ্যুৎকেন্দ্রে হামলা → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T02:55:14Z",
+   "story": "00d81b5028",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে দুই দিনের ব্যবধানে ফের বিদ্যুৎকেন্দ্রে হামলা → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-18T23:57:40Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-18T23:57:57Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25709,6 +25519,10 @@
   },
   {
    "t": "2026-12-19T02:45:12Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T02:55:14Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26041,30 +25855,12 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T02:55:12Z",
+ "main_next_at": "2026-12-19T03:05:14Z",
  "main_last_at": "2026-12-19T01:44:36Z",
- "regional": [
-  {
-   "id": "j71",
-   "sid": "ede6a3a0cb",
-   "headline": "মুজিবনগরে অনলাইন জুয়ার এজেন্ট লিপু গ্রেপ্তার",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_8061.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-19T01:44:36Z",
-   "last_at": "2026-12-19T02:44:53Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-19T02:52:38Z",
  "regional_stats": {
-  "done": 68,
+  "done": 69,
   "failed": 1,
   "expired": 1
  },
@@ -36972,16 +36768,6 @@
  "seq_job": 71,
  "regional_recent": [
   {
-   "id": "j56",
-   "sid": "d613f969d0",
-   "status": "complete",
-   "done": [
-    "business"
-   ],
-   "failed": [],
-   "t": "2026-12-16T02:33:27Z"
-  },
-  {
    "id": "j57",
    "sid": "81778e82eb",
    "status": "complete",
@@ -37151,6 +36937,17 @@
    ],
    "failed": [],
    "t": "2026-12-19T02:35:45Z"
+  },
+  {
+   "id": "j71",
+   "sid": "ede6a3a0cb",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-19T02:52:51Z"
   }
  ]
 }
