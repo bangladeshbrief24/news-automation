@@ -3247,7 +3247,26 @@
   "https://timestodaybd.com/details/২০২৬-সালে-যে-১০-যুদ্ধে-কেঁপেছে-বিশ্ব": "2026-12-19T15:17:45Z",
   "https://www.npbnews.com/opinion/66512": "2026-12-19T15:17:46Z",
   "https://www.npbnews.com/opinion/66507": "2026-12-19T15:17:46Z",
-  "https://www.npbnews.com/political-news/bnp/66511": "2026-12-19T15:17:46Z"
+  "https://www.npbnews.com/political-news/bnp/66511": "2026-12-19T15:17:46Z",
+  "https://khulnagazette.com/bangladesh/509120/": "2026-12-19T15:42:03Z",
+  "https://pratidinkhulna.com/news/13758": "2026-12-19T15:42:04Z",
+  "https://www.prothomalo.com/video/bangladesh/p7fcuj2ggy": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/opinion/memoir/5e4msz05jy": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/bangladesh/capital/prdebpclsp": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/video/bangladesh/4d9au7m95m": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/bangladesh/4e8wuxue8l": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/bangladesh/district/tintti-kksse-jhulchil-maa-dui-meyyer-laash": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/religion/islam/ucl8q7jap1": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/bangladesh/42qsetjl9t": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/bangladesh/mc5x0s43ye": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/business/economics/s8ibk4uh7x": "2026-12-19T15:42:06Z",
+  "https://www.prothomalo.com/video/bangladesh/tjkqms4f3a": "2026-12-19T15:42:06Z",
+  "https://bangla.thedailystar.net/international/news-3991556": "2026-12-19T15:42:08Z",
+  "https://bangla.thedailystar.net/sports/cricket/news-3991551": "2026-12-19T15:42:08Z",
+  "https://www.dhakapost.com/national/506513": "2026-12-19T15:42:14Z",
+  "https://timestodaybd.com/details/শাহজালাল-মাজারের-দানবাক্সে-রেকর্ড-পরিমাণ-টাকা-মিলল-স্বর্ণালংকারও": "2026-12-19T15:42:15Z",
+  "https://timestodaybd.com/details/কেএনএফকে-আরাকান-আর্মি-প্রশিক্ষণ-দিচ্ছে-সাথে-আছে-প্রতিবেশী-দেশও": "2026-12-19T15:42:15Z",
+  "https://www.npbnews.com/sports-news/cricket/66480": "2026-12-19T15:42:17Z"
  },
  "candidates": {
   "680441542c": {
@@ -22090,6 +22109,38 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "68d2e86d1f": {
+   "id": "68d2e86d1f",
+   "event": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "pratidinkhulna",
+     "name": "প্রতিদিনের খুলনা",
+     "url": "https://pratidinkhulna.com/news/13758",
+     "title": "হাসপাতালে পুলিশের অভিযান, দৌড়ে পালালেন অসুস্থ স্বেচ্ছাসেবক লীগ নেতা",
+     "image": "https://pratidinkhulna.com/wp-content/uploads/2026/12/1797692912_f7529722f2d71c4771d6.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T15:42:22Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-19T15:48:24Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   }
  },
  "pages": {
@@ -22208,8 +22259,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-19",
-   "req": 28,
-   "tok": 131077,
+   "req": 29,
+   "tok": 135018,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22246,7 +22297,7 @@
    "day": "2026-12-19",
    "req": 7,
    "tok": 72062,
-   "cool_until": "2026-12-19T15:40:39Z"
+   "cool_until": "2026-12-19T21:42:21Z"
   },
   "zai-glm-flash": {
    "day": "2026-12-19",
@@ -22267,7 +22318,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-19T15:11:53Z",
+ "last_scan": "2026-12-19T15:42:01Z",
  "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
@@ -22341,18 +22392,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T06:48:51Z",
-   "story": "7aea5b4c72",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সংবেদনশীল: আর্থিক দুর্নীতির অভিযোগ"
-  },
-  {
-   "t": "2026-12-19T06:50:10Z",
-   "story": "75c42413d6",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে 'ঢাকায়' যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই"
-  },
   {
    "t": "2026-12-19T06:52:14Z",
    "story": "75c42413d6",
@@ -23840,67 +23879,79 @@
    "story": "fbb6ebea39",
    "what": "মেইন পেজের পালা",
    "why": "ডিবির ওপর হামলা করে আসামি ছিনতাই, আটক ৬ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T15:42:22Z",
+   "story": "68d2e86d1f",
+   "what": "queued",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-19T15:48:24Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T15:35:39Z",
+   "t": "2026-12-19T15:45:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:35:56Z",
+   "t": "2026-12-19T15:46:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:36:12Z",
+   "t": "2026-12-19T15:46:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:36:28Z",
+   "t": "2026-12-19T15:46:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:36:45Z",
+   "t": "2026-12-19T15:47:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:37:01Z",
+   "t": "2026-12-19T15:47:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:37:17Z",
+   "t": "2026-12-19T15:47:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:37:33Z",
+   "t": "2026-12-19T15:47:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:37:52Z",
+   "t": "2026-12-19T15:48:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:38:09Z",
+   "t": "2026-12-19T15:48:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:38:09Z",
+   "t": "2026-12-19T15:48:25Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:38:25Z",
+   "t": "2026-12-19T15:48:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:38:42Z",
+   "t": "2026-12-19T15:48:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:38:58Z",
+   "t": "2026-12-19T15:49:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:39:15Z",
+   "t": "2026-12-19T15:49:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23933,7 +23984,8 @@
    "homepage": true,
    "retry_at": "2026-12-19T20:36:35Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/",
+  "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -24235,7 +24287,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T15:48:09Z",
+ "main_next_at": "2026-12-19T15:58:25Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
@@ -24245,125 +24297,6 @@
   "expired": 1
  },
  "events": {
-  "81778e82eb": {
-   "tokens": [
-    "এমপ",
-    "জন",
-    "বন",
-    "রস"
-   ],
-   "headline": "মুক্তির জন্য জীবন দিতে প্রস্তুত এমপি",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-16T15:25:17Z",
-   "urls": [
-    "https://khulnagazette.com/khulnanchal/satkhira/508560/",
-    "https://www.prothomalo.com/video/entertainment/n55id21kb3"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9089205c57": {
-   "tokens": [
-    "ণন",
-    "দর",
-    "নবন",
-    "বর",
-    "মত",
-    "লক"
-   ],
-   "headline": "টার্মিনালকে বিদেশি বিমানবন্দরের মতো বর্ণনা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T15:25:17Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/60i1bv8qfy"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "3662aef29f": {
-   "tokens": [
-    "বন",
-    "সমস"
-   ],
-   "headline": "বাংলাদেশের কারাগারে বন্দি ও সেবা সমস্যা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-16T15:25:17Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/k2rpx0o7l3",
-    "https://www.dhakapost.com/international/505867"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ce40497bce": {
-   "tokens": [
-    "এসআরব",
-    "ছত",
-    "মল",
-    "রভঙ"
-   ],
-   "headline": "পুলিশ-এসআরবি মিছিল ছত্রভঙ্গ ও হামলা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-16T15:25:17Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/z18z1pl3cz",
-    "https://bangla.thedailystar.net/news/bangladesh/news-3991101"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "66fd25a837": {
-   "tokens": [
-    "খভ",
-    "ঠদ",
-    "রশ"
-   ],
-   "headline": "বীরশ্রেষ্ঠদের পরিবারের দেখভাল",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T15:25:17Z",
-   "urls": [
-    "https://www.dhakapost.com/national/505858"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "2487841e71": {
-   "tokens": [
-    "এনপ",
-    "জয"
-   ],
-   "headline": "বিএনপির বিজয় র‌্যালি",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-16T15:25:17Z",
-   "urls": [
-    "https://timestodaybd.com/details/সারা-দেশে-বিএনপির-বিজয়-র্যালি-বৃহস্পতিবার",
-    "https://www.npbnews.com/political-news/bnp/66159"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "649e214bd2": {
-   "tokens": [
-    "পত",
-    "বনগ",
-    "বলয"
-   ],
-   "headline": "মুজিবনগরে নিরাপত্তা বলয়",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T15:25:17Z",
-   "urls": [
-    "https://timestodaybd.com/details/মুজিবনগরে-একের-পর-এক-নিরাপত্তা-বলয়-তৈরি"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "a84861b648": {
    "tokens": [
     "আধ",
@@ -25688,7 +25621,8 @@
    "created": "2026-12-17T04:50:09Z",
    "urls": [
     "https://www.prothomalo.com/world/middle-east/v0apamnrk1",
-    "https://timestodaybd.com/details/সৌদির-জাতীয়-বিদ্যুৎকেন্দ্রে-হুথিদের-হামলা-বিদ্যুৎ-সরবরাহ-বন্ধ"
+    "https://timestodaybd.com/details/সৌদির-জাতীয়-বিদ্যুৎকেন্দ্রে-হুথিদের-হামলা-বিদ্যুৎ-সরবরাহ-বন্ধ",
+    "https://bangla.thedailystar.net/international/news-3991556"
    ],
    "updates": [],
    "status": "seen"
@@ -34764,7 +34698,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-19T11:41:19Z",
    "urls": [
-    "https://www.prothomalo.com/sports/cricket/mtcd0l6mgj"
+    "https://www.prothomalo.com/sports/cricket/mtcd0l6mgj",
+    "https://www.npbnews.com/sports-news/cricket/66480"
    ],
    "updates": [],
    "status": "seen"
@@ -34960,7 +34895,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-19T12:11:41Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/aa3u116a2h"
+    "https://www.prothomalo.com/bangladesh/district/aa3u116a2h",
+    "https://www.prothomalo.com/bangladesh/district/tintti-kksse-jhulchil-maa-dui-meyyer-laash"
    ],
    "updates": [],
    "status": "seen"
@@ -35253,7 +35189,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-19T15:17:52Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/hoszv3klow"
+    "https://www.prothomalo.com/bangladesh/hoszv3klow",
+    "https://khulnagazette.com/bangladesh/509120/"
    ],
    "updates": [],
    "status": "seen"
@@ -35378,6 +35315,23 @@
    "created": "2026-12-19T15:17:52Z",
    "urls": [
     "https://www.npbnews.com/political-news/bnp/66511"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "68d2e86d1f": {
+   "tokens": [
+    "অভ",
+    "বক",
+    "লন",
+    "সপ"
+   ],
+   "headline": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-19T15:42:22Z",
+   "urls": [
+    "https://pratidinkhulna.com/news/13758"
    ],
    "updates": [],
    "status": "seen"
