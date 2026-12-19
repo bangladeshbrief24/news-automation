@@ -5232,58 +5232,6 @@
   }
  },
  "stories": {
-  "4c3ab58edd": {
-   "id": "4c3ab58edd",
-   "event": "খুলনা গেজেটে প্রকাশিত পোলিশ ভাষায় লেখা আর্থিক লেনদেন বিষয়ক নিবন্ধ",
-   "region": "খুলনা বিভাগ",
-   "category": "অন্যান্য",
-   "business": true,
-   "score": 2,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/508801/",
-     "title": "Przepływ płatności w praktyce: od wpłaty do wypłaty środków",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T22:58:58Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "f45a2d773f": {
-   "id": "f45a2d773f",
-   "event": "সৌদি আরবের দক্ষিণ-পশ্চিমাঞ্চলে আবহাওয়াজনিত সতর্কতা জারি",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/সৌদি-আরবের-দক্ষিণ-পশ্চিমাঞ্চলে-সতর্কতা-জারি",
-     "title": "সৌদি আরবের দক্ষিণ-পশ্চিমাঞ্চলে সতর্কতা জারি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a7e3546b-6526-4766-a00c-361b0f6f248b-UUSOGU.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T22:58:58Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "ce991a1d06": {
    "id": "ce991a1d06",
    "event": "ক্যাসিনো সংক্রান্ত খবর",
@@ -19469,7 +19417,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T22:51:04Z",
+   "wave_at": "2026-12-19T23:01:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21079,12 +21027,6 @@
  "decisions": [
   {
    "t": "2026-12-19T10:40:39Z",
-   "story": "041a5d073c",
-   "what": "queued",
-   "why": "শাহরুখ খান কেন ‘মুন্না ভাই এমবিবিএস’ ফিরিয়ে দিয়েছিলেন | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-19T10:40:39Z",
    "story": "693c4fa364",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা fab4c8afe4, মিল 0.67): হামের উপসর্গে আরও ৩ জনের মৃত্যু দেশে গত ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও ৩ জনের মৃত্যু হয়েছে"
@@ -22576,67 +22518,73 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T23:01:19Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T22:49:59Z",
+   "t": "2026-12-19T22:59:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:50:15Z",
+   "t": "2026-12-19T22:59:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:50:31Z",
+   "t": "2026-12-19T22:59:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:50:47Z",
+   "t": "2026-12-19T22:59:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:51:04Z",
+   "t": "2026-12-19T23:00:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:51:05Z",
+   "t": "2026-12-19T23:00:29Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T23:00:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T23:01:02Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T23:01:19Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T23:01:20Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:51:21Z",
+   "t": "2026-12-19T23:01:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:51:37Z",
+   "t": "2026-12-19T23:01:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:51:54Z",
+   "t": "2026-12-19T23:02:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:52:10Z",
+   "t": "2026-12-19T23:02:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:52:27Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T22:52:43Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T22:53:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T22:53:16Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T22:53:32Z",
+   "t": "2026-12-19T23:02:41Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22972,7 +22920,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T23:01:05Z",
+ "main_next_at": "2026-12-19T23:11:20Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
