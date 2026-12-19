@@ -15416,7 +15416,7 @@
     }
    ],
    "created": "2026-12-19T02:09:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15442,7 +15442,7 @@
     }
    ],
    "created": "2026-12-19T02:09:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20665,7 +20665,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T17:50:30Z",
+   "wave_at": "2026-12-19T18:10:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21498,100 +21498,100 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "posted": {
-    "total": 9,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
-    "any": 8
+    "business": 0,
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "posted": {
-    "total": 8,
-    "regional": 4,
-    "national": 4,
+    "total": 0,
+    "regional": 0,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "posted": {
-    "total": 7,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 7
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
+    "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:18:13Z"
@@ -21745,18 +21745,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T08:57:57Z",
-   "story": "ed25548a7d",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-19T08:59:16Z",
-   "story": "b780abda5e",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-19T09:01:57Z",
    "story": "6ad02250cb",
@@ -23244,68 +23232,80 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T18:00:44Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T18:10:45Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T17:56:13Z",
+   "t": "2026-12-19T18:07:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:56:29Z",
+   "t": "2026-12-19T18:07:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:56:45Z",
+   "t": "2026-12-19T18:07:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:57:03Z",
+   "t": "2026-12-19T18:07:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:57:20Z",
+   "t": "2026-12-19T18:08:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:57:36Z",
+   "t": "2026-12-19T18:08:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:57:53Z",
+   "t": "2026-12-19T18:08:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:58:09Z",
+   "t": "2026-12-19T18:09:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:58:26Z",
+   "t": "2026-12-19T18:09:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:58:43Z",
+   "t": "2026-12-19T18:09:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:58:59Z",
+   "t": "2026-12-19T18:09:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:59:15Z",
+   "t": "2026-12-19T18:10:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:59:32Z",
+   "t": "2026-12-19T18:10:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T17:59:49Z",
+   "t": "2026-12-19T18:10:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:00:07Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-19T18:10:46Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23640,7 +23640,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T18:00:32Z",
+ "main_next_at": "2026-12-19T18:20:46Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
