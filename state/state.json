@@ -15464,7 +15464,7 @@
     }
    ],
    "created": "2026-12-19T03:09:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15490,7 +15490,7 @@
     }
    ],
    "created": "2026-12-19T03:09:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15516,7 +15516,7 @@
     }
    ],
    "created": "2026-12-19T03:09:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15594,7 +15594,7 @@
     }
    ],
    "created": "2026-12-19T03:09:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15620,7 +15620,7 @@
     }
    ],
    "created": "2026-12-19T03:09:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15646,7 +15646,7 @@
     }
    ],
    "created": "2026-12-19T03:09:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15672,7 +15672,7 @@
     }
    ],
    "created": "2026-12-19T03:09:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20180,7 +20180,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T18:51:22Z",
+   "wave_at": "2026-12-19T19:01:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21378,12 +21378,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "d33fbcf2e0",
-   "what": "queued",
-   "why": "স্বাস্থ্যবিমা প্রতিষ্ঠানের সিইওকে হত্যার দায়ে সেই মানজিওনের ৩৫ বছরের কারাদণ্ড | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-19T09:40:41Z",
    "story": "50aa375b13",
@@ -22877,67 +22871,73 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T19:01:39Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T18:57:12Z",
+   "t": "2026-12-19T19:07:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:57:30Z",
+   "t": "2026-12-19T19:07:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:57:46Z",
+   "t": "2026-12-19T19:08:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:58:03Z",
+   "t": "2026-12-19T19:08:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:58:19Z",
+   "t": "2026-12-19T19:08:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:58:35Z",
+   "t": "2026-12-19T19:08:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:58:52Z",
+   "t": "2026-12-19T19:09:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:59:08Z",
+   "t": "2026-12-19T19:09:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:59:24Z",
+   "t": "2026-12-19T19:09:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:59:41Z",
+   "t": "2026-12-19T19:09:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:59:57Z",
+   "t": "2026-12-19T19:10:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:00:14Z",
+   "t": "2026-12-19T19:10:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:00:31Z",
+   "t": "2026-12-19T19:10:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:00:47Z",
+   "t": "2026-12-19T19:11:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:01:04Z",
+   "t": "2026-12-19T19:11:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23273,7 +23273,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T19:01:23Z",
+ "main_next_at": "2026-12-19T19:11:40Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
