@@ -3351,7 +3351,9 @@
   "https://www.prothomalo.com/bangladesh/6iiyh6se0s": "2026-12-19T20:18:51Z",
   "https://www.prothomalo.com/bangladesh/yrkykn5nlj": "2026-12-19T20:18:51Z",
   "https://timestodaybd.com/details/কাগজের-মিল-থেকে-সরকারি-পাঠ্যবই-উদ্ধারের-ঘটনায়-গ্রেফতার-৬": "2026-12-19T20:18:55Z",
-  "https://www.npbnews.com/political-news/66536": "2026-12-19T20:18:56Z"
+  "https://www.npbnews.com/political-news/66536": "2026-12-19T20:18:56Z",
+  "https://timestodaybd.com/details/হেফাজত-আমিরকে-দেখতে-হাসপাতালে-এনসিপির-নেতারা": "2026-12-19T20:49:03Z",
+  "https://timestodaybd.com/details/রাজধানীতে-নিষিদ্ধ-যুবলীগ-নেতা-গ্রেফতার": "2026-12-19T20:49:03Z"
  },
  "candidates": {
   "680441542c": {
@@ -19778,7 +19780,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T20:33:09Z",
+   "wave_at": "2026-12-19T20:49:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20999,6 +21001,34 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "7ad81400a2": {
+   "id": "7ad81400a2",
+   "event": "রাজধানীতে নিষিদ্ধ যুবলীগ নেতা গ্রেফতার",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/রাজধানীতে-নিষিদ্ধ-যুবলীগ-নেতা-গ্রেফতার",
+     "title": "রাজধানীতে নিষিদ্ধ যুবলীগ নেতা গ্রেফতার",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/68f74844-5766-4b2e-8fd0-0fa5e45d4bdd-riy5Eo.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T20:49:10Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "34c98dd833",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21117,8 +21147,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-19",
-   "req": 38,
-   "tok": 172204,
+   "req": 39,
+   "tok": 175485,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21176,7 +21206,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-19T20:13:07Z",
+ "last_scan": "2026-12-19T20:43:15Z",
  "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
@@ -21250,24 +21280,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T10:12:55Z",
-   "story": "78a2d7dd33",
-   "what": "queued",
-   "why": "যশোরে আগুনে বাড়ি ও সম্পদ নষ্ট, কুষ্টিয়ায় ওয়ান শুটার গ্রেপ্তার | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-19T10:12:55Z",
-   "story": "4e40b44049",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা 8a2c8d6ad5, মিল 0.51): ত্রিভুজ প্রেম ও গণভোটের গণরায়ক নিয়ে রাজনৈতিক মন্তব্য"
-  },
-  {
-   "t": "2026-12-19T10:12:55Z",
-   "story": "4e40b44049",
-   "what": "needs_review",
-   "why": "ত্রিভুজ প্রেম ও গণভোটের গণরায়ক নিয়ে রাজনৈতিক মন্তব্য | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-19T10:12:55Z",
    "story": "db0c96d781",
@@ -22749,67 +22761,85 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T20:49:10Z",
+   "story": "7ad81400a2",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 34c98dd833, মিল 0.48): রাজধানীতে নিষিদ্ধ যুবলীগ নেতা গ্রেফতার"
+  },
+  {
+   "t": "2026-12-19T20:49:10Z",
+   "story": "7ad81400a2",
+   "what": "queued",
+   "why": "রাজধানীতে নিষিদ্ধ যুবলীগ নেতা গ্রেফতার | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-19T20:49:10Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T20:38:20Z",
+   "t": "2026-12-19T20:42:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:38:37Z",
+   "t": "2026-12-19T20:42:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:38:53Z",
+   "t": "2026-12-19T20:43:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:39:09Z",
+   "t": "2026-12-19T20:49:11Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T20:49:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:39:25Z",
+   "t": "2026-12-19T20:49:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:39:41Z",
+   "t": "2026-12-19T20:50:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:39:58Z",
+   "t": "2026-12-19T20:50:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:40:14Z",
+   "t": "2026-12-19T20:50:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:40:30Z",
+   "t": "2026-12-19T20:50:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:40:46Z",
+   "t": "2026-12-19T20:51:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:41:02Z",
+   "t": "2026-12-19T20:51:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:41:19Z",
+   "t": "2026-12-19T20:51:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:41:35Z",
+   "t": "2026-12-19T20:51:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:41:51Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T20:42:07Z",
+   "t": "2026-12-19T20:52:11Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22840,7 +22870,7 @@
   },
   "rumorscanner": {
    "homepage": true,
-   "retry_at": "2026-12-19T20:36:35Z"
+   "retry_at": "2026-12-20T20:49:08Z"
   },
   "khulnagazette": "https://khulnagazette.com/feed/"
  },
@@ -23144,7 +23174,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T20:43:10Z",
+ "main_next_at": "2026-12-19T20:59:11Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
@@ -23154,89 +23184,6 @@
   "expired": 1
  },
  "events": {
-  "f68face7fd": {
-   "tokens": [
-    "12",
-    "অভ",
-    "আট",
-    "ওয়",
-    "তর",
-    "বন",
-    "রত",
-    "রদল",
-    "রফ",
-    "সঙ"
-   ],
-   "headline": "যুক্তরাষ্ট্রফেরত বন্ধুর সঙ্গে ছাত্রাবাসে গিয়ে আট দিন জিম্মি, ১২ লাখ টাকা নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-16T20:25:50Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/crime/etcgg8xfw0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "b0af01b07e": {
-   "tokens": [
-    "ইকম",
-    "উদ",
-    "উপহ",
-    "কলক",
-    "জয়",
-    "পন",
-    "বস",
-    "মহ",
-    "শন"
-   ],
-   "headline": "কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন",
-   "region": "আন্তর্জাতিক",
-   "category": "আঞ্চলিক",
-   "created": "2026-12-16T20:25:50Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/gmvwaz13b4"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "63d473ddb8": {
-   "tokens": [
-    "অত",
-    "আহত",
-    "এসপ",
-    "ককট",
-    "মল",
-    "শর",
-    "সহ",
-    "য়তপ"
-   ],
-   "headline": "শরীয়তপুরে পুলিশের গাড়িতে হামলা-ককটেল নিক্ষেপ, অতিরিক্ত এসপিসহ আহত ৫",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-16T20:25:50Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3990836"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "a4d98a5688": {
-   "tokens": [
-    "ইসল",
-    "ওয়",
-    "বল",
-    "হয়"
-   ],
-   "headline": "মা-বাবাকে দানের টাকা দেওয়া যাবে কি, ইসলামে কী বলা হয়েছে",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-16T20:25:50Z",
-   "urls": [
-    "https://timestodaybd.com/details/মা-বাবাকে-দানের-টাকা-দেওয়া-যাবে-কি-ইসলামে-কী-বলা-হয়েছে"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "61297d5dd0": {
    "tokens": [],
    "headline": "বিদ্যুৎ বিভ্রাট",
@@ -33843,7 +33790,8 @@
    "category": "স্বাস্থ্য",
    "created": "2026-12-19T16:43:18Z",
    "urls": [
-    "https://www.npbnews.com/political-news/ncp/66525"
+    "https://www.npbnews.com/political-news/ncp/66525",
+    "https://timestodaybd.com/details/হেফাজত-আমিরকে-দেখতে-হাসপাতালে-এনসিপির-নেতারা"
    ],
    "updates": [],
    "status": "seen"
@@ -34201,6 +34149,22 @@
    "created": "2026-12-19T20:19:00Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/yrkykn5nlj"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "7ad81400a2": {
+   "tokens": [
+    "জধ",
+    "ফত",
+    "বল"
+   ],
+   "headline": "রাজধানীতে নিষিদ্ধ যুবলীগ নেতা গ্রেফতার",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-19T20:49:10Z",
+   "urls": [
+    "https://timestodaybd.com/details/রাজধানীতে-নিষিদ্ধ-যুবলীগ-নেতা-গ্রেফতার"
    ],
    "updates": [],
    "status": "seen"
