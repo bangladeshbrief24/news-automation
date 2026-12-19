@@ -21437,7 +21437,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_513.html",
    "n_sources": 1,
@@ -21487,7 +21488,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797641710/bb24/card-1797641710.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153526069085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122133047606692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133047606692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122139382832883930"
    },
    "ig": {
     "main": "ok"
@@ -23536,7 +23538,7 @@
    "day": "2026-12-19",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-19T01:49:05Z"
+   "cool_until": "2026-12-19T01:56:55Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -23570,8 +23572,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-19",
-   "req": 17,
-   "tok": 23072,
+   "req": 18,
+   "tok": 24428,
    "cool_until": null
   },
   "cohere-command": {
@@ -23582,7 +23584,7 @@
   }
  },
  "last_scan": "2026-12-19T01:38:40Z",
- "last_global_post": "2026-12-19T01:45:41Z",
+ "last_global_post": "2026-12-19T01:52:07Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -23655,18 +23657,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-18T16:05:52Z",
-   "story": "14ddafbf02",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 2f1624c3d6, মিল 0.42): ইউনিয়ন পরিষদ নির্বাচন স্থগিত"
-  },
-  {
-   "t": "2026-12-18T16:05:52Z",
-   "story": "14ddafbf02",
-   "what": "queued",
-   "why": "ইউনিয়ন পরিষদ নির্বাচন স্থগিত | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-18T16:05:52Z",
    "story": "6b9b3bee86",
@@ -25154,6 +25144,18 @@
    "story": "e7674c3248",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_513.html"
+  },
+  {
+   "t": "2026-12-19T01:51:56Z",
+   "story": "e7674c3248",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-19T01:52:06Z",
+   "story": "e7674c3248",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_513.html"
   }
  ],
  "errors": [
@@ -25526,7 +25528,8 @@
    "রাজধানীতে সাবেক জ্যেষ্ঠ সচিব আবু আলম শহীদ খান আটক",
    "ময়মনসিংহে ১৪ দিন পর রান্নাঘরের গর্তে শিশু উদ্ধার",
    "ঢাকায় ইনকিলাব মঞ্চের আহ্বায়ক হাদির হত্যার তদন্ত এখনও শেষ হয়নি",
-   "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা"
+   "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা",
+   "রূপসায় হাত ও পায়ের কব্জি বিচ্ছিন্ন যুবক উদ্ধার"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -25550,19 +25553,15 @@
    "sid": "e7674c3248",
    "headline": "রূপসায় হাত ও পায়ের কব্জি বিচ্ছিন্ন যুবক উদ্ধার",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_513.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-19T00:55:33Z",
-   "last_at": "2026-12-19T01:45:41Z",
+   "last_at": "2026-12-19T01:52:07Z",
    "status": "queued",
    "error": ""
   },
@@ -25655,7 +25654,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-19T01:51:48Z",
+ "regional_next_at": "2026-12-19T01:59:42Z",
  "regional_stats": {
   "done": 64,
   "failed": 1,
