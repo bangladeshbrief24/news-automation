@@ -17798,7 +17798,7 @@
     }
    ],
    "created": "2026-12-18T20:06:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17824,7 +17824,7 @@
     }
    ],
    "created": "2026-12-18T20:06:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22808,7 +22808,7 @@
    "event_ref": "30375b442c",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-19T11:49:21Z",
+   "wave_at": "2026-12-19T11:59:32Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23146,12 +23146,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T04:10:13Z",
-   "story": "92e406ec48",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা c193fa7455, মিল 0.39): রেসের কবুতর কুমিল্লা শহরে উড়ে এল"
-  },
   {
    "t": "2026-12-19T04:10:13Z",
    "story": "92e406ec48",
@@ -24645,67 +24639,73 @@
    "story": "b8b81adcfc",
    "what": "মেইন পেজের পালা",
    "why": "৪৬ বছর পর সোনিয়া গান্ধীর বিরুদ্ধে মামলা দায়ের ও তদন্তের নির্দেশ → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T11:59:32Z",
+   "story": "b8b81adcfc",
+   "what": "মেইন পেজের পালা",
+   "why": "৪৬ বছর পর সোনিয়া গান্ধীর বিরুদ্ধে মামলা দায়ের ও তদন্তের নির্দেশ → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T11:53:54Z",
+   "t": "2026-12-19T12:03:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:54:10Z",
+   "t": "2026-12-19T12:03:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:54:26Z",
+   "t": "2026-12-19T12:03:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:54:42Z",
+   "t": "2026-12-19T12:04:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:54:58Z",
+   "t": "2026-12-19T12:04:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:55:14Z",
+   "t": "2026-12-19T12:04:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:55:30Z",
+   "t": "2026-12-19T12:04:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:55:46Z",
+   "t": "2026-12-19T12:05:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:56:02Z",
+   "t": "2026-12-19T12:05:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:56:18Z",
+   "t": "2026-12-19T12:05:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:56:34Z",
+   "t": "2026-12-19T12:05:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:56:50Z",
+   "t": "2026-12-19T12:06:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:57:06Z",
+   "t": "2026-12-19T12:06:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:57:22Z",
+   "t": "2026-12-19T12:06:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:57:38Z",
+   "t": "2026-12-19T12:07:00Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25041,7 +25041,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T11:59:21Z",
+ "main_next_at": "2026-12-19T12:09:32Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
