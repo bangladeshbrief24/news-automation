@@ -3343,7 +3343,10 @@
   "https://www.prothomalo.com/bangladesh/xsz6e345oy": "2026-12-19T19:13:04Z",
   "https://www.prothomalo.com/video/bangladesh/jpuh3gbm0m": "2026-12-19T19:13:04Z",
   "https://bangla.thedailystar.net/news/bangladesh/news-3991591": "2026-12-19T19:13:07Z",
-  "https://timestodaybd.com/details/আজহারীর-মাহফিলে-মোবাইল-স্বর্ণালংকার-চুরি-নারীসহ-আটক-৯": "2026-12-19T19:15:09Z"
+  "https://timestodaybd.com/details/আজহারীর-মাহফিলে-মোবাইল-স্বর্ণালংকার-চুরি-নারীসহ-আটক-৯": "2026-12-19T19:15:09Z",
+  "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu": "2026-12-19T19:43:54Z",
+  "https://www.prothomalo.com/bangladesh/7q086kwmt4": "2026-12-19T19:43:54Z",
+  "https://timestodaybd.com/details/মাদকের-টাকার-জন্য-ঘরে-ভাঙচুর-বাবার-অভিযোগে-ছেলের-কারাদণ্ড": "2026-12-19T19:44:03Z"
  },
  "candidates": {
   "680441542c": {
@@ -19914,7 +19917,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T19:32:13Z",
+   "wave_at": "2026-12-19T19:42:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20969,6 +20972,84 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "5cdedc81aa": {
+   "id": "5cdedc81aa",
+   "event": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu",
+     "title": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/bcombxkf/WhatsApp-Image-2026-12-20-at-12.00.07-AM.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T19:44:09Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "7bc91bfeeb": {
+   "id": "7bc91bfeeb",
+   "event": "ছয় দিনে প্রায় ৯০ কোটি বার্তা আদান–প্রদান, ‘টু স্ট্রেঞ্জার্সে’র নেপথ্যে কারা",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/7q086kwmt4",
+     "title": "ছয় দিনে প্রায় ৯০ কোটি বার্তা আদান–প্রদান, ‘টু স্ট্রেঞ্জার্সে’র নেপথ্যে কারা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/zf5j8guc/Capture.PNG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T19:44:09Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "8a173637f3": {
+   "id": "8a173637f3",
+   "event": "মাদকের টাকার জন্য ঘরে ভাঙচুর, বাবার অভিযোগে ছেলের কারাদণ্ড",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/মাদকের-টাকার-জন্য-ঘরে-ভাঙচুর-বাবার-অভিযোগে-ছেলের-কারাদণ্ড",
+     "title": "মাদকের টাকার জন্য ঘরে ভাঙচুর, বাবার অভিযোগে ছেলের কারাদণ্ড",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4b0b7a89-2240-45d9-9d1a-2be5b4667146-P1ogH8.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T19:44:09Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21087,8 +21168,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-19",
-   "req": 36,
-   "tok": 164940,
+   "req": 37,
+   "tok": 168462,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21146,7 +21227,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-19T19:13:01Z",
+ "last_scan": "2026-12-19T19:43:02Z",
  "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
@@ -21220,30 +21301,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "7fa372c904",
-   "what": "queued",
-   "why": "সামরিক বাহিনীকে মুক্তিযুদ্ধের ইতিহাস ও চেতনার প্রতি দায়বদ্ধ থাকতে হবে | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "bd765dd974",
-   "what": "queued",
-   "why": "শাহজালাল মাজারে দানের টাকা সরানোর চেষ্টা, আটক ৩ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "4757ef5bd5",
-   "what": "queued",
-   "why": "স্বাধীনতা রক্ষায় ঐক্যবদ্ধ থাকবে জনগণ: স্পিকার | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "5ed59db684",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা a2ac018ae3, মিল 0.48): আইনবহির্ভূত কর্মকাণ্ডের বিরুদ্ধে কঠোর অবস্থানে পুলিশ: আইজিপি"
-  },
   {
    "t": "2026-12-19T09:40:41Z",
    "story": "5ed59db684",
@@ -22719,67 +22776,91 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T19:42:28Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T19:44:09Z",
+   "story": "5cdedc81aa",
+   "what": "queued",
+   "why": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-19T19:44:09Z",
+   "story": "7bc91bfeeb",
+   "what": "queued",
+   "why": "ছয় দিনে প্রায় ৯০ কোটি বার্তা আদান–প্রদান, ‘টু স্ট্রেঞ্জার্সে’র নেপথ্যে কারা | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-19T19:44:09Z",
+   "story": "8a173637f3",
+   "what": "queued",
+   "why": "মাদকের টাকার জন্য ঘরে ভাঙচুর, বাবার অভিযোগে ছেলের কারাদণ্ড | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T19:37:12Z",
+   "t": "2026-12-19T19:47:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:37:28Z",
+   "t": "2026-12-19T19:48:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:37:44Z",
+   "t": "2026-12-19T19:48:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:38:01Z",
+   "t": "2026-12-19T19:48:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:38:17Z",
+   "t": "2026-12-19T19:48:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:38:34Z",
+   "t": "2026-12-19T19:49:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:38:50Z",
+   "t": "2026-12-19T19:49:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:39:06Z",
+   "t": "2026-12-19T19:49:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:39:22Z",
+   "t": "2026-12-19T19:49:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:39:40Z",
+   "t": "2026-12-19T19:50:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:39:56Z",
+   "t": "2026-12-19T19:50:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:40:13Z",
+   "t": "2026-12-19T19:50:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:40:29Z",
+   "t": "2026-12-19T19:51:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:40:46Z",
+   "t": "2026-12-19T19:51:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:41:03Z",
+   "t": "2026-12-19T19:51:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22812,8 +22893,7 @@
    "homepage": true,
    "retry_at": "2026-12-19T20:36:35Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/",
-  "purbanchal": "https://purbanchal.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -23115,7 +23195,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T19:42:14Z",
+ "main_next_at": "2026-12-19T19:52:29Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
@@ -34200,6 +34280,58 @@
    "created": "2026-12-19T19:15:14Z",
    "urls": [
     "https://timestodaybd.com/details/আজহারীর-মাহফিলে-মোবাইল-স্বর্ণালংকার-চুরি-নারীসহ-আটক-৯"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "5cdedc81aa": {
+   "tokens": [
+    "23ট",
+    "হচ"
+   ],
+   "headline": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-19T19:44:09Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "7bc91bfeeb": {
+   "tokens": [
+    "90",
+    "আদ",
+    "ছয়",
+    "পথ",
+    "রদ"
+   ],
+   "headline": "ছয় দিনে প্রায় ৯০ কোটি বার্তা আদান–প্রদান, ‘টু স্ট্রেঞ্জার্সে’র নেপথ্যে কারা",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-19T19:44:09Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/7q086kwmt4"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "8a173637f3": {
+   "tokens": [
+    "অভ",
+    "ঘর",
+    "ঙচ",
+    "জন",
+    "দক",
+    "দণ"
+   ],
+   "headline": "মাদকের টাকার জন্য ঘরে ভাঙচুর, বাবার অভিযোগে ছেলের কারাদণ্ড",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-19T19:44:09Z",
+   "urls": [
+    "https://timestodaybd.com/details/মাদকের-টাকার-জন্য-ঘরে-ভাঙচুর-বাবার-অভিযোগে-ছেলের-কারাদণ্ড"
    ],
    "updates": [],
    "status": "seen"
