@@ -19386,7 +19386,7 @@
     }
    ],
    "created": "2026-12-18T16:35:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2
@@ -22038,10 +22038,19 @@
     }
    ],
    "created": "2026-12-19T03:09:12Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-19T08:34:43Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-19T08:35:08Z",
+   "review_msg": 1971,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "bb51c8edcb": {
    "id": "bb51c8edcb",
@@ -23622,10 +23631,19 @@
     }
    ],
    "created": "2026-12-19T07:40:02Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-19T08:33:14Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-19T08:33:39Z",
+   "review_msg": 1970,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "6ad02250cb": {
    "id": "6ad02250cb",
@@ -23643,7 +23661,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/district/l0hbmp133l",
      "title": "‘মৃত হলেও যেন শেষবারের মতো বাবাকে দেখতে পারি’, অপহৃত বিএনপি নেতার ছেলের আকুতি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/zqklyvjr/bd955ae7-08e9-45ca-a09c-916fcab2f5df.jfif",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2Fzqklyvjr%2Fbd955ae7-08e9-45ca-a09c-916fcab2f5df.jfif?rect=0%2C318%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -23651,7 +23669,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-19T08:36:11Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "12474b76e7": {
    "id": "12474b76e7",
@@ -23930,7 +23954,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_236.html",
    "n_sources": 1,
@@ -23983,7 +24008,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797668628/bb24/card-1797668628.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153553489085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122133071570692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133071570692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122139403346883930"
    },
    "ig": {
     "main": "ok"
@@ -24199,7 +24225,7 @@
    "day": "2026-12-19",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-19T08:34:31Z"
+   "cool_until": "2026-12-19T08:43:20Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24215,8 +24241,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-19",
-   "req": 13,
-   "tok": 54342,
+   "req": 14,
+   "tok": 59782,
    "cool_until": "2026-12-19T08:04:16Z"
   },
   "cloudflare-llama70b": {
@@ -24233,8 +24259,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-19",
-   "req": 31,
-   "tok": 42066,
+   "req": 32,
+   "tok": 43425,
    "cool_until": null
   },
   "cohere-command": {
@@ -24245,7 +24271,7 @@
   }
  },
  "last_scan": "2026-12-19T08:09:56Z",
- "last_global_post": "2026-12-19T08:29:47Z",
+ "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24318,48 +24344,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T01:53:48Z",
-   "story": "6cefca2459",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে (১০ শব্দ হলেও শেষ পদ নিয়ম অনুযায়ী নয়) এবং খসড়ায় এমন কিছু তথ্য ও মূল্যায়ন যোগ করা হয়েছে যা মূল সূত্রে ছিল না (যেমন শেষ অনুচ্ছেদের শেষের অংশ)।"
-  },
-  {
-   "t": "2026-12-19T01:54:50Z",
-   "story": "7d9cc0eed8",
-   "what": "মেইন পেজের পালা",
-   "why": "জানা গেল বরকে থাপ্পড় মারতে চাওয়া সেই নারীর পরিচয় → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T01:54:54Z",
-   "story": "7d9cc0eed8",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে কপির নিয়ম বা ৭-১১ শব্দ ও ক্রিয়ার নিয়ম লঙ্ঘিত হয়েছে এবং খসড়ায় অতিরিক্ত শব্দ যোগ করা হয়েছে।"
-  },
-  {
-   "t": "2026-12-19T01:54:56Z",
-   "story": "7d9cc0eed8",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে হতে হবে এবং ক্রিয়ার সঠিক পদ ব্যবহার করতে হবে। এছাড়া সূত্রের তথ্যের বাইরে খসড়ায় কিছু বাড়তি বাক্য যোগ করা হয়েছে।"
-  },
-  {
-   "t": "2026-12-19T01:54:56Z",
-   "story": "7d9cc0eed8",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে হতে হবে এবং ক্রিয়ার সঠিক পদ ব্যবহার করতে হবে। এছাড়া সূত্রের তথ্যের বাইরে খসড়ায় কিছু বাড়তি বাক্য যোগ করা হয়েছে।"
-  },
-  {
-   "t": "2026-12-19T01:55:58Z",
-   "story": "f6040f33bd",
-   "what": "মেইন পেজের পালা",
-   "why": "প্রথম আলোতে হামলা মামলার বিচার এক বছরেও না হওয়ার বিষয়ে প্রতিবেদন প্রকাশিত হয়েছে। → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T01:56:02Z",
-   "story": "f6040f33bd",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবেদনশীল রাজনৈতিক সংঘর্ষ বা রাজনৈতিক বিতর্ক সংক্রান্ত খবর স্বয়ংক্রিয়ভাবে ছাপা যাবে না (sensitive=true নিয়ম অনুযায়ী রাজনৈতিক বিশৃঙ্খলা, হামলা ও সরকারের দায় নিয়ে মতামত মূলক প্রতিবেদন)।"
-  },
   {
    "t": "2026-12-19T01:56:03Z",
    "story": "f6040f33bd",
@@ -25817,13 +25801,51 @@
    "story": "bafd6372b9",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_236.html"
+  },
+  {
+   "t": "2026-12-19T08:33:14Z",
+   "story": "9c1085460b",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় রবীন্দ্রনাথের গ্রাফিতিতে তৃতীয়বার কালি লেপন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T08:33:39Z",
+   "story": "9c1085460b",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-19T08:34:43Z",
+   "story": "4a2dd38db7",
+   "what": "মেইন পেজের পালা",
+   "why": "দেশের সার্বভৌমত্বের হুমকি কেএনএফ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T08:35:08Z",
+   "story": "4a2dd38db7",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-19T08:36:11Z",
+   "story": "6ad02250cb",
+   "what": "মেইন পেজের পালা",
+   "why": "অপহৃত বিএনপি নেতার ছেলের আকুতি → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T08:38:21Z",
+   "story": "bafd6372b9",
+   "what": "ছবি-যাচাই",
+   "why": "প্রতিদিনের খুলনা: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-19T08:38:35Z",
+   "story": "bafd6372b9",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_236.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T07:06:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T07:07:04Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25879,6 +25901,10 @@
   {
    "t": "2026-12-19T08:14:18Z",
    "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2026-12-19T08:36:59Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
  "source_feeds": {
@@ -25915,7 +25941,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-19T05:06:33Z",
+  "llm": "2026-12-19T08:36:59Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -26136,7 +26162,6 @@
    "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা"
   ],
   "bangladeshbrief": [
-   "বালাগঞ্জে ওয়াজ মাহফিলে হুড়োহুড়ি ফলে পদদলিত দুই মুসলিমের মৃত্যু",
    "জাতীয় গলিতে কাপড় বিক্রেতা ইয়াছিনের রক্তাক্ত দেহ পাওয়া",
    "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট",
    "জাতীয় এলাকার মাদ্রাসায় শিশু ধর্ষণের অভিযোগে শিক্ষক আটক",
@@ -26195,7 +26220,8 @@
    "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে বেগম খালেদা জিয়ার ম্যুরাল উন্মোচন",
    "যুক্তরাষ্ট্রে প্রথম মুসলিম সিনেটর হিসেবে কোরআন হাতে শপথ",
    "মুজিবনগরে অনলাইন জুয়ার এজেন্ট লিপু গ্রেপ্তার",
-   "লিসবনে রোনালদো জুডিট সুসার মৃত্যুর শোক প্রকাশে শোকসন্তপ্ত"
+   "লিসবনে রোনালদো জুডিট সুসার মৃত্যুর শোক প্রকাশে শোকসন্তপ্ত",
+   "খুলনায় সোহেলকে অবমূল্যায়ন নিয়ে নয়নের রাজনৈতিক আক্ষেপ"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26212,7 +26238,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T08:33:12Z",
+ "main_next_at": "2026-12-19T08:47:00Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [
   {
@@ -26220,24 +26246,20 @@
    "sid": "bafd6372b9",
    "headline": "খুলনায় সোহেলকে অবমূল্যায়ন নিয়ে নয়নের রাজনৈতিক আক্ষেপ",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_236.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-19T08:24:13Z",
-   "last_at": "2026-12-19T08:29:47Z",
+   "last_at": "2026-12-19T08:38:36Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-19T08:38:06Z",
+ "regional_next_at": "2026-12-19T08:44:20Z",
  "regional_stats": {
   "done": 70,
   "failed": 1,
