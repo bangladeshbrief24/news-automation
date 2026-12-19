@@ -5232,58 +5232,6 @@
   }
  },
  "stories": {
-  "ce991a1d06": {
-   "id": "ce991a1d06",
-   "event": "ক্যাসিনো সংক্রান্ত খবর",
-   "region": "খুলনা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 2,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/508803/",
-     "title": "Casino Online en España: Mi Análisis Práctico para 2024",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T23:28:47Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "ce83801895": {
-   "id": "ce83801895",
-   "event": "টিকটককে ২ বিলিয়ন ডলার জরিমানা",
-   "region": "আন্তর্জাতিক",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/শিশুদের-আসক্ত-করায়-টিকটককে-টিকটককে-২-বিলিয়ন-ডলার-জরিমানা-ইইউর",
-     "title": "শিশুদের আসক্ত করায় টিকটককে ২ বিলিয়ন ডলার জরিমানা ইইউর",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/bab058c5-0af9-4e18-beb2-97f7c6486786-lfYnsL.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T23:28:47Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "56cb5d391b": {
    "id": "56cb5d391b",
    "event": "বৈদেশিক মুদ্রার রিজার্ভ ৩৪ বিলিয়ন ডলার ছাড়িয়েছে",
@@ -19417,7 +19365,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T23:21:39Z",
+   "wave_at": "2026-12-19T23:31:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21028,12 +20976,6 @@
   {
    "t": "2026-12-19T10:40:39Z",
    "story": "170774e90a",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা a4e43f5174, মিল 0.42): মধ্যরাতে আটক নিষিদ্ধ ছাত্রলীগ নেতাকে ছাড়াতে থানায় বান্ধবী, বিতর্কিত সাংবাদিককে চাকরিচ্যুত করল দ্য নিউজ"
-  },
-  {
-   "t": "2026-12-19T10:40:39Z",
-   "story": "170774e90a",
    "what": "needs_review",
    "why": "মধ্যরাতে আটক নিষিদ্ধ ছাত্রলীগ নেতাকে ছাড়াতে থানায় বান্ধবী, বিতর্কিত সাংবাদিককে চাকরিচ্যুত করল দ্য নিউজ | সূত্র 1 | স্কোর 7"
   },
@@ -22524,67 +22466,73 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T23:31:40Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T23:20:01Z",
+   "t": "2026-12-19T23:30:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:20:17Z",
+   "t": "2026-12-19T23:30:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:20:34Z",
+   "t": "2026-12-19T23:30:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:20:50Z",
+   "t": "2026-12-19T23:31:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:21:06Z",
+   "t": "2026-12-19T23:31:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:21:23Z",
+   "t": "2026-12-19T23:31:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:21:39Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T23:21:40Z",
+   "t": "2026-12-19T23:31:41Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:21:56Z",
+   "t": "2026-12-19T23:31:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:22:13Z",
+   "t": "2026-12-19T23:32:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:22:29Z",
+   "t": "2026-12-19T23:32:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:22:46Z",
+   "t": "2026-12-19T23:32:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:23:02Z",
+   "t": "2026-12-19T23:33:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:23:20Z",
+   "t": "2026-12-19T23:33:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:23:36Z",
+   "t": "2026-12-19T23:33:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T23:33:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22920,7 +22868,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T23:31:40Z",
+ "main_next_at": "2026-12-19T23:41:41Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
