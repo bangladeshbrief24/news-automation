@@ -3339,7 +3339,11 @@
   "https://timestodaybd.com/details/ভারতে-পলাতক-কার্যক্রম-নিষিদ্ধ-আলীগ-নেতাদের-মন্তব্য-হাস্যকর": "2026-12-19T18:12:50Z",
   "https://www.prothomalo.com/bangladesh/district/eax52vnaz6": "2026-12-19T18:42:51Z",
   "https://www.prothomalo.com/world/middle-east/i895co73iq": "2026-12-19T18:42:51Z",
-  "https://www.prothomalo.com/photo/bangladesh/kip5oih1aw": "2026-12-19T18:42:51Z"
+  "https://www.prothomalo.com/photo/bangladesh/kip5oih1aw": "2026-12-19T18:42:51Z",
+  "https://www.prothomalo.com/bangladesh/xsz6e345oy": "2026-12-19T19:13:04Z",
+  "https://www.prothomalo.com/video/bangladesh/jpuh3gbm0m": "2026-12-19T19:13:04Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3991591": "2026-12-19T19:13:07Z",
+  "https://timestodaybd.com/details/আজহারীর-মাহফিলে-মোবাইল-স্বর্ণালংকার-চুরি-নারীসহ-আটক-৯": "2026-12-19T19:15:09Z"
  },
  "candidates": {
   "680441542c": {
@@ -20180,7 +20184,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T19:01:39Z",
+   "wave_at": "2026-12-19T19:11:53Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21127,6 +21131,114 @@
    "n_sources": 1,
    "event_ref": "1baa5381a8",
    "event_link": "update"
+  },
+  "d0a2c9bcad": {
+   "id": "d0a2c9bcad",
+   "event": "সরকার সহিংসতা মোকাবিলার সিদ্ধান্ত",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/xsz6e345oy",
+     "title": "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/9ofkijox/madaripurdh069920261219img9860.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T19:15:14Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "328fdd0dfd": {
+   "id": "328fdd0dfd",
+   "event": "হামলার এক বছর পর পোড়া ভবনে শিল্প প্রদর্শনী ‘আলো: ২’",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/video/bangladesh/jpuh3gbm0m",
+     "title": "হামলার এক বছর পর পোড়া ভবনে শিল্প প্রদর্শনী ‘আলো: ২’",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/l2omr133/Prothom-aloAlo-2.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T19:15:14Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "d8866bae8d",
+   "event_link": "related"
+  },
+  "18ad88a348": {
+   "id": "18ad88a348",
+   "event": "গোপালগঞ্জে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন",
+   "region": "জাতীয়",
+   "category": "আঞ্চলিক",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3991591",
+     "title": "গোপালগঞ্জ হয়ে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T19:15:14Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "d4d2bd80b8",
+   "event_link": "related"
+  },
+  "2e88cc1560": {
+   "id": "2e88cc1560",
+   "event": "আজহারীর মাহফিলে মোবাইল-স্বর্ণালংকার চুরি, নারীসহ আটক ৯",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/আজহারীর-মাহফিলে-মোবাইল-স্বর্ণালংকার-চুরি-নারীসহ-আটক-৯",
+     "title": "আজহারীর মাহফিলে মোবাইল-স্বর্ণালংকার চুরি, নারীসহ আটক ৯",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/27e297ba-e8d7-4389-bc7f-efdb5ebc90bb-u4lTNC.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T19:15:14Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21245,8 +21357,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-19",
-   "req": 35,
-   "tok": 161139,
+   "req": 36,
+   "tok": 164940,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21304,7 +21416,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-19T18:42:48Z",
+ "last_scan": "2026-12-19T19:13:01Z",
  "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
@@ -21378,48 +21490,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "50aa375b13",
-   "what": "queued",
-   "why": "সিডনিতে বাংলাদেশি দন্তচিকিৎসকের সাফল্য | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "e48df9c6ad",
-   "what": "queued",
-   "why": "স্বাস্থ্য অধিদপ্তরের নবম গ্রেডের চাকরির পরীক্ষা ১২ জানুয়ারি | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "be980669dc",
-   "what": "queued",
-   "why": "এআই কি বন্যার আগেই কৃষককে সতর্ক করতে পারে | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "161da92f8d",
-   "what": "queued",
-   "why": "হাটজুড়ে গরুর সমাহার | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "cab45dd864",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 5839f87ea8, মিল 0.53): ফ্যাসিবাদী শাসনামলে বিচার বিভাগসহ রাষ্ট্রের সব প্রতিষ্ঠান ধ্বংস করা হয়েছে: প্রধানমন্ত্রী"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "cab45dd864",
-   "what": "queued",
-   "why": "ফ্যাসিবাদী শাসনামলে বিচার বিভাগসহ রাষ্ট্রের সব প্রতিষ্ঠান ধ্বংস করা হয়েছে: প্রধানমন্ত্রী | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-19T09:40:41Z",
-   "story": "012c865526",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 9561998d11, মিল 0.44): ৪ মাসেও ঘাটে ফেরেনি মেরামতের জন্য নেওয়া ২ ফেরি"
-  },
   {
    "t": "2026-12-19T09:40:41Z",
    "story": "012c865526",
@@ -22877,67 +22947,109 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T19:11:53Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T19:15:14Z",
+   "story": "d0a2c9bcad",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা fe22748199, মিল 0.64): সরকার সহিংসতা মোকাবিলার সিদ্ধান্ত"
+  },
+  {
+   "t": "2026-12-19T19:15:14Z",
+   "story": "328fdd0dfd",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা d8866bae8d, মিল 0.49): হামলার এক বছর পর পোড়া ভবনে শিল্প প্রদর্শনী ‘আলো: ২’"
+  },
+  {
+   "t": "2026-12-19T19:15:14Z",
+   "story": "328fdd0dfd",
+   "what": "queued",
+   "why": "হামলার এক বছর পর পোড়া ভবনে শিল্প প্রদর্শনী ‘আলো: ২’ | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-19T19:15:14Z",
+   "story": "18ad88a348",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা d4d2bd80b8, মিল 0.39): গোপালগঞ্জে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন"
+  },
+  {
+   "t": "2026-12-19T19:15:14Z",
+   "story": "18ad88a348",
+   "what": "queued",
+   "why": "গোপালগঞ্জে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-19T19:15:14Z",
+   "story": "2e88cc1560",
+   "what": "queued",
+   "why": "আজহারীর মাহফিলে মোবাইল-স্বর্ণালংকার চুরি, নারীসহ আটক ৯ | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T19:07:27Z",
+   "t": "2026-12-19T19:17:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:07:44Z",
+   "t": "2026-12-19T19:18:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:08:01Z",
+   "t": "2026-12-19T19:18:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:08:18Z",
+   "t": "2026-12-19T19:18:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:08:34Z",
+   "t": "2026-12-19T19:18:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:08:50Z",
+   "t": "2026-12-19T19:19:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:09:06Z",
+   "t": "2026-12-19T19:19:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:09:23Z",
+   "t": "2026-12-19T19:19:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:09:39Z",
+   "t": "2026-12-19T19:19:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:09:55Z",
+   "t": "2026-12-19T19:20:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:10:12Z",
+   "t": "2026-12-19T19:20:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:10:28Z",
+   "t": "2026-12-19T19:20:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:10:45Z",
+   "t": "2026-12-19T19:21:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:11:02Z",
+   "t": "2026-12-19T19:21:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T19:11:18Z",
+   "t": "2026-12-19T19:21:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23273,7 +23385,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T19:11:40Z",
+ "main_next_at": "2026-12-19T19:21:54Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
@@ -23283,41 +23395,6 @@
   "expired": 1
  },
  "events": {
-  "3bacaa57c7": {
-   "tokens": [
-    "অট",
-    "কশ",
-    "লর",
-    "হত"
-   ],
-   "headline": "লরিচাপায় অটোরিকশার ৩ যাত্রী নিহত",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-16T18:56:21Z",
-   "urls": [
-    "https://www.dhakapost.com/country/505908",
-    "https://timestodaybd.com/details/ব্রাহ্মণবাড়িয়ায়-লরি-অটোরিকশা-সংঘর্ষে-নিহত-৩-আহত-৪",
-    "https://www.prothomalo.com/bangladesh/district/tyryiywer9"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "80dd8d1759": {
-   "tokens": [
-    "ওত",
-    "নমন",
-    "রধ"
-   ],
-   "headline": "২ মিনিটের ভিডিওতে প্রধানমন্ত্রীর সাথে সাক্ষাতের সুযোগ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-16T18:56:21Z",
-   "urls": [
-    "https://timestodaybd.com/details/২-মিনিটের-ভিডিওতেই-মিলতে-পারে-প্রধানমন্ত্রীর-সাথে-সাক্ষাতের-সুযোগ-আবেদন-যেভাবে"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "64a0168155": {
    "tokens": [
     "নদণ",
@@ -25475,7 +25552,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-17T10:21:54Z",
    "urls": [
-    "https://www.prothomalo.com/politics/d45muttvt5"
+    "https://www.prothomalo.com/politics/d45muttvt5",
+    "https://www.prothomalo.com/bangladesh/xsz6e345oy"
    ],
    "updates": [],
    "status": "seen"
@@ -34336,6 +34414,62 @@
    "created": "2026-12-19T18:43:10Z",
    "urls": [
     "https://www.prothomalo.com/photo/bangladesh/kip5oih1aw"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "328fdd0dfd": {
+   "tokens": [
+    "আল",
+    "বছ",
+    "ভবন",
+    "মল",
+    "রদ",
+    "শন"
+   ],
+   "headline": "হামলার এক বছর পর পোড়া ভবনে শিল্প প্রদর্শনী ‘আলো: ২’",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-19T19:15:14Z",
+   "urls": [
+    "https://www.prothomalo.com/video/bangladesh/jpuh3gbm0m"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "18ad88a348": {
+   "tokens": [
+    "11",
+    "চল",
+    "পদ",
+    "বন",
+    "লগঞ"
+   ],
+   "headline": "গোপালগঞ্জে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন",
+   "region": "জাতীয়",
+   "category": "আঞ্চলিক",
+   "created": "2026-12-19T19:15:14Z",
+   "urls": [
+    "https://bangla.thedailystar.net/news/bangladesh/news-3991591"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "2e88cc1560": {
+   "tokens": [
+    "আজহ",
+    "আটক",
+    "ইল",
+    "বর",
+    "সহ",
+    "হফ"
+   ],
+   "headline": "আজহারীর মাহফিলে মোবাইল-স্বর্ণালংকার চুরি, নারীসহ আটক ৯",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-19T19:15:14Z",
+   "urls": [
+    "https://timestodaybd.com/details/আজহারীর-মাহফিলে-মোবাইল-স্বর্ণালংকার-চুরি-নারীসহ-আটক-৯"
    ],
    "updates": [],
    "status": "seen"
