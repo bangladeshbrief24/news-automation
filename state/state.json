@@ -5141,168 +5141,6 @@
   }
  },
  "stories": {
-  "6aca4a3e1b": {
-   "id": "6aca4a3e1b",
-   "event": "খুলনা বিভাগে বিভিন্ন ঘটনা",
-   "region": "খুলনা বিভাগ",
-   "category": "অন্যান্য",
-   "business": true,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/508714/",
-     "title": "৫ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫০ মিলিয়ন ডলারে নিতে চায় দুই দেশ: পররাষ্ট্র প্রতিমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T13:24:11Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "e6a14430e9": {
-   "id": "e6a14430e9",
-   "event": "প্রথম আলোর বিভিন্ন খবর",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/technology/artificial-intelligence/86db3mtkk8",
-     "title": "সাইবার হামলা ঠেকাতে জেমিনাই টাইটানিয়াম এআই মডেল আনল গুগল, তবে...",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/srijn9vo/Gemini-Titanium.Google.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T13:24:11Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "2864b68a61": {
-   "id": "2864b68a61",
-   "event": "দ্য ডেইলি স্টার বাংলার খবর",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3991016",
-     "title": "সংসদের সাউন্ড সিস্টেম স্থাপনে অনিয়ম, গণপূর্তের ৩ প্রকৌশলীসহ ৫ জনের বিরুদ্ধে মামলা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T13:24:11Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "38859279d7": {
-   "id": "38859279d7",
-   "event": "শিক্ষা বিষয়ক তথ্য সংশোধনের সুযোগ",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/education/506079",
-     "title": "পাঠ্যবইয়ের ভুল জানাতে পারবেন যে কেউ, যুক্ত হলো ই-মেইল ঠিকানা ২০২৭ শিক্ষাবর্ষে বিভিন্ন শ্রেণির পাঠ্যবইয়ে ভুলত্রুটি, তথ্যগত অসংগতি কিংবা বিষয়বস্তু সংশোধনের প্রস্তাব সরাসরি জানানোর সুযোগ চালু করেছে জাতীয় শিক্ষাক্রম ও...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T13:24:11Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "340f37372e": {
-   "id": "340f37372e",
-   "event": "টাইমস টুডের রাজনৈতিক খবর",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/জমি-দখলে-বাধা-দেওয়ায়-ভূমি-অফিসে-আগুন-দেওয়ার-হুমকি-বিএনপি-নেতার",
-     "title": "জমি দখলে বাধা দেওয়ায় ভূমি অফিসে আগুন দেওয়ার হুমকি বিএনপি নেতার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a037d226-d5a4-4c50-9c86-7d1aec852310-FVrusO.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T13:24:11Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "6f741224ce",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "draft": {
-    "headline": "মুন্সীরহাটে বিএনপি নেতার ভূমি অফিসে হুমকি, তালা না খুললে আগুন দেবেন",
-    "highlights": [
-     "মুন্সীরহাটে",
-     "হুমকি"
-    ],
-    "paragraphs": [
-     "১৭ ডিসেম্বর (বৃহস্পতিবার) দুপুরে কুমিল্লা জেলার চৌদ্দগ্রাম উপজেলার মুন্সীরহাট ইউনিয়ন ভূমি অফিসে এক হুমকি ঘটেছে, যেখানে বিএনপি মুন্সীরহাট ইউনিয়ন সভাপতি জালাল আহমেদ মোল্লা ও ইউনিয়ন ভূমি উপ-সহকারী কর্মকর্তা আবু সাদাত মোহাম্মদ সায়েম জড়িত।",
-     "মোল্লা সায়েমকে ২৪ ঘণ্টা সময় বেঁধে তালা না খুললে অফিসে আগুন দেবার হুমকি দেন এবং জমি দখলে বাধা দেওয়াকে কারণ হিসেবে উল্লেখ করেন।",
-     "সায়েম জানান, কৃষি অধিদফতরের জমিতে স্থাপনা নির্মাণের খবর পেয়ে তিনি ও সহকর্মীরা ঘটনাস্থলে গিয়ে নির্মাণ না করার অনুরোধ করেন। তিনি আরও বলেন, দীর্ঘদিনের বাজারের ব্যবসায়ীরা সরকারি কাচারিবাড়ি পুকুরে ময়লা ফেলে সেটিকে ভাগাড়ে পরিণত করেছে; ফলে তিন-চার মাস আগে পুকুরের গেটে তালা বসানো হয় এবং আশপাশে গাছের চারা রোপণ করা হয়।",
-     "মোল্লা অফিসে প্রবেশ করে প্রথমে সহকারী কর্মকর্তার সঙ্গে হট্টগোল করেন, পরে সায়েমের সঙ্গে দ্বন্দ্বে জড়েন; তিনি সায়েমকে সহকারী কমিশনার (ভূমি) সঙ্গে দেখা করার অনুরোধ করেন এবং এসিল্যান্ডকে তুচ্ছতাচ্ছিল্য করেন।",
-     "স্থানীয় ব্যবসায়ী ও বাসিন্দা ঘটনায় উদ্বেগ প্রকাশ করেছেন এবং বিষয়টি তদন্তের অধীনে রয়েছে বলে জানানো হয়েছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#মুন্সীরহাট",
-     "#বিএনপি"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-17T13:46:38Z",
-   "review_msg": 1741,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শেষ অনুচ্ছেদে 'স্থানীয় ব্যবসায়ী ও বাসিন্দা ঘটনায় উদ্বেগ প্রকাশ করেছেন এবং বিষয়টি তদন্তের অধীনে রয়েছে বলে জানানো হয়েছে' লেখা আছে, যা সূত্রে নেই। সূত্রে শুধুমাত্র চৌদ্দগ্রাম উপজেলা নির্বাহী কর্মকর্তার নাম অসম্পূর্ণভাবে উল্লেখ আছে, কোনো তদন্ত বা উদ্বেগের কথা নেই।; খসড়ার চতুর্থ অনুচ্ছেদে 'তিনি সায়েমকে সহকারী কমিশনার (ভূমি) সঙ্গে দেখা করার অনুরোধ করেন' লেখা আছে, যা সূত্রের বিপরীত। সূত্রে বলা হয়েছে, সায়েম মোল্লাকে সহকারী কমিশনারের (ভূমি) সাথে দেখা করার অনুরোধ জানিয়েছিলেন।; শিরোনামে 'হুমকি' শব্দটি ব্যবহার করা হয়েছে, যা বাংলায় 'হুমকি' নয়।",
-   "reminded": true
-  },
   "2e798173bd": {
    "id": "2e798173bd",
    "event": "খুলনা বিভাগে বিভিন্ন ঘটনা",
@@ -22200,7 +22038,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T13:10:10Z",
+   "wave_at": "2026-12-19T13:20:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22992,12 +22830,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T05:02:15Z",
-   "story": "24d542e325",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-19T05:03:19Z",
    "story": "5ce9d2f02b",
@@ -24491,67 +24323,73 @@
    "story": "6c98180253",
    "what": "queued",
    "why": "হাসিনাকে ‘মাইনাস’ করে নতুন পথে বাংলাদেশ-ভারত? | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-19T13:20:19Z",
+   "story": "3b1dbc109a",
+   "what": "মেইন পেজের পালা",
+   "why": "কেবল নেতানিয়াহু নয়, গোটা ইসরায়েল যেভাবে অপরাধী → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T13:14:43Z",
+   "t": "2026-12-19T13:24:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:14:59Z",
+   "t": "2026-12-19T13:25:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:15:15Z",
+   "t": "2026-12-19T13:25:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:15:31Z",
+   "t": "2026-12-19T13:25:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:15:47Z",
+   "t": "2026-12-19T13:25:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:16:02Z",
+   "t": "2026-12-19T13:26:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:16:18Z",
+   "t": "2026-12-19T13:26:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:16:34Z",
+   "t": "2026-12-19T13:26:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:16:50Z",
+   "t": "2026-12-19T13:26:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:17:06Z",
+   "t": "2026-12-19T13:27:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:17:22Z",
+   "t": "2026-12-19T13:27:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:17:38Z",
+   "t": "2026-12-19T13:27:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:17:54Z",
+   "t": "2026-12-19T13:27:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:18:10Z",
+   "t": "2026-12-19T13:28:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T13:18:26Z",
+   "t": "2026-12-19T13:28:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24887,7 +24725,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T13:20:10Z",
+ "main_next_at": "2026-12-19T13:30:19Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
