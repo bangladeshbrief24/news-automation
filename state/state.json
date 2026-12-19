@@ -17967,7 +17967,7 @@
     }
    ],
    "created": "2026-12-18T18:36:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17993,7 +17993,7 @@
     }
    ],
    "created": "2026-12-18T18:36:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20078,7 +20078,8 @@
    "planned_pages": [],
    "held_at": "2026-12-19T08:35:08Z",
    "review_msg": 1971,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "bb51c8edcb": {
    "id": "bb51c8edcb",
@@ -21674,7 +21675,8 @@
    "planned_pages": [],
    "held_at": "2026-12-19T08:33:39Z",
    "review_msg": 1970,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "6ad02250cb": {
    "id": "6ad02250cb",
@@ -22655,7 +22657,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T10:24:14Z",
+   "wave_at": "2026-12-19T10:34:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23052,12 +23054,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T02:44:41Z",
-   "story": "87efceb11f",
-   "what": "queued",
-   "why": "নেত্রকোণায় বিলুপ্ত ৩৪ প্রজাতির দেশীয় মাছ | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-19T02:44:41Z",
    "story": "00d81b5028",
@@ -24551,67 +24547,73 @@
    "story": "78a2d7dd33",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে আগুনে বাড়ি ও সম্পদ নষ্ট, কুষ্টিয়ায় ওয়ান শুটার গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T10:34:21Z",
+   "story": "78a2d7dd33",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে আগুনে বাড়ি ও সম্পদ নষ্ট, কুষ্টিয়ায় ওয়ান শুটার গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T10:22:18Z",
+   "t": "2026-12-19T10:32:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:22:35Z",
+   "t": "2026-12-19T10:33:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:22:52Z",
+   "t": "2026-12-19T10:33:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:23:08Z",
+   "t": "2026-12-19T10:33:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:23:25Z",
+   "t": "2026-12-19T10:34:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:23:41Z",
+   "t": "2026-12-19T10:34:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:23:58Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T10:24:14Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T10:24:15Z",
+   "t": "2026-12-19T10:34:21Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:24:32Z",
+   "t": "2026-12-19T10:34:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:24:49Z",
+   "t": "2026-12-19T10:34:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:25:06Z",
+   "t": "2026-12-19T10:35:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:25:22Z",
+   "t": "2026-12-19T10:35:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:25:40Z",
+   "t": "2026-12-19T10:35:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T10:25:56Z",
+   "t": "2026-12-19T10:36:04Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T10:36:20Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T10:36:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24947,7 +24949,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T10:34:15Z",
+ "main_next_at": "2026-12-19T10:44:21Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
