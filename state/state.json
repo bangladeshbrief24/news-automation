@@ -5395,112 +5395,6 @@
   }
  },
  "stories": {
-  "03cb8c8abd": {
-   "id": "03cb8c8abd",
-   "event": "স্বরাষ্ট্রমন্ত্রীর খুলনায় বক্তব্য: বাংলাদেশে কোনো পরাজিত শক্তির ঠাঁই নেই",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/508676/",
-     "title": "বাংলাদেশে কোনো পরাজিত শক্তির ঠাঁই হবে না: স্বরাষ্ট্রমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T11:52:42Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "80b8510ab4": {
-   "id": "80b8510ab4",
-   "event": "প্রথম আলোর বিভিন্ন শিরোনাম",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/international/gdqtjdivn7",
-     "title": "মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/p6qk4bil/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T11:52:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "4c9d60202c",
-   "event_link": "related"
-  },
-  "283b330888": {
-   "id": "283b330888",
-   "event": "দ্য ডেইলি স্টার বাংলার শিরোনাম",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3990976",
-     "title": "আশুলিয়ায় যুবশক্তি নেতা রিফাত রশিদের বাড়িতে অগ্নিসংযোগ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T11:52:42Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "96b851b33d": {
-   "id": "96b851b33d",
-   "event": "টাইমস টুডের বিভিন্ন শিরোনাম",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/শাহজালালের-তৃতীয়-টার্মিনালে-অত্যাধুনিক-নিরাপত্তা-ও-লাগেজ-ব্যবস্থাপনা",
-     "title": "শাহজালালের তৃতীয় টার্মিনালে অত্যাধুনিক নিরাপত্তা ও লাগেজ ব্যবস্থাপনা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e9ef1015-ccf3-4aeb-88d7-1905edf4dce2-jmMEqZ.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T11:52:42Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "08d88ee203": {
    "id": "08d88ee203",
    "event": "হত্যার তদন্তে গুরুত্বপূর্ণ আলামত",
@@ -22912,7 +22806,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "30375b442c",
-   "event_link": "update"
+   "event_link": "update",
+   "wave": false,
+   "wave_at": "2026-12-19T11:49:21Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "ea345ba7c6": {
    "id": "ea345ba7c6",
@@ -23246,12 +23146,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T04:10:13Z",
-   "story": "0b479fd774",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা fed03feea7, মিল 0.70): মুখোমুখি আবাহনী-মোহামেডান"
-  },
   {
    "t": "2026-12-19T04:10:13Z",
    "story": "92e406ec48",
@@ -24745,67 +24639,73 @@
    "story": "e82d5a7495",
    "what": "queued",
    "why": "রাতের আঁধারে টিলা কেটে পুকুর ভরাট, এক্সকাভেটর জব্দ | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-19T11:49:21Z",
+   "story": "b8b81adcfc",
+   "what": "মেইন পেজের পালা",
+   "why": "৪৬ বছর পর সোনিয়া গান্ধীর বিরুদ্ধে মামলা দায়ের ও তদন্তের নির্দেশ → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T11:43:43Z",
+   "t": "2026-12-19T11:53:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:43:59Z",
+   "t": "2026-12-19T11:54:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:44:15Z",
+   "t": "2026-12-19T11:54:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:44:31Z",
+   "t": "2026-12-19T11:54:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:44:47Z",
+   "t": "2026-12-19T11:54:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:45:03Z",
+   "t": "2026-12-19T11:55:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:45:19Z",
+   "t": "2026-12-19T11:55:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:45:35Z",
+   "t": "2026-12-19T11:55:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:45:51Z",
+   "t": "2026-12-19T11:56:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:46:07Z",
+   "t": "2026-12-19T11:56:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:46:23Z",
+   "t": "2026-12-19T11:56:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:46:39Z",
+   "t": "2026-12-19T11:56:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:46:55Z",
+   "t": "2026-12-19T11:57:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:47:11Z",
+   "t": "2026-12-19T11:57:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T11:47:27Z",
+   "t": "2026-12-19T11:57:38Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25141,7 +25041,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T11:49:08Z",
+ "main_next_at": "2026-12-19T11:59:21Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
