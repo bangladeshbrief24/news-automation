@@ -23220,7 +23220,8 @@
    "planned_pages": [],
    "held_at": "2026-12-19T05:57:56Z",
    "review_msg": 1956,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "b780abda5e": {
    "id": "b780abda5e",
@@ -23257,7 +23258,8 @@
    "planned_pages": [],
    "held_at": "2026-12-19T05:59:14Z",
    "review_msg": 1957,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "69775e0702": {
    "id": "69775e0702",
@@ -23957,7 +23959,7 @@
    "event_ref": "534067a1e9",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-19T07:53:09Z",
+   "wave_at": "2026-12-19T08:03:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24369,12 +24371,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-19T01:38:56Z",
-   "story": "75c42413d6",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা 0190aefa67, মিল 0.41): সোহেল ভাইদের মামলার ইট দিয়ে গড়া পথ ধরে আজ রাষ্ট্র পরিচালনায় আসার কথা বলেছেন ইশরাক।"
-  },
   {
    "t": "2026-12-19T01:38:56Z",
    "story": "75c42413d6",
@@ -25868,13 +25864,15 @@
    "story": "8a2c8d6ad5",
    "what": "মেইন পেজের পালা",
    "why": "মাদারীপুরে রাজনৈতিক কার্যক্রম ও বিচার বিভাগের মন্তব্য → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T08:03:20Z",
+   "story": "8a2c8d6ad5",
+   "what": "মেইন পেজের পালা",
+   "why": "মাদারীপুরে রাজনৈতিক কার্যক্রম ও বিচার বিভাগের মন্তব্য → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T07:06:17Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T07:06:33Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25929,6 +25927,10 @@
   },
   {
    "t": "2026-12-19T07:53:09Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T08:03:20Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26262,7 +26264,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T08:03:09Z",
+ "main_next_at": "2026-12-19T08:13:20Z",
  "main_last_at": "2026-12-19T06:56:57Z",
  "regional": [],
  "regional_next_at": "2026-12-19T07:18:53Z",
