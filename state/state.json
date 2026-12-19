@@ -16296,7 +16296,7 @@
     }
    ],
    "created": "2026-12-18T23:37:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21635,7 +21635,7 @@
    "event_ref": "8705ca5eed",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-19T15:28:08Z",
+   "wave_at": "2026-12-19T15:38:09Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22341,12 +22341,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T06:46:45Z",
-   "story": "7aea5b4c72",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম ৭-১১ শব্দের মধ্যে আছে তবে সংবাদ স্বাভাবিক শেষ‑পদ (যেমন “মামলা দায়ের”, “মামলা দায়ের”) ব্যবহার করা হয়নি; বর্তমান শিরোনামে ফলাফল নির্দেশকারী ক্রিয়া অনুপস্থিত।"
-  },
   {
    "t": "2026-12-19T06:48:51Z",
    "story": "7aea5b4c72",
@@ -23840,67 +23834,73 @@
    "story": "fbb6ebea39",
    "what": "মেইন পেজের পালা",
    "why": "ডিবির ওপর হামলা করে আসামি ছিনতাই, আটক ৬ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T15:38:09Z",
+   "story": "fbb6ebea39",
+   "what": "মেইন পেজের পালা",
+   "why": "ডিবির ওপর হামলা করে আসামি ছিনতাই, আটক ৬ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T15:21:20Z",
+   "t": "2026-12-19T15:35:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:21:36Z",
+   "t": "2026-12-19T15:35:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:21:52Z",
+   "t": "2026-12-19T15:36:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:22:08Z",
+   "t": "2026-12-19T15:36:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:22:24Z",
+   "t": "2026-12-19T15:36:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:22:40Z",
+   "t": "2026-12-19T15:37:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:22:56Z",
+   "t": "2026-12-19T15:37:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:23:11Z",
+   "t": "2026-12-19T15:37:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:27:18Z",
+   "t": "2026-12-19T15:37:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:27:35Z",
+   "t": "2026-12-19T15:38:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:27:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T15:28:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T15:28:09Z",
+   "t": "2026-12-19T15:38:09Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:28:25Z",
+   "t": "2026-12-19T15:38:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T15:28:42Z",
+   "t": "2026-12-19T15:38:42Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T15:38:58Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T15:39:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24235,7 +24235,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T15:38:09Z",
+ "main_next_at": "2026-12-19T15:48:09Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
