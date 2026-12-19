@@ -5286,234 +5286,6 @@
   }
  },
  "stories": {
-  "89c9e65d5c": {
-   "id": "89c9e65d5c",
-   "event": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গা চুক্তি নিয়ে আলোচনা",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/508661/",
-     "title": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/506003",
-     "title": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গা চুক্তি নিয়ে আলোচনা চলছে : হুমায়ুন ক‌বির প্রধানমন্ত্রী তা‌রেক রহমানের ভারত সফর ও গঙ্গার পানিবণ্টন চুক্তি নিয়ে আলোচনা চলছে বলে জানিয়েছেন পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির...",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/প্রধানমন্ত্রীর-ভারত-সফর-ও-গঙ্গার-পানিবণ্টন-নিয়ে-আলোচনা-চলছে-হুমায়ুন-কবির",
-     "title": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে: হুমায়ুন কবির",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/2d3110d4-e501-44b5-9847-129fc05a7e9f-mLUg8I.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T08:51:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3,
-   "event_ref": "80dd8d1759",
-   "event_link": "related"
-  },
-  "36d4f7390d": {
-   "id": "36d4f7390d",
-   "event": "শরীয়তপুরে বিস্ফোরণে চার তরুণ দগ্ধ, উন্নত চিকিৎসার জন্য ঢাকায় স্থানান্তর",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/xybk5dxm96",
-     "title": "শরীয়তপুরে বিস্ফোরণে চার তরুণ দগ্ধ, উন্নত চিকিৎসার জন্য ঢাকায় স্থানান্তর",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/jd6ins3n/web.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T08:51:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "6abbff6f05": {
-   "id": "6abbff6f05",
-   "event": "গোপালগঞ্জের উপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্য প্রবাহ",
-   "region": "খুলনা বিভাগ",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/508653/",
-     "title": "গোপালগঞ্জের উপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্য প্রবাহ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T08:51:25Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "332c9d9249": {
-   "id": "332c9d9249",
-   "event": "গেমে এআই—ছবি, গান আর গল্প",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/technology/artificial-intelligence/7fazf2lq4k",
-     "title": "গেমে এআই—ছবি, গান আর গল্প",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/6iu63298/EktuThamunIT17122026.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T08:51:25Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "1150fb8457": {
-   "id": "1150fb8457",
-   "event": "তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://nagorik.prothomalo.com/travel/b6atnenbcm",
-     "title": "তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/u3jq4owz/5.jfif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T08:51:25Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "14b2bdd504": {
-   "id": "14b2bdd504",
-   "event": "চসিকে ১৯ বছরে যা হয়নি, দুই বছরে সেই উন্নয়ন হয়েছে",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/506011",
-     "title": "চসিকে ১৯ বছরে যা হয়নি, দুই বছরে সেই উন্নয়ন হয়েছে: মীর হেলাল ভূমি মন্ত্রণালয় এবং পার্বত্য চট্টগ্রামবিষয়ক মন্ত্রণালয়ের প্রতিমন্ত্রী ব্যারিস্টার মীর মোহাম্মদ হেলাল উদ্দীন বলেছেন, গত ১৯ বছরে চট্টগ্রাম সিটি করপোরেশনের...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T08:51:25Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d4f45ffc0d": {
-   "id": "d4f45ffc0d",
-   "event": "রান্নায় মাখন, ঘি নাকি অলিভ অয়েল-কোনটি ভালো?",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/রান্নায়-মাখন-ঘি-নাকি-অলিভ-অয়েল-কোনটি-ভালো",
-     "title": "রান্নায় মাখন, ঘি নাকি অলিভ অয়েল-কোনটি ভালো?",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/af9f7eb6-f02c-4d35-8901-7bac662206b8-TlZSvz.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T08:51:25Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "fc183d9a61": {
-   "id": "fc183d9a61",
-   "event": "বিজয় দিবসের ফিস্টের খাবার খেয়ে অসুস্থ অর্ধশতাধিক শিক্ষার্থী",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বিজয়-দিবসের-ফিস্টের-খাবার-খেয়ে-অসুস্থ-অর্ধশতাধিক-শিক্ষার্থী",
-     "title": "বিজয় দিবসের ফিস্টের খাবার খেয়ে অসুস্থ অর্ধশতাধিক শিক্ষার্থী",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/6e338a8f-4d4e-4a17-9ad6-2cb35047e666-jDBO0v.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T08:51:25Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "34854df9c6",
-   "event_link": "related"
-  },
   "a70b260283": {
    "id": "a70b260283",
    "event": "শিশুর প্রতি সহিংসতা বন্ধে অঙ্গীকারই যথেষ্ট নয়",
@@ -20686,7 +20458,8 @@
    },
    "held_at": "2026-12-19T06:52:15Z",
    "review_msg": 1960,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং সূত্রে উল্লেখিত কোনো স্থান অন্তর্ভুক্ত করে না; শিরোনামে সূত্রের মূল তথ্য (সময়, স্থান) সঠিকভাবে প্রতিফলিত হয়নি"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং সূত্রে উল্লেখিত কোনো স্থান অন্তর্ভুক্ত করে না; শিরোনামে সূত্রের মূল তথ্য (সময়, স্থান) সঠিকভাবে প্রতিফলিত হয়নি",
+   "reminded": true
   },
   "9ae8c7812b": {
    "id": "9ae8c7812b",
@@ -21594,7 +21367,8 @@
    },
    "held_at": "2026-12-19T06:45:24Z",
    "review_msg": 1958,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম সূত্রের সঙ্গে সঠিকভাবে মেলে না; এতে ‘মিডিয়া’ শব্দ ব্যবহার করা হয়েছে এবং নির্দিষ্ট সংবাদপত্রের নাম (দ্য ডেইলি স্টার, প্রথম আলো, ছায়ানট, উদীচী) অন্তর্ভুক্ত নেই, যা শিরোনাম নীতিমালার (স্থান+কে/কী+ঘটনা+ফলাফল) প্রয়োজনীয়তা লঙ্ঘন করে।; খসড়ায় ‘দ্য ডেইলি স্টারের সম্পাদক পরিষদের সভাপতি ও নিউ এজের সম্পাদক নূরুল কবীর আঘাতপ্রাপ্ত হন’ বলা হয়েছে, যদিও সূত্রে কেবল তিনি জীবনঝুঁকি গ্রহণ করে উপস্থিত ছিলেন, আঘাতের কোনো উল্লেখ নেই।; খসড়ায় ‘পুলিশ ও সেনাবাহিনীর সদস্যরা পরে জানিয়েছে যে তারা উপরের নির্দেশে কাজ করছিল’ যুক্ত করা হয়েছে, যা সূত্রে নেই; সূত্রে শুধুমাত্র তাদের নিষ্ক্রিয়তা উল্লেখ আছে।; খসড়ায় ‘সম্পত্তি ক্ষতিগ্রস্ত’ শব্দ ব্যবহার করা হয়েছে, যদিও সূত্রে ‘সম্পত্তি ধ্বংস’ বলা হয়েছে; শব্দ পরিবর্তন তথ্যের সঠিকতা ক্ষুণ্ন করে।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম সূত্রের সঙ্গে সঠিকভাবে মেলে না; এতে ‘মিডিয়া’ শব্দ ব্যবহার করা হয়েছে এবং নির্দিষ্ট সংবাদপত্রের নাম (দ্য ডেইলি স্টার, প্রথম আলো, ছায়ানট, উদীচী) অন্তর্ভুক্ত নেই, যা শিরোনাম নীতিমালার (স্থান+কে/কী+ঘটনা+ফলাফল) প্রয়োজনীয়তা লঙ্ঘন করে।; খসড়ায় ‘দ্য ডেইলি স্টারের সম্পাদক পরিষদের সভাপতি ও নিউ এজের সম্পাদক নূরুল কবীর আঘাতপ্রাপ্ত হন’ বলা হয়েছে, যদিও সূত্রে কেবল তিনি জীবনঝুঁকি গ্রহণ করে উপস্থিত ছিলেন, আঘাতের কোনো উল্লেখ নেই।; খসড়ায় ‘পুলিশ ও সেনাবাহিনীর সদস্যরা পরে জানিয়েছে যে তারা উপরের নির্দেশে কাজ করছিল’ যুক্ত করা হয়েছে, যা সূত্রে নেই; সূত্রে শুধুমাত্র তাদের নিষ্ক্রিয়তা উল্লেখ আছে।; খসড়ায় ‘সম্পত্তি ক্ষতিগ্রস্ত’ শব্দ ব্যবহার করা হয়েছে, যদিও সূত্রে ‘সম্পত্তি ধ্বংস’ বলা হয়েছে; শব্দ পরিবর্তন তথ্যের সঠিকতা ক্ষুণ্ন করে।",
+   "reminded": true
   },
   "92ca719d75": {
    "id": "92ca719d75",
@@ -21723,7 +21497,8 @@
    ],
    "held_at": "2026-12-19T06:48:51Z",
    "review_msg": 1959,
-   "hold_reason": "সংবেদনশীল: আর্থিক দুর্নীতির অভিযোগ"
+   "hold_reason": "সংবেদনশীল: আর্থিক দুর্নীতির অভিযোগ",
+   "reminded": true
   },
   "8dad1efac7": {
    "id": "8dad1efac7",
@@ -22838,11 +22613,12 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T08:36:11Z",
+   "wave_at": "2026-12-19T08:51:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "main_tries": 1
   },
   "12474b76e7": {
    "id": "12474b76e7",
@@ -23408,8 +23184,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-19",
-   "req": 15,
-   "tok": 64987,
+   "req": 19,
+   "tok": 84227,
    "cool_until": "2026-12-19T08:04:16Z"
   },
   "cloudflare-llama70b": {
@@ -23511,24 +23287,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T01:56:03Z",
-   "story": "f6040f33bd",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবেদনশীল রাজনৈতিক বিষয় ও অভিযোগ সংবলিত হওয়ায় এই সংবাদ স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয়।"
-  },
-  {
-   "t": "2026-12-19T01:56:04Z",
-   "story": "f6040f33bd",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: সংবেদনশীল রাজনৈতিক বিষয় ও অভিযোগ সংবলিত হওয়ায় এই সংবাদ স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয়।"
-  },
-  {
-   "t": "2026-12-19T01:57:06Z",
-   "story": "2ee2c9fc14",
-   "what": "মেইন পেজের পালা",
-   "why": "সংস্কৃতিমন্ত্রী আওয়ামী লীগের ইতিহাস নিয়ে মন্তব্য → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-19T01:57:09Z",
    "story": "2ee2c9fc14",
@@ -25010,17 +24768,27 @@
    "story": "bafd6372b9",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_236.html"
+  },
+  {
+   "t": "2026-12-19T08:47:02Z",
+   "story": "6ad02250cb",
+   "what": "মেইন পেজের পালা",
+   "why": "অপহৃত বিএনপি নেতার ছেলের আকুতি → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T08:47:35Z",
+   "story": "6ad02250cb",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনাম সূত্রের সঙ্গে মেলে না; এতে ‘বিএনপি নেতার ছেলের’ উল্লেখ আছে যা সূত্রে নেই; শিরোনামে রাজনৈতিক সংযোগের ভুল তথ্য যুক্ত করা হয়েছে"
+  },
+  {
+   "t": "2026-12-19T08:51:19Z",
+   "story": "6ad02250cb",
+   "what": "মেইন পেজের পালা",
+   "why": "অপহৃত বিএনপি নেতার ছেলের আকুতি → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T07:07:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T07:07:20Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T07:07:36Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25071,6 +24839,14 @@
   },
   {
    "t": "2026-12-19T08:36:59Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-19T08:48:09Z",
+   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2026-12-19T08:51:53Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
@@ -25405,7 +25181,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T08:47:00Z",
+ "main_next_at": "2026-12-19T09:01:53Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
