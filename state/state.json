@@ -19417,7 +19417,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T23:01:19Z",
+   "wave_at": "2026-12-19T23:11:32Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21027,12 +21027,6 @@
  "decisions": [
   {
    "t": "2026-12-19T10:40:39Z",
-   "story": "693c4fa364",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা fab4c8afe4, মিল 0.67): হামের উপসর্গে আরও ৩ জনের মৃত্যু দেশে গত ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও ৩ জনের মৃত্যু হয়েছে"
-  },
-  {
-   "t": "2026-12-19T10:40:39Z",
    "story": "3a57b5edc4",
    "what": "queued",
    "why": "ডিএসসিসি প্রশাসক ভুয়া মুক্তিযোদ্ধাদের তালিকা থেকে বাদ দিয়ে প্রকৃতদের সম্মান করুন | সূত্র 1 | স্কোর 5"
@@ -22524,67 +22518,73 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T23:11:32Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T22:59:07Z",
+   "t": "2026-12-19T23:09:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:59:23Z",
+   "t": "2026-12-19T23:10:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:59:40Z",
+   "t": "2026-12-19T23:10:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T22:59:56Z",
+   "t": "2026-12-19T23:10:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:00:13Z",
+   "t": "2026-12-19T23:11:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:00:29Z",
+   "t": "2026-12-19T23:11:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:00:46Z",
+   "t": "2026-12-19T23:11:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:01:02Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T23:01:19Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T23:01:20Z",
+   "t": "2026-12-19T23:11:33Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:01:36Z",
+   "t": "2026-12-19T23:11:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:01:52Z",
+   "t": "2026-12-19T23:12:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:02:09Z",
+   "t": "2026-12-19T23:12:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:02:25Z",
+   "t": "2026-12-19T23:12:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T23:02:41Z",
+   "t": "2026-12-19T23:12:56Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T23:13:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T23:13:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22920,7 +22920,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T23:11:20Z",
+ "main_next_at": "2026-12-19T23:21:33Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
