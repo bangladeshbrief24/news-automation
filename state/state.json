@@ -15575,7 +15575,7 @@
     }
    ],
    "created": "2026-12-19T00:38:43Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -15601,7 +15601,7 @@
     }
    ],
    "created": "2026-12-19T00:38:43Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21274,7 +21274,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T16:28:50Z",
+   "wave_at": "2026-12-19T16:39:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21652,12 +21652,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T07:09:05Z",
-   "story": "47ed89d6cd",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-19T07:12:24Z",
    "story": "00d81b5028",
@@ -23151,67 +23145,73 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T16:39:05Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T16:26:05Z",
+   "t": "2026-12-19T16:36:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:26:23Z",
+   "t": "2026-12-19T16:36:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:26:39Z",
+   "t": "2026-12-19T16:36:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:26:55Z",
+   "t": "2026-12-19T16:37:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:27:12Z",
+   "t": "2026-12-19T16:37:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:27:29Z",
+   "t": "2026-12-19T16:37:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:27:45Z",
+   "t": "2026-12-19T16:37:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:28:02Z",
+   "t": "2026-12-19T16:38:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:28:18Z",
+   "t": "2026-12-19T16:38:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:28:34Z",
+   "t": "2026-12-19T16:38:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:28:50Z",
+   "t": "2026-12-19T16:39:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:28:52Z",
+   "t": "2026-12-19T16:39:06Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:29:08Z",
+   "t": "2026-12-19T16:39:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:29:25Z",
+   "t": "2026-12-19T16:39:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T16:29:41Z",
+   "t": "2026-12-19T16:39:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23547,7 +23547,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T16:38:52Z",
+ "main_next_at": "2026-12-19T16:49:06Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
