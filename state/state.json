@@ -3323,7 +3323,20 @@
   "https://www.prothomalo.com/bangladesh/district/pjswfncsjq": "2026-12-19T17:42:26Z",
   "https://bangla.thedailystar.net/news/bangladesh/news-3991586": "2026-12-19T17:42:31Z",
   "https://timestodaybd.com/details/গ্রিনকার্ড-না-পাওয়া-শরণার্থীদের-বহিষ্কার-করবে-যুক্তরাষ্ট্র": "2026-12-19T17:42:39Z",
-  "https://timestodaybd.com/details/ডিএমপির-১৫-সহকারী-পুলিশ-কমিশনারকে-একযোগে-বদলি": "2026-12-19T17:42:39Z"
+  "https://timestodaybd.com/details/ডিএমপির-১৫-সহকারী-পুলিশ-কমিশনারকে-একযোগে-বদলি": "2026-12-19T17:42:39Z",
+  "https://khulnagazette.com/bangladesh/509142/": "2026-12-19T18:12:42Z",
+  "https://www.prothomalo.com/entertainment/ott/pmsghhshm3": "2026-12-19T18:12:44Z",
+  "https://www.prothomalo.com/bangladesh/district/668dynl3hj": "2026-12-19T18:12:44Z",
+  "https://www.prothomalo.com/bangladesh/capital/90d9it847p": "2026-12-19T18:12:44Z",
+  "https://www.prothomalo.com/bangladesh/district/in3tu4w8qi": "2026-12-19T18:12:44Z",
+  "https://www.prothomalo.com/world/europe/x55ndtjwl3": "2026-12-19T18:12:44Z",
+  "https://www.prothomalo.com/bangladesh/capital/xcgahqdeng": "2026-12-19T18:12:44Z",
+  "https://www.prothomalo.com/business/economics/chb6oueitb": "2026-12-19T18:12:44Z",
+  "https://www.dhakapost.com/country/506535": "2026-12-19T18:12:49Z",
+  "https://www.dhakapost.com/economy/506477": "2026-12-19T18:12:49Z",
+  "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-লকডাউন-ঘিরে-সংঘর্ষ-নিহত-বেড়ে-৭": "2026-12-19T18:12:50Z",
+  "https://timestodaybd.com/details/কনসার্ট-ঘিরে-বিএনপি-ছাত্রদলের-সংঘর্ষ-আহত-অন্তত-১৫": "2026-12-19T18:12:50Z",
+  "https://timestodaybd.com/details/ভারতে-পলাতক-কার্যক্রম-নিষিদ্ধ-আলীগ-নেতাদের-মন্তব্য-হাস্যকর": "2026-12-19T18:12:50Z"
  },
  "candidates": {
   "680441542c": {
@@ -20665,7 +20678,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T18:10:45Z",
+   "wave_at": "2026-12-19T18:20:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21494,6 +21507,40 @@
    "n_sources": 1,
    "event_ref": "3dab9c93ca",
    "event_link": "related"
+  },
+  "ab868510e3": {
+   "id": "ab868510e3",
+   "event": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "সংঘর্ষে নিহত ও আহতের প্রতিবেদন",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/bangladesh/509142/",
+     "title": "থমকে গেছে জিম্মিদের মুক্তি আলোচনা, তিন উপজেলায় ভ্রমণ নিষেধাজ্ঞা",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-লকডাউন-ঘিরে-সংঘর্ষ-নিহত-বেড়ে-৭",
+     "title": "কার্যক্রম নিষিদ্ধ আ.লীগের লকডাউন ঘিরে সংঘর্ষ, নিহত বেড়ে ৭",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b7ec4b9b-36b3-417d-a2a2-0eec019253eb-srZj5B.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-19T18:12:55Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2
   }
  },
  "pages": {
@@ -21612,8 +21659,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-19",
-   "req": 33,
-   "tok": 153728,
+   "req": 34,
+   "tok": 157477,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21671,7 +21718,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-19T17:42:23Z",
+ "last_scan": "2026-12-19T18:12:38Z",
  "last_global_post": "2026-12-19T08:38:36Z",
  "pending_msgs": {
   "151": {
@@ -21745,18 +21792,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T09:01:57Z",
-   "story": "6ad02250cb",
-   "what": "মেইন পেজের পালা",
-   "why": "অপহৃত বিএনপি নেতার ছেলের আকুতি → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T09:11:45Z",
-   "story": "db76ed6271",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা e561589231, মিল 0.50): মাদারীপুরে আওয়ামী লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ"
-  },
   {
    "t": "2026-12-19T09:11:45Z",
    "story": "db76ed6271",
@@ -23244,67 +23279,79 @@
    "story": "68d2e86d1f",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T18:12:55Z",
+   "story": "ab868510e3",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 6c2039cc68, মিল 1.00): গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে"
+  },
+  {
+   "t": "2026-12-19T18:20:56Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T18:07:09Z",
+   "t": "2026-12-19T18:17:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:07:25Z",
+   "t": "2026-12-19T18:17:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:07:41Z",
+   "t": "2026-12-19T18:17:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:07:58Z",
+   "t": "2026-12-19T18:18:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:08:14Z",
+   "t": "2026-12-19T18:18:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:08:31Z",
+   "t": "2026-12-19T18:18:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:08:48Z",
+   "t": "2026-12-19T18:18:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:09:04Z",
+   "t": "2026-12-19T18:19:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:09:22Z",
+   "t": "2026-12-19T18:19:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:09:38Z",
+   "t": "2026-12-19T18:19:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:09:54Z",
+   "t": "2026-12-19T18:20:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:10:11Z",
+   "t": "2026-12-19T18:20:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:10:28Z",
+   "t": "2026-12-19T18:20:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:10:45Z",
+   "t": "2026-12-19T18:20:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T18:10:46Z",
+   "t": "2026-12-19T18:20:57Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23640,7 +23687,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T18:20:46Z",
+ "main_next_at": "2026-12-19T18:30:57Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
@@ -32961,7 +33008,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-19T07:40:02Z",
    "urls": [
-    "https://www.dhakapost.com/country/506395"
+    "https://www.dhakapost.com/country/506395",
+    "https://timestodaybd.com/details/ভারতে-পলাতক-কার্যক্রম-নিষিদ্ধ-আলীগ-নেতাদের-মন্তব্য-হাস্যকর"
    ],
    "updates": [],
    "status": "seen"
@@ -34735,7 +34783,9 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-19T17:12:30Z",
    "urls": [
-    "https://www.prothomalo.com/video/bangladesh/0pfo2zm4n8"
+    "https://www.prothomalo.com/video/bangladesh/0pfo2zm4n8",
+    "https://khulnagazette.com/bangladesh/509142/",
+    "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-লকডাউন-ঘিরে-সংঘর্ষ-নিহত-বেড়ে-৭"
    ],
    "updates": [],
    "status": "seen"
