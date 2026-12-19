@@ -18101,7 +18101,7 @@
     }
    ],
    "created": "2026-12-18T18:05:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18129,7 +18129,7 @@
     }
    ],
    "created": "2026-12-18T18:05:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18185,7 +18185,7 @@
     }
    ],
    "created": "2026-12-18T18:05:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18211,7 +18211,7 @@
     }
    ],
    "created": "2026-12-18T18:05:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18239,7 +18239,7 @@
     }
    ],
    "created": "2026-12-18T18:05:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18267,7 +18267,7 @@
     }
    ],
    "created": "2026-12-18T18:05:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22718,7 +22718,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T09:53:50Z",
+   "wave_at": "2026-12-19T10:03:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23268,12 +23268,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T02:29:49Z",
-   "story": "47628e37fb",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-19T02:30:00Z",
    "story": "47628e37fb",
@@ -24767,67 +24761,73 @@
    "story": "d33fbcf2e0",
    "what": "মেইন পেজের পালা",
    "why": "স্বাস্থ্যবিমা প্রতিষ্ঠানের সিইওকে হত্যার দায়ে সেই মানজিওনের ৩৫ বছরের কারাদণ্ড → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T10:03:55Z",
+   "story": "d33fbcf2e0",
+   "what": "মেইন পেজের পালা",
+   "why": "স্বাস্থ্যবিমা প্রতিষ্ঠানের সিইওকে হত্যার দায়ে সেই মানজিওনের ৩৫ বছরের কারাদণ্ড → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T09:52:44Z",
+   "t": "2026-12-19T10:02:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:53:00Z",
+   "t": "2026-12-19T10:03:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:53:17Z",
+   "t": "2026-12-19T10:03:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:53:33Z",
+   "t": "2026-12-19T10:03:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:53:50Z",
+   "t": "2026-12-19T10:03:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:53:50Z",
+   "t": "2026-12-19T10:03:55Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:54:07Z",
+   "t": "2026-12-19T10:04:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:54:25Z",
+   "t": "2026-12-19T10:04:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:54:45Z",
+   "t": "2026-12-19T10:04:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:55:04Z",
+   "t": "2026-12-19T10:05:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:55:21Z",
+   "t": "2026-12-19T10:05:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:55:38Z",
+   "t": "2026-12-19T10:05:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:55:54Z",
+   "t": "2026-12-19T10:05:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:56:11Z",
+   "t": "2026-12-19T10:06:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T09:56:27Z",
+   "t": "2026-12-19T10:06:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25163,7 +25163,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T10:03:50Z",
+ "main_next_at": "2026-12-19T10:13:55Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
