@@ -5226,34 +5226,6 @@
   }
  },
  "stories": {
-  "e0ec416c02": {
-   "id": "e0ec416c02",
-   "event": "সাবেক জ্যেষ্ঠ সচিব আবু আলম শহীদ গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/awami-league/66258",
-     "title": "সাবেক জ্যেষ্ঠ সচিব আবু আলম শহীদ গ্রেপ্তার",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-17T20:27:04Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "65fd852058",
-   "event_link": "update"
-  },
   "3f0beb3a4a": {
    "id": "3f0beb3a4a",
    "event": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার",
@@ -19806,7 +19778,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-19T20:12:50Z",
+   "wave_at": "2026-12-19T20:22:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21278,12 +21250,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T10:03:55Z",
-   "story": "d33fbcf2e0",
-   "what": "মেইন পেজের পালা",
-   "why": "স্বাস্থ্যবিমা প্রতিষ্ঠানের সিইওকে হত্যার দায়ে সেই মানজিওনের ৩৫ বছরের কারাদণ্ড → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-19T10:09:10Z",
    "story": "47ed89d6cd",
@@ -22777,67 +22743,73 @@
    "story": "6af7a2554a",
    "what": "queued",
    "why": "‘আলো ২’ অতীত, বর্তমান ও ভবিষ্যতের প্রতিচ্ছবি | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-19T20:22:55Z",
+   "story": "68d2e86d1f",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-19T20:12:33Z",
+   "t": "2026-12-19T20:27:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:12:50Z",
+   "t": "2026-12-19T20:27:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:12:51Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-19T20:13:07Z",
+   "t": "2026-12-19T20:28:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:19:17Z",
+   "t": "2026-12-19T20:28:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:19:33Z",
+   "t": "2026-12-19T20:28:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:19:49Z",
+   "t": "2026-12-19T20:29:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:20:06Z",
+   "t": "2026-12-19T20:29:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:20:22Z",
+   "t": "2026-12-19T20:29:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:20:39Z",
+   "t": "2026-12-19T20:29:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:20:55Z",
+   "t": "2026-12-19T20:30:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:21:12Z",
+   "t": "2026-12-19T20:30:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:21:29Z",
+   "t": "2026-12-19T20:30:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:21:45Z",
+   "t": "2026-12-19T20:30:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-19T20:22:02Z",
+   "t": "2026-12-19T20:31:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T20:31:30Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23172,7 +23144,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T20:22:51Z",
+ "main_next_at": "2026-12-19T20:32:56Z",
  "main_last_at": "2026-12-19T08:24:13Z",
  "regional": [],
  "regional_next_at": "2026-12-19T08:44:20Z",
