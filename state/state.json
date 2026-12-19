@@ -23929,7 +23929,8 @@
    "created": "2026-12-19T08:11:24Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_236.html",
    "n_sources": 1,
@@ -23981,7 +23982,8 @@
    "photo_source": "প্রতিদিনের খুলনা",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797668628/bb24/card-1797668628.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153553489085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153553489085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133071570692424"
    },
    "ig": {
     "main": "ok"
@@ -24197,7 +24199,7 @@
    "day": "2026-12-19",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-19T08:23:44Z"
+   "cool_until": "2026-12-19T08:34:31Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24231,8 +24233,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-19",
-   "req": 30,
-   "tok": 40707,
+   "req": 31,
+   "tok": 42066,
    "cool_until": null
   },
   "cohere-command": {
@@ -24243,7 +24245,7 @@
   }
  },
  "last_scan": "2026-12-19T08:09:56Z",
- "last_global_post": "2026-12-19T08:24:13Z",
+ "last_global_post": "2026-12-19T08:29:47Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24316,18 +24318,6 @@
   "n": 9
  },
  "decisions": [
-  {
-   "t": "2026-12-19T01:53:45Z",
-   "story": "6cefca2459",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার ৩ নম্বর অনুচ্ছেদে 'হামলায় বাড়ির নিরাপত্তার দায়িত্বে নিয়োজিত তিনজন গুরুতর আহত হয়েছেন এবং প্রায় এক লাখ টাকার ক্ষয়ক্ষতি হয়েছে' এই তথ্যগুলো মূল সূত্রে নেই।"
-  },
-  {
-   "t": "2026-12-19T01:53:48Z",
-   "story": "6cefca2459",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে (১০ শব্দ হলেও শেষ পদ নিয়ম অনুযায়ী নয়) এবং খসড়ায় এমন কিছু তথ্য ও মূল্যায়ন যোগ করা হয়েছে যা মূল সূত্রে ছিল না (যেমন শেষ অনুচ্ছেদের শেষের অংশ)।"
-  },
   {
    "t": "2026-12-19T01:53:48Z",
    "story": "6cefca2459",
@@ -25815,6 +25805,18 @@
    "story": "bafd6372b9",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_236.html"
+  },
+  {
+   "t": "2026-12-19T08:29:32Z",
+   "story": "bafd6372b9",
+   "what": "ছবি-যাচাই",
+   "why": "প্রতিদিনের খুলনা: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-19T08:29:45Z",
+   "story": "bafd6372b9",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_236.html"
   }
  ],
  "errors": [
@@ -26030,7 +26032,8 @@
    "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে বেগম খালেদা জিয়ার ম্যুরাল উন্মোচন",
    "যুক্তরাষ্ট্রে প্রথম মুসলিম সিনেটর হিসেবে কোরআন হাতে শপথ",
    "মুজিবনগরে অনলাইন জুয়ার এজেন্ট লিপু গ্রেপ্তার",
-   "লিসবনে রোনালদো জুডিট সুসার মৃত্যুর শোক প্রকাশে শোকসন্তপ্ত"
+   "লিসবনে রোনালদো জুডিট সুসার মৃত্যুর শোক প্রকাশে শোকসন্তপ্ত",
+   "খুলনায় সোহেলকে অবমূল্যায়ন নিয়ে নয়নের রাজনৈতিক আক্ষেপ"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26219,24 +26222,22 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_236.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-19T08:24:13Z",
-   "last_at": null,
+   "last_at": "2026-12-19T08:29:47Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-19T08:29:15Z",
+ "regional_next_at": "2026-12-19T08:38:06Z",
  "regional_stats": {
   "done": 70,
   "failed": 1,
