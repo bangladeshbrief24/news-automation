@@ -22425,7 +22425,7 @@
    "event_ref": "1a6dc464b1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-19T07:22:36Z",
+   "wave_at": "2026-12-19T07:32:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24430,12 +24430,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-19T01:23:59Z",
-   "story": "988e44e13d",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে ও প্রথম অনুচ্ছেদে ১০২ কোটি টাকা অগ্রিম পাওয়ার কথা বলা হয়েছে যা মূল সূত্রে নেই।; খসড়ায় ফাওয়াদের পরিচয়ের বিষয়ে বিস্তারিত বলা হয়েছে যা সূত্রে নেই।; খসড়ায় অনেক অতিরিক্ত ও অনুমানের ওপর ভিত্তি করে তৈরি শব্দ এবং বিশেষণ ব্যবহার করা হয়েছে যা সূত্রের তথ্যের সীমার বাইরে।"
-  },
-  {
    "t": "2026-12-19T01:24:01Z",
    "story": "988e44e13d",
    "what": "সম্পাদক আপত্তি",
@@ -25928,13 +25922,15 @@
    "story": "00d81b5028",
    "what": "মেইন পেজের পালা",
    "why": "সৌদিতে দুই দিনের ব্যবধানে ফের বিদ্যুৎকেন্দ্রে হামলা → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-19T07:32:39Z",
+   "story": "00d81b5028",
+   "what": "মেইন পেজের পালা",
+   "why": "সৌদিতে দুই দিনের ব্যবধানে ফের বিদ্যুৎকেন্দ্রে হামলা → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T07:05:29Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T07:05:45Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25989,6 +25985,10 @@
   },
   {
    "t": "2026-12-19T07:22:37Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-19T07:32:40Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26322,7 +26322,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-19T07:32:37Z",
+ "main_next_at": "2026-12-19T07:42:40Z",
  "main_last_at": "2026-12-19T06:56:57Z",
  "regional": [],
  "regional_next_at": "2026-12-19T07:18:53Z",
