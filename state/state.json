@@ -21902,7 +21902,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "dhaka"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_19.html",
    "n_sources": 1,
@@ -21960,7 +21961,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797640050/bb24/card-1797640050.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153524419085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122133043646692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133043646692424",
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122141758568772872"
    },
    "ig": {
     "main": "ok"
@@ -22864,8 +22866,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-19",
-   "req": 3,
-   "tok": 4072,
+   "req": 4,
+   "tok": 5429,
    "cool_until": null
   },
   "cohere-command": {
@@ -22876,7 +22878,7 @@
   }
  },
  "last_scan": "2026-12-19T00:38:24Z",
- "last_global_post": "2026-12-19T00:43:56Z",
+ "last_global_post": "2026-12-19T00:45:48Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22949,18 +22951,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-18T12:58:00Z",
-   "story": "30375b442c",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-18T12:58:28Z",
-   "story": "30375b442c",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_351.html"
-  },
   {
    "t": "2026-12-18T13:04:40Z",
    "story": "62287d1623",
@@ -24448,6 +24438,18 @@
    "story": "718c2c00e4",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_959.html"
+  },
+  {
+   "t": "2026-12-19T00:45:34Z",
+   "story": "c80b7b3371",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-19T00:45:47Z",
+   "story": "c80b7b3371",
+   "what": "পোস্ট",
+   "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_19.html"
   }
  ],
  "errors": [
@@ -24677,7 +24679,8 @@
    "রাশিয়ায় বড়দিন ও নববর্ষে ছয় দিন যুদ্ধবিরতি ঘোষণা",
    "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু",
    "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস",
-   "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই"
+   "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই",
+   "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা"
   ],
   "rajshahi": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -24837,10 +24840,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_19.html",
    "pending": [
     {
-     "page": "dhaka",
-     "kind": "national"
-    },
-    {
      "page": "rajshahi",
      "kind": "national"
     },
@@ -24862,12 +24861,13 @@
     }
    ],
    "done": [
-    "khulna"
+    "khulna",
+    "dhaka"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-19T00:27:57Z",
-   "last_at": "2026-12-19T00:38:07Z",
+   "last_at": "2026-12-19T00:45:48Z",
    "status": "queued",
    "error": ""
   },
@@ -24915,7 +24915,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-19T00:45:20Z",
+ "regional_next_at": "2026-12-19T00:53:03Z",
  "regional_stats": {
   "done": 63,
   "failed": 0,
