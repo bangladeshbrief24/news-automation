@@ -19780,7 +19780,7 @@
     }
    ],
    "created": "2026-12-19T16:43:18Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -21432,7 +21432,8 @@
    "created": "2026-12-20T00:48:15Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "rajshahi"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_958.html",
    "n_sources": 1,
@@ -21487,7 +21488,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797732517/bb24/card-1797732517.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153621289085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153621289085510",
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152251488737459"
    },
    "ig": {
     "main": "ok"
@@ -21779,7 +21781,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/international/509151/",
      "title": "ক্ষমতা হারিয়ে রাজপথে নেতানিয়াহু, বিক্ষোভে উত্তাল তেল আবিব",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/7f24d5ea-c69c-46db-bf95-90e171bc66fc.webp",
      "kind": "news"
     }
    ],
@@ -21787,7 +21789,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-20T02:53:27Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "b1d4e507cd": {
    "id": "b1d4e507cd",
@@ -22156,7 +22164,7 @@
    "day": "2026-12-20",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-20T02:56:22Z"
+   "cool_until": "2026-12-20T03:04:27Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22190,8 +22198,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-20",
-   "req": 24,
-   "tok": 32543,
+   "req": 25,
+   "tok": 33904,
    "cool_until": null
   },
   "cohere-command": {
@@ -22202,7 +22210,7 @@
   }
  },
  "last_scan": "2026-12-20T02:48:29Z",
- "last_global_post": "2026-12-20T02:51:36Z",
+ "last_global_post": "2026-12-20T02:59:43Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22275,24 +22283,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-19T19:15:14Z",
-   "story": "18ad88a348",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d4d2bd80b8, মিল 0.39): গোপালগঞ্জে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন"
-  },
-  {
-   "t": "2026-12-19T19:15:14Z",
-   "story": "18ad88a348",
-   "what": "queued",
-   "why": "গোপালগঞ্জে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-19T19:15:14Z",
-   "story": "2e88cc1560",
-   "what": "queued",
-   "why": "আজহারীর মাহফিলে মোবাইল-স্বর্ণালংকার চুরি, নারীসহ আটক ৯ | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-19T19:22:10Z",
    "story": "68d2e86d1f",
@@ -23774,13 +23764,27 @@
    "story": "d15f6f90a5",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_764.html"
+  },
+  {
+   "t": "2026-12-20T02:53:27Z",
+   "story": "c781c01dac",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে নেতানিয়াহু রাজপথে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T02:59:28Z",
+   "story": "2f032c58d6",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-20T02:59:42Z",
+   "story": "2f032c58d6",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Rajshahi (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_958.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T23:56:54Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T23:57:11Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23836,6 +23840,10 @@
   {
    "t": "2026-12-20T02:43:12Z",
    "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
+  },
+  {
+   "t": "2026-12-20T02:53:28Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24039,7 +24047,8 @@
    "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস",
    "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই",
    "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা",
-   "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই"
+   "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই",
+   "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে দুর্বৃত্তের অগ্নিসংযোগ"
   ],
   "sylhet": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -24180,26 +24189,9 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T02:53:12Z",
+ "main_next_at": "2026-12-20T03:03:28Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [
-  {
-   "id": "j78",
-   "sid": "d15f6f90a5",
-   "headline": "সিলেটে শাহজালাল মাজারের দানবাক্সে মিলল ১ কোটি ৫ লাখ টাকা",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_764.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-20T01:51:47Z",
-   "last_at": "2026-12-20T02:51:36Z",
-   "status": "queued",
-   "error": ""
-  },
   {
    "id": "j79",
    "sid": "2f032c58d6",
@@ -24207,26 +24199,24 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_958.html",
    "pending": [
     {
-     "page": "rajshahi",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "rajshahi"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-20T02:09:02Z",
-   "last_at": null,
+   "last_at": "2026-12-20T02:59:43Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-20T02:58:57Z",
+ "regional_next_at": "2026-12-20T03:05:30Z",
  "regional_stats": {
-  "done": 75,
+  "done": 76,
   "failed": 1,
   "expired": 1
  },
@@ -35568,17 +35558,6 @@
  "seq_job": 79,
  "regional_recent": [
   {
-   "id": "j63",
-   "sid": "c54b408278",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-18T08:55:47Z"
-  },
-  {
    "id": "j64",
    "sid": "30375b442c",
    "status": "complete",
@@ -35738,6 +35717,17 @@
    ],
    "failed": [],
    "t": "2026-12-20T02:42:55Z"
+  },
+  {
+   "id": "j78",
+   "sid": "d15f6f90a5",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-20T02:59:10Z"
   }
  ]
 }
