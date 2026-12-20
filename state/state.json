@@ -18434,7 +18434,7 @@
     }
    ],
    "created": "2026-12-19T20:19:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18460,7 +18460,7 @@
     }
    ],
    "created": "2026-12-19T20:19:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22364,7 +22364,7 @@
    "event_ref": "1c7057a59f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T12:01:38Z",
+   "wave_at": "2026-12-20T12:11:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22866,12 +22866,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T03:18:55Z",
-   "story": "b0f8940e16",
-   "what": "queued",
-   "why": "দুবাই সফরে ইয়ামাল সিদ্ধান্তে উদ্বেগ | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-20T03:18:55Z",
    "story": "f39c889135",
@@ -24365,67 +24359,73 @@
    "story": "fcf0acdaa9",
    "what": "মেইন পেজের পালা",
    "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T12:11:56Z",
+   "story": "fcf0acdaa9",
+   "what": "মেইন পেজের পালা",
+   "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T12:06:56Z",
+   "t": "2026-12-20T12:17:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:07:12Z",
+   "t": "2026-12-20T12:17:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:07:29Z",
+   "t": "2026-12-20T12:17:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:07:45Z",
+   "t": "2026-12-20T12:17:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:08:02Z",
+   "t": "2026-12-20T12:18:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:08:18Z",
+   "t": "2026-12-20T12:18:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:08:34Z",
+   "t": "2026-12-20T12:18:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:08:51Z",
+   "t": "2026-12-20T12:18:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:09:07Z",
+   "t": "2026-12-20T12:19:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:09:24Z",
+   "t": "2026-12-20T12:19:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:09:40Z",
+   "t": "2026-12-20T12:19:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:09:57Z",
+   "t": "2026-12-20T12:20:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:10:13Z",
+   "t": "2026-12-20T12:20:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:10:30Z",
+   "t": "2026-12-20T12:20:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T12:10:47Z",
+   "t": "2026-12-20T12:20:51Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24772,7 +24772,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T12:11:40Z",
+ "main_next_at": "2026-12-20T12:21:56Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
