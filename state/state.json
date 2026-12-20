@@ -3946,7 +3946,11 @@
   "https://timestodaybd.com/details/সাইবার-ঝুঁকিতে-বন্ধ-যেসব-ব্যাংকের-ডিজিটাল-সেবা": "2026-12-20T20:54:26Z",
   "https://www.npbnews.com/opinion/66702": "2026-12-20T20:54:27Z",
   "https://timestodaybd.com/details/এক-যুগের-অপেক্ষার-পর-জন্ম-সেই-শিশুর-লাশ-মিলল-ডোবায়": "2026-12-20T21:24:37Z",
-  "https://www.npbnews.com/opinion/66703": "2026-12-20T21:24:38Z"
+  "https://www.npbnews.com/opinion/66703": "2026-12-20T21:24:38Z",
+  "https://www.dhakapost.com/national/506788": "2026-12-20T21:54:37Z",
+  "https://www.dhakapost.com/national/506789": "2026-12-20T21:54:37Z",
+  "https://www.dhakapost.com/national/506699": "2026-12-20T21:54:37Z",
+  "https://timestodaybd.com/details/গয়েশ্বর-রায়ের-বাড়িতে-পেট্রলবোমা-নিক্ষেপ": "2026-12-20T21:54:39Z"
  },
  "candidates": {
   "e22698babf": {
@@ -17405,7 +17409,7 @@
     }
    ],
    "created": "2026-12-20T05:50:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -17441,7 +17445,7 @@
     }
    ],
    "created": "2026-12-20T05:50:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2
@@ -17493,7 +17497,7 @@
     }
    ],
    "created": "2026-12-20T05:50:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17519,7 +17523,7 @@
     }
    ],
    "created": "2026-12-20T05:50:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17605,7 +17609,7 @@
     }
    ],
    "created": "2026-12-20T05:50:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17631,7 +17635,7 @@
     }
    ],
    "created": "2026-12-20T05:50:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21094,7 +21098,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T21:41:19Z",
+   "wave_at": "2026-12-20T21:51:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22602,6 +22606,60 @@
    "blog": null,
    "n_sources": 1,
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+  },
+  "9227c23b5e": {
+   "id": "9227c23b5e",
+   "event": "বিএফডিসির বাসে আগুন",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/506789",
+     "title": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন রাজধানীর তেজগাঁও শিল্পাঞ্চল এলাকায় বিএফডিসির সামনে পার্কিং করা চলচ্চিত্র শুটিং ইউনিট-এর একটি বাসে আগুন দিয়েছে দুর্বৃত্তরা। রোববার (২০ ডিসেম্বর...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T21:54:44Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "3c325a0a8d",
+   "event_link": "related"
+  },
+  "9a7c87ac06": {
+   "id": "9a7c87ac06",
+   "event": "গয়েশ্বর রায়ের বাড়িতে পেট্রলবোমা নিক্ষেপ",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/গয়েশ্বর-রায়ের-বাড়িতে-পেট্রলবোমা-নিক্ষেপ",
+     "title": "গয়েশ্বর রায়ের বাড়িতে পেট্রলবোমা নিক্ষেপ",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f343d769-8ee4-4256-94cd-11fddc709960-eZ1Uci.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T21:54:44Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22720,8 +22778,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-20",
-   "req": 39,
-   "tok": 182777,
+   "req": 40,
+   "tok": 186269,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22779,7 +22837,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-20T21:24:28Z",
+ "last_scan": "2026-12-20T21:54:28Z",
  "last_global_post": "2026-12-20T03:06:00Z",
  "pending_msgs": {
   "151": {
@@ -22853,30 +22911,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T10:52:00Z",
-   "story": "99c351b970",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6b7545629e, মিল 0.51): অবসায়নের পথে পদ্মা ব্যাংক, আমানতকারীদের বিষয়ে এখনই সিদ্ধান্ত নয়: বাংলাদেশ ব্যাংকের মুখপাত্র"
-  },
-  {
-   "t": "2026-12-20T10:52:00Z",
-   "story": "99c351b970",
-   "what": "queued",
-   "why": "অবসায়নের পথে পদ্মা ব্যাংক, আমানতকারীদের বিষয়ে এখনই সিদ্ধান্ত নয়: বাংলাদেশ ব্যাংকের মুখপাত্র | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-20T10:52:00Z",
-   "story": "c108520cdc",
-   "what": "queued",
-   "why": "ভ্যাঙ্কুভারে চিল মুডে মিম, বছর শেষের পার্টি লুকে নজর কাড়লেন অভিনেত্রী | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-20T10:52:00Z",
-   "story": "183eeb88ec",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 012c865526, মিল 0.42): গোপালগঞ্জ থেকে উত্তেজনা সৃষ্টি করে মাদারীপুরে অরাজকতা করলে কঠোর জবাব দেওয়া হবে"
-  },
   {
    "t": "2026-12-20T10:52:00Z",
    "story": "183eeb88ec",
@@ -24352,67 +24386,91 @@
    "story": "5f3bfe95ec",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T21:51:20Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T21:54:44Z",
+   "story": "9227c23b5e",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 3c325a0a8d, মিল 0.42): বিএফডিসির বাসে আগুন"
+  },
+  {
+   "t": "2026-12-20T21:54:44Z",
+   "story": "9227c23b5e",
+   "what": "queued",
+   "why": "বিএফডিসির বাসে আগুন | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-20T21:54:44Z",
+   "story": "9a7c87ac06",
+   "what": "queued",
+   "why": "গয়েশ্বর রায়ের বাড়িতে পেট্রলবোমা নিক্ষেপ | সূত্র 1 | স্কোর 7"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T21:42:39Z",
+   "t": "2026-12-20T21:53:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:42:55Z",
+   "t": "2026-12-20T21:53:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:43:10Z",
+   "t": "2026-12-20T21:53:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:43:26Z",
+   "t": "2026-12-20T21:53:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:43:42Z",
+   "t": "2026-12-20T21:54:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:43:58Z",
+   "t": "2026-12-20T21:54:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:44:13Z",
+   "t": "2026-12-20T21:55:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:44:29Z",
+   "t": "2026-12-20T21:55:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:44:45Z",
+   "t": "2026-12-20T21:55:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:45:01Z",
+   "t": "2026-12-20T21:55:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:45:16Z",
+   "t": "2026-12-20T21:56:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:45:32Z",
+   "t": "2026-12-20T21:56:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:45:48Z",
+   "t": "2026-12-20T21:56:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:46:04Z",
+   "t": "2026-12-20T21:56:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:46:20Z",
+   "t": "2026-12-20T21:57:05Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24759,7 +24817,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T21:51:20Z",
+ "main_next_at": "2026-12-20T22:01:21Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
@@ -24769,24 +24827,6 @@
   "expired": 1
  },
  "events": {
-  "a5ead1e7f8": {
-   "tokens": [
-    "ইস",
-    "পশ",
-    "মল",
-    "মসজ",
-    "রদ"
-   ],
-   "headline": "ফিলিস্তিনের পশ্চিম তীরের মসজিদে ইসরায়েলি সেটেলারদের হামলা",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-17T21:27:18Z",
-   "urls": [
-    "https://timestodaybd.com/details/ফিলিস্তিনের-পশ্চিম-তীরের-মসজিদে-ইসরায়েলি-সেটেলারদের-হামলা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "539019a049": {
    "tokens": [
     "আগ",
@@ -30947,7 +30987,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-19T16:14:04Z",
    "urls": [
-    "https://khulnagazette.com/khulnanchal/chuadanga/509128/"
+    "https://khulnagazette.com/khulnanchal/chuadanga/509128/",
+    "https://www.dhakapost.com/national/506788"
    ],
    "updates": [],
    "status": "seen"
@@ -35266,6 +35307,37 @@
    "created": "2026-12-20T21:24:41Z",
    "urls": [
     "https://www.npbnews.com/opinion/66703"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "9227c23b5e": {
+   "tokens": [
+    "আগ",
+    "এফড"
+   ],
+   "headline": "বিএফডিসির বাসে আগুন",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-20T21:54:44Z",
+   "urls": [
+    "https://www.dhakapost.com/national/506789"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "9a7c87ac06": {
+   "tokens": [
+    "গয়",
+    "বর",
+    "রলব"
+   ],
+   "headline": "গয়েশ্বর রায়ের বাড়িতে পেট্রলবোমা নিক্ষেপ",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-20T21:54:44Z",
+   "urls": [
+    "https://timestodaybd.com/details/গয়েশ্বর-রায়ের-বাড়িতে-পেট্রলবোমা-নিক্ষেপ"
    ],
    "updates": [],
    "status": "seen"
