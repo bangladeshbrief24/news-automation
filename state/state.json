@@ -18016,7 +18016,7 @@
     }
    ],
    "created": "2026-12-19T19:15:14Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18044,7 +18044,7 @@
     }
    ],
    "created": "2026-12-19T19:15:14Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18072,7 +18072,7 @@
     }
    ],
    "created": "2026-12-19T19:15:14Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22130,7 +22130,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/khulnanchal/khulna/509229/",
      "title": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/05/kg-গুলি-2026-49-711x400.png",
      "kind": "news"
     }
    ],
@@ -22140,7 +22140,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "1c7057a59f",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-20T11:10:42Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "a266799532": {
    "id": "a266799532",
@@ -22638,12 +22644,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T03:05:47Z",
-   "story": "2f032c58d6",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-20T03:05:59Z",
    "story": "2f032c58d6",
@@ -24137,67 +24137,73 @@
    "story": "80f66d8847",
    "what": "অনুমতির জন্য আটকানো",
    "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-20T11:10:42Z",
+   "story": "fcf0acdaa9",
+   "what": "মেইন পেজের পালা",
+   "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T11:05:26Z",
+   "t": "2026-12-20T11:16:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:05:43Z",
+   "t": "2026-12-20T11:16:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:05:59Z",
+   "t": "2026-12-20T11:17:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:06:15Z",
+   "t": "2026-12-20T11:17:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:06:32Z",
+   "t": "2026-12-20T11:17:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:06:48Z",
+   "t": "2026-12-20T11:17:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:07:04Z",
+   "t": "2026-12-20T11:18:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:07:21Z",
+   "t": "2026-12-20T11:18:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:07:37Z",
+   "t": "2026-12-20T11:18:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:08:19Z",
+   "t": "2026-12-20T11:18:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:08:36Z",
+   "t": "2026-12-20T11:19:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:08:52Z",
+   "t": "2026-12-20T11:19:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:09:08Z",
+   "t": "2026-12-20T11:19:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:09:50Z",
+   "t": "2026-12-20T11:20:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:10:07Z",
+   "t": "2026-12-20T11:20:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24544,7 +24550,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T11:10:34Z",
+ "main_next_at": "2026-12-20T11:20:45Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
