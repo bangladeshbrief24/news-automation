@@ -19813,7 +19813,8 @@
    "planned_pages": [],
    "held_at": "2026-12-20T04:45:43Z",
    "review_msg": 2075,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "b1d4e507cd": {
    "id": "b1d4e507cd",
@@ -21077,7 +21078,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T06:28:30Z",
+   "wave_at": "2026-12-20T06:38:42Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21642,12 +21643,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T01:20:48Z",
-   "story": "bf59516ddf",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে নয় এবং এতে ক্রিয়ার পদ নেই। নিয়ম অনুযায়ী শিরোনাম হতে হবে: স্থান + কে/কী + ঘটনা + ফলাফল এবং শেষ পদ ক্রিয়াবাচক হতে হবে।; খসড়ায় ২০২৬ সালের জুনের বদলে 'গত বছরের জুনে' লেখা হয়েছে, যা সূত্রে নেই।"
-  },
   {
    "t": "2026-12-20T01:20:50Z",
    "story": "bf59516ddf",
@@ -23141,67 +23136,73 @@
    "story": "04b6999c0f",
    "what": "মেইন পেজের পালা",
    "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-20T06:38:42Z",
+   "story": "04b6999c0f",
+   "what": "মেইন পেজের পালা",
+   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T06:32:51Z",
+   "t": "2026-12-20T06:43:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:33:07Z",
+   "t": "2026-12-20T06:43:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:33:23Z",
+   "t": "2026-12-20T06:44:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:33:40Z",
+   "t": "2026-12-20T06:44:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:33:56Z",
+   "t": "2026-12-20T06:44:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:34:12Z",
+   "t": "2026-12-20T06:44:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:34:29Z",
+   "t": "2026-12-20T06:45:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:34:45Z",
+   "t": "2026-12-20T06:45:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:35:01Z",
+   "t": "2026-12-20T06:45:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:35:18Z",
+   "t": "2026-12-20T06:46:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:35:34Z",
+   "t": "2026-12-20T06:46:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:35:50Z",
+   "t": "2026-12-20T06:46:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:36:06Z",
+   "t": "2026-12-20T06:46:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:36:22Z",
+   "t": "2026-12-20T06:47:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:36:39Z",
+   "t": "2026-12-20T06:47:24Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23548,7 +23549,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T06:38:30Z",
+ "main_next_at": "2026-12-20T06:48:43Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
