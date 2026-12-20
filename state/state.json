@@ -20419,7 +20419,8 @@
    "planned_pages": [],
    "held_at": "2026-12-20T15:59:25Z",
    "review_msg": 2092,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "a266799532": {
    "id": "a266799532",
@@ -21776,7 +21777,8 @@
    "planned_pages": [],
    "held_at": "2026-12-20T16:00:32Z",
    "review_msg": 2093,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "a196bd5355": {
    "id": "a196bd5355",
@@ -22252,7 +22254,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T17:54:54Z",
+   "wave_at": "2026-12-20T18:05:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23140,95 +23142,95 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "posted": {
-    "total": 6,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 6
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "posted": {
-    "total": 4,
-    "regional": 3,
-    "national": 1,
+    "total": 0,
+    "regional": 0,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "posted": {
-    "total": 2,
-    "regional": 1,
-    "national": 1,
+    "total": 0,
+    "regional": 0,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "posted": {
-    "total": 2,
-    "regional": 1,
-    "national": 1,
+    "total": 0,
+    "regional": 0,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "posted": {
-    "total": 6,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 6
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -23387,12 +23389,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T09:52:23Z",
-   "story": "13f8465127",
-   "what": "queued",
-   "why": "নাইক্ষ্যংছড়ি সীমান্তের ওপার থেকে গোলাগুলির শব্দ, আতঙ্কে বাসিন্দারা | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-20T09:52:23Z",
    "story": "f5ddc1cfd1",
@@ -24886,67 +24882,73 @@
    "story": "5f3bfe95ec",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T18:05:00Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T17:49:58Z",
+   "t": "2026-12-20T18:01:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:50:15Z",
+   "t": "2026-12-20T18:01:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:50:31Z",
+   "t": "2026-12-20T18:01:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:50:48Z",
+   "t": "2026-12-20T18:02:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:51:04Z",
+   "t": "2026-12-20T18:02:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:51:20Z",
+   "t": "2026-12-20T18:02:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:51:37Z",
+   "t": "2026-12-20T18:03:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:51:53Z",
+   "t": "2026-12-20T18:03:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:52:10Z",
+   "t": "2026-12-20T18:03:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:52:26Z",
+   "t": "2026-12-20T18:03:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:52:43Z",
+   "t": "2026-12-20T18:04:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:52:59Z",
+   "t": "2026-12-20T18:04:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:53:16Z",
+   "t": "2026-12-20T18:04:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:53:32Z",
+   "t": "2026-12-20T18:05:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:54:54Z",
+   "t": "2026-12-20T18:05:00Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25293,7 +25295,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T18:04:55Z",
+ "main_next_at": "2026-12-20T18:15:00Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
