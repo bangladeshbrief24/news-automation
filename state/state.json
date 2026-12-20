@@ -6673,72 +6673,6 @@
   }
  },
  "stories": {
-  "84a042fb32": {
-   "id": "84a042fb32",
-   "event": "খুলনা বিভাগে দুই পক্ষের সংঘর্ষে নিহত ১, আহত ৫",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/narail/508940/",
-     "title": "নড়াইলে দুই পক্ষের সংঘর্ষে নিহত ১, আহত ৫",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/21.11.26-2026-12-18T080154.584.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T14:05:01Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e9e8959b00",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-18T15:27:44Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-18T15:27:52Z",
-   "review_msg": 1872,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "60c52cc807": {
-   "id": "60c52cc807",
-   "event": "গাজীপুরে কাগজ তৈরির কারখানায় সরকারি পাঠ্যবই, তদন্ত কমিটিকে ৭২ ঘণ্টার মধ্যে প্রতিবেদন জমার নির্দেশ",
-   "region": "ঢাকা বিভাগ",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/zzj0mqkf3k",
-     "title": "গাজীপুরে কাগজ তৈরির কারখানায় সরকারি পাঠ্যবই, তদন্ত কমিটিকে ৭২ ঘণ্টার মধ্যে প্রতিবেদন জমার নির্দেশ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/84byf1t8/gazipurdh071620261217sreepur-book-2.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T14:05:01Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "a5b4f3f9a1",
-   "event_link": "update"
-  },
   "718c2c00e4": {
    "id": "718c2c00e4",
    "event": "জাপানে ৭.২ মাত্রার শক্তিশালী ভূমিকম্পের আঘাত",
@@ -21791,7 +21725,7 @@
     }
    ],
    "created": "2026-12-20T10:52:00Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21857,7 +21791,7 @@
     }
    ],
    "created": "2026-12-20T10:52:00Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21928,7 +21862,7 @@
    "event_ref": "1c7057a59f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T13:55:26Z",
+   "wave_at": "2026-12-20T14:05:42Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22855,7 +22789,7 @@
    "day": "2026-12-20",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-20T14:08:20Z"
+   "cool_until": "2026-12-21T02:08:30Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-20",
@@ -22992,24 +22926,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T04:23:16Z",
-   "story": "5e0bd145cc",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-20T04:24:20Z",
-   "story": "b8b81adcfc",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-20T04:24:52Z",
-   "story": "c781c01dac",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে নেতানিয়াহু রাজপথে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-20T04:25:22Z",
    "story": "db0c96d781",
@@ -24491,67 +24407,85 @@
    "story": "fcf0acdaa9",
    "what": "মেইন পেজের পালা",
    "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T14:05:42Z",
+   "story": "fcf0acdaa9",
+   "what": "মেইন পেজের পালা",
+   "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T14:08:11Z",
+   "story": "9cdf10d9ba",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-20T14:09:36Z",
+   "story": "80f66d8847",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T13:58:11Z",
+   "t": "2026-12-20T14:07:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T13:58:27Z",
+   "t": "2026-12-20T14:07:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T13:58:44Z",
+   "t": "2026-12-20T14:07:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T13:59:00Z",
+   "t": "2026-12-20T14:08:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T13:59:16Z",
+   "t": "2026-12-20T14:08:30Z",
+   "m": "review-draft: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
+  },
+  {
+   "t": "2026-12-20T14:08:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T13:59:33Z",
+   "t": "2026-12-20T14:09:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T13:59:50Z",
+   "t": "2026-12-20T14:09:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:00:06Z",
+   "t": "2026-12-20T14:09:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:00:22Z",
+   "t": "2026-12-20T14:09:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:00:39Z",
+   "t": "2026-12-20T14:10:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:00:55Z",
+   "t": "2026-12-20T14:10:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:01:12Z",
+   "t": "2026-12-20T14:10:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:01:28Z",
+   "t": "2026-12-20T14:11:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:01:45Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T14:02:03Z",
+   "t": "2026-12-20T14:11:16Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24898,7 +24832,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T14:05:26Z",
+ "main_next_at": "2026-12-20T14:15:43Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
