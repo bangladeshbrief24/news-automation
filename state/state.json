@@ -16919,7 +16919,7 @@
     }
    ],
    "created": "2026-12-19T13:11:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16947,7 +16947,7 @@
     }
    ],
    "created": "2026-12-19T13:11:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17009,7 +17009,7 @@
     }
    ],
    "created": "2026-12-19T13:11:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17037,7 +17037,7 @@
     }
    ],
    "created": "2026-12-19T13:11:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17063,7 +17063,7 @@
     }
    ],
    "created": "2026-12-19T13:11:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17089,7 +17089,7 @@
     }
    ],
    "created": "2026-12-19T13:11:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17143,7 +17143,7 @@
     }
    ],
    "created": "2026-12-19T13:11:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17223,7 +17223,7 @@
     }
    ],
    "created": "2026-12-19T13:11:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21521,7 +21521,7 @@
    "event_ref": "115ada64a6",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-20T04:56:59Z",
+   "wave_at": "2026-12-20T05:07:12Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21883,12 +21883,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T01:12:00Z",
-   "story": "8c95f5290d",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামটি সংবাদ শৈলীর শেষ‑পদ (যেমন “নিহত”, “মৃত্যু”, “গ্রেপ্তার” ইত্যাদি) ব্যবহার করেনি; ফলে শিরোনাম নীতি লঙ্ঘন করেছে।"
-  },
   {
    "t": "2026-12-20T01:12:00Z",
    "story": "8c95f5290d",
@@ -23382,67 +23376,73 @@
    "story": "03f512bda8",
    "what": "মেইন পেজের পালা",
    "why": "চট্টগ্রামের শীর্ষ সন্ত্রাসী রায়হান আলম গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T05:07:12Z",
+   "story": "03f512bda8",
+   "what": "মেইন পেজের পালা",
+   "why": "চট্টগ্রামের শীর্ষ সন্ত্রাসী রায়হান আলম গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T05:02:59Z",
+   "t": "2026-12-20T05:13:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:03:15Z",
+   "t": "2026-12-20T05:13:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:03:30Z",
+   "t": "2026-12-20T05:13:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:03:46Z",
+   "t": "2026-12-20T05:14:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:04:02Z",
+   "t": "2026-12-20T05:14:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:04:17Z",
+   "t": "2026-12-20T05:14:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:04:33Z",
+   "t": "2026-12-20T05:14:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:04:48Z",
+   "t": "2026-12-20T05:15:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:05:04Z",
+   "t": "2026-12-20T05:15:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:05:20Z",
+   "t": "2026-12-20T05:15:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:05:35Z",
+   "t": "2026-12-20T05:15:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:05:51Z",
+   "t": "2026-12-20T05:16:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:06:07Z",
+   "t": "2026-12-20T05:16:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:06:22Z",
+   "t": "2026-12-20T05:16:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T05:06:38Z",
+   "t": "2026-12-20T05:16:52Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23787,7 +23787,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T05:06:59Z",
+ "main_next_at": "2026-12-20T05:17:12Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
