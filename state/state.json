@@ -5960,40 +5960,6 @@
   }
  },
  "stories": {
-  "6409e26473": {
-   "id": "6409e26473",
-   "event": "সাকিবকে বিদেশি লিগে খেলতে ছাড়পত্র নয়",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khela/508906/",
-     "title": "সাকিবকে আর বিদেশি লিগে খেলতে ছাড়পত্র নয়, সরকারের নির্দেশ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/cricket/bideshi-lig-saakibke-chaadd-ptr-nyy",
-     "title": "বিদেশি লিগ: সাকিবকে ছাড়পত্র নয়",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/irsiyw4p/682727519180780792713155951375513648800550909n.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T10:33:59Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "79b26f3060": {
    "id": "79b26f3060",
    "event": "ইতালির লাম্পেদুসায় নৌকাডুবি, ছয় শিশুসহ নিহত ১৪",
@@ -21657,7 +21623,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T10:26:58Z",
+   "wave_at": "2026-12-20T10:36:59Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22459,12 +22425,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T02:09:17Z",
-   "story": "d66073638d",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_765.html"
-  },
   {
    "t": "2026-12-20T02:19:17Z",
    "story": "d66073638d",
@@ -23958,67 +23918,73 @@
    "story": "6b7545629e",
    "what": "মেইন পেজের পালা",
    "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-20T10:36:59Z",
+   "story": "6b7545629e",
+   "what": "মেইন পেজের পালা",
+   "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T10:26:09Z",
+   "t": "2026-12-20T10:36:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:26:25Z",
+   "t": "2026-12-20T10:36:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:26:42Z",
+   "t": "2026-12-20T10:36:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:26:58Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T10:26:59Z",
+   "t": "2026-12-20T10:37:00Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:27:16Z",
+   "t": "2026-12-20T10:37:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:27:32Z",
+   "t": "2026-12-20T10:37:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:27:49Z",
+   "t": "2026-12-20T10:37:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:28:05Z",
+   "t": "2026-12-20T10:38:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:28:22Z",
+   "t": "2026-12-20T10:38:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:28:39Z",
+   "t": "2026-12-20T10:38:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:28:55Z",
+   "t": "2026-12-20T10:38:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:29:14Z",
+   "t": "2026-12-20T10:39:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:29:31Z",
+   "t": "2026-12-20T10:39:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:29:47Z",
+   "t": "2026-12-20T10:39:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T10:40:03Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24365,7 +24331,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T10:36:59Z",
+ "main_next_at": "2026-12-20T10:47:00Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
