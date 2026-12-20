@@ -5941,107 +5941,6 @@
   }
  },
  "stories": {
-  "a0578a0d47": {
-   "id": "a0578a0d47",
-   "event": "খুলনা বিভাগে দুই দিনের মধ্যে এমবিবিএস-বিডিএস ভর্তি পরীক্ষার ফল প্রকাশ",
-   "region": "খুলনা বিভাগ",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 7,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/508891/",
-     "title": "২ দিনের মধ্যে এমবিবিএস-বিডিএস ভর্তি পরীক্ষার ফল প্রকাশ: স্বাস্থ্যমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/506207",
-     "title": "টাঙ্গাইলে নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু টাঙ্গাইলের ঘাটাইলে ঝিনাই নদীতে গোসল করতে নেমে দুই ভাইসহ তিনজনের মৃত্যু হয়েছে। শুক্রবার (১৮ ডিসেম্বর) দুপুরে উপজেলার দিঘলকান্দি ইউনিয়নের...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T10:03:55Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "f1706666c2",
-   "event_link": "related"
-  },
-  "1840bc305e": {
-   "id": "1840bc305e",
-   "event": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু",
-   "region": "খুলনা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/508888/",
-     "title": "ঝিনাই নদীতে গোসলে নেমে একই পরিবারের তিনজনের মৃত্যু",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/17.12.26-5-1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T10:03:55Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "b452063582",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-18T12:42:37Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "খুলনা টাঙ্গাইলে ঝিনাই নদীতে গোসলে তিনজনের মৃত্যু",
-    "highlights": [
-     "খুলনা",
-     "তিনজনের মৃত্যু"
-    ],
-    "paragraphs": [
-     "খুলনা বিভাগের টাঙ্গাইল ঘাটাইলে শুক্রবার (১৮ ডিসেম্বর) দুপুরে বাগুনডালি গ্রামে ঝিনাই নদীতে গোসলে নামার সময় একই পরিবারের তিনজনের মৃত্যু ঘটেছে।",
-     "নিহতদের মধ্যে ছিলেন বজলুর রহমানের ছেলে আতিকুর রহমান রাতুল (২২), তার ভাই আতিকুর রহমান অতুল (১৯) এবং বুলবুল হোসেনের ছেলে মাহবুব হাসান সামি (১৮)। রাতুল জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের অনার্সের শিক্ষার্থী ছিলেন।",
-     "স্থানীয়দের মতে, বিকেল সাড়ে ১১টার দিকে দাদার সঙ্গে বাড়ির পাশের নদীতে তারা গোসলে নামেন এবং পানিতে তলিয়ে যান।",
-     "প্রথমে সামি উদ্ধার করে কালিহাতী উপজেলা স্বাস্থ্য কমপ্লেক্সে নিয়ে যাওয়া হয়, যেখানে চিকিৎসক তাকে মৃত ঘোষণা করেন।",
-     "পরবর্তীতে স্থানীয়দের সহায়তায় চালু হওয়া খোঁজাখুঁজিতে অন্য দুইজনের মরদেহ নদীর পৃষ্ঠে ভেসে উঠে।",
-     "ঘাটাইল থানার অফিসার ইনচার্জ (ওসি) মোকছেদুর রহমান জানান, ঘটনাস্থলে তৎক্ষণাৎ অনুসন্ধান শুরু হয় এবং মৃতদেহের পরিচয় নিশ্চিত করা হয়েছে।",
-     "মৃতদের আত্মীয়রা শোক প্রকাশ করে এবং স্থানীয় সমাজে দুঃখের ছায়া নেমে এসেছে।",
-     "পরিবার ও স্থানীয় সমাজের অনুরোধে পুলিশ ঘটনাস্থলে অতিরিক্ত দল পাঠিয়ে তদন্ত চালিয়ে যাচ্ছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#খুলনা",
-     "#ঝিনাইনদী"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-18T12:45:57Z",
-   "review_msg": 1861,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় সময়ের বর্ণনা সূত্রের সঙ্গে মেলে না (সূত্রে 'বিকেল সাড়ে ১১টা', খসড়ায় 'দুপুরে')",
-   "reminded": true
-  },
   "6409e26473": {
    "id": "6409e26473",
    "event": "সাকিবকে বিদেশি লিগে খেলতে ছাড়পত্র নয়",
@@ -21739,7 +21638,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T09:56:28Z",
+   "wave_at": "2026-12-20T10:06:42Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22133,12 +22032,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T01:48:44Z",
-   "story": "d9c146849c",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 52cd490bdc, মিল 0.58): শেষ মুহূর্তে ভেন্যু বদল, বরিশালে হচ্ছে না ডি থ্রির কোনো ম্যাচ"
-  },
   {
    "t": "2026-12-20T01:48:44Z",
    "story": "d9c146849c",
@@ -23632,67 +23525,73 @@
    "story": "6b7545629e",
    "what": "মেইন পেজের পালা",
    "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-20T10:06:42Z",
+   "story": "6b7545629e",
+   "what": "মেইন পেজের পালা",
+   "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T09:55:06Z",
+   "t": "2026-12-20T10:05:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:55:23Z",
+   "t": "2026-12-20T10:06:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:55:39Z",
+   "t": "2026-12-20T10:06:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:55:55Z",
+   "t": "2026-12-20T10:06:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:56:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T09:56:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T09:56:28Z",
+   "t": "2026-12-20T10:06:44Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:56:44Z",
+   "t": "2026-12-20T10:07:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:57:01Z",
+   "t": "2026-12-20T10:07:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:57:17Z",
+   "t": "2026-12-20T10:07:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:57:33Z",
+   "t": "2026-12-20T10:07:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:57:49Z",
+   "t": "2026-12-20T10:08:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:58:06Z",
+   "t": "2026-12-20T10:08:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:58:22Z",
+   "t": "2026-12-20T10:08:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T09:58:39Z",
+   "t": "2026-12-20T10:08:56Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T10:09:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T10:09:29Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24038,7 +23937,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T10:06:28Z",
+ "main_next_at": "2026-12-20T10:16:44Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
