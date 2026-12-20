@@ -5267,275 +5267,6 @@
   }
  },
  "stories": {
-  "f5510e2a92": {
-   "id": "f5510e2a92",
-   "event": "হরমুজে ইরানের হামলা",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/international/508809/",
-     "title": "হরমুজে ৮ তেলবাহী জাহাজে ইরানের হামলা, নিখোঁজ-হতাহত অনেকে",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/untitled-1-1797559156-2.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/international/506155",
-     "title": "হরমুজে একদিনে রেকর্ড ৮টি ট্যাংকারে হামলা ইরানের বুধবার ভোর থেকে থেকে বৃহস্পতিবার ভোর পর্যন্ত ২৪ ঘণ্টায় আন্তর্জাতিক কৌশলগত বাণিজ্য জলপথ হরমুজ প্রণালিতে রেকর্ড ৮ টি ট্যাংকার জাহাজে...",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/harmuz-31-20261218084938.jpg?cid=506155",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T02:59:55Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "6669e71f15",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-18T03:50:51Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": []
-  },
-  "c85c5fdfe5": {
-   "id": "c85c5fdfe5",
-   "event": "ওসমান হাদি হত্যা মামলা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/u3vnyhh9ff",
-     "title": "হাদি হত্যার এক বছর: দুই আসামিকে ফেরানো যায়নি, ঝুলে আছে তদন্ত ও বিচার",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2Fgstb0n8h%2FCapture.PNG?rect=0%2C49%2C780%2C410&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/506153",
-     "title": "ওসমান হাদিকে শহীদ হিসেবে গেজেটভুক্ত করার দাবি পরিবারের",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/hadi01-20261218084429.jpg?cid=506153",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ওসমান-হাদির-প্রথম-মৃত্যুবার্ষিকী-আজ-স্মরণে-নানা-কর্মসূচি",
-     "title": "ওসমান হাদির প্রথম মৃত্যুবার্ষিকী আজ, স্মরণে নানা কর্মসূচি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/3e4059df-809a-4593-bf08-764cfc1dc1ca-sZIvat.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T02:59:55Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3,
-   "event_ref": "1a6dc464b1",
-   "event_link": "update",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
-  "cc632beaa7": {
-   "id": "cc632beaa7",
-   "event": "পাঁঠার খামারে স্বর্ণপদক",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/8ovdpqtj2c",
-     "title": "পাঁঠার খামার করায় হয়েছিলেন একঘরে, সেই খামারই এনে দিল স্বর্ণপদক",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/41z5m436/Joypurhat1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T02:59:55Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "195416f1e4": {
-   "id": "195416f1e4",
-   "event": "ঢাকার বাতাস দূষণ",
-   "region": "ঢাকা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/506152",
-     "title": "বিপজ্জনক ঢাকার বাতাস, দূষিত শহরের তালিকায় দ্বিতীয় বাতাসে ক্ষতিকর ধূলিকণার ঘনত্ব বেড়ে যাওয়ায় সারা বিশ্বের মধ্যে সবচেয়ে দূষিত বাতাসের শহরের তালিকায় দ্বিতীয় অবস্থানে রয়েছে রাজধানী ঢাকা...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T02:59:55Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "22e24cb994": {
-   "id": "22e24cb994",
-   "event": "ভিনিসিয়াসের ঝলক",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ভিনিসিয়ুসের-ঝলক-প্রতিপক্ষকে-উড়িয়ে-কোপা-দেল-রের-শেষ-ষোলোতে-রিয়াল",
-     "title": "ভিনিসিয়ুসের ঝলক, প্রতিপক্ষকে উড়িয়ে কোপা দেল রের শেষ ষোলোতে রিয়াল",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/c9ada8a5-9085-4d49-aac6-8d4089f0148b-0pm7pQ.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T02:59:55Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "9daae47d30": {
-   "id": "9daae47d30",
-   "event": "যশোরে সড়ক দুর্ঘটনা",
-   "region": "খুলনা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/যশোরে-তিন-যানবাহনের-সংঘর্ষে-নিহত-২",
-     "title": "যশোরে তিন যানবাহনের সংঘর্ষে নিহত ২",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/78c3c919-ef19-456a-afb7-88428702b5ca-T8OhNQ.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T02:59:55Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "3c6ca8bf86": {
-   "id": "3c6ca8bf86",
-   "event": "আজ টিভিতে খেলা",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বাংলাদেশ-ভারত-সেমিফাইনালসহ-আজ-টিভিতে-যেসব-খেলা-দেখবেন",
-     "title": "বাংলাদেশ-ভারত সেমিফাইনালসহ আজ টিভিতে যেসব খেলা দেখবেন",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/8c381a4b-68e3-4da7-95c2-1c93c7f20c00-2zv2a7.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T02:59:55Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "f3d30cd9de": {
-   "id": "f3d30cd9de",
-   "event": "মেডিকেল ভর্তি পরীক্ষা",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মেডিকেল-ভর্তি-পরীক্ষা-আজ-মানতে-হবে-যেসব-নির্দেশনা",
-     "title": "মেডিকেল ভর্তি পরীক্ষা আজ, মানতে হবে যেসব নির্দেশনা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/2d7e77ed-5512-4a78-8b15-a505a36ca421-5YSmlw.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T02:59:55Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "4597f3dbf6": {
-   "id": "4597f3dbf6",
-   "event": "বাংলাদেশ-আরব আমিরাত ফুটবল",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/sports-news/cricket/66011",
-     "title": "আরব আমিরাতকে হারিয়ে সেমিতে বাংলাদেশ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T02:59:55Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "e4cf8845c5": {
    "id": "e4cf8845c5",
    "event": "তীব্র শীত কি দোজখের নিঃশ্বাস? হাদিস যা বলে",
@@ -15983,7 +15714,7 @@
     }
    ],
    "created": "2026-12-19T09:11:45Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 3,
@@ -21433,7 +21164,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "rajshahi"
+    "rajshahi",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_958.html",
    "n_sources": 1,
@@ -21489,7 +21221,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797732517/bb24/card-1797732517.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153621289085510",
-    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152251488737459"
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152251488737459",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122139513536883930"
    },
    "ig": {
     "main": "ok"
@@ -21791,7 +21524,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T02:53:27Z",
+   "wave_at": "2026-12-20T03:03:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22164,7 +21897,7 @@
    "day": "2026-12-20",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-20T03:04:27Z"
+   "cool_until": "2026-12-20T03:10:46Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22198,8 +21931,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-20",
-   "req": 25,
-   "tok": 33904,
+   "req": 26,
+   "tok": 35265,
    "cool_until": null
   },
   "cohere-command": {
@@ -22210,7 +21943,7 @@
   }
  },
  "last_scan": "2026-12-20T02:48:29Z",
- "last_global_post": "2026-12-20T02:59:43Z",
+ "last_global_post": "2026-12-20T03:06:00Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22283,30 +22016,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-19T19:22:10Z",
-   "story": "68d2e86d1f",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T19:32:13Z",
-   "story": "68d2e86d1f",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T19:42:28Z",
-   "story": "68d2e86d1f",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T19:44:09Z",
-   "story": "5cdedc81aa",
-   "what": "queued",
-   "why": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-19T19:44:09Z",
    "story": "7bc91bfeeb",
@@ -23782,13 +23491,33 @@
    "story": "2f032c58d6",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Rajshahi (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_958.html"
+  },
+  {
+   "t": "2026-12-20T03:02:20Z",
+   "story": "db76ed6271",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-20T03:03:39Z",
+   "story": "c781c01dac",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে নেতানিয়াহু রাজপথে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T03:05:47Z",
+   "story": "2f032c58d6",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-20T03:05:59Z",
+   "story": "2f032c58d6",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_958.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T23:57:11Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T23:57:27Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23843,6 +23572,10 @@
   },
   {
    "t": "2026-12-20T02:53:28Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T03:03:40Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24113,7 +23846,6 @@
    "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই"
   ],
   "bangladeshbrief": [
-   "রাঙামাটি সীমান্তে উদ্ধার অভিযান পর্যবেক্ষণে বিজিবি মহাপরিচালক",
    "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই",
    "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত",
    "শেরেবাংলা নগরে ববি হাজ্জাজের ঐক্যবদ্ধ থাকার আহ্বান",
@@ -24172,7 +23904,8 @@
    "চুয়াডাঙ্গায় নিষিদ্ধ স্বেচ্ছাসেবক লীগের নেতা মেহেদী গ্রেপ্তার",
    "মোহাম্মদপুরে পুলিশ নিষিদ্ধ যুবলীগ ওয়ার্ড নেতা গ্রেফতার",
    "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই",
-   "সিলেটে শাহজালাল মাজারের দানবাক্সে মিলল ১ কোটি ৫ লাখ টাকা"
+   "সিলেটে শাহজালাল মাজারের দানবাক্সে মিলল ১ কোটি ৫ লাখ টাকা",
+   "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে দুর্বৃত্তের অগ্নিসংযোগ"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -24189,7 +23922,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T03:03:28Z",
+ "main_next_at": "2026-12-20T03:13:40Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [
   {
@@ -24197,24 +23930,20 @@
    "sid": "2f032c58d6",
    "headline": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে দুর্বৃত্তের অগ্নিসংযোগ",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_958.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "rajshahi"
+    "rajshahi",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-20T02:09:02Z",
-   "last_at": "2026-12-20T02:59:43Z",
+   "last_at": "2026-12-20T03:06:00Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-20T03:05:30Z",
+ "regional_next_at": "2026-12-20T03:12:31Z",
  "regional_stats": {
   "done": 76,
   "failed": 1,
