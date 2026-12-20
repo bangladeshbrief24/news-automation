@@ -3934,7 +3934,9 @@
   "https://bangla.thedailystar.net/news/bangladesh/news-3991881": "2026-12-20T19:29:44Z",
   "https://www.dhakapost.com/national/506785": "2026-12-20T19:29:48Z",
   "https://timestodaybd.com/details/গাজা-থেকে-ইসরায়েলের-সেনা-প্রত্যাহার-নিয়ে-যা-জানালেন-আইজেনকোট": "2026-12-20T19:29:48Z",
-  "https://timestodaybd.com/details/ব্র্যাক-ব্যাংকের-ডিজিটাল-ও-এজেন্ট-ব্যাংকিং-সেবা-বন্ধ": "2026-12-20T19:29:48Z"
+  "https://timestodaybd.com/details/ব্র্যাক-ব্যাংকের-ডিজিটাল-ও-এজেন্ট-ব্যাংকিং-সেবা-বন্ধ": "2026-12-20T19:29:48Z",
+  "https://www.prothomalo.com/bangladesh/capital/0q3xbf856g": "2026-12-20T19:59:43Z",
+  "https://timestodaybd.com/details/মিরপুরে-বাসে-আগুন": "2026-12-20T19:59:51Z"
  },
  "candidates": {
   "e22698babf": {
@@ -21400,7 +21402,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T19:50:00Z",
+   "wave_at": "2026-12-20T20:00:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22659,6 +22661,62 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "56943fec00": {
+   "id": "56943fec00",
+   "event": "পুলিশ কর্মকর্তাদের সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/capital/0q3xbf856g",
+     "title": "পুলিশ কর্মকর্তাদের সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/fj20mvcz/WhatsApp-Image-2026-12-21-at-1.18.06-AM.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T19:59:54Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "3dab9c93ca",
+   "event_link": "related"
+  },
+  "48180fb54f": {
+   "id": "48180fb54f",
+   "event": "মিরপুরে বাসে আগুন",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/মিরপুরে-বাসে-আগুন",
+     "title": "মিরপুরে বাসে আগুন",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5d168773-0f1d-43e5-90a1-b629794f7ae2-h7sHLQ.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T19:59:54Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "3c325a0a8d",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22777,8 +22835,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-20",
-   "req": 35,
-   "tok": 168458,
+   "req": 36,
+   "tok": 171889,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22836,7 +22894,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-20T19:23:58Z",
+ "last_scan": "2026-12-20T19:54:00Z",
  "last_global_post": "2026-12-20T03:06:00Z",
  "pending_msgs": {
   "151": {
@@ -22910,36 +22968,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T10:22:02Z",
-   "story": "c36cb2aac7",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা 3a6f6eb627, মিল 0.58): ভারত থেকে অনুপ্রবেশের সময় ২ নাইজেরিয়ান আটক"
-  },
-  {
-   "t": "2026-12-20T10:22:02Z",
-   "story": "c36cb2aac7",
-   "what": "queued",
-   "why": "ভারত থেকে অনুপ্রবেশের সময় ২ নাইজেরিয়ান আটক | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-20T10:22:02Z",
-   "story": "6daf21db27",
-   "what": "queued",
-   "why": "সরকার পতনের ডাক দিলেন নেতানিয়াহু | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-20T10:22:02Z",
-   "story": "c5076c2f35",
-   "what": "queued",
-   "why": "মিজানুর রহমান আজহারীর ফাউন্ডেশনে চাকরির সুযোগ | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-20T10:22:02Z",
-   "story": "8787effd95",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): আগুন ও অস্ত্রের মহড়া নিয়ে ফেসবুকে কড়া বার্তা আমজনতার তারেকের"
-  },
   {
    "t": "2026-12-20T10:26:58Z",
    "story": "6b7545629e",
@@ -24409,67 +24437,97 @@
    "story": "5f3bfe95ec",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T19:59:54Z",
+   "story": "56943fec00",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 3dab9c93ca, মিল 0.57): পুলিশ কর্মকর্তাদের সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের"
+  },
+  {
+   "t": "2026-12-20T19:59:54Z",
+   "story": "56943fec00",
+   "what": "queued",
+   "why": "পুলিশ কর্মকর্তাদের সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-20T19:59:54Z",
+   "story": "48180fb54f",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 3c325a0a8d, মিল 0.42): মিরপুরে বাসে আগুন"
+  },
+  {
+   "t": "2026-12-20T19:59:54Z",
+   "story": "48180fb54f",
+   "what": "queued",
+   "why": "মিরপুরে বাসে আগুন | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-20T20:00:10Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T19:46:35Z",
+   "t": "2026-12-20T19:50:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:46:51Z",
+   "t": "2026-12-20T19:51:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:47:07Z",
+   "t": "2026-12-20T19:51:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:47:23Z",
+   "t": "2026-12-20T19:51:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:47:38Z",
+   "t": "2026-12-20T19:51:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:47:54Z",
+   "t": "2026-12-20T19:52:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:48:10Z",
+   "t": "2026-12-20T19:52:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:48:25Z",
+   "t": "2026-12-20T19:52:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:48:41Z",
+   "t": "2026-12-20T19:52:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:48:57Z",
+   "t": "2026-12-20T19:53:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:49:13Z",
+   "t": "2026-12-20T19:53:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:49:28Z",
+   "t": "2026-12-20T19:53:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:49:44Z",
+   "t": "2026-12-20T19:54:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:50:00Z",
+   "t": "2026-12-20T20:00:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T19:50:02Z",
+   "t": "2026-12-20T20:00:13Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24815,7 +24873,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T20:00:02Z",
+ "main_next_at": "2026-12-20T20:10:13Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
@@ -24825,43 +24883,6 @@
   "expired": 1
  },
  "events": {
-  "463de34b56": {
-   "tokens": [
-    "আব",
-    "আলম",
-    "কর",
-    "নক",
-    "বদল",
-    "মদ",
-    "শহ",
-    "সচ"
-   ],
-   "headline": "সাবেক সচিব আবু আলম মোহাম্মদ শহীদ খানকে যুবদলের কর্মীরা গ্রেপ্তার করেছে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-17T19:53:59Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/crime/6ud9bvmkmf"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "d4d678b13c": {
-   "tokens": [
-    "কর",
-    "বল",
-    "হয"
-   ],
-   "headline": "মাদারীপুরে নিষিদ্ধ যুবলীগ নেতাকে গুলি করা হয়েছে",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-17T19:53:59Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3991121"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "e0ec416c02": {
    "tokens": [
     "আব",
@@ -35278,6 +35299,41 @@
    "created": "2026-12-20T19:29:53Z",
    "urls": [
     "https://timestodaybd.com/details/ব্র্যাক-ব্যাংকের-ডিজিটাল-ও-এজেন্ট-ব্যাংকিং-সেবা-বন্ধ"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "56943fec00": {
+   "tokens": [
+    "এমপ",
+    "কম",
+    "কর",
+    "মক",
+    "শন",
+    "সত",
+    "সর"
+   ],
+   "headline": "পুলিশ কর্মকর্তাদের সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-20T19:59:54Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/capital/0q3xbf856g"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "48180fb54f": {
+   "tokens": [
+    "আগ",
+    "রপ"
+   ],
+   "headline": "মিরপুরে বাসে আগুন",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-20T19:59:54Z",
+   "urls": [
+    "https://timestodaybd.com/details/মিরপুরে-বাসে-আগুন"
    ],
    "updates": [],
    "status": "seen"
