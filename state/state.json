@@ -17006,7 +17006,7 @@
     }
    ],
    "created": "2026-12-19T11:41:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17034,7 +17034,7 @@
     }
    ],
    "created": "2026-12-19T11:41:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17062,7 +17062,7 @@
     }
    ],
    "created": "2026-12-19T11:41:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17182,7 +17182,7 @@
     }
    ],
    "created": "2026-12-19T11:41:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17210,7 +17210,7 @@
     }
    ],
    "created": "2026-12-19T11:41:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17371,7 +17371,7 @@
     }
    ],
    "created": "2026-12-19T11:41:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17399,7 +17399,7 @@
     }
    ],
    "created": "2026-12-19T11:41:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18489,7 +18489,8 @@
    },
    "held_at": "2026-12-20T01:36:53Z",
    "review_msg": 2025,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়া শিরোনামটি ৭ থেকে ১১ শব্দের সীমার মধ্যে নেই এবং সূত্রের মূল তথ্যের সঠিক বিন্যাস অনুসরণ করেনি।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়া শিরোনামটি ৭ থেকে ১১ শব্দের সীমার মধ্যে নেই এবং সূত্রের মূল তথ্যের সঠিক বিন্যাস অনুসরণ করেনি।",
+   "reminded": true
   },
   "4f3b73d983": {
    "id": "4f3b73d983",
@@ -21385,7 +21386,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T03:33:56Z",
+   "wave_at": "2026-12-20T03:44:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22063,12 +22064,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-19T21:29:50Z",
-   "story": "68d2e86d1f",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-19T21:40:05Z",
    "story": "68d2e86d1f",
@@ -23562,13 +23557,15 @@
    "story": "4f3b73d983",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-20T03:44:07Z",
+   "story": "c781c01dac",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে নেতানিয়াহু রাজপথে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T23:58:15Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T23:58:32Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23623,6 +23620,10 @@
   },
   {
    "t": "2026-12-20T03:33:56Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T03:44:08Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23969,7 +23970,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T03:43:56Z",
+ "main_next_at": "2026-12-20T03:54:08Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
