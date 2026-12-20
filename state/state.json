@@ -22595,7 +22595,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/bangladesh/509297/",
      "title": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/21.11.26-2026-12-20T102432.298.jpg",
      "kind": "news"
     }
    ],
@@ -22605,7 +22605,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "e6aee7669b",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-20T17:02:35Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "682eb62645": {
    "id": "682eb62645",
@@ -23103,12 +23109,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T08:09:53Z",
-   "story": "04b6999c0f",
-   "what": "মেইন পেজের পালা",
-   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-20T08:20:00Z",
    "story": "04b6999c0f",
@@ -24602,67 +24602,73 @@
    "story": "9cf4efd228",
    "what": "queued",
    "why": "চার দশকের ব্যবধানে ঢাকাই সিনেমায় দুই ‘প্রেমিক’ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-20T17:02:35Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T16:49:33Z",
+   "t": "2026-12-20T17:00:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:49:50Z",
+   "t": "2026-12-20T17:00:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:50:07Z",
+   "t": "2026-12-20T17:00:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:50:23Z",
+   "t": "2026-12-20T17:01:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:50:39Z",
+   "t": "2026-12-20T17:01:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:50:56Z",
+   "t": "2026-12-20T17:01:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:51:12Z",
+   "t": "2026-12-20T17:01:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:51:29Z",
+   "t": "2026-12-20T17:02:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:51:45Z",
+   "t": "2026-12-20T17:02:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:52:01Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:52:18Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:52:34Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:52:35Z",
+   "t": "2026-12-20T17:02:35Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:52:52Z",
+   "t": "2026-12-20T17:02:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:53:08Z",
+   "t": "2026-12-20T17:03:08Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T17:03:24Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T17:03:41Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T17:03:57Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25009,7 +25015,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T17:02:35Z",
+ "main_next_at": "2026-12-20T17:12:35Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
