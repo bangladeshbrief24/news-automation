@@ -21344,7 +21344,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T05:58:10Z",
+   "wave_at": "2026-12-20T06:08:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21909,12 +21909,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T01:19:42Z",
-   "story": "b73f788f1a",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংঘর্ষ ও মধ্যপ্রাচ্যের সংঘাত সংবেদনশীল ক্যাটাগরির অন্তর্ভুক্ত হওয়ায় এই সংবাদ স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয়।"
-  },
   {
    "t": "2026-12-20T01:19:42Z",
    "story": "b73f788f1a",
@@ -23408,67 +23402,73 @@
    "story": "04b6999c0f",
    "what": "মেইন পেজের পালা",
    "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-20T06:08:13Z",
+   "story": "04b6999c0f",
+   "what": "মেইন পেজের পালা",
+   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T06:03:03Z",
+   "t": "2026-12-20T06:13:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:03:19Z",
+   "t": "2026-12-20T06:13:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:03:35Z",
+   "t": "2026-12-20T06:13:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:03:51Z",
+   "t": "2026-12-20T06:13:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:04:07Z",
+   "t": "2026-12-20T06:14:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:04:24Z",
+   "t": "2026-12-20T06:14:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:04:40Z",
+   "t": "2026-12-20T06:14:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:04:56Z",
+   "t": "2026-12-20T06:15:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:05:13Z",
+   "t": "2026-12-20T06:15:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:05:29Z",
+   "t": "2026-12-20T06:15:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:05:45Z",
+   "t": "2026-12-20T06:15:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:06:01Z",
+   "t": "2026-12-20T06:16:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:06:17Z",
+   "t": "2026-12-20T06:16:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:06:34Z",
+   "t": "2026-12-20T06:16:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:06:50Z",
+   "t": "2026-12-20T06:16:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23815,7 +23815,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T06:08:11Z",
+ "main_next_at": "2026-12-20T06:18:14Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
