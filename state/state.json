@@ -20263,7 +20263,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T16:22:01Z",
+   "wave_at": "2026-12-20T16:32:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22981,12 +22981,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-20T06:08:13Z",
-   "story": "04b6999c0f",
-   "what": "মেইন পেজের পালা",
-   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
    "t": "2026-12-20T06:18:16Z",
    "story": "04b6999c0f",
    "what": "মেইন পেজের পালা",
@@ -24479,67 +24473,73 @@
    "story": "6b7545629e",
    "what": "মেইন পেজের পালা",
    "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-20T16:32:07Z",
+   "story": "6b7545629e",
+   "what": "মেইন পেজের পালা",
+   "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T16:19:33Z",
+   "t": "2026-12-20T16:32:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:19:50Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:20:06Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:20:23Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:20:39Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:20:55Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:21:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:21:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:21:45Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:22:01Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T16:22:03Z",
+   "t": "2026-12-20T16:32:08Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:22:19Z",
+   "t": "2026-12-20T16:32:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:22:35Z",
+   "t": "2026-12-20T16:32:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:22:52Z",
+   "t": "2026-12-20T16:32:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T16:23:08Z",
+   "t": "2026-12-20T16:33:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:33:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:33:47Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:34:03Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:34:20Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:34:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:34:53Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:35:09Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:35:25Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:35:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24886,7 +24886,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T16:32:03Z",
+ "main_next_at": "2026-12-20T16:42:08Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
