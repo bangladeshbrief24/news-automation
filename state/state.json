@@ -21098,7 +21098,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T22:01:32Z",
+   "wave_at": "2026-12-20T22:11:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22913,12 +22913,6 @@
  "decisions": [
   {
    "t": "2026-12-20T10:52:00Z",
-   "story": "34ccc9bed7",
-   "what": "queued",
-   "why": "ঠাকুরগাঁওয়ে বাসচাপায় অবসরপ্রাপ্ত সেনাসদস্য নিহত | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-20T10:52:00Z",
    "story": "abd7231e45",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা fab4c8afe4, মিল 0.42): হাম উপসর্গে মৃত্যু বেড়ে ১ হাজার ৩৬৭"
@@ -24410,67 +24404,73 @@
    "story": "5f3bfe95ec",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T22:11:47Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T22:03:38Z",
+   "t": "2026-12-20T22:13:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:03:54Z",
+   "t": "2026-12-20T22:14:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:04:10Z",
+   "t": "2026-12-20T22:14:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:04:25Z",
+   "t": "2026-12-20T22:14:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:04:41Z",
+   "t": "2026-12-20T22:14:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:04:57Z",
+   "t": "2026-12-20T22:15:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:05:12Z",
+   "t": "2026-12-20T22:15:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:05:28Z",
+   "t": "2026-12-20T22:15:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:05:43Z",
+   "t": "2026-12-20T22:16:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:05:59Z",
+   "t": "2026-12-20T22:16:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:06:15Z",
+   "t": "2026-12-20T22:16:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:06:30Z",
+   "t": "2026-12-20T22:16:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:06:46Z",
+   "t": "2026-12-20T22:17:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:07:02Z",
+   "t": "2026-12-20T22:17:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T22:07:17Z",
+   "t": "2026-12-20T22:17:34Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24817,7 +24817,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T22:11:33Z",
+ "main_next_at": "2026-12-20T22:21:49Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
