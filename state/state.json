@@ -19479,7 +19479,8 @@
    "posted_pages": [
     "main",
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_765.html",
    "n_sources": 1,
@@ -19537,7 +19538,8 @@
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153619363085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122133139322692424",
-    "dhaka": "https://www.facebook.com/122140110062772872/posts/122141864726772872"
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122141864726772872",
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152246604737459"
    },
    "ig": {
     "main": "ok"
@@ -22129,7 +22131,7 @@
    "day": "2026-12-20",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-20T01:56:13Z"
+   "cool_until": "2026-12-20T02:03:38Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22163,8 +22165,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-20",
-   "req": 16,
-   "tok": 21708,
+   "req": 17,
+   "tok": 23066,
    "cool_until": null
   },
   "cohere-command": {
@@ -22175,7 +22177,7 @@
   }
  },
  "last_scan": "2026-12-20T01:48:27Z",
- "last_global_post": "2026-12-20T01:52:20Z",
+ "last_global_post": "2026-12-20T01:58:52Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22248,18 +22250,6 @@
   "n": 5
  },
  "decisions": [
-  {
-   "t": "2026-12-19T17:12:30Z",
-   "story": "a064766a45",
-   "what": "queued",
-   "why": "কেএনএফের হাতে জিম্মি বিজিবি সদস্য ও দুই ট্রাকচালকের মুক্তি নিয়ে অনিশ্চয়তা | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-19T17:12:30Z",
-   "story": "67d5061ccf",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা ddb8b06bd1, মিল 0.70): ভারত সম্পর্কিত বিভিন্ন সংবাদ"
-  },
   {
    "t": "2026-12-19T17:19:47Z",
    "story": "68d2e86d1f",
@@ -23747,6 +23737,18 @@
    "story": "d66073638d",
    "what": "পোস্ট",
    "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_765.html"
+  },
+  {
+   "t": "2026-12-20T01:58:39Z",
+   "story": "d66073638d",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-20T01:58:51Z",
+   "story": "d66073638d",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_765.html"
   }
  ],
  "errors": [
@@ -24010,7 +24012,8 @@
    "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু",
    "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস",
    "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই",
-   "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা"
+   "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা",
+   "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই"
   ],
   "sylhet": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -24158,10 +24161,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_765.html",
    "pending": [
     {
-     "page": "rajshahi",
-     "kind": "national"
-    },
-    {
      "page": "sylhet",
      "kind": "national"
     },
@@ -24180,12 +24179,13 @@
    ],
    "done": [
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-20T01:38:34Z",
-   "last_at": "2026-12-20T01:52:20Z",
+   "last_at": "2026-12-20T01:58:52Z",
    "status": "queued",
    "error": ""
   },
@@ -24213,7 +24213,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-20T01:58:27Z",
+ "regional_next_at": "2026-12-20T02:07:53Z",
  "regional_stats": {
   "done": 74,
   "failed": 1,
