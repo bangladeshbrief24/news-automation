@@ -19419,7 +19419,7 @@
     }
    ],
    "created": "2026-12-19T16:14:04Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -20696,7 +20696,8 @@
    "created": "2026-12-19T20:49:10Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "dhaka"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_761.html",
    "n_sources": 1,
@@ -20750,7 +20751,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797728395/bb24/card-1797728395.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153617353085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153617353085510",
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122141861732772872"
    },
    "ig": {
     "main": "ok"
@@ -21090,7 +21092,7 @@
    "day": "2026-12-20",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-20T01:02:41Z"
+   "cool_until": "2026-12-20T01:12:20Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -21124,8 +21126,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-20",
-   "req": 8,
-   "tok": 10844,
+   "req": 9,
+   "tok": 12197,
    "cool_until": null
   },
   "cohere-command": {
@@ -21136,7 +21138,7 @@
   }
  },
  "last_scan": "2026-12-20T00:48:03Z",
- "last_global_post": "2026-12-20T01:00:15Z",
+ "last_global_post": "2026-12-20T01:07:32Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -21209,18 +21211,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-19T11:49:21Z",
-   "story": "b8b81adcfc",
-   "what": "মেইন পেজের পালা",
-   "why": "৪৬ বছর পর সোনিয়া গান্ধীর বিরুদ্ধে মামলা দায়ের ও তদন্তের নির্দেশ → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T11:59:32Z",
-   "story": "b8b81adcfc",
-   "what": "মেইন পেজের পালা",
-   "why": "৪৬ বছর পর সোনিয়া গান্ধীর বিরুদ্ধে মামলা দায়ের ও তদন্তের নির্দেশ → মেইন: any | আঞ্চলিক সারি: dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-19T12:09:42Z",
    "story": "b8b81adcfc",
@@ -22708,6 +22698,18 @@
    "story": "7ad81400a2",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_761.html"
+  },
+  {
+   "t": "2026-12-20T01:07:21Z",
+   "story": "7ad81400a2",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-20T01:07:31Z",
+   "story": "7ad81400a2",
+   "what": "পোস্ট",
+   "why": "Dhaka Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_761.html"
   }
  ],
  "errors": [
@@ -22948,7 +22950,8 @@
    "সিন্ধু প্রদেশের মাতিয়ারিতে গাড়ি খালে পড়ে দশজনের মৃত্যু",
    "যুক্তরাষ্ট্রে চীন ও রাশিয়াসহ চার দেশের গাড়ি নিষিদ্ধ করে বিল পাস",
    "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই",
-   "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা"
+   "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা",
+   "মোহাম্মদপুরে পুলিশ নিষিদ্ধ যুবলীগ ওয়ার্ড নেতা গ্রেফতার"
   ],
   "rajshahi": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -23110,49 +23113,30 @@
  "main_last_at": "2026-12-20T01:00:15Z",
  "regional": [
   {
-   "id": "j75",
-   "sid": "4ce3ecaef2",
-   "headline": "চুয়াডাঙ্গায় নিষিদ্ধ স্বেচ্ছাসেবক লীগের নেতা মেহেদী গ্রেপ্তার",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_463.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-20T00:38:02Z",
-   "last_at": "2026-12-20T00:57:55Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j76",
    "sid": "7ad81400a2",
    "headline": "মোহাম্মদপুরে পুলিশ নিষিদ্ধ যুবলীগ ওয়ার্ড নেতা গ্রেফতার",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_761.html",
    "pending": [
     {
-     "page": "dhaka",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "dhaka"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-20T01:00:15Z",
-   "last_at": null,
+   "last_at": "2026-12-20T01:07:32Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-20T01:06:56Z",
+ "regional_next_at": "2026-12-20T01:13:17Z",
  "regional_stats": {
-  "done": 72,
+  "done": 73,
   "failed": 1,
   "expired": 1
  },
@@ -34453,22 +34437,6 @@
  "seq_job": 76,
  "regional_recent": [
   {
-   "id": "j60",
-   "sid": "44378d66e5",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-18T01:23:46Z"
-  },
-  {
    "id": "j61",
    "sid": "bec17caa3a",
    "status": "complete",
@@ -34628,6 +34596,17 @@
    ],
    "failed": [],
    "t": "2026-12-20T00:44:54Z"
+  },
+  {
+   "id": "j75",
+   "sid": "4ce3ecaef2",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-20T01:07:03Z"
   }
  ]
 }
