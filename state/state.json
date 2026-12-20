@@ -3909,7 +3909,16 @@
   "https://www.dhakapost.com/national/506776": "2026-12-20T17:23:33Z",
   "https://www.dhakapost.com/international/506759": "2026-12-20T17:23:33Z",
   "https://timestodaybd.com/details/এডিসিসহ-১৮-পুলিশ-কর্মকর্তাকে-নতুন-কর্মস্থলে-পদায়ন": "2026-12-20T17:23:34Z",
-  "https://timestodaybd.com/details/নাটোরে-ডিসি-এসপির-বাসভবনের-সামনে-পেট্রোল-বোমা-হামলা": "2026-12-20T17:23:34Z"
+  "https://timestodaybd.com/details/নাটোরে-ডিসি-এসপির-বাসভবনের-সামনে-পেট্রোল-বোমা-হামলা": "2026-12-20T17:23:34Z",
+  "https://www.prothomalo.com/bangladesh/district/zr3cwn9vzn": "2026-12-20T17:53:35Z",
+  "https://www.prothomalo.com/business/industry/j1t3ciem4z": "2026-12-20T17:53:35Z",
+  "https://www.prothomalo.com/bangladesh/district/9f79v97gp8": "2026-12-20T17:53:35Z",
+  "https://www.prothomalo.com/bangladesh/lzdoexacxr": "2026-12-20T17:53:35Z",
+  "https://www.prothomalo.com/education/examination/3j2vp54svh": "2026-12-20T17:53:35Z",
+  "https://www.prothomalo.com/business/c6sdxf9s0l": "2026-12-20T17:53:35Z",
+  "https://www.prothomalo.com/entertainment/world-cinema/gfluv3ejzq": "2026-12-20T17:53:35Z",
+  "https://timestodaybd.com/details/বরিশালে-সরকারি-হাসপাতালে-সিরিঞ্জের-তীব্র-সংকট-ভোগান্তিতে-রোগীরা": "2026-12-20T17:53:45Z",
+  "https://timestodaybd.com/details/সাইবার-হামলার-কবলে-ব্যাংক-বিডিবিএলের-তিন-গ্রাহকের-১৩-লাখ-টাকা-উধাও": "2026-12-20T17:53:45Z"
  },
  "candidates": {
   "e22698babf": {
@@ -17135,7 +17144,7 @@
     }
    ],
    "created": "2026-12-20T01:48:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22243,7 +22252,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T17:43:25Z",
+   "wave_at": "2026-12-20T17:54:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22882,6 +22891,251 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "164752843e": {
+   "id": "164752843e",
+   "event": "নাটোরে ডিসি ও এসপিসহ পাঁচ কর্মকর্তার বাংলোর সামনে পেট্রলবোমা নিক্ষেপ",
+   "region": "রাজশাহী বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/zr3cwn9vzn",
+     "title": "নাটোরে ডিসি–এসপিসহ পাঁচ কর্মকর্তার বাংলোর সামনে পেট্রলবোমা নিক্ষেপ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/22byxehg/natoredh060420261220natore-dc-koctel-photo-2-20.12.26.docx.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T17:54:53Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "a2ac018ae3",
+   "event_link": "related"
+  },
+  "35491b8c1a": {
+   "id": "35491b8c1a",
+   "event": "ছাঁটাই হয়েছেন আড়াই হাজার পোশাকশ্রমিক",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/business/industry/j1t3ciem4z",
+     "title": "ছাঁটাই হয়েছেন আড়াই হাজার পোশাকশ্রমিক",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T17:54:53Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "2876cf5b52": {
+   "id": "2876cf5b52",
+   "event": "থানচির চার ও বিলাইছড়ির এক ইউনিয়নে নির্বাচন স্থগিত",
+   "region": "চট্টগ্রাম বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/9f79v97gp8",
+     "title": "থানচির চার ও বিলাইছড়ির এক ইউনিয়নে নির্বাচন স্থগিত",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/b46xgj9n/knf.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T17:54:53Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "14ddafbf02",
+   "event_link": "related",
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+  },
+  "51cf56ac72": {
+   "id": "51cf56ac72",
+   "event": "পুলিশের উর্ধ্বতন দুই কর্মকর্তাকে বরখাস্ত",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/lzdoexacxr",
+     "title": "পুলিশের উর্ধ্বতন দুই কর্মকর্তাকে বরখাস্ত",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-02-18/bwjx1gun/Bangladesh-Police.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T17:54:53Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "a2ac018ae3",
+   "event_link": "related"
+  },
+  "1393da6483": {
+   "id": "1393da6483",
+   "event": "এমবিবিএস ও বিডিএস পরীক্ষায় সরকারি মেডিক্যালে ৫২১৭ ও ডেন্টালে ৫৪০ পরীক্ষার্থী প্রাথমিকভাবে নির্বাচিত",
+   "region": "জাতীয়",
+   "category": "শিক্ষা",
+   "business": false,
+   "score": 8,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/education/examination/3j2vp54svh",
+     "title": "এমবিবিএস–বিডিএসের ফল: সরকারি মেডিক্যালে ৫২১৭ ও ডেন্টালে ৫৪০ পরীক্ষার্থী প্রাথমিকভাবে নির্বাচিত",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/4epkttpx/uimage-9.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T17:54:54Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "041a5d073c",
+   "event_link": "related"
+  },
+  "69fd272801": {
+   "id": "69fd272801",
+   "event": "নিত্যপণ্য আমদানিতে ছোটদের যুক্ত করতে চায় সরকার",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/business/c6sdxf9s0l",
+     "title": "নিত্যপণ্য আমদানিতে ছোটদের যুক্ত করতে চায় সরকার",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T17:54:54Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "1095a07012": {
+   "id": "1095a07012",
+   "event": "কোরীয় তারকার সিনেমায় বাজিমাত নিয়ে প্রতিবেদন",
+   "region": "আন্তর্জাতিক",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/entertainment/world-cinema/gfluv3ejzq",
+     "title": "পর্দায় হাজির হলেই বাজিমাত, এই কোরীয় তারকাকে কতটা চেনেন",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/wb1jbyxu/MV5BYWFjZTlmMjYtNTZhOC00OWIyLWEyNDgtMGRjMmM4NmViNDZmXkEyXkFqcGc.V1.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T17:54:54Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "8fe5a3c2e6": {
+   "id": "8fe5a3c2e6",
+   "event": "বরিশালে সরকারি হাসপাতালে সিরিঞ্জের তীব্র সংকট",
+   "region": "বরিশাল বিভাগ",
+   "category": "স্বাস্থ্য",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/বরিশালে-সরকারি-হাসপাতালে-সিরিঞ্জের-তীব্র-সংকট-ভোগান্তিতে-রোগীরা",
+     "title": "বরিশালে সরকারি হাসপাতালে সিরিঞ্জের তীব্র সংকট, ভোগান্তিতে রোগীরা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/8cff0a38-4adb-4d8b-8f62-303c3f74494d-AuA7wH.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T17:54:54Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "2be2c857e0",
+   "event_link": "related"
+  },
+  "31d63d4cb3": {
+   "id": "31d63d4cb3",
+   "event": "সাইবার হামলার কবলে ব্যাংক, শফিকুলের ১০ লাখ টাকা উধাও",
+   "region": "জাতীয়",
+   "category": "প্রযুক্তি",
+   "business": true,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/সাইবার-হামলার-কবলে-ব্যাংক-বিডিবিএলের-তিন-গ্রাহকের-১৩-লাখ-টাকা-উধাও",
+     "title": "সাইবার হামলার কবলে ব্যাংক, ১০ লাখ টাকা উধাও শফিকুলের",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/bbb7b9af-5aef-421d-bc01-45d6280c1ff5-mH9Rl0.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T17:54:54Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23000,14 +23254,14 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-20",
-   "req": 31,
-   "tok": 151648,
+   "req": 32,
+   "tok": 156638,
    "cool_until": null
   },
   "groq-qwen": {
    "day": "2026-12-20",
-   "req": 1,
-   "tok": 6388,
+   "req": 2,
+   "tok": 12362,
    "cool_until": null
   },
   "groq-vision": {
@@ -23038,12 +23292,12 @@
    "day": "2026-12-20",
    "req": 11,
    "tok": 114639,
-   "cool_until": "2026-12-20T15:21:34Z"
+   "cool_until": "2026-12-20T23:53:48Z"
   },
   "zai-glm-flash": {
    "day": "2026-12-20",
-   "req": 13,
-   "tok": 159191,
+   "req": 14,
+   "tok": 170505,
    "cool_until": null
   },
   "gemini-vision": {
@@ -23059,7 +23313,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-20T17:23:22Z",
+ "last_scan": "2026-12-20T17:53:32Z",
  "last_global_post": "2026-12-20T03:06:00Z",
  "pending_msgs": {
   "151": {
@@ -23133,96 +23387,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T08:52:16Z",
-   "story": "7695159555",
-   "what": "queued",
-   "why": "আইজিপির সঙ্গে জাইকার সাক্ষাৎ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-20T08:52:16Z",
-   "story": "0422edd868",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 170774e90a, মিল 0.60): বেনাপোল সীমান্তে নিষিদ্ধ ছাত্রলীগের নেতা আটক"
-  },
-  {
-   "t": "2026-12-20T08:52:16Z",
-   "story": "0422edd868",
-   "what": "queued",
-   "why": "বেনাপোল সীমান্তে নিষিদ্ধ ছাত্রলীগের নেতা আটক | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-20T08:52:16Z",
-   "story": "4b0ae96cfe",
-   "what": "queued",
-   "why": "সিইও সামিট ২০২৬ অনুষ্ঠিত হবে | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-20T08:52:16Z",
-   "story": "3d764d79fd",
-   "what": "queued",
-   "why": "ইরান স্যাটেলাইট উৎক্ষেপণ করবে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-20T08:52:16Z",
-   "story": "04b6999c0f",
-   "what": "মেইন পেজের পালা",
-   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-20T08:53:45Z",
-   "story": "af2000193a",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
-  },
-  {
-   "t": "2026-12-20T08:55:00Z",
-   "story": "0ae506cef8",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সংবেদনশীল: সন্ত্রাসী"
-  },
-  {
-   "t": "2026-12-20T08:55:49Z",
-   "story": "04b6999c0f",
-   "what": "মেইন পেজের পালা",
-   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-20T09:05:58Z",
-   "story": "04b6999c0f",
-   "what": "মেইন পেজের পালা",
-   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-20T09:16:07Z",
-   "story": "04b6999c0f",
-   "what": "মেইন পেজের পালা",
-   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-20T09:26:12Z",
-   "story": "04b6999c0f",
-   "what": "মেইন পেজের পালা",
-   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-20T09:36:20Z",
-   "story": "04b6999c0f",
-   "what": "মেইন পেজের পালা",
-   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-20T09:46:25Z",
-   "story": "04b6999c0f",
-   "what": "মেইন পেজের পালা",
-   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-20T09:52:23Z",
-   "story": "95c50e2f9a",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা a130223b2a, মিল 0.62): ইউপি নির্বাচন স্থগিত না হলে সিইসি সিদ্ধান্ত"
-  },
   {
    "t": "2026-12-20T09:52:23Z",
    "story": "13f8465127",
@@ -24632,68 +24796,158 @@
    "story": "5f3bfe95ec",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T17:54:53Z",
+   "story": "164752843e",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা a2ac018ae3, মিল 0.48): নাটোরে ডিসি ও এসপিসহ পাঁচ কর্মকর্তার বাংলোর সামনে পেট্রলবোমা নিক্ষেপ"
+  },
+  {
+   "t": "2026-12-20T17:54:53Z",
+   "story": "164752843e",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-20T17:54:53Z",
+   "story": "35491b8c1a",
+   "what": "queued",
+   "why": "ছাঁটাই হয়েছেন আড়াই হাজার পোশাকশ্রমিক | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-20T17:54:53Z",
+   "story": "2876cf5b52",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 14ddafbf02, মিল 0.44): থানচির চার ও বিলাইছড়ির এক ইউনিয়নে নির্বাচন স্থগিত"
+  },
+  {
+   "t": "2026-12-20T17:54:53Z",
+   "story": "2876cf5b52",
+   "what": "needs_review",
+   "why": "থানচির চার ও বিলাইছড়ির এক ইউনিয়নে নির্বাচন স্থগিত | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "51cf56ac72",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা a2ac018ae3, মিল 0.50): পুলিশের উর্ধ্বতন দুই কর্মকর্তাকে বরখাস্ত"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "51cf56ac72",
+   "what": "queued",
+   "why": "পুলিশের উর্ধ্বতন দুই কর্মকর্তাকে বরখাস্ত | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "1393da6483",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 041a5d073c, মিল 0.46): এমবিবিএস ও বিডিএস পরীক্ষায় সরকারি মেডিক্যালে ৫২১৭ ও ডেন্টালে ৫৪০ পরীক্ষার্থী প্রাথমিকভাবে নির্বাচিত"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "1393da6483",
+   "what": "queued",
+   "why": "এমবিবিএস ও বিডিএস পরীক্ষায় সরকারি মেডিক্যালে ৫২১৭ ও ডেন্টালে ৫৪০ পরীক্ষার্থী প্রাথমিকভাবে নির্বাচিত | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "69fd272801",
+   "what": "queued",
+   "why": "নিত্যপণ্য আমদানিতে ছোটদের যুক্ত করতে চায় সরকার | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "1095a07012",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা f6040f33bd, মিল 0.65): কোরীয় তারকার সিনেমায় বাজিমাত নিয়ে প্রতিবেদন"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "8fe5a3c2e6",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 2be2c857e0, মিল 0.53): বরিশালে সরকারি হাসপাতালে সিরিঞ্জের তীব্র সংকট"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "8fe5a3c2e6",
+   "what": "queued",
+   "why": "বরিশালে সরকারি হাসপাতালে সিরিঞ্জের তীব্র সংকট | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "31d63d4cb3",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T17:40:41Z",
+   "t": "2026-12-20T17:49:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:40:57Z",
+   "t": "2026-12-20T17:50:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:41:13Z",
+   "t": "2026-12-20T17:50:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:41:30Z",
+   "t": "2026-12-20T17:50:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:41:46Z",
+   "t": "2026-12-20T17:51:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:42:03Z",
+   "t": "2026-12-20T17:51:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:42:20Z",
+   "t": "2026-12-20T17:51:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:42:36Z",
+   "t": "2026-12-20T17:51:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:42:53Z",
+   "t": "2026-12-20T17:52:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:43:09Z",
+   "t": "2026-12-20T17:52:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:43:25Z",
+   "t": "2026-12-20T17:52:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T17:43:27Z",
+   "t": "2026-12-20T17:52:59Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T17:53:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T17:53:32Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T17:54:54Z",
    "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T17:43:43Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T17:43:59Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T17:44:16Z",
-   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24731,7 +24985,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-20T14:46:23Z",
+  "llm": "2026-12-20T17:54:54Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -25039,7 +25293,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T17:53:27Z",
+ "main_next_at": "2026-12-20T18:04:55Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
@@ -25049,58 +25303,6 @@
   "expired": 1
  },
  "events": {
-  "dab108674a": {
-   "tokens": [
-    "উন",
-    "তদ",
-    "দন",
-    "ভক"
-   ],
-   "headline": "‘অ্যাভেঞ্জার্স’ ফিল্মে ভক্তদের উন্মাদনা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-17T17:53:40Z",
-   "urls": [
-    "https://www.prothomalo.com/video/entertainment/k3lo5qsi00"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "42d60bce3f": {
-   "tokens": [
-    "আক",
-    "আঘ",
-    "রত",
-    "শস"
-   ],
-   "headline": "ভারতীয় ড্রোনে বাংলাদেশি আকাশসীমা আঘাত",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-17T17:53:40Z",
-   "urls": [
-    "https://www.dhakapost.com/country/506133",
-    "https://khulnagazette.com/khulnanchal/meherpur/508793/"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6c6c72f3ae": {
-   "tokens": [
-    "2026",
-    "এব",
-    "সম"
-   ],
-   "headline": "এবিজি মিডিয়া কাপ ২০২৬ সমাপ্তি",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "created": "2026-12-17T17:53:40Z",
-   "urls": [
-    "https://timestodaybd.com/details/ফাইনালের-রোমাঞ্চে-বাজিমাত-চ্যানেল-‘আই’-এর-বর্ণাঢ্য-আয়োজনে-শেষ-হলো-এবিজি-মিডিয়া-কাপ-২০২৬!",
-    "https://www.prothomalo.com/fun/exlqbu9r6r"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "15858e32a3": {
    "tokens": [
     "14",
@@ -28962,7 +29164,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-19T01:38:56Z",
    "urls": [
-    "https://www.prothomalo.com/opinion/uzsnjvex4r"
+    "https://www.prothomalo.com/opinion/uzsnjvex4r",
+    "https://www.prothomalo.com/entertainment/world-cinema/gfluv3ejzq"
    ],
    "updates": [],
    "status": "seen"
@@ -35521,6 +35724,114 @@
    "created": "2026-12-20T17:24:06Z",
    "urls": [
     "https://timestodaybd.com/details/নাটোরে-ডিসি-এসপির-বাসভবনের-সামনে-পেট্রোল-বোমা-হামলা"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "35491b8c1a": {
+   "tokens": [
+    "আড",
+    "কশ",
+    "রম",
+    "হয"
+   ],
+   "headline": "ছাঁটাই হয়েছেন আড়াই হাজার পোশাকশ্রমিক",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-20T17:54:53Z",
+   "urls": [
+    "https://www.prothomalo.com/business/industry/j1t3ciem4z"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "2876cf5b52": {
+   "tokens": [
+    "ইউন",
+    "ইছড",
+    "চন",
+    "থগ",
+    "নচ"
+   ],
+   "headline": "থানচির চার ও বিলাইছড়ির এক ইউনিয়নে নির্বাচন স্থগিত",
+   "region": "চট্টগ্রাম বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-20T17:54:53Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/9f79v97gp8"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "51cf56ac72": {
+   "tokens": [
+    "উর",
+    "কর",
+    "বতন",
+    "বরখ",
+    "মক"
+   ],
+   "headline": "পুলিশের উর্ধ্বতন দুই কর্মকর্তাকে বরখাস্ত",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-20T17:54:54Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/lzdoexacxr"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "1393da6483": {
+   "tokens": [
+    "5217",
+    "540",
+    "এমব",
+    "এস",
+    "কভ",
+    "থম",
+    "সরক"
+   ],
+   "headline": "এমবিবিএস ও বিডিএস পরীক্ষায় সরকারি মেডিক্যালে ৫২১৭ ও ডেন্টালে ৫৪০ পরীক্ষার্থী প্রাথমিকভাবে নির্বাচিত",
+   "region": "জাতীয়",
+   "category": "শিক্ষা",
+   "created": "2026-12-20T17:54:54Z",
+   "urls": [
+    "https://www.prothomalo.com/education/examination/3j2vp54svh"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "69fd272801": {
+   "tokens": [
+    "আমদ",
+    "করত",
+    "টদ",
+    "যপণ",
+    "সরক"
+   ],
+   "headline": "নিত্যপণ্য আমদানিতে ছোটদের যুক্ত করতে চায় সরকার",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-20T17:54:54Z",
+   "urls": [
+    "https://www.prothomalo.com/business/c6sdxf9s0l"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "8fe5a3c2e6": {
+   "tokens": [
+    "কট",
+    "বর",
+    "সপ",
+    "সরক"
+   ],
+   "headline": "বরিশালে সরকারি হাসপাতালে সিরিঞ্জের তীব্র সংকট",
+   "region": "বরিশাল বিভাগ",
+   "category": "স্বাস্থ্য",
+   "created": "2026-12-20T17:54:54Z",
+   "urls": [
+    "https://timestodaybd.com/details/বরিশালে-সরকারি-হাসপাতালে-সিরিঞ্জের-তীব্র-সংকট-ভোগান্তিতে-রোগীরা"
    ],
    "updates": [],
    "status": "seen"
