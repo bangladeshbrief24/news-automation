@@ -22798,7 +22798,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T14:25:59Z",
+   "wave_at": "2026-12-20T14:36:12Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23372,12 +23372,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T04:55:33Z",
-   "story": "aeffb99313",
-   "what": "queued",
-   "why": "নামাজে অলসতা কেন আসে, দূর হবে কীভাবে | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-20T04:55:33Z",
    "story": "eb41ac2494",
@@ -24871,67 +24865,73 @@
    "story": "c82b1a5e68",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় সেভেন রিং সিমেন্ট কারখানার ফটকে গুলি, নিরাপত্তাকর্মী গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T14:36:12Z",
+   "story": "c82b1a5e68",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় সেভেন রিং সিমেন্ট কারখানার ফটকে গুলি, নিরাপত্তাকর্মী গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T14:28:27Z",
+   "t": "2026-12-20T14:38:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:28:43Z",
+   "t": "2026-12-20T14:38:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:29:00Z",
+   "t": "2026-12-20T14:39:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:29:17Z",
+   "t": "2026-12-20T14:39:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:29:33Z",
+   "t": "2026-12-20T14:39:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:29:49Z",
+   "t": "2026-12-20T14:40:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:30:06Z",
+   "t": "2026-12-20T14:40:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:30:22Z",
+   "t": "2026-12-20T14:40:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:30:39Z",
+   "t": "2026-12-20T14:40:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:30:55Z",
+   "t": "2026-12-20T14:41:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:31:11Z",
+   "t": "2026-12-20T14:41:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:31:28Z",
+   "t": "2026-12-20T14:41:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:31:44Z",
+   "t": "2026-12-20T14:41:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:32:00Z",
+   "t": "2026-12-20T14:42:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:32:17Z",
+   "t": "2026-12-20T14:42:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25278,7 +25278,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T14:36:00Z",
+ "main_next_at": "2026-12-20T14:46:13Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
