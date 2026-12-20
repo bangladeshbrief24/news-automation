@@ -5642,272 +5642,6 @@
   }
  },
  "stories": {
-  "94fce5f9b1": {
-   "id": "94fce5f9b1",
-   "event": "হাসিনার দেশে ফেরার ঘোষণা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/508855/",
-     "title": "যে পথ পাব, সে পথেই দেশে ফিরব, দ্য ওয়ালকে হাসিনা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/হাসিনার-দেশে-ফেরা-নিয়ে-ঢাকা-দিল্লির-৩-সমীকরণ",
-     "title": "হাসিনার দেশে ফেরা নিয়ে ঢাকা-দিল্লির ৩ সমীকরণ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/0768603c-a0ae-4ed8-93e9-26faa7c059a5-Nv1ThB.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T07:02:53Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "eac5e09a64": {
-   "id": "eac5e09a64",
-   "event": "নিষিদ্ধ ছাত্রলীগের কার্যক্রম ও প্রতিবাদ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/0cti6ieho2",
-     "title": "নিষিদ্ধ ছাত্রলীগের মিছিলের পর ইউপি প্রশাসক, ‘ছেলের বদলে মাকে, মাকে না পেলে বাবাকে ধরব’",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/sak0qjnj/6fdad8ce-589b-48b3-bbaa-9774afb71f45.jfif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T07:02:53Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "83a1e023ac",
-   "event_link": "update"
-  },
-  "840a65b269": {
-   "id": "840a65b269",
-   "event": "খুলনায় দুই নারীর কুপিয়ে হত্যা",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3991186",
-     "title": "খুলনায় একই পরিবারের ২ নারীকে কুপিয়ে হত্যা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/506181",
-     "title": "গভীর রাতে বাড়িতে ঢুকে ননদ-ভাবিকে কুপিয়ে হত্যা খুলনার পাইকগাছায় গভীর রাতে ননদ ও ভাবিকে কুপিয়ে হত্যা করা হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) দিবাগত রাতে উপজেলার লস্কর গ্রামে...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T07:02:53Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "b79355056d": {
-   "id": "b79355056d",
-   "event": "দূতাবাসে প্রবাসীদের গুরুত্বের অভাব",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/506183",
-     "title": "দূতাবাসে প্রবাসীদের গুরুত্ব দেন না কর্মকর্তারা : রাষ্ট্রপতি বিদেশে বাংলাদেশের দূতাবাসগুলোতে গিয়ে প্রবাসীরা যথাযথ গুরুত্ব পান না বলে মন্তব্য করেছেন রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর।",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ফ্যাসিস্টদের-পতনে-প্রবাসীদের-অবদান-কোনো-অংশে-কম-নয়-রাষ্ট্রপতি",
-     "title": "ফ্যাসিস্টদের পতনে প্রবাসীদের অবদান কোনো অংশে কম নয়: রাষ্ট্রপতি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e0714053-c3c3-45fd-80e4-b87212957393-kS1jMB.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T07:02:53Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "cad08e9d42",
-   "event_link": "related"
-  },
-  "2f878a7670": {
-   "id": "2f878a7670",
-   "event": "বিমানবন্দরে স্বর্ণের বার উদ্ধার",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": true,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/506184",
-     "title": "বিমানবন্দরে জুতার ভেতর থেকে ৭ কোটি ৬৫ লাখ টাকার স্বর্ণের বার উদ্ধার",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T07:02:53Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "9089205c57",
-   "event_link": "related"
-  },
-  "2a299f5d31": {
-   "id": "2a299f5d31",
-   "event": "চুয়াডাঙ্গায় তাপমাত্রা ৯.৮ ডিগ্রি",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/506176",
-     "title": "চুয়াডাঙ্গায় তাপমাত্রা ৯.৮ ডিগ্রি, দুর্ভোগে নিম্ন আয়ের মানুষ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T07:02:53Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "a670e341d7": {
-   "id": "a670e341d7",
-   "event": "ব্রাজিলের ইনফান্তিনো সমর্থন সমালোচনা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/সমালোচনার-মধ্যেই-ইনফ্যান্তিনোকে-সমর্থন-ব্রাজিলের",
-     "title": "সমালোচনার মধ্যেই ইনফান্তিনোকে সমর্থন ব্রাজিলের",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/81b71e96-7dea-4d01-98ff-f23f5224d48a-0KpOka.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T07:02:53Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "bb1472dc28",
-   "event_link": "related"
-  },
-  "bcab813ac4": {
-   "id": "bcab813ac4",
-   "event": "মক্কা-মদিনায় আজ জুমার নামাজ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মক্কা-মদিনায়-আজ-জুমার-নামাজ-পড়াবেন-যারা",
-     "title": "মক্কা-মদিনায় আজ জুমার নামাজ পড়াবেন যারা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/2d118778-908c-4f44-859a-449f66c03a0e-zePKwi.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T07:02:53Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "4d51768ce2": {
-   "id": "4d51768ce2",
-   "event": "ব্যাংক এশিয়ায় নিয়োগ শেষ ২৪ ডিসেম্বর",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": true,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ব্যাংক-এশিয়ায়-নিয়োগ-আবেদন-শেষ-২৪-ডিসেম্বর",
-     "title": "ব্যাংক এশিয়ায় নিয়োগ, আবেদন শেষ ২৪ ডিসেম্বর",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/adf89a00-c6db-4501-a038-9da84f148195-8thavn.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T07:02:53Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "a2ac018ae3": {
    "id": "a2ac018ae3",
    "event": "দূতাবাসে প্রবাসীদের গুরুত্ব দেন না কর্মকর্তারা",
@@ -21330,7 +21064,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T06:48:47Z",
+   "wave_at": "2026-12-20T06:59:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21895,12 +21629,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T01:20:50Z",
-   "story": "bf59516ddf",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ১০ শব্দের হলেও ব্যাকরণগত গঠন এবং সূত্রের তথ্যের সঙ্গে পুরোপুরি মিলছে না। খসড়ায় ২০২৬ সালের জুনের বদলে ২০২৩ সালের জুন লেখা হয়েছে যা সূত্রে ভুলভাবে পরিবর্তিত হয়েছে।"
-  },
   {
    "t": "2026-12-20T01:21:53Z",
    "story": "3b1dbc109a",
@@ -23394,67 +23122,73 @@
    "story": "04b6999c0f",
    "what": "মেইন পেজের পালা",
    "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-20T06:59:04Z",
+   "story": "04b6999c0f",
+   "what": "মেইন পেজের পালা",
+   "why": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T06:53:53Z",
+   "t": "2026-12-20T07:04:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:54:10Z",
+   "t": "2026-12-20T07:04:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:54:26Z",
+   "t": "2026-12-20T07:04:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:54:42Z",
+   "t": "2026-12-20T07:04:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:54:58Z",
+   "t": "2026-12-20T07:05:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:55:15Z",
+   "t": "2026-12-20T07:05:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:55:31Z",
+   "t": "2026-12-20T07:05:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:55:47Z",
+   "t": "2026-12-20T07:05:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:56:04Z",
+   "t": "2026-12-20T07:06:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:56:20Z",
+   "t": "2026-12-20T07:06:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:56:36Z",
+   "t": "2026-12-20T07:06:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:56:52Z",
+   "t": "2026-12-20T07:06:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:57:09Z",
+   "t": "2026-12-20T07:07:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:57:25Z",
+   "t": "2026-12-20T07:07:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T06:57:41Z",
+   "t": "2026-12-20T07:07:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23801,7 +23535,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T06:58:49Z",
+ "main_next_at": "2026-12-20T07:09:04Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
