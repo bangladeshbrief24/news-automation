@@ -18063,7 +18063,7 @@
     }
    ],
    "created": "2026-12-19T18:43:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18154,7 +18154,7 @@
     }
    ],
    "created": "2026-12-19T18:43:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20665,7 +20665,8 @@
    },
    "held_at": "2026-12-20T08:45:07Z",
    "review_msg": 2079,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে হুবহু নেই এমন উদ্ধৃতি: বিএনপি একটি বড় রাজনৈতিক দল, এখানে বিভিন্ন মত ও পথ"
+   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে হুবহু নেই এমন উদ্ধৃতি: বিএনপি একটি বড় রাজনৈতিক দল, এখানে বিভিন্ন মত ও পথ",
+   "reminded": true
   },
   "920aa82a68": {
    "id": "920aa82a68",
@@ -21623,7 +21624,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T10:36:59Z",
+   "wave_at": "2026-12-20T10:47:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22425,12 +22426,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T02:19:17Z",
-   "story": "d66073638d",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-20T02:19:25Z",
    "story": "d66073638d",
@@ -23924,67 +23919,73 @@
    "story": "6b7545629e",
    "what": "মেইন পেজের পালা",
    "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-20T10:47:13Z",
+   "story": "6b7545629e",
+   "what": "মেইন পেজের পালা",
+   "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T10:36:26Z",
+   "t": "2026-12-20T10:45:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:36:43Z",
+   "t": "2026-12-20T10:45:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:36:59Z",
+   "t": "2026-12-20T10:46:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:37:00Z",
+   "t": "2026-12-20T10:46:24Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T10:46:40Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T10:46:57Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T10:47:13Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T10:47:14Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:37:17Z",
+   "t": "2026-12-20T10:47:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:37:33Z",
+   "t": "2026-12-20T10:47:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:37:50Z",
+   "t": "2026-12-20T10:48:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:38:07Z",
+   "t": "2026-12-20T10:48:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:38:23Z",
+   "t": "2026-12-20T10:48:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:38:40Z",
+   "t": "2026-12-20T10:48:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T10:38:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T10:39:13Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T10:39:30Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T10:39:46Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T10:40:03Z",
+   "t": "2026-12-20T10:49:09Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24331,7 +24332,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T10:47:00Z",
+ "main_next_at": "2026-12-20T10:57:14Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
