@@ -3955,7 +3955,8 @@
   "https://timestodaybd.com/details/বিশ্ব-ইজতেমার-তারিখ-ঘোষণা-করল-সাদপন্থিরা": "2026-12-20T22:24:53Z",
   "https://timestodaybd.com/details/সুপ্রিম-কোর্টের-সব-এজলাসে-কালেমা-তাইয়্যেবা-প্রদর্শনের-নির্দেশ": "2026-12-20T22:24:53Z",
   "https://timestodaybd.com/details/রাজধানীর-সব-থানার-ওসিদের-সতর্ক-থাকার-নির্দেশ": "2026-12-20T22:54:52Z",
-  "https://timestodaybd.com/details/কৃষক-পরিবারের-সন্তান-থেকে-বিসিএসে-সড়ক-ও-জনপথ-ক্যাডারে-সুপারিশপ্রাপ্ত-হওয়ার-গল্প": "2026-12-20T23:25:00Z"
+  "https://timestodaybd.com/details/কৃষক-পরিবারের-সন্তান-থেকে-বিসিএসে-সড়ক-ও-জনপথ-ক্যাডারে-সুপারিশপ্রাপ্ত-হওয়ার-গল্প": "2026-12-20T23:25:00Z",
+  "https://timestodaybd.com/details/সোমবার-রাজধার-যেসব-এলাকার-মার্কেট-বন্ধ": "2026-12-20T23:56:01Z"
  },
  "candidates": {
   "e22698babf": {
@@ -17614,7 +17615,7 @@
     }
    ],
    "created": "2026-12-20T07:50:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17642,7 +17643,7 @@
     }
    ],
    "created": "2026-12-20T07:50:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17696,7 +17697,7 @@
     }
    ],
    "created": "2026-12-20T07:50:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17722,7 +17723,7 @@
     }
    ],
    "created": "2026-12-20T07:50:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17748,7 +17749,7 @@
     }
    ],
    "created": "2026-12-20T07:50:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20952,7 +20953,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T23:43:03Z",
+   "wave_at": "2026-12-20T23:53:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22800,7 +22801,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-20T23:24:48Z",
+ "last_scan": "2026-12-20T23:54:54Z",
  "last_global_post": "2026-12-20T03:06:00Z",
  "pending_msgs": {
   "151": {
@@ -22874,12 +22875,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T11:55:14Z",
-   "story": "0ae506cef8",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-20T12:01:38Z",
    "story": "fcf0acdaa9",
@@ -24373,67 +24368,73 @@
    "story": "5f3bfe95ec",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T23:53:04Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T23:44:06Z",
+   "t": "2026-12-20T23:53:05Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T23:53:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:44:22Z",
+   "t": "2026-12-20T23:53:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:44:37Z",
+   "t": "2026-12-20T23:53:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:44:53Z",
+   "t": "2026-12-20T23:54:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:45:09Z",
+   "t": "2026-12-20T23:54:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:45:24Z",
+   "t": "2026-12-20T23:54:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:45:40Z",
+   "t": "2026-12-20T23:54:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:45:56Z",
+   "t": "2026-12-20T23:56:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:46:11Z",
+   "t": "2026-12-20T23:56:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:46:27Z",
+   "t": "2026-12-20T23:56:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:46:42Z",
+   "t": "2026-12-20T23:57:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:47:01Z",
+   "t": "2026-12-20T23:57:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:47:17Z",
+   "t": "2026-12-20T23:57:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:47:32Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T23:47:48Z",
+   "t": "2026-12-20T23:57:56Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24466,8 +24467,7 @@
    "homepage": true,
    "retry_at": "2026-12-21T20:54:31Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/",
-  "purbanchal": "https://purbanchal.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -24780,7 +24780,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T23:53:04Z",
+ "main_next_at": "2026-12-21T00:03:05Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
@@ -31571,7 +31571,8 @@
    "category": "আঞ্চলিক",
    "created": "2026-12-20T01:18:29Z",
    "urls": [
-    "https://timestodaybd.com/details/রবিবার-রাজধানীর-যেসব-মার্কেট-বন্ধ-9"
+    "https://timestodaybd.com/details/রবিবার-রাজধানীর-যেসব-মার্কেট-বন্ধ-9",
+    "https://timestodaybd.com/details/সোমবার-রাজধার-যেসব-এলাকার-মার্কেট-বন্ধ"
    ],
    "updates": [],
    "status": "seen"
