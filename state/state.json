@@ -20979,7 +20979,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T23:02:37Z",
+   "wave_at": "2026-12-20T23:12:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22876,12 +22876,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-20T11:31:00Z",
-   "story": "fcf0acdaa9",
-   "what": "মেইন পেজের পালা",
-   "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
    "t": "2026-12-20T11:41:12Z",
    "story": "fcf0acdaa9",
    "what": "মেইন পেজের পালা",
@@ -24374,67 +24368,73 @@
    "story": "5f3bfe95ec",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T23:12:48Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T23:03:56Z",
+   "t": "2026-12-20T23:14:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:04:12Z",
+   "t": "2026-12-20T23:14:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:04:27Z",
+   "t": "2026-12-20T23:14:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:04:43Z",
+   "t": "2026-12-20T23:14:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:04:58Z",
+   "t": "2026-12-20T23:15:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:05:14Z",
+   "t": "2026-12-20T23:15:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:05:30Z",
+   "t": "2026-12-20T23:15:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:05:45Z",
+   "t": "2026-12-20T23:15:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:06:01Z",
+   "t": "2026-12-20T23:16:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:06:16Z",
+   "t": "2026-12-20T23:16:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:06:32Z",
+   "t": "2026-12-20T23:16:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:06:48Z",
+   "t": "2026-12-20T23:16:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:07:03Z",
+   "t": "2026-12-20T23:17:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:07:19Z",
+   "t": "2026-12-20T23:17:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:07:34Z",
+   "t": "2026-12-20T23:17:45Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24781,7 +24781,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T23:12:38Z",
+ "main_next_at": "2026-12-20T23:22:48Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
