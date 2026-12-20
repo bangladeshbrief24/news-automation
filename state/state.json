@@ -22808,7 +22808,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T14:46:22Z",
+   "wave_at": "2026-12-20T14:56:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23652,12 +23652,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T05:07:12Z",
-   "story": "03f512bda8",
-   "what": "মেইন পেজের পালা",
-   "why": "চট্টগ্রামের শীর্ষ সন্ত্রাসী রায়হান আলম গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-20T05:17:26Z",
    "story": "03f512bda8",
@@ -25151,67 +25145,73 @@
    "story": "0e500dedb9",
    "what": "queued",
    "why": "পরিস্থিতি নিয়ন্ত্রণে রাখতে পদ্মা সেতু এলাকায় সেনা মোতায়েন | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-20T14:56:24Z",
+   "story": "c82b1a5e68",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় সেভেন রিং সিমেন্ট কারখানার ফটকে গুলি, নিরাপত্তাকর্মী গুলিবিদ্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T14:48:36Z",
+   "t": "2026-12-20T14:57:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:48:52Z",
+   "t": "2026-12-20T14:58:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:49:09Z",
+   "t": "2026-12-20T14:58:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:49:25Z",
+   "t": "2026-12-20T14:58:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:49:42Z",
+   "t": "2026-12-20T14:58:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:49:58Z",
+   "t": "2026-12-20T14:59:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:50:15Z",
+   "t": "2026-12-20T14:59:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:50:31Z",
+   "t": "2026-12-20T14:59:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:50:47Z",
+   "t": "2026-12-20T14:59:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:51:04Z",
+   "t": "2026-12-20T15:00:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:51:20Z",
+   "t": "2026-12-20T15:00:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:51:36Z",
+   "t": "2026-12-20T15:00:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:51:53Z",
+   "t": "2026-12-20T15:01:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:52:09Z",
+   "t": "2026-12-20T15:01:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T14:52:26Z",
+   "t": "2026-12-20T15:01:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25558,7 +25558,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T14:56:23Z",
+ "main_next_at": "2026-12-20T15:06:25Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
