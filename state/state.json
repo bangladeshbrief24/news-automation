@@ -3846,7 +3846,18 @@
   "https://bangla.thedailystar.net/news/bangladesh/news-3991826": "2026-12-20T15:23:33Z",
   "https://www.dhakapost.com/economy/506750": "2026-12-20T15:23:37Z",
   "https://www.dhakapost.com/country/506758": "2026-12-20T15:23:37Z",
-  "https://timestodaybd.com/details/সারা-দেশে-৯-হাজার-১৭৬-নারী-গ্রাম-পুলিশ-নিয়োগ-দেওয়া-হবে": "2026-12-20T15:23:38Z"
+  "https://timestodaybd.com/details/সারা-দেশে-৯-হাজার-১৭৬-নারী-গ্রাম-পুলিশ-নিয়োগ-দেওয়া-হবে": "2026-12-20T15:23:38Z",
+  "https://khulnagazette.com/bangladesh/509294/": "2026-12-20T15:53:12Z",
+  "https://www.haal.fashion/celeb/look/zsnvvzcqzn": "2026-12-20T15:53:14Z",
+  "https://www.prothomalo.com/bangladesh/district/ofthwbzhgd": "2026-12-20T15:53:14Z",
+  "https://www.prothomalo.com/bangladesh/alolq6pjcc": "2026-12-20T15:53:14Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3991841": "2026-12-20T15:53:17Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3991831": "2026-12-20T15:53:17Z",
+  "https://bangla.thedailystar.net/entertainment/tv-movies/bollywood/news-3991836": "2026-12-20T15:53:17Z",
+  "https://www.dhakapost.com/country/506764": "2026-12-20T15:53:23Z",
+  "https://timestodaybd.com/details/why-sonia-gandhi-declined-prime-minister-post-2004": "2026-12-20T15:53:24Z",
+  "https://timestodaybd.com/details/ভারত-সীমান্তে-মাইক-বাজিয়ে-‘নারায়ে-তাকবীর’-স্লোগান-দেওয়া-উচিত": "2026-12-20T15:53:24Z",
+  "https://timestodaybd.com/details/৬-মাসের-মধ্যে-সিটি-নির্বাচনের-তারিখ-ঘোষণা-না-করলে-ইসি-ঘেরাওয়ের-হুঁশিয়ারি": "2026-12-20T15:53:24Z"
  },
  "candidates": {
   "07b6c36b8c": {
@@ -20310,7 +20321,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T10:47:13Z",
+   "wave_at": "2026-12-20T16:01:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21013,18 +21024,21 @@
     }
    ],
    "created": "2026-12-20T10:52:00Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "1c7057a59f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T15:49:12Z",
+   "wave_at": "2026-12-20T15:59:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-20T15:59:25Z",
+   "review_msg": 2092,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "a266799532": {
    "id": "a266799532",
@@ -22368,10 +22382,19 @@
     }
    ],
    "created": "2026-12-20T14:52:47Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-20T16:00:31Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-20T16:00:32Z",
+   "review_msg": 2093,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "a196bd5355": {
    "id": "a196bd5355",
@@ -22728,6 +22751,42 @@
    "n_sources": 1,
    "event_ref": "183eeb88ec",
    "event_link": "related"
+  },
+  "34e3deea9e": {
+   "id": "34e3deea9e",
+   "event": "বিজিবিতে থাকা সেনা কর্মকর্তারা ম্যাজিস্ট্রেসি ক্ষমতা পেলেন",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/bangladesh/509294/",
+     "title": "ম্যাজিস্ট্রেসি ক্ষমতা পেলেন বিজিবিতে থাকা সেনা কর্মকর্তারা",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3991841",
+     "title": "ম্যাজিস্ট্রেসি ক্ষমতা পেলেন বিজিবিতে থাকা সেনা কর্মকর্তারা",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T15:53:35Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2,
+   "event_ref": "a2ac018ae3",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22882,8 +22941,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-20",
-   "req": 7,
-   "tok": 68419,
+   "req": 8,
+   "tok": 78440,
    "cool_until": "2026-12-20T15:21:34Z"
   },
   "zai-glm-flash": {
@@ -22905,7 +22964,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-20T15:22:38Z",
+ "last_scan": "2026-12-20T15:53:05Z",
  "last_global_post": "2026-12-20T03:06:00Z",
  "pending_msgs": {
   "151": {
@@ -22979,48 +23038,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T05:50:35Z",
-   "story": "0302c668c4",
-   "what": "queued",
-   "why": "রাফিনিয়ার জোড়া গোলে বার্সেলোনার টানা ১২ জয় | সূত্র 2 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-20T05:50:35Z",
-   "story": "f8343b5eba",
-   "what": "বাদ",
-   "why": "বিজ্ঞাপনী/প্রচারমূলক"
-  },
-  {
-   "t": "2026-12-20T05:50:35Z",
-   "story": "2be2c857e0",
-   "what": "queued",
-   "why": "হাম-ডেঙ্গুতে প্রাণহানি, বরাদ্দ বাড়লেও কাটেনি সেবায় সংকট | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-20T05:50:35Z",
-   "story": "89e5439021",
-   "what": "queued",
-   "why": "কখনো অডিট হয়নি এমন রিটার্ন ঝুঁকিতে, তবে নতুন রিটার্নে কম ঝুঁকি | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-20T05:50:35Z",
-   "story": "f6ddd07537",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 80259b83de, মিল 0.45): বিএনপিতে যোগ দিলেন কার্যক্রম নিষিদ্ধ আ.লীগের ৩০০ নেতাকর্মী"
-  },
-  {
-   "t": "2026-12-20T05:50:35Z",
-   "story": "f6ddd07537",
-   "what": "needs_review",
-   "why": "বিএনপিতে যোগ দিলেন কার্যক্রম নিষিদ্ধ আ.লীগের ৩০০ নেতাকর্মী | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-20T05:50:35Z",
-   "story": "920aa82a68",
-   "what": "queued",
-   "why": "মেঘালয়ে বাংলাদেশ সীমান্তে রাতে কারফিউ জারি | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-20T05:50:35Z",
    "story": "7556dd5a39",
@@ -24478,67 +24495,109 @@
    "story": "fcf0acdaa9",
    "what": "মেইন পেজের পালা",
    "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T15:53:35Z",
+   "story": "34e3deea9e",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা a2ac018ae3, মিল 0.58): বিজিবিতে থাকা সেনা কর্মকর্তারা ম্যাজিস্ট্রেসি ক্ষমতা পেলেন"
+  },
+  {
+   "t": "2026-12-20T15:53:35Z",
+   "story": "34e3deea9e",
+   "what": "queued",
+   "why": "বিজিবিতে থাকা সেনা কর্মকর্তারা ম্যাজিস্ট্রেসি ক্ষমতা পেলেন | সূত্র 2 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-20T15:59:20Z",
+   "story": "fcf0acdaa9",
+   "what": "মেইন পেজের পালা",
+   "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T15:59:25Z",
+   "story": "fcf0acdaa9",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-20T16:00:31Z",
+   "story": "6b007c2f9c",
+   "what": "মেইন পেজের পালা",
+   "why": "২৭ কেজি বিস্ফোরক পাউডারসহ বোমা তৈরির সরঞ্জাম উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T16:00:32Z",
+   "story": "6b007c2f9c",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-20T16:01:38Z",
+   "story": "6b7545629e",
+   "what": "মেইন পেজের পালা",
+   "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T15:48:56Z",
+   "t": "2026-12-20T15:59:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T15:49:12Z",
+   "t": "2026-12-20T15:59:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T15:49:13Z",
+   "t": "2026-12-20T16:00:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:00:31Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:00:49Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:01:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:01:21Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:01:38Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T16:01:39Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T15:49:29Z",
+   "t": "2026-12-20T16:01:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T15:49:45Z",
+   "t": "2026-12-20T16:02:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T15:50:02Z",
+   "t": "2026-12-20T16:02:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T15:50:18Z",
+   "t": "2026-12-20T16:02:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T15:50:34Z",
+   "t": "2026-12-20T16:03:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T15:50:51Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T15:51:07Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T15:51:24Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T15:51:40Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T15:51:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T15:52:13Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T15:52:29Z",
+   "t": "2026-12-20T16:03:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24571,7 +24630,8 @@
    "homepage": true,
    "retry_at": "2026-12-20T20:49:08Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/",
+  "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -24884,7 +24944,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T15:59:13Z",
+ "main_next_at": "2026-12-20T16:11:39Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
@@ -29179,7 +29239,8 @@
    "created": "2026-12-18T19:36:21Z",
    "urls": [
     "https://timestodaybd.com/details/গাজায়-নতুন-পুলিশ-বাহিনীতে-নিয়োগ-আবেদন-করেছেন-৩-লাখ-ফিলিস্তিনি",
-    "https://timestodaybd.com/details/স্কয়ার-গ্রুপে-নতুন-নিয়োগ-আবেদন-করবেন-যেভাবে"
+    "https://timestodaybd.com/details/স্কয়ার-গ্রুপে-নতুন-নিয়োগ-আবেদন-করবেন-যেভাবে",
+    "https://www.prothomalo.com/bangladesh/alolq6pjcc"
    ],
    "updates": [],
    "status": "seen"
@@ -35547,6 +35608,23 @@
    "created": "2026-12-20T15:23:56Z",
    "urls": [
     "https://timestodaybd.com/details/সারা-দেশে-৯-হাজার-১৭৬-নারী-গ্রাম-পুলিশ-নিয়োগ-দেওয়া-হবে"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "34e3deea9e": {
+   "tokens": [
+    "কর",
+    "মক",
+    "ষমত"
+   ],
+   "headline": "বিজিবিতে থাকা সেনা কর্মকর্তারা ম্যাজিস্ট্রেসি ক্ষমতা পেলেন",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-20T15:53:35Z",
+   "urls": [
+    "https://khulnagazette.com/bangladesh/509294/",
+    "https://bangla.thedailystar.net/news/bangladesh/news-3991841"
    ],
    "updates": [],
    "status": "seen"
