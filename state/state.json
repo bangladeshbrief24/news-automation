@@ -16787,7 +16787,7 @@
     }
    ],
    "created": "2026-12-19T10:40:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16916,7 +16916,7 @@
     }
    ],
    "created": "2026-12-19T10:40:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16944,7 +16944,7 @@
     }
    ],
    "created": "2026-12-19T10:40:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16996,7 +16996,7 @@
     }
    ],
    "created": "2026-12-19T10:40:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17082,7 +17082,7 @@
     }
    ],
    "created": "2026-12-19T10:40:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17110,7 +17110,7 @@
     }
    ],
    "created": "2026-12-19T10:40:39Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17139,7 +17139,7 @@
     }
    ],
    "created": "2026-12-19T10:40:39Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18961,7 +18961,8 @@
    },
    "held_at": "2026-12-20T00:35:26Z",
    "review_msg": 1999,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং সূত্রে উল্লেখিত স্থান (যদি থাকে) অন্তর্ভুক্ত নয়; শিরোনামে সংবাদ ঘটনার স্বাভাবিক শেষ‑পদ (যেমন “চালু”, “উপলব্ধ”) ব্যবহার করা হয়নি; শিরোনামে মূল সংখ্যা ও মডেল নামগুলো অন্তর্ভুক্ত নেই"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং সূত্রে উল্লেখিত স্থান (যদি থাকে) অন্তর্ভুক্ত নয়; শিরোনামে সংবাদ ঘটনার স্বাভাবিক শেষ‑পদ (যেমন “চালু”, “উপলব্ধ”) ব্যবহার করা হয়নি; শিরোনামে মূল সংখ্যা ও মডেল নামগুলো অন্তর্ভুক্ত নেই",
+   "reminded": true
   },
   "1e5794a1ce": {
    "id": "1e5794a1ce",
@@ -19148,7 +19149,7 @@
     }
    ],
    "created": "2026-12-19T15:17:52Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -19770,7 +19771,8 @@
    "created": "2026-12-19T16:43:18Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_764.html",
    "n_sources": 1,
@@ -19827,7 +19829,8 @@
    "photo_source": "খুলনা গেজেট",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797731480/bb24/card-1797731480.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153620167085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153620167085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133142256692424"
    },
    "ig": {
     "main": "ok"
@@ -21253,7 +21256,7 @@
    "event_ref": "7ad81400a2",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T02:31:12Z",
+   "wave_at": "2026-12-20T02:43:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21878,7 +21881,7 @@
    "day": "2026-12-20",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-20T02:38:50Z"
+   "cool_until": "2026-12-20T02:48:12Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -21896,7 +21899,7 @@
    "day": "2026-12-20",
    "req": 7,
    "tok": 30341,
-   "cool_until": null
+   "cool_until": "2026-12-20T08:43:12Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-20",
@@ -21912,8 +21915,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-20",
-   "req": 22,
-   "tok": 29819,
+   "req": 23,
+   "tok": 31181,
    "cool_until": null
   },
   "cohere-command": {
@@ -21924,7 +21927,7 @@
   }
  },
  "last_scan": "2026-12-20T02:18:27Z",
- "last_global_post": "2026-12-20T02:34:03Z",
+ "last_global_post": "2026-12-20T02:43:32Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -21997,24 +22000,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-19T18:20:56Z",
-   "story": "68d2e86d1f",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-19T18:27:10Z",
-   "story": "6cc6b966b2",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-19T18:31:07Z",
-   "story": "68d2e86d1f",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা হাসপাতালে পুলিশের অভিযান, স্বেচ্ছাসেবক পালাল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-19T18:41:21Z",
    "story": "68d2e86d1f",
@@ -23496,13 +23481,27 @@
    "story": "d66073638d",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_765.html"
+  },
+  {
+   "t": "2026-12-20T02:43:11Z",
+   "story": "88f30974e5",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজধানীতে সাবেক উপজেলা চেয়ারম্যান গ্রেফতার → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T02:43:13Z",
+   "story": "d15f6f90a5",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-20T02:43:31Z",
+   "story": "d15f6f90a5",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_764.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-19T23:56:38Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-19T23:56:54Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23558,6 +23557,10 @@
   {
    "t": "2026-12-20T02:33:01Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-20T02:43:12Z",
+   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
   }
  ],
  "source_feeds": {
@@ -23716,7 +23719,8 @@
    "খুলনায় সোহেলকে অবমূল্যায়ন নিয়ে নয়নের রাজনৈতিক আক্ষেপ",
    "নড়াইলের কালিয়ায় ডিবি পুলিশের ওপর হামলা করে ছয়জন আটক",
    "চুয়াডাঙ্গায় নিষিদ্ধ স্বেচ্ছাসেবক লীগের নেতা মেহেদী গ্রেপ্তার",
-   "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই"
+   "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই",
+   "সিলেটে শাহজালাল মাজারের দানবাক্সে মিলল ১ কোটি ৫ লাখ টাকা"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -23901,31 +23905,9 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T02:43:01Z",
+ "main_next_at": "2026-12-20T02:53:12Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [
-  {
-   "id": "j77",
-   "sid": "d66073638d",
-   "headline": "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_765.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-20T01:38:34Z",
-   "last_at": "2026-12-20T02:34:03Z",
-   "status": "queued",
-   "error": ""
-  },
   {
    "id": "j78",
    "sid": "d15f6f90a5",
@@ -23933,19 +23915,17 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_764.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-20T01:51:47Z",
-   "last_at": null,
+   "last_at": "2026-12-20T02:43:32Z",
    "status": "queued",
    "error": ""
   },
@@ -23973,9 +23953,9 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-20T02:42:46Z",
+ "regional_next_at": "2026-12-20T02:51:08Z",
  "regional_stats": {
-  "done": 74,
+  "done": 75,
   "failed": 1,
   "expired": 1
  },
@@ -35336,17 +35316,6 @@
  "seq_job": 79,
  "regional_recent": [
   {
-   "id": "j62",
-   "sid": "65fd852058",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-18T02:34:17Z"
-  },
-  {
    "id": "j63",
    "sid": "c54b408278",
    "status": "complete",
@@ -35501,6 +35470,22 @@
    ],
    "failed": [],
    "t": "2026-12-20T01:24:44Z"
+  },
+  {
+   "id": "j77",
+   "sid": "d66073638d",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "dhaka",
+    "rajshahi",
+    "sylhet",
+    "barisal",
+    "chattogram",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-20T02:42:55Z"
   }
  ]
 }
