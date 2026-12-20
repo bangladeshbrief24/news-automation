@@ -3924,7 +3924,9 @@
   "https://www.prothomalo.com/video/bangladesh/mftf1850ir": "2026-12-20T18:23:37Z",
   "https://bangla.thedailystar.net/entertainment/music/news-3991871": "2026-12-20T18:23:40Z",
   "https://www.dhakapost.com/economy/506783": "2026-12-20T18:23:45Z",
-  "https://timestodaybd.com/details/মেডিকেলে-প্রথম-ইশরার-স্বপ্ন-একজন-ভালো-মানুষ-হওয়ার": "2026-12-20T18:23:46Z"
+  "https://timestodaybd.com/details/মেডিকেলে-প্রথম-ইশরার-স্বপ্ন-একজন-ভালো-মানুষ-হওয়ার": "2026-12-20T18:23:46Z",
+  "https://bangla.thedailystar.net/analysis/news-3991876": "2026-12-20T18:54:40Z",
+  "https://timestodaybd.com/details/আত্মগোপন-থেকে-বেরিয়ে-মিছিলে-আলীগ-নেতা-গ্রেফতার": "2026-12-20T18:54:47Z"
  },
  "candidates": {
   "e22698babf": {
@@ -16752,7 +16754,7 @@
     }
    ],
    "created": "2026-12-20T02:48:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16778,7 +16780,7 @@
     }
    ],
    "created": "2026-12-20T02:48:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16856,7 +16858,7 @@
     }
    ],
    "created": "2026-12-20T02:48:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16884,7 +16886,7 @@
     }
    ],
    "created": "2026-12-20T02:48:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16910,7 +16912,7 @@
     }
    ],
    "created": "2026-12-20T02:48:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16942,7 +16944,7 @@
     }
    ],
    "created": "2026-12-20T02:48:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16968,7 +16970,7 @@
     }
    ],
    "created": "2026-12-20T02:48:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21798,7 +21800,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T18:35:32Z",
+   "wave_at": "2026-12-20T18:45:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22818,6 +22820,58 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "e6202dfbd3": {
+   "id": "e6202dfbd3",
+   "event": "হিজবুল্লাহর ভবিষ্যৎ বিশ্লেষণ",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/analysis/news-3991876",
+     "title": "বিশ্লেষণ / দুর্বল হলেও হারিয়ে যায়নি হিজবুল্লাহ, ভবিষ্যৎ কী?",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T18:54:58Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "2e2339190e": {
+   "id": "2e2339190e",
+   "event": "আ.লীগ নেতা গ্রেফতার",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/আত্মগোপন-থেকে-বেরিয়ে-মিছিলে-আলীগ-নেতা-গ্রেফতার",
+     "title": "আত্মগোপন থেকে বেরিয়ে মিছিলে, আ.লীগ নেতা গ্রেফতার",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5aba6a93-58dd-40b9-b915-31b27bc0dcb3-iJFXce.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-20T18:54:58Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22936,8 +22990,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-20",
-   "req": 33,
-   "tok": 160628,
+   "req": 34,
+   "tok": 164042,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22995,7 +23049,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-20T18:23:34Z",
+ "last_scan": "2026-12-20T18:53:44Z",
  "last_global_post": "2026-12-20T03:06:00Z",
  "pending_msgs": {
   "151": {
@@ -23069,24 +23123,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T09:52:23Z",
-   "story": "b4ff167d6b",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 9bea1249f0, মিল 0.48): লোকবল নেবে ওয়ালটন, আবেদন করবেন যেভাবে"
-  },
-  {
-   "t": "2026-12-20T09:52:23Z",
-   "story": "b4ff167d6b",
-   "what": "queued",
-   "why": "লোকবল নেবে ওয়ালটন, আবেদন করবেন যেভাবে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-20T09:56:28Z",
-   "story": "6b7545629e",
-   "what": "মেইন পেজের পালা",
-   "why": "পদ্মা ব্যাংক অবসায়ন হতে পারে: বাংলাদেশ ব্যাংক → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-20T10:06:42Z",
    "story": "6b7545629e",
@@ -24568,67 +24604,85 @@
    "story": "5f3bfe95ec",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T18:45:45Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T18:54:58Z",
+   "story": "e6202dfbd3",
+   "what": "queued",
+   "why": "হিজবুল্লাহর ভবিষ্যৎ বিশ্লেষণ | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-20T18:54:58Z",
+   "story": "2e2339190e",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 786d661703, মিল 0.75): আ.লীগ নেতা গ্রেফতার"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T18:41:02Z",
+   "t": "2026-12-20T18:49:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:41:19Z",
+   "t": "2026-12-20T18:50:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:41:35Z",
+   "t": "2026-12-20T18:50:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:41:52Z",
+   "t": "2026-12-20T18:50:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:42:08Z",
+   "t": "2026-12-20T18:50:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:42:25Z",
+   "t": "2026-12-20T18:51:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:42:41Z",
+   "t": "2026-12-20T18:51:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:42:58Z",
+   "t": "2026-12-20T18:51:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:43:14Z",
+   "t": "2026-12-20T18:52:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:43:31Z",
+   "t": "2026-12-20T18:52:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:43:47Z",
+   "t": "2026-12-20T18:52:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:44:04Z",
+   "t": "2026-12-20T18:52:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:44:20Z",
+   "t": "2026-12-20T18:53:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:44:37Z",
+   "t": "2026-12-20T18:53:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T18:44:53Z",
+   "t": "2026-12-20T18:53:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24655,14 +24709,13 @@
   },
   "npbnews": {
    "homepage": true,
-   "retry_at": "2026-12-20T18:43:05Z"
+   "retry_at": "2026-12-21T18:54:52Z"
   },
   "rumorscanner": {
    "homepage": true,
    "retry_at": "2026-12-20T20:49:08Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/",
-  "purbanchal": "https://purbanchal.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -24975,7 +25028,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T18:45:33Z",
+ "main_next_at": "2026-12-20T18:55:46Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
@@ -24985,263 +25038,6 @@
   "expired": 1
  },
  "events": {
-  "15858e32a3": {
-   "tokens": [
-    "14",
-    "এআই",
-    "কর",
-    "খরচ",
-    "বব",
-    "লয়"
-   ],
-   "headline": "চাকরির পাশাপাশি এআই নিয়ে মাস্টার্স ঢাকা বিশ্ববিদ্যালয়ে, খরচ ৩ লাখ ১৪ হাজারে",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "created": "2026-12-17T18:23:55Z",
-   "urls": [
-    "https://www.prothomalo.com/education/admission/okdral2hce"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "431824c0a8": {
-   "tokens": [
-    "ইল",
-    "উপহ",
-    "কর",
-    "তর",
-    "মক",
-    "মল",
-    "মসজ",
-    "রস"
-   ],
-   "headline": "‘উপহার প্রস্তুত করেছি’: যুক্তরাজ্যের বিভিন্ন মসজিদে ই-মেইলে হামলার হুমকি",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-17T18:23:55Z",
-   "urls": [
-    "https://www.prothomalo.com/world/europe/lzbhndcf1g"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "649124c148": {
-   "tokens": [
-    "বস",
-    "সন",
-    "সবচ",
-    "হচ"
-   ],
-   "headline": "‘পৃথিবীতে সবচেয়ে ভারী বস্তু হচ্ছে পিতার কাঁধে সন্তানের লাশ’",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-17T18:23:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/38pywrq2sm"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "f982665bba": {
-   "tokens": [
-    "অবতরণ",
-    "ইট",
-    "দর",
-    "নবন",
-    "রথম"
-   ],
-   "headline": "বিমানবন্দরের তৃতীয় টার্মিনালে বাংলাদেশ বিমানের প্রথম দুটি ফ্লাইটের অবতরণ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-17T18:23:55Z",
-   "urls": [
-    "https://www.prothomalo.com/video/bangladesh/fvu00pobmk"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c7b89cfc6b": {
-   "tokens": [
-    "ইল",
-    "গপ",
-    "চয়",
-    "টওয়",
-    "বব",
-    "রণ",
-    "রত",
-    "লয",
-    "ষক",
-    "ষম",
-    "হয়"
-   ],
-   "headline": "বিশ্ববিদ্যালয়ে লিঙ্গপরিচয়ের কারণে বৈষম্য ও হয়রানির প্রতিকার চাইল শিক্ষক নেটওয়ার্ক",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "created": "2026-12-17T18:23:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/2gfhagi52j"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ec68529ca5": {
-   "tokens": [
-    "আস",
-    "কর",
-    "রত",
-    "রপ",
-    "লক"
-   ],
-   "headline": "মেহেরপুর সীমান্তে ভারত থেকে আসা ড্রোন লক্ষ্য করে বিজিবির গুলি",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-17T18:23:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/uy6k32zjq4",
-    "https://bangla.thedailystar.net/news/bangladesh/news-3991126"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "f30fe8a7d9": {
-   "tokens": [
-    "তন",
-    "রক",
-    "রকদ",
-    "ড়ল"
-   ],
-   "headline": "বিচারকদের বেতন বাড়ল প্রায় দ্বিগুণ, গেজেট প্রকাশ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-17T18:23:55Z",
-   "urls": [
-    "https://timestodaybd.com/details/বিচারকের-বেতন-বাড়ল-প্রায়-দ্বিগুণ-গেজেট-প্রকাশ"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9d5845073a": {
-   "tokens": [
-    "পক",
-    "রত",
-    "ষদ"
-   ],
-   "headline": "ট্রাম্পের ভেটো বাতিলের পক্ষে রায় প্রতিনিধি পরিষদের",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-17T18:53:41Z",
-   "urls": [
-    "https://www.prothomalo.com/world/usa/6nm1jds340",
-    "https://www.npbnews.com/sports-news/football/66377"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "5a11d1114a": {
-   "tokens": [
-    "আওয",
-    "ওয",
-    "যক",
-    "রম"
-   ],
-   "headline": "জাজিরায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের থানা ঘেরাওয়ের চেষ্টা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-17T18:53:41Z",
-   "urls": [
-    "https://www.prothomalo.com/video/bangladesh/b1fejdv338"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c56f054099": {
-   "tokens": [
-    "নসড",
-    "বজ",
-    "লপ"
-   ],
-   "headline": "‘ডুনসডে’ নিয়ে বিশ্বজুড়ে তোলপাড়",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-17T18:53:41Z",
-   "urls": [
-    "https://www.prothomalo.com/entertainment/hollywood/w1v1a9k50v"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "a5b4f3f9a1": {
-   "tokens": [
-    "গজ",
-    "যবই",
-    "রখ"
-   ],
-   "headline": "কাগজ কারখানায় ঢেকে রাখা ছিল বিনামূল্যের পাঠ্যবই",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "created": "2026-12-17T18:53:41Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3991111"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "94e14d986d": {
-   "tokens": [
-    "অনল",
-    "ইন",
-    "ইর",
-    "কট",
-    "বব",
-    "লয়",
-    "সব"
-   ],
-   "headline": "জ্বালানি সংকট মোকাবিলায় ইরানের সব বিশ্ববিদ্যালয়ে অনলাইন ক্লাস চালু",
-   "region": "আন্তর্জাতিক",
-   "category": "শিক্ষা",
-   "created": "2026-12-17T18:53:41Z",
-   "urls": [
-    "https://timestodaybd.com/details/জ্বালানি-সংকট-মোকাবিলায়-ইরানের-সব-বিশ্ববিদ্যালয়ে-অনলাইন-ক্লাস-চালু"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "65fd852058": {
-   "tokens": [
-    "আটক",
-    "আব",
-    "আলম",
-    "শহ",
-    "সচ"
-   ],
-   "headline": "সাবেক সচিব আবু আলম শহীদ খান আটক",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-17T18:53:41Z",
-   "urls": [
-    "https://timestodaybd.com/details/সাবেক-সচিব-আবু-আলম-শহীদ-খান-আটক",
-    "https://www.dhakapost.com/national/506137"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "24abdecc63": {
-   "tokens": [
-    "আছ",
-    "করত",
-    "জন",
-    "লগঞ"
-   ],
-   "headline": "রাজনীতি করতে দেশে ফিরেছেন মীর সোহেল, আছেন গোপালগঞ্জে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-17T18:53:41Z",
-   "urls": [
-    "https://www.npbnews.com/political-news/awami-league/66253"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "37d0627f57": {
    "tokens": [
     "আটক",
@@ -33291,7 +33087,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-20T08:52:16Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/yebhaabe-dhraa-pdd-en-sntraasii-raay-haan"
+    "https://www.prothomalo.com/bangladesh/district/yebhaabe-dhraa-pdd-en-sntraasii-raay-haan",
+    "https://timestodaybd.com/details/আত্মগোপন-থেকে-বেরিয়ে-মিছিলে-আলীগ-নেতা-গ্রেফতার"
    ],
    "updates": [],
    "status": "seen"
@@ -35613,6 +35410,24 @@
    "created": "2026-12-20T18:23:50Z",
    "urls": [
     "https://timestodaybd.com/details/মেডিকেলে-প্রথম-ইশরার-স্বপ্ন-একজন-ভালো-মানুষ-হওয়ার"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "e6202dfbd3": {
+   "tokens": [
+    "জব",
+    "ভব",
+    "যৎ",
+    "ষণ",
+    "হর"
+   ],
+   "headline": "হিজবুল্লাহর ভবিষ্যৎ বিশ্লেষণ",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-20T18:54:58Z",
+   "urls": [
+    "https://bangla.thedailystar.net/analysis/news-3991876"
    ],
    "updates": [],
    "status": "seen"
