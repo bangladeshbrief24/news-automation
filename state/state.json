@@ -6842,34 +6842,6 @@
   }
  },
  "stories": {
-  "70b3ed39f1": {
-   "id": "70b3ed39f1",
-   "event": "চাকরি হচ্ছে না? আমল করুন এই দোয়াগুলো",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/চাকরি-হচ্ছে-না-আমল-করুন-এই-দোয়াগুলো",
-     "title": "চাকরি হচ্ছে না? আমল করুন এই দোয়াগুলো",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e039262c-ce49-435c-ac44-d7bad0d1fa58-hDAKCI.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T23:37:29Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "b05e374760",
-   "event_link": "related"
-  },
   "3589c0a7eb": {
    "id": "3589c0a7eb",
    "event": "সারজিসের বাড়িতে অগ্নিসংযোগে আ.লীগ ও ছাত্রলীগের দুই নেতা গ্রেফতার",
@@ -20980,7 +20952,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T23:22:58Z",
+   "wave_at": "2026-12-20T23:32:59Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22903,12 +22875,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-20T11:51:28Z",
-   "story": "fcf0acdaa9",
-   "what": "মেইন পেজের পালা",
-   "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
    "t": "2026-12-20T11:53:50Z",
    "story": "af2000193a",
    "what": "মেয়াদ শেষ",
@@ -24401,67 +24367,73 @@
    "story": "9563a1796a",
    "what": "queued",
    "why": "কৃষক পরিবারের সন্তান বিসিএস সড়ক ও জনপথ ক্যাডারে সুপারিশপ্রাপ্ত হওয়া | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-20T23:32:59Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T23:21:56Z",
+   "t": "2026-12-20T23:34:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:22:11Z",
+   "t": "2026-12-20T23:34:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:22:27Z",
+   "t": "2026-12-20T23:34:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:22:43Z",
+   "t": "2026-12-20T23:34:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:22:58Z",
+   "t": "2026-12-20T23:35:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:22:59Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T23:23:14Z",
+   "t": "2026-12-20T23:35:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:23:30Z",
+   "t": "2026-12-20T23:35:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:23:46Z",
+   "t": "2026-12-20T23:35:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:24:01Z",
+   "t": "2026-12-20T23:36:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:24:17Z",
+   "t": "2026-12-20T23:36:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:24:33Z",
+   "t": "2026-12-20T23:36:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:24:48Z",
+   "t": "2026-12-20T23:36:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:26:43Z",
+   "t": "2026-12-20T23:37:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T23:26:59Z",
+   "t": "2026-12-20T23:37:26Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T23:37:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24808,7 +24780,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T23:32:59Z",
+ "main_next_at": "2026-12-20T23:43:00Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
