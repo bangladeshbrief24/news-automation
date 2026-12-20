@@ -6833,42 +6833,6 @@
   }
  },
  "stories": {
-  "876f116b72": {
-   "id": "876f116b72",
-   "event": "শেখ হাসিনার প্রত্যাবর্তন রোধে বেনাপোলে বাঁশ সীমান্তজুড়ে নিরাপত্তা ব্যবস্থা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/506313",
-     "title": "শেখ হাসিনার ফেরার ঘোষণায় বেনাপোলে কড়া নিরাপত্তা, মাঠে পোঁতা হয়েছে বাঁশ সীমান্তজুড়ে একের পর এক নিরাপত্তাবেষ্টনী গড়ে তুলছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। বালুর বস্তা দিয়ে নির্মিত বাংকারের ওপর ও চারপাশে...",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/হাসিনার-হেলিকপ্টার-অবতরণ-ঠেকাতে-মাঠে-মাঠে-বাঁশ-পুঁতেছে-বিজিবি",
-     "title": "হাসিনার হেলিকপ্টার অবতরণ ঠেকাতে মাঠে মাঠে বাঁশ পুঁতেছে বিজিবি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/be56a326-abfb-487e-a5fe-a1a38407feab-ML2vhU.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-18T21:36:51Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "f6096b75d3",
-   "event_link": "related"
-  },
   "a0a91c7f87": {
    "id": "a0a91c7f87",
    "event": "সাবেক আইজিপি বাহারুল আলমের স্বীকারোক্তি",
@@ -21130,7 +21094,7 @@
    "event_ref": "e6aee7669b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T21:31:17Z",
+   "wave_at": "2026-12-20T21:41:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22891,12 +22855,6 @@
  "decisions": [
   {
    "t": "2026-12-20T10:52:00Z",
-   "story": "c16e772902",
-   "what": "queued",
-   "why": "আইজেনকটের বিরুদ্ধে ইসরায়েলে হাজারো ডানপন্থীর বিক্ষোভ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-20T10:52:00Z",
    "story": "99c351b970",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 6b7545629e, মিল 0.51): অবসায়নের পথে পদ্মা ব্যাংক, আমানতকারীদের বিষয়ে এখনই সিদ্ধান্ত নয়: বাংলাদেশ ব্যাংকের মুখপাত্র"
@@ -24388,67 +24346,73 @@
    "story": "5f3bfe95ec",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-20T21:41:19Z",
+   "story": "5f3bfe95ec",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T21:33:08Z",
+   "t": "2026-12-20T21:42:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:33:24Z",
+   "t": "2026-12-20T21:42:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:33:40Z",
+   "t": "2026-12-20T21:43:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:33:56Z",
+   "t": "2026-12-20T21:43:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:34:11Z",
+   "t": "2026-12-20T21:43:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:34:27Z",
+   "t": "2026-12-20T21:43:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:34:43Z",
+   "t": "2026-12-20T21:44:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:34:59Z",
+   "t": "2026-12-20T21:44:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:35:15Z",
+   "t": "2026-12-20T21:44:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:35:30Z",
+   "t": "2026-12-20T21:45:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:35:46Z",
+   "t": "2026-12-20T21:45:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:36:02Z",
+   "t": "2026-12-20T21:45:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:36:18Z",
+   "t": "2026-12-20T21:45:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:36:34Z",
+   "t": "2026-12-20T21:46:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T21:36:49Z",
+   "t": "2026-12-20T21:46:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24795,7 +24759,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T21:41:18Z",
+ "main_next_at": "2026-12-20T21:51:20Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
