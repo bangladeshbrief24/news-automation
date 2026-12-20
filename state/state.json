@@ -16957,7 +16957,7 @@
     }
    ],
    "created": "2026-12-19T12:11:41Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17958,7 +17958,7 @@
     }
    ],
    "created": "2026-12-19T15:17:52Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20888,16 +20888,19 @@
     }
    ],
    "created": "2026-12-20T02:48:46Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-20T04:35:12Z",
+   "wave_at": "2026-12-20T04:45:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-20T04:45:43Z",
+   "review_msg": 2075,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "b1d4e507cd": {
    "id": "b1d4e507cd",
@@ -21081,7 +21084,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-20T04:46:48Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "4f47758ad6": {
    "id": "4f47758ad6",
@@ -21911,36 +21920,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T00:25:16Z",
-   "story": "fbb6ebea39",
-   "what": "পোস্ট",
-   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_20.html"
-  },
-  {
-   "t": "2026-12-20T00:32:18Z",
-   "story": "4f3b73d983",
-   "what": "মেইন পেজের পালা",
-   "why": "নবম প্রজন্মের টয়োটা হাইলাক্স গাড়ি বাজারে, দাম ৯৩–৯৭ লাখ টাকা → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-20T00:33:22Z",
-   "story": "4f3b73d983",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় টয়োটা হাইলাক্সের দাম ৯৩-৯৭ লাখ টাকার উল্লেখ আছে, যা সূত্রে উল্লেখ নেই; সূত্রে হাইলাক্সের দাম বা মূল্য সম্পর্কে কোনো তথ্য নেই।; শিরোনামে 'দাম ৯৩-৯৭ লাখ' উল্লেখ করা হয়েছে, যা সূত্রের তথ্যের সঙ্গে সঙ্গতিপূর্ণ নয়।"
-  },
-  {
-   "t": "2026-12-20T00:35:25Z",
-   "story": "4f3b73d983",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং সূত্রে উল্লেখিত স্থান (যদি থাকে) অন্তর্ভুক্ত নয়; শিরোনামে সংবাদ ঘটনার স্বাভাবিক শেষ‑পদ (যেমন “চালু”, “উপলব্ধ”) ব্যবহার করা হয়নি; শিরোনামে মূল সংখ্যা ও মডেল নামগুলো অন্তর্ভুক্ত নেই"
-  },
-  {
-   "t": "2026-12-20T00:35:26Z",
-   "story": "4f3b73d983",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে নয় এবং সূত্রে উল্লেখিত স্থান (যদি থাকে) অন্তর্ভুক্ত নয়; শিরোনামে সংবাদ ঘটনার স্বাভাবিক শেষ‑পদ (যেমন “চালু”, “উপলব্ধ”) ব্যবহার করা হয়নি; শিরোনামে মূল সংখ্যা ও মডেল নামগুলো অন্তর্ভুক্ত নেই"
-  },
   {
    "t": "2026-12-20T00:35:28Z",
    "story": "fbb6ebea39",
@@ -23410,68 +23389,98 @@
    "story": "e6aee7669b",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-20T04:37:06Z",
+   "story": "e55960f715",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-20T04:45:17Z",
+   "story": "c781c01dac",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে নেতানিয়াহু রাজপথে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T04:45:43Z",
+   "story": "c781c01dac",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-20T04:46:14Z",
+   "story": "b88108dfe1",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-20T04:46:48Z",
+   "story": "eab7f1aa88",
+   "what": "মেইন পেজের পালা",
+   "why": "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষার ফল প্রকাশ আজ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T02:43:12Z",
-   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
-  },
-  {
-   "t": "2026-12-20T02:53:28Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T03:03:40Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T03:13:53Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T03:23:56Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T03:33:56Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T03:44:08Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T03:54:20Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T04:04:30Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T04:14:45Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T04:25:06Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T04:35:13Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-20T04:36:02Z",
+   "t": "2026-12-20T04:42:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T04:36:17Z",
+   "t": "2026-12-20T04:43:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T04:36:33Z",
+   "t": "2026-12-20T04:43:27Z",
    "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:43:43Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:43:58Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:44:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:44:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:44:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:45:01Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:45:17Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:45:59Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:46:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:46:32Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:46:48Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-20T04:46:49Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23816,7 +23825,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T04:45:13Z",
+ "main_next_at": "2026-12-20T04:56:49Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
