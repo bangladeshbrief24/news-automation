@@ -18175,7 +18175,7 @@
     }
    ],
    "created": "2026-12-19T19:44:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18201,7 +18201,7 @@
     }
    ],
    "created": "2026-12-19T19:44:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18227,7 +18227,7 @@
     }
    ],
    "created": "2026-12-19T19:44:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20514,7 +20514,7 @@
     }
    ],
    "created": "2026-12-20T05:50:35Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22219,7 +22219,7 @@
    "event_ref": "1c7057a59f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-20T11:31:00Z",
+   "wave_at": "2026-12-20T11:41:12Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22721,18 +22721,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T03:10:12Z",
-   "story": "a130223b2a",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-20T03:13:52Z",
-   "story": "c781c01dac",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে নেতানিয়াহু রাজপথে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-20T03:18:08Z",
    "story": "ddf3c22a35",
@@ -24220,67 +24208,79 @@
    "story": "fcf0acdaa9",
    "what": "মেইন পেজের পালা",
    "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T11:41:12Z",
+   "story": "fcf0acdaa9",
+   "what": "মেইন পেজের পালা",
+   "why": "নগরীতে দুর্বৃত্তের গুলিতে প্রহরী আহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-20T11:45:21Z",
+   "story": "f6ddd07537",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-20T11:35:50Z",
+   "t": "2026-12-20T11:46:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:36:07Z",
+   "t": "2026-12-20T11:46:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:36:23Z",
+   "t": "2026-12-20T11:47:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:36:40Z",
+   "t": "2026-12-20T11:47:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:36:56Z",
+   "t": "2026-12-20T11:47:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:37:12Z",
+   "t": "2026-12-20T11:47:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:37:29Z",
+   "t": "2026-12-20T11:48:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:37:45Z",
+   "t": "2026-12-20T11:48:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:38:01Z",
+   "t": "2026-12-20T11:48:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:38:18Z",
+   "t": "2026-12-20T11:48:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:38:34Z",
+   "t": "2026-12-20T11:49:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:38:50Z",
+   "t": "2026-12-20T11:49:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:39:07Z",
+   "t": "2026-12-20T11:49:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:39:23Z",
+   "t": "2026-12-20T11:50:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-20T11:39:40Z",
+   "t": "2026-12-20T11:50:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24319,7 +24319,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-20T08:40:07Z",
+  "llm": "2026-12-20T11:41:13Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -24627,7 +24627,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-20T11:41:12Z",
+ "main_next_at": "2026-12-20T11:51:14Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
