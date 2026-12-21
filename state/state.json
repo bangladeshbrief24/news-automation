@@ -19519,7 +19519,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T21:54:25Z",
+   "wave_at": "2026-12-21T22:04:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24074,12 +24074,6 @@
  "decisions": [
   {
    "t": "2026-12-21T11:00:06Z",
-   "story": "e5ce7504d1",
-   "what": "queued",
-   "why": "ভোরে বিকট শব্দে পুরোনো কৃষ্ণচূড়াগাছ ছাদে আছড়ে পড়ল | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-21T11:00:06Z",
    "story": "b9f9d31fff",
    "what": "queued",
    "why": "সেভয়ের এক আইসক্রিম-বনফুলের ঘিসহ ৫ পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ | সূত্র 1 | স্কোর 4"
@@ -25571,67 +25565,73 @@
    "story": "d8e24e4dd8",
    "what": "needs_review",
    "why": "এনসিপি নেতার গাড়িতে পরপর দুই ককটেল নিক্ষেপ | সূত্র 1 | স্কোর 9"
+  },
+  {
+   "t": "2026-12-21T22:04:38Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T21:58:36Z",
+   "t": "2026-12-21T22:08:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T21:58:52Z",
+   "t": "2026-12-21T22:09:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T21:59:08Z",
+   "t": "2026-12-21T22:09:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T21:59:24Z",
+   "t": "2026-12-21T22:09:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T21:59:39Z",
+   "t": "2026-12-21T22:10:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T21:59:55Z",
+   "t": "2026-12-21T22:10:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T22:00:11Z",
+   "t": "2026-12-21T22:10:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T22:00:26Z",
+   "t": "2026-12-21T22:10:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T22:00:42Z",
+   "t": "2026-12-21T22:11:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T22:00:58Z",
+   "t": "2026-12-21T22:11:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T22:01:14Z",
+   "t": "2026-12-21T22:11:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T22:01:30Z",
+   "t": "2026-12-21T22:11:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T22:01:46Z",
+   "t": "2026-12-21T22:12:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T22:02:01Z",
+   "t": "2026-12-21T22:12:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T22:02:17Z",
+   "t": "2026-12-21T22:12:47Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25978,7 +25978,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T22:04:25Z",
+ "main_next_at": "2026-12-21T22:14:38Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
