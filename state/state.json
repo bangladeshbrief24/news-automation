@@ -16848,7 +16848,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16910,7 +16910,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16936,7 +16936,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16962,7 +16962,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17014,7 +17014,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17040,7 +17040,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17068,7 +17068,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17163,7 +17163,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17191,7 +17191,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17217,7 +17217,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17243,7 +17243,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21781,7 +21781,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T06:11:59Z",
+   "wave_at": "2026-12-21T06:22:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23263,12 +23263,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T01:02:59Z",
-   "story": "7c9896c4c0",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম ৭-১১ শব্দের সীমার মধ্যে নেই (মাত্র ৬ শব্দ: 'রাজধানীর গুলশান থেকে নিষিদ্ধ ছাত্রলীগ নেতা পলাশ গ্রেপ্তার'); সূত্রের বাক্য সরাসরি বা প্রায় হুবহু কপি করা হয়েছে।"
-  },
   {
    "t": "2026-12-21T01:04:01Z",
    "story": "48180fb54f",
@@ -24762,67 +24756,73 @@
    "story": "c6aa9ccf66",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T06:22:00Z",
+   "story": "c6aa9ccf66",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T06:09:06Z",
+   "t": "2026-12-21T06:19:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:09:22Z",
+   "t": "2026-12-21T06:19:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:09:38Z",
+   "t": "2026-12-21T06:20:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:09:53Z",
+   "t": "2026-12-21T06:20:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:10:09Z",
+   "t": "2026-12-21T06:20:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:10:25Z",
+   "t": "2026-12-21T06:20:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:10:40Z",
+   "t": "2026-12-21T06:21:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:10:56Z",
+   "t": "2026-12-21T06:21:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:11:12Z",
+   "t": "2026-12-21T06:21:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:11:28Z",
+   "t": "2026-12-21T06:22:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:11:43Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T06:11:59Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T06:12:00Z",
+   "t": "2026-12-21T06:22:05Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:12:15Z",
+   "t": "2026-12-21T06:22:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:12:31Z",
+   "t": "2026-12-21T06:22:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T06:22:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T06:23:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25169,7 +25169,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T06:22:00Z",
+ "main_next_at": "2026-12-21T06:32:05Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
