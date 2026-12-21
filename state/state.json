@@ -18064,7 +18064,7 @@
     }
    ],
    "created": "2026-12-20T20:24:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22142,7 +22142,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T12:15:19Z",
+   "wave_at": "2026-12-21T12:25:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23462,12 +23462,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T03:58:30Z",
-   "story": "b6e7b489eb",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা c16e772902, মিল 0.53): ইরান যুদ্ধের প্রেক্ষিতে ইসরায়েলে আইজেনকটের উত্থান ও মধ্যপ্রাচ্যের ভবিষ্যৎ"
-  },
   {
    "t": "2026-12-21T03:58:30Z",
    "story": "b6e7b489eb",
@@ -24961,67 +24955,73 @@
    "story": "f2ea9d47ce",
    "what": "মেইন পেজের পালা",
    "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-21T12:25:21Z",
+   "story": "f2ea9d47ce",
+   "what": "মেইন পেজের পালা",
+   "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T12:13:45Z",
+   "t": "2026-12-21T12:24:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:14:01Z",
+   "t": "2026-12-21T12:24:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:14:16Z",
+   "t": "2026-12-21T12:24:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:14:32Z",
+   "t": "2026-12-21T12:24:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:14:48Z",
+   "t": "2026-12-21T12:25:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:15:03Z",
+   "t": "2026-12-21T12:25:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:15:19Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T12:15:19Z",
+   "t": "2026-12-21T12:25:21Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:15:35Z",
+   "t": "2026-12-21T12:25:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:15:51Z",
+   "t": "2026-12-21T12:25:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:16:07Z",
+   "t": "2026-12-21T12:26:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:16:22Z",
+   "t": "2026-12-21T12:26:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:16:38Z",
+   "t": "2026-12-21T12:26:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:16:54Z",
+   "t": "2026-12-21T12:26:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:17:10Z",
+   "t": "2026-12-21T12:27:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T12:27:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25367,7 +25367,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T12:25:19Z",
+ "main_next_at": "2026-12-21T12:35:21Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
