@@ -14,7 +14,7 @@
   "approval_mode": "relaxed",
   "photo_crops": {}
  },
- "tg_offset": 893663558,
+ "tg_offset": 893663560,
  "seen": {
   "https://www.npbnews.com/opinion/65139": "2026-12-15T17:58:31Z",
   "https://www.npbnews.com/opinion/65138": "2026-12-15T17:58:31Z",
@@ -16409,7 +16409,7 @@
     }
    ],
    "created": "2026-12-20T16:53:47Z",
-   "status": "expired",
+   "status": "dropped",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22453,7 +22453,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T11:44:58Z",
+   "wave_at": "2026-12-21T11:55:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23399,18 +23399,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T03:29:45Z",
-   "story": "71e0af3c59",
-   "what": "মেইন পেজের পালা",
-   "why": "সাইবার ঝুঁকিতে ২২ ব্যাংকের ডিজিটাল সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-21T03:33:26Z",
-   "story": "3c302bb3b9",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-21T03:37:37Z",
    "story": "e6ce5281cf",
@@ -24898,67 +24886,79 @@
    "story": "f2ea9d47ce",
    "what": "মেইন পেজের পালা",
    "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-21T11:47:57Z",
+   "story": "5f3bfe95ec",
+   "what": "বাতিল",
+   "why": "সম্পাদক"
+  },
+  {
+   "t": "2026-12-21T11:55:07Z",
+   "story": "f2ea9d47ce",
+   "what": "মেইন পেজের পালা",
+   "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T11:43:38Z",
+   "t": "2026-12-21T11:53:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:43:54Z",
+   "t": "2026-12-21T11:54:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:44:10Z",
+   "t": "2026-12-21T11:54:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:44:26Z",
+   "t": "2026-12-21T11:54:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:44:42Z",
+   "t": "2026-12-21T11:54:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:44:58Z",
+   "t": "2026-12-21T11:55:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:44:58Z",
+   "t": "2026-12-21T11:55:07Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:45:14Z",
+   "t": "2026-12-21T11:55:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:45:30Z",
+   "t": "2026-12-21T11:55:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:45:46Z",
+   "t": "2026-12-21T11:55:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:46:02Z",
+   "t": "2026-12-21T11:56:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:46:18Z",
+   "t": "2026-12-21T11:56:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:46:34Z",
+   "t": "2026-12-21T11:56:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:46:50Z",
+   "t": "2026-12-21T11:56:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:47:07Z",
+   "t": "2026-12-21T11:57:14Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25304,7 +25304,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T11:54:58Z",
+ "main_next_at": "2026-12-21T12:05:07Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
@@ -36794,10 +36794,26 @@
     ],
     "t": "2026-12-17T19:42:56Z",
     "active": true
+   },
+   {
+    "id": "d20",
+    "kind": "other",
+    "category": "প্রযুক্তি",
+    "region": "খুলনা বিভাগ",
+    "decision": "reject",
+    "reason": "",
+    "example": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ",
+    "tokens": [
+     "ইব",
+     "বন",
+     "সব"
+    ],
+    "t": "2026-12-21T11:47:57Z",
+    "active": true
    }
   ],
   "rules": [],
-  "seq": 19
+  "seq": 20
  },
  "seq_job": 79,
  "regional_recent": [
