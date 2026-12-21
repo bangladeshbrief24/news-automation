@@ -19852,7 +19852,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T18:39:48Z",
+   "wave_at": "2026-12-21T18:49:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23655,12 +23655,6 @@
  "decisions": [
   {
    "t": "2026-12-21T08:37:39Z",
-   "story": "609cff0f70",
-   "what": "queued",
-   "why": "বহিরাগত থেকে একজন গর্বিত প্রাক্তন শিক্ষার্থী: ঢাকা বিশ্ববিদ্যালয়ে কাটানো এক বছরের গল্প | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-21T08:37:39Z",
    "story": "e2e45460be",
    "what": "queued",
    "why": "শেষ বিকেলে রোমাঞ্চ ছড়িয়ে অস্ট্রেলিয়াকে হারাল নিউজিল্যান্ড | সূত্র 1 | স্কোর 6"
@@ -25152,67 +25146,73 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T18:49:54Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T18:43:48Z",
+   "t": "2026-12-21T18:47:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:44:03Z",
+   "t": "2026-12-21T18:48:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:44:19Z",
+   "t": "2026-12-21T18:48:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:44:35Z",
+   "t": "2026-12-21T18:48:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:44:51Z",
+   "t": "2026-12-21T18:48:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:45:07Z",
+   "t": "2026-12-21T18:49:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:45:23Z",
+   "t": "2026-12-21T18:49:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:45:39Z",
+   "t": "2026-12-21T18:49:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:45:54Z",
+   "t": "2026-12-21T18:49:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:46:10Z",
+   "t": "2026-12-21T18:49:54Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T18:50:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:46:26Z",
+   "t": "2026-12-21T18:50:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:46:42Z",
+   "t": "2026-12-21T18:50:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:46:58Z",
+   "t": "2026-12-21T18:50:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:47:14Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T18:47:30Z",
+   "t": "2026-12-21T18:51:14Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25558,7 +25558,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T18:49:49Z",
+ "main_next_at": "2026-12-21T18:59:54Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
