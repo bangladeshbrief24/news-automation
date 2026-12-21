@@ -18098,7 +18098,7 @@
     }
    ],
    "created": "2026-12-20T21:54:44Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22073,12 +22073,21 @@
     }
    ],
    "created": "2026-12-21T09:02:10Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "6af7a2554a",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-21T13:48:36Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "held_at": "2026-12-21T13:48:37Z",
+   "review_msg": 2193,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "a1b9642e35": {
    "id": "a1b9642e35",
@@ -22148,7 +22157,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/economy/506902",
      "title": "ব্যাংকিং খাতে প্রয়োজনীয় সতর্কতা অবলম্বন করা হচ্ছে : অর্থমন্ত্রী অর্থ ও পরিকল্পনা মন্ত্রণালয়ের মন্ত্রী আমির খসরু মাহমুদ চৌধুরী জানিয়েছেন, বিশ্বব্যাপী আর্থিক খাতে চলমান সাইবার হামলার পরিপ্রেক্ষিতে বাংলাদেশের বেশ...",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/economy-ministry-20261221144215.jpg?cid=506902",
      "kind": "news"
     }
    ],
@@ -22158,7 +22167,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "ce041735fc",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-21T13:49:39Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "70cba00f5f": {
    "id": "70cba00f5f",
@@ -23671,8 +23686,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-21",
-   "req": 22,
-   "tok": 101021,
+   "req": 23,
+   "tok": 106391,
    "cool_until": "2026-12-21T13:38:11Z"
   },
   "cloudflare-llama70b": {
@@ -23778,24 +23793,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T04:28:26Z",
-   "story": "cca9c5772e",
-   "what": "queued",
-   "why": "সৈয়দ আবুল মকসুদের ইতিহাস অনুসন্ধান | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-21T04:28:26Z",
-   "story": "183eb1d056",
-   "what": "queued",
-   "why": "অবহেলা-অনাদরে সুনীলের স্মৃতিভিটা | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-21T04:28:26Z",
-   "story": "8545ac407e",
-   "what": "queued",
-   "why": "থম্পসন লাইব্রেরি / যেভাবে শহরের অংশ হয়ে ওঠে একটি লাইব্রেরি | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-21T04:28:26Z",
    "story": "c7ca66a7a7",
@@ -25277,13 +25274,27 @@
    "story": "f2ea9d47ce",
    "what": "অনুমতির জন্য আটকানো",
    "why": "কড়া সম্পাদকের আপত্তি: শিরোনামে চুরির ঘটনা নিশ্চিত করা হয়েছে, যা সূত্রে শুধুমাত্র সন্দেহ হিসেবে উল্লেখ আছে; শিরোনামে 'বাংলাদেশে' শব্দটি সূত্রে নেই; প্রবন্ধে চুরি ঘটেছে বলে নিশ্চিত তথ্য দেওয়া হয়েছে, যা সূত্রে নেই; প্রবন্ধে ব্যাংকগুলোর পুনর্বিবেচনা ও সমন্বিত প্ল্যাটফর্মের প্রস্তাব যোগ করা হয়েছে, যা"
+  },
+  {
+   "t": "2026-12-21T13:48:36Z",
+   "story": "84bc3032ea",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার প্রত্যাবর্তন চুক্তি ও দিল্লিতে সাকিব আল হাসানের অবস্থান → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T13:48:37Z",
+   "story": "84bc3032ea",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-21T13:49:39Z",
+   "story": "d52e1adc48",
+   "what": "মেইন পেজের পালা",
+   "why": "অর্থমন্ত্রী সাইবার হামলার পর ব্যাংকিং খাতে সতর্কতা অবলম্বন → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-21T13:34:29Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-21T13:34:45Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25339,6 +25350,10 @@
   {
    "t": "2026-12-21T13:38:00Z",
    "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T13:50:17Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
  "source_feeds": {
@@ -25376,7 +25391,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-21T10:42:22Z",
+  "llm": "2026-12-21T13:50:17Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -25684,7 +25699,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T13:48:26Z",
+ "main_next_at": "2026-12-21T14:00:17Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
