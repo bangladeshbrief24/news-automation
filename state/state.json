@@ -18240,7 +18240,7 @@
     }
    ],
    "created": "2026-12-20T17:54:53Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18402,7 +18402,7 @@
     }
    ],
    "created": "2026-12-20T17:54:54Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18454,7 +18454,7 @@
     }
    ],
    "created": "2026-12-20T17:54:54Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23243,7 +23243,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T09:38:26Z",
+   "wave_at": "2026-12-21T09:48:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23823,12 +23823,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T02:58:13Z",
-   "story": "6801ef3fbb",
-   "what": "queued",
-   "why": "বার্সেলোনার পুরোনো হিসাব ঘাঁটতেই আইনি জটিলতায় মেসির ভাই | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-21T02:58:13Z",
    "story": "80ed03489d",
@@ -25322,67 +25316,73 @@
    "story": "71e0af3c59",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-21T09:48:27Z",
+   "story": "f2ea9d47ce",
+   "what": "মেইন পেজের পালা",
+   "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T09:41:51Z",
+   "t": "2026-12-21T09:52:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:42:06Z",
+   "t": "2026-12-21T09:52:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:42:22Z",
+   "t": "2026-12-21T09:52:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:42:38Z",
+   "t": "2026-12-21T09:52:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:42:54Z",
+   "t": "2026-12-21T09:53:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:43:10Z",
+   "t": "2026-12-21T09:53:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:43:26Z",
+   "t": "2026-12-21T09:53:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:43:42Z",
+   "t": "2026-12-21T09:53:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:43:57Z",
+   "t": "2026-12-21T09:54:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:44:13Z",
+   "t": "2026-12-21T09:54:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:44:29Z",
+   "t": "2026-12-21T09:54:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:44:45Z",
+   "t": "2026-12-21T09:55:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:45:01Z",
+   "t": "2026-12-21T09:55:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:45:17Z",
+   "t": "2026-12-21T09:55:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T09:45:32Z",
+   "t": "2026-12-21T09:55:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25729,7 +25729,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T09:48:26Z",
+ "main_next_at": "2026-12-21T09:58:28Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
