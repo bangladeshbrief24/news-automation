@@ -17551,7 +17551,7 @@
     }
    ],
    "created": "2026-12-20T14:52:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17744,7 +17744,7 @@
     }
    ],
    "created": "2026-12-20T14:52:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17770,7 +17770,7 @@
     }
    ],
    "created": "2026-12-20T14:52:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21746,18 +21746,21 @@
     }
    ],
    "created": "2026-12-21T03:29:45Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "5f3bfe95ec",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-21T03:50:05Z",
+   "wave_at": "2026-12-21T06:44:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-21T06:44:25Z",
+   "review_msg": 2182,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "060429f5b1": {
    "id": "060429f5b1",
@@ -22928,7 +22931,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/crime/mwidpfgjpp",
      "title": "নাশকতায় জড়িত অভিযোগে ঢাকায় একদল লোকের হাতে আটক, পরে ডিবি হেফাজতে অসুস্থ হয়ে মৃত্যু",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-08-05/a3qupf92/prothomalo-bangla2026-01-23v0i11hbq%E0%A7%A7.avif",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-05%2Fa3qupf92%2Fprothomalo-bangla2026-01-23v0i11hbq%E0%A7%A7.avif?rect=0%2C49%2C621%2C326&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -22936,7 +22939,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-21T06:45:28Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "376e222adb": {
    "id": "376e222adb",
@@ -23484,24 +23493,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T01:07:15Z",
-   "story": "48180fb54f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে নেই এবং ক্রিয়ার জায়গায় নির্ধারিত শেষ-পদ (যেমন- দগ্ধ/আহত/নিহত/গ্রেপ্তার ইত্যাদি) ব্যবহার করা হয়নি।"
-  },
-  {
-   "t": "2026-12-21T01:07:16Z",
-   "story": "48180fb54f",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে নেই এবং ক্রিয়ার জায়গায় নির্ধারিত শেষ-পদ (যেমন- দগ্ধ/আহত/নিহত/গ্রেপ্তার ইত্যাদি) ব্যবহার করা হয়নি।"
-  },
-  {
-   "t": "2026-12-21T01:08:18Z",
-   "story": "cae8a8d7ae",
-   "what": "মেইন পেজের পালা",
-   "why": "মাহিয়া মাহি এত দিন তাহলে কোথায় ছিলেন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-21T01:08:21Z",
    "story": "cae8a8d7ae",
@@ -24983,67 +24974,85 @@
    "story": "c6aa9ccf66",
    "what": "অনুমতির জন্য আটকানো",
    "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-21T06:44:00Z",
+   "story": "71e0af3c59",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে ২২ ব্যাংকের ডিজিটাল সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-21T06:44:25Z",
+   "story": "71e0af3c59",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-21T06:45:28Z",
+   "story": "2a33ced5e3",
+   "what": "মেইন পেজের পালা",
+   "why": "নাশকতায় জড়িত অভিযোগে ঢাকায় একদল লোকের হাতে আটক, পরে ডিবি হেফাজতে অসুস্থ হয়ে মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T06:39:22Z",
+   "t": "2026-12-21T06:49:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:39:37Z",
+   "t": "2026-12-21T06:50:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:39:53Z",
+   "t": "2026-12-21T06:50:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:40:09Z",
+   "t": "2026-12-21T06:50:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:40:24Z",
+   "t": "2026-12-21T06:50:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:40:40Z",
+   "t": "2026-12-21T06:51:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:40:56Z",
+   "t": "2026-12-21T06:51:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:41:11Z",
+   "t": "2026-12-21T06:51:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:41:27Z",
+   "t": "2026-12-21T06:52:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:41:43Z",
+   "t": "2026-12-21T06:52:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:41:58Z",
+   "t": "2026-12-21T06:52:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:42:14Z",
+   "t": "2026-12-21T06:52:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:42:30Z",
+   "t": "2026-12-21T06:53:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:43:11Z",
+   "t": "2026-12-21T06:53:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:43:27Z",
+   "t": "2026-12-21T06:53:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25390,7 +25399,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T06:43:55Z",
+ "main_next_at": "2026-12-21T06:55:28Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
