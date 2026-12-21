@@ -18024,7 +18024,7 @@
     }
    ],
    "created": "2026-12-20T21:24:41Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21860,7 +21860,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T13:15:46Z",
+   "wave_at": "2026-12-21T13:25:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23529,7 +23529,7 @@
    "day": "2026-12-21",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-21T13:26:20Z"
+   "cool_until": "2026-12-22T01:26:28Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-21",
@@ -23670,12 +23670,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T04:28:26Z",
-   "story": "cd3483ef66",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 69bf0e1b16, মিল 0.54): বছরের সবচেয়ে বড় রাত আজ"
-  },
   {
    "t": "2026-12-21T04:28:26Z",
    "story": "cd3483ef66",
@@ -25169,67 +25163,73 @@
    "story": "f2ea9d47ce",
    "what": "মেইন পেজের পালা",
    "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-21T13:25:55Z",
+   "story": "f2ea9d47ce",
+   "what": "মেইন পেজের পালা",
+   "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T13:13:13Z",
+   "t": "2026-12-21T13:24:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:13:28Z",
+   "t": "2026-12-21T13:24:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:13:44Z",
+   "t": "2026-12-21T13:24:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:14:00Z",
+   "t": "2026-12-21T13:25:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:14:16Z",
+   "t": "2026-12-21T13:25:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:14:34Z",
+   "t": "2026-12-21T13:25:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:14:50Z",
+   "t": "2026-12-21T13:25:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:15:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T13:15:26Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T13:15:46Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T13:15:46Z",
+   "t": "2026-12-21T13:25:55Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:16:05Z",
+   "t": "2026-12-21T13:26:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:16:22Z",
+   "t": "2026-12-21T13:26:28Z",
+   "m": "review-draft: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
+  },
+  {
+   "t": "2026-12-21T13:26:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:16:50Z",
+   "t": "2026-12-21T13:27:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T13:17:45Z",
+   "t": "2026-12-21T13:27:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T13:27:32Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T13:27:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25576,7 +25576,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T13:25:46Z",
+ "main_next_at": "2026-12-21T13:35:55Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
