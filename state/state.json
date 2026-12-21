@@ -21939,7 +21939,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T05:11:31Z",
+   "wave_at": "2026-12-21T05:21:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22919,12 +22919,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T00:54:51Z",
-   "story": "d8292eef8d",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদের বিষয়বস্তু রাজনৈতিক সংঘর্ষ ও অভিযোগের সঙ্গে সম্পর্কিত হওয়ায় নিয়মানুযায়ী এটি এই সংস্করণে প্রকাশযোগ্য নয় (sensitive=true)।"
-  },
   {
    "t": "2026-12-21T00:54:52Z",
    "story": "d8292eef8d",
@@ -24418,67 +24412,73 @@
    "story": "c6aa9ccf66",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T05:21:38Z",
+   "story": "c6aa9ccf66",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T05:08:52Z",
+   "t": "2026-12-21T05:18:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:09:08Z",
+   "t": "2026-12-21T05:18:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:09:24Z",
+   "t": "2026-12-21T05:18:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:09:40Z",
+   "t": "2026-12-21T05:19:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:09:56Z",
+   "t": "2026-12-21T05:19:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:10:11Z",
+   "t": "2026-12-21T05:19:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:10:27Z",
+   "t": "2026-12-21T05:20:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:10:43Z",
+   "t": "2026-12-21T05:20:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:10:59Z",
+   "t": "2026-12-21T05:20:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:11:15Z",
+   "t": "2026-12-21T05:20:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:11:31Z",
+   "t": "2026-12-21T05:21:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:11:32Z",
+   "t": "2026-12-21T05:21:22Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T05:21:38Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T05:21:39Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:11:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T05:12:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T05:12:19Z",
+   "t": "2026-12-21T05:21:54Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24824,7 +24824,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T05:21:32Z",
+ "main_next_at": "2026-12-21T05:31:39Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
