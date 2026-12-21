@@ -6138,40 +6138,6 @@
   }
  },
  "stories": {
-  "c69f5293ce": {
-   "id": "c69f5293ce",
-   "event": "মানিকগঞ্জে বাসে আগুন ও ককটেল বিস্ফোরণ",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3991391",
-     "title": "মানিকগঞ্জে চলন্ত বাসে আগুন, একাধিক স্থানে ককটেল বিস্ফোরণ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/506368",
-     "title": "মানিকগঞ্জে রাতভর ককটেল বিস্ফোরণ, বাসে আগুন ও মশাল মিছিল মানিকগঞ্জ জেলা জুড়ে রাতভর বিভিন্ন স্থানে ককটেল বিস্ফোরণ, বাসে অগ্নিসংযোগ ও জয় বাংলা স্লোগান দিয়ে মশাল মিছিল করেছে কার্যক্রম নিষিদ্ধ...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T05:39:32Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "3c5be9e32f": {
    "id": "3c5be9e32f",
    "event": "মেটা ও ফেসবুকের নতুন নিয়মে কিশোরদের স্ক্রলিং সীমিত",
@@ -21957,7 +21923,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T05:31:42Z",
+   "wave_at": "2026-12-21T05:41:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23007,12 +22973,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T00:55:59Z",
-   "story": "7d17d86533",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় এমন কিছু অতিরিক্ত তথ্য ও বাক্য যুক্ত করা হয়েছে যা মূল সূত্রে ছিল না (যেমন শেষ অনুচ্ছেদের অতিরিক্ত মূল্যায়ন ও ব্যাখ্যামূলক বাক্যসমূহ), যা সাংবাদিকতার নীতি ও নিয়ম ৫-এর পরিপন্থী।"
-  },
   {
    "t": "2026-12-21T00:57:01Z",
    "story": "162aea5f51",
@@ -24506,67 +24466,73 @@
    "story": "c6aa9ccf66",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T05:41:48Z",
+   "story": "c6aa9ccf66",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T05:29:21Z",
+   "t": "2026-12-21T05:39:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:29:37Z",
+   "t": "2026-12-21T05:39:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:29:52Z",
+   "t": "2026-12-21T05:39:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:30:08Z",
+   "t": "2026-12-21T05:40:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:30:24Z",
+   "t": "2026-12-21T05:40:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:30:39Z",
+   "t": "2026-12-21T05:40:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:30:55Z",
+   "t": "2026-12-21T05:41:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:31:11Z",
+   "t": "2026-12-21T05:41:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:31:26Z",
+   "t": "2026-12-21T05:41:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:31:42Z",
+   "t": "2026-12-21T05:41:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:31:43Z",
+   "t": "2026-12-21T05:41:48Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:31:59Z",
+   "t": "2026-12-21T05:42:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:32:14Z",
+   "t": "2026-12-21T05:42:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:32:30Z",
+   "t": "2026-12-21T05:42:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:32:46Z",
+   "t": "2026-12-21T05:42:51Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24913,7 +24879,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T05:41:43Z",
+ "main_next_at": "2026-12-21T05:51:48Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
