@@ -22670,7 +22670,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T11:12:35Z",
+   "wave_at": "2026-12-21T11:22:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23616,12 +23616,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T03:29:45Z",
-   "story": "1fd68f6d40",
-   "what": "queued",
-   "why": "অর্থনৈতিক লেনদেন ও দুর্ঘটনা সংক্রান্ত ঘটনা | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-21T03:29:45Z",
    "story": "b5005ff605",
@@ -25115,67 +25109,73 @@
    "story": "f2ea9d47ce",
    "what": "মেইন পেজের পালা",
    "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-21T11:22:48Z",
+   "story": "f2ea9d47ce",
+   "what": "মেইন পেজের পালা",
+   "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T11:12:35Z",
+   "t": "2026-12-21T11:23:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:12:35Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T11:12:51Z",
+   "t": "2026-12-21T11:23:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:13:07Z",
+   "t": "2026-12-21T11:23:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:13:23Z",
+   "t": "2026-12-21T11:23:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:13:39Z",
+   "t": "2026-12-21T11:24:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:13:54Z",
+   "t": "2026-12-21T11:24:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:14:10Z",
+   "t": "2026-12-21T11:24:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:14:26Z",
+   "t": "2026-12-21T11:24:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:14:42Z",
+   "t": "2026-12-21T11:25:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:14:58Z",
+   "t": "2026-12-21T11:25:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:15:14Z",
+   "t": "2026-12-21T11:25:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:15:30Z",
+   "t": "2026-12-21T11:26:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:15:46Z",
+   "t": "2026-12-21T11:26:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T11:16:02Z",
+   "t": "2026-12-21T11:26:37Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T11:26:52Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25521,7 +25521,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T11:22:35Z",
+ "main_next_at": "2026-12-21T11:32:49Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
