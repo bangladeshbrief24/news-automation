@@ -22141,7 +22141,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T04:41:14Z",
+   "wave_at": "2026-12-21T04:51:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23121,12 +23121,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T00:53:43Z",
-   "story": "77d0a877ce",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনামে সাত থেকে এগারো শব্দের নিয়ম লঙ্ঘন করা হয়েছে (খসড়া শিরোনামটি ৮ শব্দের হলেও ব্যাকরণিক গঠন ও পূর্ণাঙ্গতার মানদণ্ড ঠিক নেই); এছাড়া খসড়ায় 'রবিবার এই সংক্রান্ত চিঠি জারি করা হয়েছে' লেখা হয়েছে যা সূত্রের নির্দিষ্ট তারিখ বা তথ্যের কাঠামোর সঙ্গে পুরোপুরি সংগতিপূর্ণ নয়।"
-  },
   {
    "t": "2026-12-21T00:54:46Z",
    "story": "d8292eef8d",
@@ -24620,67 +24614,73 @@
    "story": "c6aa9ccf66",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T04:51:20Z",
+   "story": "c6aa9ccf66",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T04:38:35Z",
+   "t": "2026-12-21T04:48:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:38:51Z",
+   "t": "2026-12-21T04:48:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:39:07Z",
+   "t": "2026-12-21T04:49:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:39:23Z",
+   "t": "2026-12-21T04:49:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:39:39Z",
+   "t": "2026-12-21T04:49:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:39:55Z",
+   "t": "2026-12-21T04:50:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:40:10Z",
+   "t": "2026-12-21T04:50:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:40:26Z",
+   "t": "2026-12-21T04:50:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:40:42Z",
+   "t": "2026-12-21T04:50:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:40:58Z",
+   "t": "2026-12-21T04:51:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:41:14Z",
+   "t": "2026-12-21T04:51:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:41:14Z",
+   "t": "2026-12-21T04:51:21Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:41:30Z",
+   "t": "2026-12-21T04:51:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:41:46Z",
+   "t": "2026-12-21T04:51:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T04:42:02Z",
+   "t": "2026-12-21T04:52:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25027,7 +25027,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T04:51:14Z",
+ "main_next_at": "2026-12-21T05:01:21Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
