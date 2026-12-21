@@ -17693,7 +17693,7 @@
     }
    ],
    "created": "2026-12-20T23:26:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20945,7 +20945,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T15:15:41Z",
+   "wave_at": "2026-12-21T15:25:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23957,12 +23957,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-21T06:45:28Z",
-   "story": "2a33ced5e3",
-   "what": "মেইন পেজের পালা",
-   "why": "নাশকতায় জড়িত অভিযোগে ঢাকায় একদল লোকের হাতে আটক, পরে ডিবি হেফাজতে অসুস্থ হয়ে মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
    "t": "2026-12-21T06:55:42Z",
    "story": "2a33ced5e3",
    "what": "মেইন পেজের পালা",
@@ -25455,67 +25449,73 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T15:25:47Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T15:15:41Z",
+   "t": "2026-12-21T15:25:15Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T15:25:31Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T15:25:47Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T15:25:47Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:15:57Z",
+   "t": "2026-12-21T15:26:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:16:13Z",
+   "t": "2026-12-21T15:26:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:16:29Z",
+   "t": "2026-12-21T15:26:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:16:45Z",
+   "t": "2026-12-21T15:26:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:17:01Z",
+   "t": "2026-12-21T15:27:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:17:17Z",
+   "t": "2026-12-21T15:27:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:17:32Z",
+   "t": "2026-12-21T15:27:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:17:48Z",
+   "t": "2026-12-21T15:27:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:18:04Z",
+   "t": "2026-12-21T15:28:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:18:21Z",
+   "t": "2026-12-21T15:28:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:18:37Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T15:18:53Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T15:19:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T15:19:24Z",
+   "t": "2026-12-21T15:28:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25861,7 +25861,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T15:25:41Z",
+ "main_next_at": "2026-12-21T15:35:47Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
