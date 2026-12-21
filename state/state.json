@@ -7024,78 +7024,6 @@
   }
  },
  "stories": {
-  "922e3488fd": {
-   "id": "922e3488fd",
-   "event": "প্রধানমন্ত্রী হেফাজতে ইসলামের আমিরকে দেখতে হাসপাতালে যান",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509117/",
-     "title": "হেফাজতে ইসলামের আমিরকে দেখতে হাসপাতালে প্রধানমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/66496",
-     "title": "হেফাজত আমিরকে দেখতে হাসপাতালে প্রধানমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T14:12:10Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "80dd8d1759",
-   "event_link": "related"
-  },
-  "204b01cde7": {
-   "id": "204b01cde7",
-   "event": "আওয়ামী লীগের ১০০ বছরেও অস্তিত্ব থাকবে না বলে মন্তব্য",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/qdgeepvaco",
-     "title": "আগামী ১০০ বছরেও আওয়ামী লীগের অস্তিত্ব থাকবে না: আইজিপি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/ketaea8e/IGP.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/সরকার-সঠিকভাবে-চলতে-পারলে-আলীগের-১০০-বছরেও-কোনো-অস্তিত্ব-থাকবে-না",
-     "title": "সরকার সঠিকভাবে চলতে পারলে আ.লীগের ১০০ বছরেও কোনো অস্তিত্ব থাকবে না",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/12cf9740-a389-4b30-b986-74bf1bae4ac5-ngnNmU.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T14:12:10Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "2ee2c9fc14",
-   "event_link": "related"
-  },
   "e55960f715": {
    "id": "e55960f715",
    "event": "পন্টিংয়ের জন্মদিনে তাঁকে ছাড়িয়ে গেলেন রুট",
@@ -21572,7 +21500,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T14:03:36Z",
+   "wave_at": "2026-12-21T14:13:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24227,12 +24155,6 @@
   {
    "t": "2026-12-21T05:58:40Z",
    "story": "e912ee735b",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6b4b2307bc, মিল 0.48): সাইবার হামলার পর ব্যাংকগুলির ডিজিটাল সেবা সীমিত"
-  },
-  {
-   "t": "2026-12-21T05:58:40Z",
-   "story": "e912ee735b",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
   },
@@ -25723,13 +25645,15 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T14:13:39Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-21T13:35:01Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-21T13:35:17Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25784,6 +25708,10 @@
   },
   {
    "t": "2026-12-21T14:03:37Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T14:13:39Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26130,7 +26058,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T14:13:37Z",
+ "main_next_at": "2026-12-21T14:23:39Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
