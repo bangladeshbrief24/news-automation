@@ -16431,7 +16431,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16457,7 +16457,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16485,7 +16485,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16511,7 +16511,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16537,7 +16537,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16565,7 +16565,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16591,7 +16591,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16619,7 +16619,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16647,7 +16647,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16673,7 +16673,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16701,7 +16701,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16727,7 +16727,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16753,7 +16753,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16779,7 +16779,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16806,7 +16806,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16834,7 +16834,7 @@
     }
    ],
    "created": "2026-12-20T13:52:41Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21923,7 +21923,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T05:41:48Z",
+   "wave_at": "2026-12-21T05:51:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22973,12 +22973,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T00:57:01Z",
-   "story": "162aea5f51",
-   "what": "মেইন পেজের পালা",
-   "why": "স্থানীয় সরকার নির্বাচন অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-21T00:57:04Z",
    "story": "162aea5f51",
@@ -24472,67 +24466,73 @@
    "story": "c6aa9ccf66",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T05:51:48Z",
+   "story": "c6aa9ccf66",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T05:39:26Z",
+   "t": "2026-12-21T05:49:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:39:42Z",
+   "t": "2026-12-21T05:49:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:39:58Z",
+   "t": "2026-12-21T05:50:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:40:13Z",
+   "t": "2026-12-21T05:50:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:40:29Z",
+   "t": "2026-12-21T05:50:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:40:45Z",
+   "t": "2026-12-21T05:51:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:41:00Z",
+   "t": "2026-12-21T05:51:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:41:16Z",
+   "t": "2026-12-21T05:51:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:41:32Z",
+   "t": "2026-12-21T05:51:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:41:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T05:41:48Z",
+   "t": "2026-12-21T05:51:49Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:42:04Z",
+   "t": "2026-12-21T05:52:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:42:20Z",
+   "t": "2026-12-21T05:52:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:42:35Z",
+   "t": "2026-12-21T05:52:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T05:42:51Z",
+   "t": "2026-12-21T05:52:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T05:53:07Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24879,7 +24879,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T05:51:48Z",
+ "main_next_at": "2026-12-21T06:01:49Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
