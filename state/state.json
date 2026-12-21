@@ -18465,7 +18465,7 @@
     }
    ],
    "created": "2026-12-20T18:54:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22905,7 +22905,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T10:42:21Z",
+   "wave_at": "2026-12-21T10:52:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23519,12 +23519,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T02:59:17Z",
-   "story": "e2a2f5d07f",
-   "what": "মেইন পেজের পালা",
-   "why": "যুদ্ধ ইউক্রেনে, মেলানিয়া ট্রাম্প কেন হঠাৎ আলোচনায় → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-21T03:03:16Z",
    "story": "724751eb20",
@@ -25018,67 +25012,73 @@
    "story": "f2ea9d47ce",
    "what": "মেইন পেজের পালা",
    "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-21T10:52:28Z",
+   "story": "f2ea9d47ce",
+   "what": "মেইন পেজের পালা",
+   "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T10:42:38Z",
+   "t": "2026-12-21T10:52:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:42:54Z",
+   "t": "2026-12-21T10:53:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:43:10Z",
+   "t": "2026-12-21T10:53:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:43:26Z",
+   "t": "2026-12-21T10:53:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:43:42Z",
+   "t": "2026-12-21T10:53:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:43:58Z",
+   "t": "2026-12-21T10:54:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:44:14Z",
+   "t": "2026-12-21T10:54:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:44:30Z",
+   "t": "2026-12-21T10:54:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:44:45Z",
+   "t": "2026-12-21T10:54:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:45:01Z",
+   "t": "2026-12-21T10:55:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:45:17Z",
+   "t": "2026-12-21T10:55:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:45:33Z",
+   "t": "2026-12-21T10:55:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:45:49Z",
+   "t": "2026-12-21T10:55:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:46:05Z",
+   "t": "2026-12-21T10:56:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T10:46:21Z",
+   "t": "2026-12-21T10:56:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25425,7 +25425,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T10:52:22Z",
+ "main_next_at": "2026-12-21T11:02:28Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
