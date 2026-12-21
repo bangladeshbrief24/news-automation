@@ -17665,7 +17665,7 @@
     }
    ],
    "created": "2026-12-21T00:27:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17691,7 +17691,7 @@
     }
    ],
    "created": "2026-12-21T00:27:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20892,7 +20892,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T16:18:12Z",
+   "wave_at": "2026-12-21T16:28:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24066,12 +24066,6 @@
  "decisions": [
   {
    "t": "2026-12-21T06:59:15Z",
-   "story": "3f9bb6f2a8",
-   "what": "queued",
-   "why": "সাইবার ঝুঁকিতে ২০টির বেশি ব্যাংকের ডিজিটাল সেবা বন্ধ দেশের ব্যাংকিং খাতে সাইবার হামলার ঝুঁকি বাড়তে থাকায় সতর্কতামূলক ব্যবস্থা হিসেবে ২০টির বেশি ব্যাংকের ডিজিটাল ব্যাংকিং সেবা ও ই-কমার্স... | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-21T06:59:15Z",
    "story": "a21f0cdfc4",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 9595d51d6e, মিল 0.40): এক এনআইডিতে ৫ সিমের সিদ্ধান্ত চূড়ান্ত, বাতিল হবে ৪ কোটি ৫৯ লাখ সংযোগ একটি জাতীয় পরিচয়পত্রের (এনআইডি) বিপরীতে সর্বোচ্চ পাঁচটি সিম নিবন্ধনের সিদ্ধান্ত চূড়ান্ত করেছে সরকার। নতুন এ সিদ্ধান্ত কার্যকর হলে অ"
@@ -25563,67 +25557,73 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T16:28:20Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T16:16:05Z",
+   "t": "2026-12-21T16:26:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:16:21Z",
+   "t": "2026-12-21T16:27:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:16:37Z",
+   "t": "2026-12-21T16:27:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:16:53Z",
+   "t": "2026-12-21T16:27:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:17:09Z",
+   "t": "2026-12-21T16:27:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:17:25Z",
+   "t": "2026-12-21T16:28:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:17:40Z",
+   "t": "2026-12-21T16:28:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:17:56Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T16:18:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T16:18:12Z",
+   "t": "2026-12-21T16:28:20Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:18:28Z",
+   "t": "2026-12-21T16:28:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:18:46Z",
+   "t": "2026-12-21T16:28:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:19:02Z",
+   "t": "2026-12-21T16:29:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:19:18Z",
+   "t": "2026-12-21T16:29:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T16:19:34Z",
+   "t": "2026-12-21T16:29:39Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T16:29:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T16:30:11Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25969,7 +25969,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T16:28:12Z",
+ "main_next_at": "2026-12-21T16:38:20Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
