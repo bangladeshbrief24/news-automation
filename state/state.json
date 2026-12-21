@@ -6852,58 +6852,6 @@
   }
  },
  "stories": {
-  "9ae8c7812b": {
-   "id": "9ae8c7812b",
-   "event": "শনিবার রাজধানীতে মার্কেট ও দর্শনীয় স্থান বন্ধ",
-   "region": "ঢাকা বিভাগ",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/শনিবার-রাজধানীর-যেসব-মার্কেট-ও-দর্শনীয়-স্থান-বন্ধ",
-     "title": "শনিবার রাজধানীর যেসব মার্কেট ও দর্শনীয় স্থান বন্ধ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/862817d2-4007-4ec4-9eea-3f3ddabc190c-nAoWuY.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T02:09:48Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "488f140b73": {
-   "id": "488f140b73",
-   "event": "ভাতিজাদের না দিয়ে মেয়েকে সব সম্পত্তি লিখে দেওয়া কি জায়েজ?",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/religion-news/islam/66391",
-     "title": "ভাতিজাদের না দিয়ে মেয়েকে সব সম্পত্তি লিখে দেওয়া কি জায়েজ?",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T02:09:48Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "3d29078d00": {
    "id": "3d29078d00",
    "event": "সেদিন পত্রিকা প্রেসে যায়নি",
@@ -20680,7 +20628,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T01:58:06Z",
+   "wave_at": "2026-12-21T02:08:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21193,7 +21141,8 @@
     "খুলনা বিভাগ",
     "শিরোনাম"
    ],
-   "held_at": "2026-12-21T00:07:23Z"
+   "held_at": "2026-12-21T00:07:23Z",
+   "reminded": true
   },
   "682eb62645": {
    "id": "682eb62645",
@@ -22957,7 +22906,8 @@
    },
    "held_at": "2026-12-21T00:03:12Z",
    "review_msg": 2099,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে ফলাফল (কোনো হতাহত নেই) উল্লেখ নেই, যা সূত্রে স্পষ্টভাবে বলা হয়েছে; খসড়ায় বোমা নিক্ষেপের পেছনের উদ্দেশ্যকে রাজনৈতিক উত্তেজনা হিসেবে উল্লেখ করা হয়েছে, যা সূত্রে নেই"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে ফলাফল (কোনো হতাহত নেই) উল্লেখ নেই, যা সূত্রে স্পষ্টভাবে বলা হয়েছে; খসড়ায় বোমা নিক্ষেপের পেছনের উদ্দেশ্যকে রাজনৈতিক উত্তেজনা হিসেবে উল্লেখ করা হয়েছে, যা সূত্রে নেই",
+   "reminded": true
   },
   "d9d164b14c": {
    "id": "d9d164b14c",
@@ -24041,12 +23991,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T18:23:50Z",
-   "story": "18188511d9",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6b4b2307bc, মিল 0.47): সাইবার আতঙ্কে ব্যাংকিং খাতে অস্থিরতা, বন্ধ হচ্ছে একের পর এক ডিজিটাল সেবা সাইবার হামলার আশঙ্কায় দেশের ব্যাংকিং খাতে একের পর এক বন্ধ ও সীমিত করা হচ্ছে ডিজিটাল লেনদেন। গ্রাহকদের অর্থের নিরাপত্তা নিশ্চিত."
-  },
   {
    "t": "2026-12-20T18:23:50Z",
    "story": "18188511d9",
@@ -25540,13 +25484,15 @@
    "story": "69307c36af",
    "what": "মেইন পেজের পালা",
    "why": "ডি-থ্রি ট্রফির সংশোধিত সূচি প্রকাশ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T02:08:19Z",
+   "story": "69307c36af",
+   "what": "মেইন পেজের পালা",
+   "why": "ডি-থ্রি ট্রফির সংশোধিত সূচি প্রকাশ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-20T23:57:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-20T23:57:40Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25601,6 +25547,10 @@
   },
   {
    "t": "2026-12-21T01:58:07Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T02:08:20Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25947,7 +25897,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T02:08:07Z",
+ "main_next_at": "2026-12-21T02:18:20Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
