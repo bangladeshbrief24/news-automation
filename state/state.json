@@ -17671,7 +17671,7 @@
     }
    ],
    "created": "2026-12-20T16:53:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17928,7 +17928,7 @@
     }
    ],
    "created": "2026-12-20T16:53:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18059,7 +18059,7 @@
     }
    ],
    "created": "2026-12-20T16:53:47Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20891,7 +20891,8 @@
    "planned_pages": [],
    "held_at": "2026-12-21T06:44:25Z",
    "review_msg": 2182,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "060429f5b1": {
    "id": "060429f5b1",
@@ -23261,7 +23262,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T08:37:39Z",
+   "wave_at": "2026-12-21T08:47:53Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23845,12 +23846,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T02:28:01Z",
-   "story": "7d20d0785b",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-21T02:28:01Z",
    "story": "fbbe479f10",
@@ -25344,67 +25339,73 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T08:47:53Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T08:40:35Z",
+   "t": "2026-12-21T08:51:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:40:51Z",
+   "t": "2026-12-21T08:51:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:41:07Z",
+   "t": "2026-12-21T08:51:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:41:23Z",
+   "t": "2026-12-21T08:52:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:41:39Z",
+   "t": "2026-12-21T08:52:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:41:55Z",
+   "t": "2026-12-21T08:52:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:42:11Z",
+   "t": "2026-12-21T08:52:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:42:27Z",
+   "t": "2026-12-21T08:53:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:42:42Z",
+   "t": "2026-12-21T08:53:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:42:59Z",
+   "t": "2026-12-21T08:53:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:43:15Z",
+   "t": "2026-12-21T08:53:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:43:31Z",
+   "t": "2026-12-21T08:54:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:43:47Z",
+   "t": "2026-12-21T08:54:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:44:03Z",
+   "t": "2026-12-21T08:54:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T08:44:19Z",
+   "t": "2026-12-21T08:55:00Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25749,7 +25750,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T08:47:39Z",
+ "main_next_at": "2026-12-21T08:57:53Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
