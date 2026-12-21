@@ -17930,7 +17930,7 @@
     }
    ],
    "created": "2026-12-20T10:52:00Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18032,7 +18032,7 @@
     }
    ],
    "created": "2026-12-20T10:52:00Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18977,7 +18977,7 @@
     }
    ],
    "created": "2026-12-20T14:22:42Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23730,7 +23730,7 @@
    "event_ref": "5f3bfe95ec",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-21T03:29:45Z",
+   "wave_at": "2026-12-21T03:39:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24204,30 +24204,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T22:55:50Z",
-   "story": "7cfe913f80",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা c32a5410bc, মিল 0.42): রাজধানীর সব থানার ওসিদের সতর্ক থাকার নির্দেশ"
-  },
-  {
-   "t": "2026-12-20T22:55:50Z",
-   "story": "7cfe913f80",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-20T23:02:37Z",
-   "story": "5f3bfe95ec",
-   "what": "মেইন পেজের পালা",
-   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-20T23:12:48Z",
-   "story": "5f3bfe95ec",
-   "what": "মেইন পেজের পালা",
-   "why": "সাইবার ঝুঁকিতে সিটি ব্যাংকের সব ডিজিটাল ব্যাংকিং সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
   {
    "t": "2026-12-20T23:22:58Z",
    "story": "5f3bfe95ec",
@@ -25703,13 +25679,33 @@
    "story": "71e0af3c59",
    "what": "মেইন পেজের পালা",
    "why": "সাইবার ঝুঁকিতে ২২ ব্যাংকের ডিজিটাল সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-21T03:33:26Z",
+   "story": "3c302bb3b9",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-21T03:37:37Z",
+   "story": "e6ce5281cf",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-21T03:38:40Z",
+   "story": "3bc831ec15",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-21T03:39:58Z",
+   "story": "71e0af3c59",
+   "what": "মেইন পেজের পালা",
+   "why": "সাইবার ঝুঁকিতে ২২ ব্যাংকের ডিজিটাল সেবা বন্ধ → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-20T23:59:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-21T01:04:03Z",
    "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): expected string or bytes-like object, got 'list'"
@@ -25764,6 +25760,10 @@
   },
   {
    "t": "2026-12-21T03:29:46Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T03:39:59Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26110,7 +26110,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T03:39:46Z",
+ "main_next_at": "2026-12-21T03:49:59Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
