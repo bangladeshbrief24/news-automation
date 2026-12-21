@@ -18020,7 +18020,7 @@
    "event_ref": "0ec6be8968",
    "event_link": "update",
    "wave": false,
-   "wave_at": "2026-12-21T01:37:49Z",
+   "wave_at": "2026-12-21T01:47:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24011,12 +24011,6 @@
   {
    "t": "2026-12-20T18:23:50Z",
    "story": "ca9ca133c4",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d8866bae8d, মিল 0.44): প্রাণ থাকলে যেকোনো ধ্বংসযজ্ঞ পেরিয়েও ঘুরে দাঁড়ানো সম্ভব: প্রথম আলোর প্রদর্শনীতে দর্শনার্থীরা"
-  },
-  {
-   "t": "2026-12-20T18:23:50Z",
-   "story": "ca9ca133c4",
    "what": "queued",
    "why": "প্রাণ থাকলে যেকোনো ধ্বংসযজ্ঞ পেরিয়েও ঘুরে দাঁড়ানো সম্ভব: প্রথম আলোর প্রদর্শনীতে দর্শনার্থীরা | সূত্র 1 | স্কোর 7"
   },
@@ -25507,13 +25501,15 @@
    "story": "5da34ae5e0",
    "what": "মেইন পেজের পালা",
    "why": "চাঁদাবাজির মামলা থেকে ২ বিএনপি নেতার মুক্তি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T01:47:58Z",
+   "story": "5da34ae5e0",
+   "what": "মেইন পেজের পালা",
+   "why": "চাঁদাবাজির মামলা থেকে ২ বিএনপি নেতার মুক্তি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-20T23:56:54Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-20T23:57:09Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25568,6 +25564,10 @@
   },
   {
    "t": "2026-12-21T01:37:50Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T01:47:58Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25914,7 +25914,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T01:47:50Z",
+ "main_next_at": "2026-12-21T01:57:58Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
