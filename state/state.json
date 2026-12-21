@@ -7395,114 +7395,6 @@
   }
  },
  "stories": {
-  "d0a2c9bcad": {
-   "id": "d0a2c9bcad",
-   "event": "সরকার সহিংসতা মোকাবিলার সিদ্ধান্ত",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/xsz6e345oy",
-     "title": "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/9ofkijox/madaripurdh069920261219img9860.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T19:15:14Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "328fdd0dfd": {
-   "id": "328fdd0dfd",
-   "event": "হামলার এক বছর পর পোড়া ভবনে শিল্প প্রদর্শনী ‘আলো: ২’",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/jpuh3gbm0m",
-     "title": "হামলার এক বছর পর পোড়া ভবনে শিল্প প্রদর্শনী ‘আলো: ২’",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/l2omr133/Prothom-aloAlo-2.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T19:15:14Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d8866bae8d",
-   "event_link": "related"
-  },
-  "18ad88a348": {
-   "id": "18ad88a348",
-   "event": "গোপালগঞ্জে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3991591",
-     "title": "গোপালগঞ্জ হয়ে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T19:15:14Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d4d2bd80b8",
-   "event_link": "related"
-  },
-  "2e88cc1560": {
-   "id": "2e88cc1560",
-   "event": "আজহারীর মাহফিলে মোবাইল-স্বর্ণালংকার চুরি, নারীসহ আটক ৯",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/আজহারীর-মাহফিলে-মোবাইল-স্বর্ণালংকার-চুরি-নারীসহ-আটক-৯",
-     "title": "আজহারীর মাহফিলে মোবাইল-স্বর্ণালংকার চুরি, নারীসহ আটক ৯",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/27e297ba-e8d7-4389-bc7f-efdb5ebc90bb-u4lTNC.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T19:15:14Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "5cdedc81aa": {
    "id": "5cdedc81aa",
    "event": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
@@ -19856,7 +19748,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T19:09:56Z",
+   "wave_at": "2026-12-21T19:20:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23741,12 +23633,6 @@
  "decisions": [
   {
    "t": "2026-12-21T08:37:39Z",
-   "story": "9941537210",
-   "what": "queued",
-   "why": "ব্যাংক হিসাব থেকে টাকা খোয়া গেলে ফেরত পেতে যা করবেন | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-21T08:37:39Z",
    "story": "c373fc8454",
    "what": "queued",
    "why": "বিশ্বের প্রথম হাইব্রিড প্রযুক্তির ক্ষেপণাস্ত্র তৈরি করল তুরস্ক | সূত্র 1 | স্কোর 7"
@@ -25238,67 +25124,73 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T19:20:01Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T19:09:07Z",
+   "t": "2026-12-21T19:19:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:09:23Z",
+   "t": "2026-12-21T19:19:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:09:40Z",
+   "t": "2026-12-21T19:19:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:09:56Z",
+   "t": "2026-12-21T19:20:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:09:56Z",
+   "t": "2026-12-21T19:20:01Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:10:12Z",
+   "t": "2026-12-21T19:20:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:10:28Z",
+   "t": "2026-12-21T19:20:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:10:44Z",
+   "t": "2026-12-21T19:20:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:10:59Z",
+   "t": "2026-12-21T19:21:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:11:15Z",
+   "t": "2026-12-21T19:21:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:11:31Z",
+   "t": "2026-12-21T19:21:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:11:47Z",
+   "t": "2026-12-21T19:21:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:12:03Z",
+   "t": "2026-12-21T19:22:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:12:19Z",
+   "t": "2026-12-21T19:22:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:12:35Z",
+   "t": "2026-12-21T19:22:40Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25645,7 +25537,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T19:19:56Z",
+ "main_next_at": "2026-12-21T19:30:01Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
