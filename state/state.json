@@ -6673,48 +6673,6 @@
   }
  },
  "stories": {
-  "6d029c2285": {
-   "id": "6d029c2285",
-   "event": "মাদারীপুরে আ.লীগের সঙ্গে পুলিশ‑বিজিবির সংঘর্ষে নিহত ও আহত",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509093/",
-     "title": "মাদারীপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, নিহত ২",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/uie9fzsqst",
-     "title": "মাদারীপুরে সংঘর্ষের পর পুলিশ বক্সে আগুন, ৮ ঘণ্টা ধরে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/7qvsa9lp/madaripurdh069920261219madaripur-19-12-26-rajor-clush-pic-03.png",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3991506",
-     "title": "গোপালগঞ্জ-মাদারীপুরে আ. লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষে নিহত ৪, আহত অন্তত ৫০",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T12:41:36Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3
-  },
   "5a7d4c0223": {
    "id": "5a7d4c0223",
    "event": "ট্রেনের টিকিট কাটার নিয়ম বদলাচ্ছে, স্ট্যান্ডিংয়েও নতুন ব্যবস্থা",
@@ -22181,7 +22139,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T12:35:23Z",
+   "wave_at": "2026-12-21T12:45:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23792,12 +23750,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-21T04:11:52Z",
-   "story": "59db1920e7",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
    "t": "2026-12-21T04:12:54Z",
    "story": "35491b8c1a",
    "what": "মেয়াদ শেষ",
@@ -25290,67 +25242,73 @@
    "story": "f2ea9d47ce",
    "what": "মেইন পেজের পালা",
    "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-21T12:45:23Z",
+   "story": "f2ea9d47ce",
+   "what": "মেইন পেজের পালা",
+   "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T12:34:05Z",
+   "t": "2026-12-21T12:44:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:34:21Z",
+   "t": "2026-12-21T12:44:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:34:36Z",
+   "t": "2026-12-21T12:44:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:34:52Z",
+   "t": "2026-12-21T12:45:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:35:08Z",
+   "t": "2026-12-21T12:45:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:35:23Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T12:35:23Z",
+   "t": "2026-12-21T12:45:23Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:35:39Z",
+   "t": "2026-12-21T12:45:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:35:55Z",
+   "t": "2026-12-21T12:45:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:36:11Z",
+   "t": "2026-12-21T12:46:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:36:26Z",
+   "t": "2026-12-21T12:46:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:36:42Z",
+   "t": "2026-12-21T12:46:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:36:58Z",
+   "t": "2026-12-21T12:46:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:37:13Z",
+   "t": "2026-12-21T12:47:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T12:37:29Z",
+   "t": "2026-12-21T12:47:29Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T12:47:45Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25697,7 +25655,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T12:45:23Z",
+ "main_next_at": "2026-12-21T12:55:23Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
