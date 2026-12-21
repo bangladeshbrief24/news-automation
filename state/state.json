@@ -18133,7 +18133,7 @@
     }
    ],
    "created": "2026-12-20T22:25:40Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21500,7 +21500,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T14:13:39Z",
+   "wave_at": "2026-12-21T14:23:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24154,12 +24154,6 @@
  "decisions": [
   {
    "t": "2026-12-21T05:58:40Z",
-   "story": "e912ee735b",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-21T05:58:40Z",
    "story": "efc5727a82",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা c8459f71a4, মিল 0.53): ইরানে সন্ত্রাসী হামলায় ৪ পাকিস্তানি নিহত"
@@ -25651,13 +25645,15 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T14:23:43Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-21T13:35:17Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-21T13:35:33Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25712,6 +25708,10 @@
   },
   {
    "t": "2026-12-21T14:13:39Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T14:23:43Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26058,7 +26058,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T14:23:39Z",
+ "main_next_at": "2026-12-21T14:33:43Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
