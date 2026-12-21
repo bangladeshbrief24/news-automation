@@ -6248,40 +6248,6 @@
   }
  },
  "stories": {
-  "3c5be9e32f": {
-   "id": "3c5be9e32f",
-   "event": "মেটা ও ফেসবুকের নতুন নিয়মে কিশোরদের স্ক্রলিং সীমিত",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/international/e5k8avaiey",
-     "title": "কিশোরদের স্ক্রলিংয়ে লাগাম টানছে মেটা, বেঁধে দিয়েছে ইনস্টাগ্রাম-ফেসবুকিংয়ের সময়",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/miy3tco3/WEB.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/কিশোরদের-জন্য-ফেসবুক-ইনস্টাগ্রামে-নতুন-নিয়ম",
-     "title": "কিশোরদের জন্য ফেসবুক-ইনস্টাগ্রামে নতুন নিয়ম",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/058db3b8-6041-4874-adfe-c489464be36f-txtIzD.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T06:39:53Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "9c1085460b": {
    "id": "9c1085460b",
    "event": "খুলনায় রবীন্দ্রনাথের গ্রাফিতিতে তৃতীয়বার কালি লেপন",
@@ -22028,16 +21994,19 @@
     }
    ],
    "created": "2026-12-21T03:58:30Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T06:32:11Z",
+   "wave_at": "2026-12-21T06:42:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-21T06:42:55Z",
+   "review_msg": 2181,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "4c04180828": {
    "id": "4c04180828",
@@ -23515,18 +23484,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-21T01:07:10Z",
-   "story": "48180fb54f",
-   "what": "মেইন পেজের পালা",
-   "why": "মিরপুরে বাসে আগুন → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-21T01:07:13Z",
-   "story": "48180fb54f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামটি ৭-১১ শব্দের মধ্যে হতে হবে এবং ক্রিয়ার সঠিক রূপ থাকতে হবে, যেমন 'আগুনে বাস ভস্মীভূত' বা অনুরূপ কিছু; খসড়ার অনেক বাক্য সূত্র থেকে দীর্ঘায়িত ও অতিরিক্ত শব্দযুক্ত করা হয়েছে।"
-  },
   {
    "t": "2026-12-21T01:07:15Z",
    "story": "48180fb54f",
@@ -25014,67 +24971,79 @@
    "story": "c6aa9ccf66",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T06:42:30Z",
+   "story": "c6aa9ccf66",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T06:42:55Z",
+   "story": "c6aa9ccf66",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T06:29:50Z",
+   "t": "2026-12-21T06:39:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:30:06Z",
+   "t": "2026-12-21T06:39:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:30:21Z",
+   "t": "2026-12-21T06:39:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:30:37Z",
+   "t": "2026-12-21T06:40:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:30:53Z",
+   "t": "2026-12-21T06:40:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:31:08Z",
+   "t": "2026-12-21T06:40:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:31:24Z",
+   "t": "2026-12-21T06:40:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:31:40Z",
+   "t": "2026-12-21T06:41:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:31:55Z",
+   "t": "2026-12-21T06:41:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:32:11Z",
+   "t": "2026-12-21T06:41:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:32:16Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T06:32:32Z",
+   "t": "2026-12-21T06:41:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:32:47Z",
+   "t": "2026-12-21T06:42:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:33:03Z",
+   "t": "2026-12-21T06:42:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T06:33:19Z",
+   "t": "2026-12-21T06:43:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T06:43:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25421,7 +25390,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T06:42:16Z",
+ "main_next_at": "2026-12-21T06:43:55Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
