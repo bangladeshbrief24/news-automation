@@ -20892,7 +20892,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T15:46:09Z",
+   "wave_at": "2026-12-21T15:56:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24065,12 +24065,6 @@
  "decisions": [
   {
    "t": "2026-12-21T06:59:15Z",
-   "story": "66f75ce251",
-   "what": "queued",
-   "why": "তৃতীয় দিনেও গোপালগঞ্জ এড়িয়ে চলছে দক্ষিণ-পশ্চিমাঞ্চলের বাস | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-21T06:59:15Z",
    "story": "4cb563a100",
    "what": "queued",
    "why": "‘১৯৪৭ সালের পর কিছুই বদলায়নি’—পিএসএলের আর্থিক বৈষম্য নিয়ে চটলেন হাফিজ | সূত্র 1 | স্কোর 6"
@@ -25562,67 +25556,73 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T15:56:19Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T15:46:09Z",
+   "t": "2026-12-21T15:56:19Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:46:25Z",
+   "t": "2026-12-21T15:56:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:46:41Z",
+   "t": "2026-12-21T15:56:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:46:57Z",
+   "t": "2026-12-21T15:57:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:47:12Z",
+   "t": "2026-12-21T15:57:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:47:29Z",
+   "t": "2026-12-21T15:57:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:47:45Z",
+   "t": "2026-12-21T15:57:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:48:01Z",
+   "t": "2026-12-21T15:58:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:48:17Z",
+   "t": "2026-12-21T15:58:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:48:33Z",
+   "t": "2026-12-21T15:58:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:48:49Z",
+   "t": "2026-12-21T15:58:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:49:05Z",
+   "t": "2026-12-21T15:59:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:49:21Z",
+   "t": "2026-12-21T15:59:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:49:37Z",
+   "t": "2026-12-21T15:59:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T15:49:53Z",
+   "t": "2026-12-21T16:00:02Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25967,7 +25967,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T15:56:09Z",
+ "main_next_at": "2026-12-21T16:06:19Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
