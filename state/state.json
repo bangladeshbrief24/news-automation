@@ -7410,94 +7410,6 @@
   }
  },
  "stories": {
-  "275de97aff": {
-   "id": "275de97aff",
-   "event": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/crime/8iai72hrde",
-     "title": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/কাগজের-মিল-থেকে-সরকারি-পাঠ্যবই-উদ্ধারের-ঘটনায়-গ্রেফতার-৬",
-     "title": "কাগজের মিল থেকে সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেফতার ৬",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/73663e7f-e0f2-4809-a46f-7c82f51cce58-zeERpq.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T20:19:00Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "a5b4f3f9a1",
-   "event_link": "update"
-  },
-  "4b253157a4": {
-   "id": "4b253157a4",
-   "event": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/6iiyh6se0s",
-     "title": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/5202ir04/AbdulRahimKhan.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T20:19:00Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "6af7a2554a": {
-   "id": "6af7a2554a",
-   "event": "‘আলো ২’ অতীত, বর্তমান ও ভবিষ্যতের প্রতিচ্ছবি",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/yrkykn5nlj",
-     "title": "‘আলো ২’ অতীত, বর্তমান ও ভবিষ্যতের প্রতিচ্ছবি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/u8dtydz5/Capture.PNG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T20:19:00Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "7ad81400a2": {
    "id": "7ad81400a2",
    "event": "রাজধানীতে নিষিদ্ধ যুবলীগ নেতা গ্রেফতার",
@@ -19685,7 +19597,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T20:10:46Z",
+   "wave_at": "2026-12-21T20:20:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23938,12 +23850,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-21T09:02:11Z",
-   "story": "d5a6e5c2eb",
-   "what": "queued",
-   "why": "প্রথমবার আইএল টি-টোয়েন্টি চ্যাম্পিয়ন আবুধাবি নাইট রাইডার্স | সূত্র 1 | স্কোর 7"
-  },
-  {
    "t": "2026-12-21T09:08:10Z",
    "story": "f2ea9d47ce",
    "what": "মেইন পেজের পালা",
@@ -25436,67 +25342,73 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T20:20:48Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T20:10:46Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T20:10:46Z",
+   "t": "2026-12-21T20:20:48Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:11:02Z",
+   "t": "2026-12-21T20:21:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:11:17Z",
+   "t": "2026-12-21T20:21:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:11:33Z",
+   "t": "2026-12-21T20:21:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:11:49Z",
+   "t": "2026-12-21T20:21:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:12:04Z",
+   "t": "2026-12-21T20:22:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:12:20Z",
+   "t": "2026-12-21T20:22:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:12:36Z",
+   "t": "2026-12-21T20:22:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:12:51Z",
+   "t": "2026-12-21T20:22:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:13:07Z",
+   "t": "2026-12-21T20:23:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:13:23Z",
+   "t": "2026-12-21T20:23:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:13:39Z",
+   "t": "2026-12-21T20:23:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:13:54Z",
+   "t": "2026-12-21T20:23:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T20:14:13Z",
+   "t": "2026-12-21T20:24:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T20:24:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25842,7 +25754,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T20:20:46Z",
+ "main_next_at": "2026-12-21T20:30:48Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
