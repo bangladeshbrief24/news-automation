@@ -7385,40 +7385,6 @@
   }
  },
  "stories": {
-  "ab868510e3": {
-   "id": "ab868510e3",
-   "event": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "সংঘর্ষে নিহত ও আহতের প্রতিবেদন",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509142/",
-     "title": "থমকে গেছে জিম্মিদের মুক্তি আলোচনা, তিন উপজেলায় ভ্রমণ নিষেধাজ্ঞা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/কার্যক্রম-নিষিদ্ধ-আলীগের-লকডাউন-ঘিরে-সংঘর্ষ-নিহত-বেড়ে-৭",
-     "title": "কার্যক্রম নিষিদ্ধ আ.লীগের লকডাউন ঘিরে সংঘর্ষ, নিহত বেড়ে ৭",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b7ec4b9b-36b3-417d-a2a2-0eec019253eb-srZj5B.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T18:12:55Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "80cf531a41": {
    "id": "80cf531a41",
    "event": "রিকশায় দুর্ঘটনায় মৃত দেহ পাওয়া",
@@ -19999,7 +19965,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T18:09:21Z",
+   "wave_at": "2026-12-21T18:19:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23696,12 +23662,6 @@
  "decisions": [
   {
    "t": "2026-12-21T08:37:39Z",
-   "story": "24b7a09d29",
-   "what": "queued",
-   "why": "রিহ্যাবের পাঁচ দিনব্যাপী আবাসন মেলা শুরু বৃহস্পতিবার | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-21T08:37:39Z",
    "story": "d8f1cc63ed",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 9840602b44, মিল 0.39): মালয়েশিয়ায় আনোয়ারের সরকার থেকে জোটের বড় শরিকের সমর্থন প্রত্যাহার, চাপে সরকার"
@@ -25193,67 +25153,73 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T18:19:28Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T18:08:02Z",
+   "t": "2026-12-21T18:18:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:08:17Z",
+   "t": "2026-12-21T18:18:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:08:33Z",
+   "t": "2026-12-21T18:18:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:08:49Z",
+   "t": "2026-12-21T18:18:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:09:05Z",
+   "t": "2026-12-21T18:19:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:09:21Z",
+   "t": "2026-12-21T18:19:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:09:21Z",
+   "t": "2026-12-21T18:19:29Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:09:37Z",
+   "t": "2026-12-21T18:19:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:09:53Z",
+   "t": "2026-12-21T18:20:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:10:09Z",
+   "t": "2026-12-21T18:20:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:10:25Z",
+   "t": "2026-12-21T18:20:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:10:41Z",
+   "t": "2026-12-21T18:20:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:10:56Z",
+   "t": "2026-12-21T18:21:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:11:13Z",
+   "t": "2026-12-21T18:21:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T18:11:29Z",
+   "t": "2026-12-21T18:21:36Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25599,7 +25565,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T18:19:21Z",
+ "main_next_at": "2026-12-21T18:29:29Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
