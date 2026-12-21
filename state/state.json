@@ -7402,84 +7402,6 @@
   }
  },
  "stories": {
-  "5cdedc81aa": {
-   "id": "5cdedc81aa",
-   "event": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu",
-     "title": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/bcombxkf/WhatsApp-Image-2026-12-20-at-12.00.07-AM.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T19:44:09Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "7bc91bfeeb": {
-   "id": "7bc91bfeeb",
-   "event": "ছয় দিনে প্রায় ৯০ কোটি বার্তা আদান–প্রদান, ‘টু স্ট্রেঞ্জার্সে’র নেপথ্যে কারা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/7q086kwmt4",
-     "title": "ছয় দিনে প্রায় ৯০ কোটি বার্তা আদান–প্রদান, ‘টু স্ট্রেঞ্জার্সে’র নেপথ্যে কারা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/zf5j8guc/Capture.PNG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T19:44:09Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "8a173637f3": {
-   "id": "8a173637f3",
-   "event": "মাদকের টাকার জন্য ঘরে ভাঙচুর, বাবার অভিযোগে ছেলের কারাদণ্ড",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মাদকের-টাকার-জন্য-ঘরে-ভাঙচুর-বাবার-অভিযোগে-ছেলের-কারাদণ্ড",
-     "title": "মাদকের টাকার জন্য ঘরে ভাঙচুর, বাবার অভিযোগে ছেলের কারাদণ্ড",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4b0b7a89-2240-45d9-9d1a-2be5b4667146-P1ogH8.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-19T19:44:09Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "275de97aff": {
    "id": "275de97aff",
    "event": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
@@ -19755,7 +19677,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-21T19:40:13Z",
+   "wave_at": "2026-12-21T19:50:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23823,12 +23745,6 @@
   {
    "t": "2026-12-21T09:02:10Z",
    "story": "84bc3032ea",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6af7a2554a, মিল 0.45): শেখ হাসিনার প্রত্যাবর্তন চুক্তি ও দিল্লিতে সাকিব আল হাসানের অবস্থান"
-  },
-  {
-   "t": "2026-12-21T09:02:10Z",
-   "story": "84bc3032ea",
    "what": "queued",
    "why": "শেখ হাসিনার প্রত্যাবর্তন চুক্তি ও দিল্লিতে সাকিব আল হাসানের অবস্থান | সূত্র 1 | স্কোর 9"
   },
@@ -25319,67 +25235,73 @@
    "story": "f2ff66eb23",
    "what": "মেইন পেজের পালা",
    "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T19:50:20Z",
+   "story": "f2ff66eb23",
+   "what": "মেইন পেজের পালা",
+   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-21T19:38:38Z",
+   "t": "2026-12-21T19:49:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:38:54Z",
+   "t": "2026-12-21T19:49:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:39:09Z",
+   "t": "2026-12-21T19:50:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:39:25Z",
+   "t": "2026-12-21T19:50:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:39:41Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T19:39:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T19:40:13Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-21T19:40:13Z",
+   "t": "2026-12-21T19:50:21Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:40:29Z",
+   "t": "2026-12-21T19:50:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:40:45Z",
+   "t": "2026-12-21T19:50:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:41:03Z",
+   "t": "2026-12-21T19:51:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:41:19Z",
+   "t": "2026-12-21T19:51:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:41:35Z",
+   "t": "2026-12-21T19:51:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:41:51Z",
+   "t": "2026-12-21T19:51:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-21T19:42:08Z",
+   "t": "2026-12-21T19:52:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T19:52:26Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T19:52:42Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T19:52:58Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25726,7 +25648,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T19:50:13Z",
+ "main_next_at": "2026-12-21T20:00:21Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
