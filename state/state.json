@@ -3964,7 +3964,8 @@
   "https://www.kishoralo.com/feature/984x2i2wjv": "2026-12-21T01:27:26Z",
   "https://www.prothomalo.com/sports/23gr8se66a": "2026-12-21T01:27:26Z",
   "https://www.bigganchinta.com/technology/lpmp8msnkr": "2026-12-21T01:27:26Z",
-  "https://timestodaybd.com/details/আলীগ-আর-রাজনীতি-করতে-পারবে-না-স্পিকার": "2026-12-21T01:27:34Z"
+  "https://timestodaybd.com/details/আলীগ-আর-রাজনীতি-করতে-পারবে-না-স্পিকার": "2026-12-21T01:27:34Z",
+  "https://timestodaybd.com/details/আজ-কেমন-থাকবে-আবহাওয়া-জানাল-আবহাওয়া-অফিস": "2026-12-21T01:57:45Z"
  },
  "candidates": {
   "e22698babf": {
@@ -17868,7 +17869,7 @@
     }
    ],
    "created": "2026-12-20T09:52:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17896,7 +17897,7 @@
     }
    ],
    "created": "2026-12-20T09:52:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17985,7 +17986,7 @@
     }
    ],
    "created": "2026-12-20T09:52:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18013,7 +18014,7 @@
     }
    ],
    "created": "2026-12-20T09:52:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18047,7 +18048,7 @@
     }
    ],
    "created": "2026-12-20T09:52:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18075,7 +18076,7 @@
     }
    ],
    "created": "2026-12-20T09:52:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18101,7 +18102,7 @@
     }
    ],
    "created": "2026-12-20T09:52:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20669,7 +20670,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/khela/509291/",
      "title": "ডি-থ্রি ট্রফির সংশোধিত সূচি প্রকাশ",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/21.11.26-2026-12-20T090931.913.jpg",
      "kind": "news"
     }
    ],
@@ -20677,7 +20678,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-21T01:58:06Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "e5c8662e74": {
    "id": "e5c8662e74",
@@ -23753,6 +23760,32 @@
    "n_sources": 1,
    "event_ref": "eb41ac2494",
    "event_link": "related"
+  },
+  "8506f0a8a6": {
+   "id": "8506f0a8a6",
+   "event": "আজ কেমন থাকবে আবহাওয়া",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/আজ-কেমন-থাকবে-আবহাওয়া-জানাল-আবহাওয়া-অফিস",
+     "title": "আজ কেমন থাকবে আবহাওয়া, জানাল আবহাওয়া অফিস",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a1f4f91e-e090-4c36-b38c-734b5a08f302-SsCRxq.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-21T01:57:51Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23871,8 +23904,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-21",
-   "req": 2,
-   "tok": 6766,
+   "req": 3,
+   "tok": 10075,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23930,7 +23963,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-21T01:27:24Z",
+ "last_scan": "2026-12-21T01:57:35Z",
  "last_global_post": "2026-12-20T03:06:00Z",
  "pending_msgs": {
   "151": {
@@ -24008,18 +24041,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2026-12-20T18:23:50Z",
-   "story": "ca9ca133c4",
-   "what": "queued",
-   "why": "প্রাণ থাকলে যেকোনো ধ্বংসযজ্ঞ পেরিয়েও ঘুরে দাঁড়ানো সম্ভব: প্রথম আলোর প্রদর্শনীতে দর্শনার্থীরা | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-20T18:23:50Z",
-   "story": "24c4d7fbcd",
-   "what": "queued",
-   "why": "রবীন্দ্রসংগীত শিল্পী মহিউজ্জামান মারা গেছেন | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-20T18:23:50Z",
    "story": "18188511d9",
@@ -25507,13 +25528,21 @@
    "story": "5da34ae5e0",
    "what": "মেইন পেজের পালা",
    "why": "চাঁদাবাজির মামলা থেকে ২ বিএনপি নেতার মুক্তি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-21T01:57:51Z",
+   "story": "8506f0a8a6",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): আজ কেমন থাকবে আবহাওয়া"
+  },
+  {
+   "t": "2026-12-21T01:58:06Z",
+   "story": "69307c36af",
+   "what": "মেইন পেজের পালা",
+   "why": "ডি-থ্রি ট্রফির সংশোধিত সূচি প্রকাশ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-20T23:57:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-20T23:57:25Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25568,6 +25597,10 @@
   },
   {
    "t": "2026-12-21T01:47:58Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-21T01:58:07Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25914,7 +25947,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-21T01:57:58Z",
+ "main_next_at": "2026-12-21T02:08:07Z",
  "main_last_at": "2026-12-20T02:09:02Z",
  "regional": [],
  "regional_next_at": "2026-12-20T03:12:31Z",
