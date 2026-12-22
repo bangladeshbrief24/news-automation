@@ -17949,7 +17949,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17975,7 +17975,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18003,7 +18003,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18029,7 +18029,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18057,7 +18057,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18083,7 +18083,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18111,7 +18111,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18137,7 +18137,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18171,7 +18171,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18199,7 +18199,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18227,7 +18227,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18255,7 +18255,7 @@
     }
    ],
    "created": "2026-12-22T03:07:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22990,7 +22990,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T18:53:24Z",
+   "wave_at": "2026-12-22T19:03:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23915,12 +23915,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:08:17Z",
-   "story": "91aec87b3e",
-   "what": "queued",
-   "why": "এআই কি ভেঙে ফেলতে পারবে ব্যাংকে রাখা আপনার টাকার নিরাপত্তার তালা | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-22T08:08:17Z",
    "story": "c689b03053",
@@ -25414,67 +25408,73 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T19:03:34Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T18:56:15Z",
+   "t": "2026-12-22T19:06:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:56:30Z",
+   "t": "2026-12-22T19:07:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:56:46Z",
+   "t": "2026-12-22T19:07:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:57:02Z",
+   "t": "2026-12-22T19:07:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:57:19Z",
+   "t": "2026-12-22T19:07:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:57:55Z",
+   "t": "2026-12-22T19:08:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:58:11Z",
+   "t": "2026-12-22T19:08:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:58:27Z",
+   "t": "2026-12-22T19:08:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:58:43Z",
+   "t": "2026-12-22T19:09:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:58:59Z",
+   "t": "2026-12-22T19:09:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:59:15Z",
+   "t": "2026-12-22T19:09:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:59:31Z",
+   "t": "2026-12-22T19:09:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:59:49Z",
+   "t": "2026-12-22T19:10:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:00:05Z",
+   "t": "2026-12-22T19:10:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:00:21Z",
+   "t": "2026-12-22T19:10:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25834,7 +25834,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T19:03:34Z",
+ "main_next_at": "2026-12-22T19:13:34Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
