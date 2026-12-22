@@ -7281,302 +7281,6 @@
   }
  },
  "stories": {
-  "3a6f6eb627": {
-   "id": "3a6f6eb627",
-   "event": "ক্রিকেটার হেডের ফ্র্যাঞ্চাইজি ক্রিকেট নিষেধাজ্ঞা",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khela/509210/",
-     "title": "আগামী ১২ মাস ফ্র্যাঞ্চাইজি ক্রিকেটে খেলবেন না, হেডের স্পষ্ট বার্তা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "7ae9c06b91",
-   "event_link": "related"
-  },
-  "034e9c8737": {
-   "id": "034e9c8737",
-   "event": "গোপালগঞ্জে আওয়ামী লীগের গুলিতে নিহত",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509214/",
-     "title": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "786d661703": {
-   "id": "786d661703",
-   "event": "সন্ত্রাসী রায়হান গ্রেফতার",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/yebhaabe-dhraa-pdd-en-sntraasii-raay-haan",
-     "title": "যেভাবে ধরা পড়েন সন্ত্রাসী রায়হান",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/7pboemiq/780269fe_ff4d_447e_abd8_624d7b20e67c.jfif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "aaced7fac5",
-   "event_link": "update"
-  },
-  "be21faf22c": {
-   "id": "be21faf22c",
-   "event": "চিলির দাবানল",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/south-america/feh8vtx065",
-     "title": "ওভারটাইমের অর্থের লোভ, চিলির ফায়ার সার্ভিসকর্মীদের লাগানো আগুনেই শুরু সেই ভয়াবহ দাবানল",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/py16rss7/Chile.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "1ad37aba22",
-   "event_link": "related"
-  },
-  "8767966832": {
-   "id": "8767966832",
-   "event": "ইন্দোনেশিয়ার যৌনকর্মীর জীবনকথা",
-   "region": "আন্তর্জাতিক",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/entertainment/ott/05nqiul0iq",
-     "title": "যৌনকর্মীর অন্ধকার জীবন ফেলে নতুন শুরু, সাড়া ফেলেছে ইন্দোনেশিয়ার ছবিটি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/3vs8s61s/MV5BNGExNjRkMWYtOGM2Mi00NDJmLWEwOWMtYzUyNTAyZDMzNzljXkEyXkFqcGc.V1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "2ba9e80b06": {
-   "id": "2ba9e80b06",
-   "event": "রাবিতে শিক্ষকের বাসায় অস্ত্রধারীদের তল্লাশি",
-   "region": "রাজশাহী বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3991686",
-     "title": "রাবিতে শিক্ষকের বাসায় ঢুকে অস্ত্রধারীদের তল্লাশি, আরেক শিক্ষককে হুমকি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "525cd610ab",
-   "event_link": "related"
-  },
-  "b10aab5796": {
-   "id": "b10aab5796",
-   "event": "ইউপি নির্বাচন স্থগিত হতে পারে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/506647",
-     "title": "পরিস্থিতি উপযুক্ত না থাকলে ইউপি নির্বাচন স্থগিত করা হবে : সিইসি প্রধান নির্বাচন কমিশনার (সিইসি) এ এম এম নাসির উদ্দিন বলেছেন, ঘোষিত তফসিল অনুযায়ী কোনো এলাকার পরিস্থিতি নির্বাচনের জন্য উপযুক্ত...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "7695159555": {
-   "id": "7695159555",
-   "event": "আইজিপির সঙ্গে জাইকার সাক্ষাৎ",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/506635",
-     "title": "আইজিপির সঙ্গে জাইকা প্রতিনিধিদলের সাক্ষাৎ পুলিশের মহাপরিদর্শক (আইজিপি) মো. আলী হোসেন ফকিরের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন জাপান ইন্টারন্যাশনাল কো-অপারেশন এজেন্সি (জাইকা) বাংলাদেশ অফিসের চিফ রিপ্রেজেন্টেটিভ...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "0422edd868": {
-   "id": "0422edd868",
-   "event": "বেনাপোল সীমান্তে নিষিদ্ধ ছাত্রলীগের নেতা আটক",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বেনাপোল-সীমান্তে-নিষিদ্ধ-ছাত্রলীগের-৫-নেতা-আটক",
-     "title": "বেনাপোল সীমান্তে নিষিদ্ধ ছাত্রলীগের ৫ নেতা আটক",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/02357cf3-75b9-42c4-9643-15fb05d53e66-CW5Mhc.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "170774e90a",
-   "event_link": "related"
-  },
-  "4b0ae96cfe": {
-   "id": "4b0ae96cfe",
-   "event": "সিইও সামিট ২০২৬ অনুষ্ঠিত হবে",
-   "region": "ঢাকা বিভাগ",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 7,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/আগামী-২৬-ডিসেম্বর-ঢাকায়-অনুষ্ঠিত-হবে-সিইও-সামিট-২০২৬",
-     "title": "আগামী ২৬ ডিসেম্বর ঢাকায় অনুষ্ঠিত হবে সিইও সামিট ২০২৬",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/34e06357-430b-45dd-9b7e-3b0736fd56b6-YHIayM.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "3d764d79fd": {
-   "id": "3d764d79fd",
-   "event": "ইরান স্যাটেলাইট উৎক্ষেপণ করবে",
-   "region": "আন্তর্জাতিক",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/‘শহীদ-সোলেইমানি’-স্যাটেলাইট-উৎক্ষেপণ-করতে-যাচ্ছে-ইরান",
-     "title": "‘শহীদ সোলেইমানি’ স্যাটেলাইট উৎক্ষেপণ করতে যাচ্ছে ইরান",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/9316f73b-5200-4140-a962-b39b86be84ac-FbK3uW.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T08:52:16Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "95c50e2f9a": {
    "id": "95c50e2f9a",
    "event": "ইউপি নির্বাচন স্থগিত না হলে সিইসি সিদ্ধান্ত",
@@ -25193,7 +24897,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T08:33:26Z",
+   "wave_at": "2026-12-22T08:43:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26753,12 +26457,6 @@
  "decisions": [
   {
    "t": "2026-12-22T02:36:57Z",
-   "story": "7194eb6348",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-22T02:36:57Z",
    "story": "3df574de37",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
@@ -28250,67 +27948,73 @@
    "story": "afc8518bcb",
    "what": "queued",
    "why": "ম্যাচ ফিক্সিং ও বেটিংয়ের অভিযোগে চারজনকে নিষিদ্ধ করল বাফুফে | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-22T08:43:37Z",
+   "story": "87e4dbde82",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T08:38:39Z",
+   "t": "2026-12-22T08:48:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:38:56Z",
+   "t": "2026-12-22T08:49:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:39:12Z",
+   "t": "2026-12-22T08:49:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:39:29Z",
+   "t": "2026-12-22T08:49:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:39:45Z",
+   "t": "2026-12-22T08:49:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:40:01Z",
+   "t": "2026-12-22T08:50:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:40:18Z",
+   "t": "2026-12-22T08:50:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:40:34Z",
+   "t": "2026-12-22T08:50:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:40:51Z",
+   "t": "2026-12-22T08:51:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:41:07Z",
+   "t": "2026-12-22T08:51:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:41:23Z",
+   "t": "2026-12-22T08:51:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:41:40Z",
+   "t": "2026-12-22T08:51:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:41:56Z",
+   "t": "2026-12-22T08:52:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:42:13Z",
+   "t": "2026-12-22T08:52:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:42:29Z",
+   "t": "2026-12-22T08:52:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28670,7 +28374,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T08:43:29Z",
+ "main_next_at": "2026-12-22T08:53:37Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
