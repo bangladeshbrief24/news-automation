@@ -3287,7 +3287,10 @@
   "https://pratidinkhulna.com/news/13785": "2026-12-22T20:11:09Z",
   "https://www.prothomalo.com/bangladesh/crime/ugahi8eukt": "2026-12-22T20:11:09Z",
   "https://bangla.thedailystar.net/youth/education/campus/news-3992511": "2026-12-22T20:41:16Z",
-  "https://www.dhakapost.com/national/507305": "2026-12-22T20:41:27Z"
+  "https://www.dhakapost.com/national/507305": "2026-12-22T20:41:27Z",
+  "https://www.prothomalo.com/bangladesh/0m711gvymi": "2026-12-22T21:11:29Z",
+  "https://www.prothomalo.com/business/economics/rsrg82510h": "2026-12-22T21:11:29Z",
+  "https://timestodaybd.com/details/রাজধানীতে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-গ্রেফতার": "2026-12-22T21:11:39Z"
  },
  "candidates": {
   "144cd18e58": {
@@ -22455,7 +22458,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T21:04:45Z",
+   "wave_at": "2026-12-22T21:14:52Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23312,6 +23315,34 @@
    "blog": null,
    "n_sources": 1,
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+  },
+  "6e87ac0beb": {
+   "id": "6e87ac0beb",
+   "event": "হতদরিদ্র ক্ষুদ্র নৃগোষ্ঠীর ৫২ হাজার পরিবারকে দুটি করে ছাগল দেওয়া হবে",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/0m711gvymi",
+     "title": "হতদরিদ্র ক্ষুদ্র নৃগোষ্ঠীর ৫২ হাজার পরিবারকে দুটি করে ছাগল দেওয়া হবে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-15/gzpprpum/bangladesh_government_logo.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-22T21:11:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "77d0a877ce",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23467,8 +23498,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-22",
-   "req": 3,
-   "tok": 27699,
+   "req": 4,
+   "tok": 36772,
    "cool_until": "2026-12-22T19:39:41Z"
   },
   "zai-glm-flash": {
@@ -23490,7 +23521,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-22T20:41:11Z",
+ "last_scan": "2026-12-22T21:11:26Z",
  "last_global_post": "2026-12-22T02:35:01Z",
  "pending_msgs": {
   "151": {
@@ -23576,24 +23607,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "5815e00d82",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা ce041735fc, মিল 0.58): সাইবার হামলা নিয়ে আতঙ্কিত হওয়ার কিছু নেই: অর্থমন্ত্রী"
-  },
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "5815e00d82",
-   "what": "queued",
-   "why": "সাইবার হামলা নিয়ে আতঙ্কিত হওয়ার কিছু নেই: অর্থমন্ত্রী | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "9440dffda6",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 18f07e8fc5, মিল 0.48): অভিনেতা ইমরানের মতো বিদেশিরা আর ভারতে বিক্ষোভ করতে পারবেন না"
-  },
   {
    "t": "2026-12-22T08:38:23Z",
    "story": "9440dffda6",
@@ -25075,67 +25088,85 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T21:11:51Z",
+   "story": "6e87ac0beb",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 77d0a877ce, মিল 0.46): হতদরিদ্র ক্ষুদ্র নৃগোষ্ঠীর ৫২ হাজার পরিবারকে দুটি করে ছাগল দেওয়া হবে"
+  },
+  {
+   "t": "2026-12-22T21:11:51Z",
+   "story": "6e87ac0beb",
+   "what": "queued",
+   "why": "হতদরিদ্র ক্ষুদ্র নৃগোষ্ঠীর ৫২ হাজার পরিবারকে দুটি করে ছাগল দেওয়া হবে | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-22T21:14:52Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T21:07:08Z",
+   "t": "2026-12-22T21:17:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:07:24Z",
+   "t": "2026-12-22T21:18:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:07:40Z",
+   "t": "2026-12-22T21:18:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:07:56Z",
+   "t": "2026-12-22T21:18:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:08:12Z",
+   "t": "2026-12-22T21:18:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:08:28Z",
+   "t": "2026-12-22T21:19:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:08:44Z",
+   "t": "2026-12-22T21:19:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:09:00Z",
+   "t": "2026-12-22T21:19:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:09:15Z",
+   "t": "2026-12-22T21:19:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:09:31Z",
+   "t": "2026-12-22T21:20:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:09:47Z",
+   "t": "2026-12-22T21:20:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:10:03Z",
+   "t": "2026-12-22T21:20:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:10:19Z",
+   "t": "2026-12-22T21:20:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:10:35Z",
+   "t": "2026-12-22T21:21:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:10:51Z",
+   "t": "2026-12-22T21:21:29Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25495,7 +25526,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T21:14:45Z",
+ "main_next_at": "2026-12-22T21:24:53Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
@@ -25505,22 +25536,6 @@
   "expired": 1
  },
  "events": {
-  "7ad81400a2": {
-   "tokens": [
-    "জধ",
-    "ফত",
-    "বল"
-   ],
-   "headline": "রাজধানীতে নিষিদ্ধ যুবলীগ নেতা গ্রেফতার",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-19T20:49:10Z",
-   "urls": [
-    "https://timestodaybd.com/details/রাজধানীতে-নিষিদ্ধ-যুবলীগ-নেতা-গ্রেফতার"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "88f30974e5": {
    "tokens": [
     "উপজ",
@@ -25533,7 +25548,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-19T22:14:01Z",
    "urls": [
-    "https://timestodaybd.com/details/রাজধানীতে-সাবেক-উপজেলা-চেয়ারম্যান-গ্রেফতার"
+    "https://timestodaybd.com/details/রাজধানীতে-সাবেক-উপজেলা-চেয়ারম্যান-গ্রেফতার",
+    "https://timestodaybd.com/details/রাজধানীতে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-গ্রেফতার"
    ],
    "updates": [],
    "status": "seen"
@@ -36783,7 +36799,8 @@
    "created": "2026-12-22T16:10:34Z",
    "urls": [
     "https://www.prothomalo.com/video/bangladesh/8y7p7kkhnh",
-    "https://khulnagazette.com/economic/509579/"
+    "https://khulnagazette.com/economic/509579/",
+    "https://www.prothomalo.com/business/economics/rsrg82510h"
    ],
    "updates": [],
    "status": "seen"
@@ -37090,6 +37107,26 @@
    "created": "2026-12-22T20:41:39Z",
    "urls": [
     "https://www.dhakapost.com/national/507305"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "6e87ac0beb": {
+   "tokens": [
+    "52",
+    "ওয়",
+    "কর",
+    "গল",
+    "রক",
+    "হতদ",
+    "হব"
+   ],
+   "headline": "হতদরিদ্র ক্ষুদ্র নৃগোষ্ঠীর ৫২ হাজার পরিবারকে দুটি করে ছাগল দেওয়া হবে",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-22T21:11:51Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/0m711gvymi"
    ],
    "updates": [],
    "status": "seen"
