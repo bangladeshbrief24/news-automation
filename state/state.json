@@ -6771,138 +6771,6 @@
   }
  },
  "stories": {
-  "52ee707813": {
-   "id": "52ee707813",
-   "event": "খুলনা বিভাগে বিভিন্ন ঘটনা",
-   "region": "খুলনা বিভাগ",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "purbanchal",
-     "name": "দৈনিক পূর্বাঞ্চল",
-     "url": "https://purbanchal.com/%e0%a6%95%e0%a7%87%e0%a6%b6%e0%a6%ac%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%b8%e0%a7%87%e0%a6%9a-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%95%e0%a6%b2%e0%a7%8d%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a7%a9/",
-     "title": "কেশবপুরে সেচ প্রকল্পের ৩টি ট্রান্সফরমার চুরি, সেচ কার্যক্রম ব্যাহত হওয়ার আশঙ্কা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T12:23:20Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "266ee799b7",
-   "event_link": "related"
-  },
-  "482f9c1c48": {
-   "id": "482f9c1c48",
-   "event": "বিভিন্ন জাতীয় ঘটনা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/e82hm653hf",
-     "title": "পাশে বসা ব্যক্তির সঙ্গে কথা বলছিলেন চালক, হঠাৎ নিয়ন্ত্রণ হারিয়ে উল্টে যায় বাস",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/w4xrrpk2/WhatsApp-Image-2026-12-20-at-5.57.13-PM.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T12:23:20Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "456bd1d850": {
-   "id": "456bd1d850",
-   "event": "ঢাকা সংক্রান্ত ঘটনা",
-   "region": "ঢাকা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/506709",
-     "title": "অনলাইনে উসকানিমূলক বক্তব্যের অভিযোগ, ডিবিতে মাহিয়া মাহিকে জিজ্ঞাসাবাদ রাজধানীর উত্তরার বাসা থেকে আটক পর চিত্রনায়িকা মাহিয়া মাহিকে ঢাকা মহানগর গোয়েন্দা পুলিশের (ডিবি) কার্যালয়ে নেওয়া হয়েছে। অনলাইনে উসকানিমূলক বক্তব্য প্রদান এ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T12:23:20Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "18d3ca4476": {
-   "id": "18d3ca4476",
-   "event": "বিভিন্ন আন্তর্জাতিক ঘটনা",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মেডিকেল-ভর্তি-পরীক্ষায়-অর্ধেকের-বেশি-ফেল-ফলাফলের-খুঁটিনাটি",
-     "title": "মেডিকেল ভর্তি পরীক্ষায় অর্ধেকের বেশি ফেল, ফলাফলের খুঁটিনাটি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/2d33efcc-b7e7-4aad-b73b-53b3c6e25cf9-8r3sCV.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T12:23:20Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "1a5b173a20": {
-   "id": "1a5b173a20",
-   "event": "গোপালগঞ্জকে ‘ভ্যাটিকান সিটি’ বানানোর চেষ্টা চলছে",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/bnp/66637",
-     "title": "গোপালগঞ্জকে ‘ভ্যাটিকান সিটি’ বানানোর চেষ্টা চলছে: রিজভী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T12:23:22Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "2442fc6088": {
    "id": "2442fc6088",
    "event": "বরিশালে খেলা না হওয়ার আক্ষেপ",
@@ -23089,7 +22957,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T12:07:47Z",
+   "wave_at": "2026-12-22T12:17:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25730,12 +25598,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-22T03:58:32Z",
-   "story": "ba110bb8c3",
-   "what": "মেইন পেজের পালা",
-   "why": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের সর্বশেষ হামলার পর ৬ দিনের মধ্যে ফের কুয়েতের আলী আল-সালেম ঘাঁটিতে ক্ষেপণাস্ত্র নিক্ষেপ করেছে ইরানের প্রতিরক্ষা বাহিনীর অভিজাত শাখা ইসলামিক... → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
    "t": "2026-12-22T04:01:58Z",
    "story": "e3091be791",
    "what": "মেয়াদ শেষ",
@@ -27228,67 +27090,73 @@
    "story": "87e4dbde82",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T12:17:54Z",
+   "story": "87e4dbde82",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T12:07:47Z",
+   "t": "2026-12-22T12:20:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:07:52Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-22T12:08:08Z",
+   "t": "2026-12-22T12:21:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:08:25Z",
+   "t": "2026-12-22T12:21:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:08:41Z",
+   "t": "2026-12-22T12:21:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:08:57Z",
+   "t": "2026-12-22T12:21:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:09:14Z",
+   "t": "2026-12-22T12:22:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:12:23Z",
+   "t": "2026-12-22T12:22:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:12:39Z",
+   "t": "2026-12-22T12:22:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:12:56Z",
+   "t": "2026-12-22T12:22:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:13:12Z",
+   "t": "2026-12-22T12:23:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:13:29Z",
+   "t": "2026-12-22T12:23:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:13:45Z",
+   "t": "2026-12-22T12:23:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:14:02Z",
+   "t": "2026-12-22T12:24:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T12:14:18Z",
+   "t": "2026-12-22T12:24:19Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-22T12:24:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27648,7 +27516,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T12:17:52Z",
+ "main_next_at": "2026-12-22T12:28:01Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
