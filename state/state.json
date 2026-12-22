@@ -3293,7 +3293,8 @@
   "https://timestodaybd.com/details/রাজধানীতে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-গ্রেফতার": "2026-12-22T21:11:39Z",
   "https://www.prothomalo.com/world/india/pcb3zmth5k": "2026-12-22T21:41:30Z",
   "https://www.prothomalo.com/world/europe/hf9lsbwmkh": "2026-12-22T22:11:37Z",
-  "https://timestodaybd.com/details/মোহাম্মদপুরে-নিষিদ্ধ-আলীগের-দুই-নেতা-গ্রেফতার": "2026-12-22T22:42:00Z"
+  "https://timestodaybd.com/details/মোহাম্মদপুরে-নিষিদ্ধ-আলীগের-দুই-নেতা-গ্রেফতার": "2026-12-22T22:42:00Z",
+  "https://timestodaybd.com/details/সিলেটে-প্রবাসীকল্যাণমন্ত্রীর-বাসার-সামনে-বিস্ফোরণ": "2026-12-22T23:12:11Z"
  },
  "candidates": {
   "144cd18e58": {
@@ -22229,7 +22230,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T22:56:20Z",
+   "wave_at": "2026-12-22T23:06:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23195,6 +23196,32 @@
    "event_ref": "786d661703",
    "event_link": "related",
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+  },
+  "ec5914813c": {
+   "id": "ec5914813c",
+   "event": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসার সামনে বিস্ফোরণ",
+   "region": "সিলেট বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/সিলেটে-প্রবাসীকল্যাণমন্ত্রীর-বাসার-সামনে-বিস্ফোরণ",
+     "title": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসার সামনে বিস্ফোরণ",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/ec273cb1-33d2-47ab-a612-9de13ebe13fb-EgVlS8.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-22T23:12:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23350,8 +23377,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-22",
-   "req": 7,
-   "tok": 63658,
+   "req": 8,
+   "tok": 72567,
    "cool_until": "2026-12-22T19:39:41Z"
   },
   "zai-glm-flash": {
@@ -23373,7 +23400,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-22T22:41:47Z",
+ "last_scan": "2026-12-22T23:12:02Z",
  "last_global_post": "2026-12-22T02:35:01Z",
  "pending_msgs": {
   "151": {
@@ -23459,18 +23486,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "afc8518bcb",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 57aab52d1c, মিল 0.58): ম্যাচ ফিক্সিং ও বেটিংয়ের অভিযোগে চারজনকে নিষিদ্ধ করল বাফুফে"
-  },
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "afc8518bcb",
-   "what": "queued",
-   "why": "ম্যাচ ফিক্সিং ও বেটিংয়ের অভিযোগে চারজনকে নিষিদ্ধ করল বাফুফে | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-22T08:43:37Z",
    "story": "87e4dbde82",
@@ -24958,67 +24973,79 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T23:06:27Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T23:12:21Z",
+   "story": "ec5914813c",
+   "what": "queued",
+   "why": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসার সামনে বিস্ফোরণ | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T22:58:43Z",
+   "t": "2026-12-22T23:08:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:58:59Z",
+   "t": "2026-12-22T23:08:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:59:15Z",
+   "t": "2026-12-22T23:09:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:59:31Z",
+   "t": "2026-12-22T23:09:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:59:47Z",
+   "t": "2026-12-22T23:09:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:00:03Z",
+   "t": "2026-12-22T23:09:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:00:19Z",
+   "t": "2026-12-22T23:10:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:00:35Z",
+   "t": "2026-12-22T23:10:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:00:50Z",
+   "t": "2026-12-22T23:10:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:01:06Z",
+   "t": "2026-12-22T23:10:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:01:22Z",
+   "t": "2026-12-22T23:11:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:01:38Z",
+   "t": "2026-12-22T23:11:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:01:54Z",
+   "t": "2026-12-22T23:11:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:02:10Z",
+   "t": "2026-12-22T23:12:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:02:26Z",
+   "t": "2026-12-22T23:12:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25378,7 +25405,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T23:06:21Z",
+ "main_next_at": "2026-12-22T23:16:28Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
@@ -25388,21 +25415,6 @@
   "expired": 1
  },
  "events": {
-  "30f46bc325": {
-   "tokens": [
-    "আওয"
-   ],
-   "headline": "আওয়ামী লীগ নেতা গ্রেপ্তার",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-19T22:44:06Z",
-   "urls": [
-    "https://www.npbnews.com/political-news/awami-league/66544",
-    "https://khulnagazette.com/bangladesh/509214/"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "2f032c58d6": {
    "tokens": [
     "আগ",
@@ -36972,6 +36984,24 @@
    "created": "2026-12-22T22:42:12Z",
    "urls": [
     "https://timestodaybd.com/details/মোহাম্মদপুরে-নিষিদ্ধ-আলীগের-দুই-নেতা-গ্রেফতার"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "ec5914813c": {
+   "tokens": [
+    "কল",
+    "ণমন",
+    "মন",
+    "রণ",
+    "রব"
+   ],
+   "headline": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসার সামনে বিস্ফোরণ",
+   "region": "সিলেট বিভাগ",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-22T23:12:21Z",
+   "urls": [
+    "https://timestodaybd.com/details/সিলেটে-প্রবাসীকল্যাণমন্ত্রীর-বাসার-সামনে-বিস্ফোরণ"
    ],
    "updates": [],
    "status": "seen"
