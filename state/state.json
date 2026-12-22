@@ -20171,7 +20171,7 @@
     }
    ],
    "created": "2026-12-22T04:38:09Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24276,7 +24276,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T16:28:54Z",
+   "wave_at": "2026-12-22T16:39:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24924,18 +24924,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T07:38:13Z",
-   "story": "e138ec1525",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা be21faf22c, মিল 0.55): প্রশাসক যখন জানলেন, তত দিনে ৮০ চার্জিং স্টেশন স্থাপনে সম্মতি প্রধান নির্বাহীর"
-  },
-  {
-   "t": "2026-12-22T07:38:13Z",
-   "story": "e138ec1525",
-   "what": "queued",
-   "why": "প্রশাসক যখন জানলেন, তত দিনে ৮০ চার্জিং স্টেশন স্থাপনে সম্মতি প্রধান নির্বাহীর | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-22T07:38:13Z",
    "story": "a27ae387ba",
@@ -26423,67 +26411,79 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T16:29:24Z",
+   "story": "b6f665aed8",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-22T16:39:14Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T16:25:21Z",
+   "t": "2026-12-22T16:35:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:25:38Z",
+   "t": "2026-12-22T16:36:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:25:54Z",
+   "t": "2026-12-22T16:36:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:26:10Z",
+   "t": "2026-12-22T16:36:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:26:25Z",
+   "t": "2026-12-22T16:36:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:26:41Z",
+   "t": "2026-12-22T16:37:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:26:57Z",
+   "t": "2026-12-22T16:37:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:27:14Z",
+   "t": "2026-12-22T16:37:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:27:30Z",
+   "t": "2026-12-22T16:37:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:27:47Z",
+   "t": "2026-12-22T16:38:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:28:04Z",
+   "t": "2026-12-22T16:38:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:28:20Z",
+   "t": "2026-12-22T16:38:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:28:38Z",
+   "t": "2026-12-22T16:38:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:28:54Z",
+   "t": "2026-12-22T16:39:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:29:03Z",
+   "t": "2026-12-22T16:39:18Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26843,7 +26843,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T16:39:03Z",
+ "main_next_at": "2026-12-22T16:49:18Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
