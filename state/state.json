@@ -18676,7 +18676,7 @@
     }
    ],
    "created": "2026-12-21T11:00:06Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -20062,7 +20062,7 @@
     }
    ],
    "created": "2026-12-21T12:30:09Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24826,7 +24826,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T05:09:33Z",
+   "wave_at": "2026-12-22T05:19:41Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26021,24 +26021,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T01:15:17Z",
-   "story": "fe5427a995",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার প্রথম অনুচ্ছেদে এডিপি বাস্তবায়নের হার ৯ দশমিক ৯৫ শতাংশ লেখা হয়েছে, যা সূত্রে থাকা ৯ দশমিক ৬৫ শতাংশের সঙ্গে মেলে না।"
-  },
-  {
-   "t": "2026-12-22T01:15:17Z",
-   "story": "fe5427a995",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার প্রথম অনুচ্ছেদে এডিপি বাস্তবায়নের হার ৯ দশমিক ৯৫ শতাংশ লেখা হয়েছে, যা সূত্রে থাকা ৯ দশমিক ৬৫ শতাংশের সঙ্গে মেলে না।"
-  },
-  {
-   "t": "2026-12-22T01:16:20Z",
-   "story": "9cb1fe09c7",
-   "what": "মেইন পেজের পালা",
-   "why": "সাইবার হামলার তথ্য ২৪ ঘণ্টার মধ্যে পাঠাতে হবে এমন তিন ঠিকানা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-22T01:16:26Z",
    "story": "9cb1fe09c7",
@@ -27520,68 +27502,86 @@
    "story": "ba110bb8c3",
    "what": "মেইন পেজের পালা",
    "why": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের সর্বশেষ হামলার পর ৬ দিনের মধ্যে ফের কুয়েতের আলী আল-সালেম ঘাঁটিতে ক্ষেপণাস্ত্র নিক্ষেপ করেছে ইরানের প্রতিরক্ষা বাহিনীর অভিজাত শাখা ইসলামিক... → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T05:10:56Z",
+   "story": "22bc331541",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-22T05:12:35Z",
+   "story": "243a908fe5",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-22T05:19:41Z",
+   "story": "ba110bb8c3",
+   "what": "মেইন পেজের পালা",
+   "why": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের সর্বশেষ হামলার পর ৬ দিনের মধ্যে ফের কুয়েতের আলী আল-সালেম ঘাঁটিতে ক্ষেপণাস্ত্র নিক্ষেপ করেছে ইরানের প্রতিরক্ষা বাহিনীর অভিজাত শাখা ইসলামিক... → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T05:05:38Z",
+   "t": "2026-12-22T05:16:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:05:54Z",
+   "t": "2026-12-22T05:17:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:06:12Z",
+   "t": "2026-12-22T05:17:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:06:28Z",
+   "t": "2026-12-22T05:17:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:06:45Z",
+   "t": "2026-12-22T05:18:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:07:01Z",
+   "t": "2026-12-22T05:18:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:07:18Z",
+   "t": "2026-12-22T05:18:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:07:54Z",
+   "t": "2026-12-22T05:18:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:08:11Z",
+   "t": "2026-12-22T05:19:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:08:27Z",
+   "t": "2026-12-22T05:19:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:08:43Z",
+   "t": "2026-12-22T05:19:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T05:09:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-22T05:09:16Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-22T05:09:33Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-22T05:09:33Z",
+   "t": "2026-12-22T05:19:41Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-22T05:19:58Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-22T05:20:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-22T05:20:30Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -27940,7 +27940,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T05:19:33Z",
+ "main_next_at": "2026-12-22T05:29:41Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
