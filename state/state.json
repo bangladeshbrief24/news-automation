@@ -20487,7 +20487,7 @@
     }
    ],
    "created": "2026-12-21T16:31:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20515,7 +20515,7 @@
     }
    ],
    "created": "2026-12-21T16:31:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20543,7 +20543,7 @@
     }
    ],
    "created": "2026-12-21T16:31:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20569,7 +20569,7 @@
     }
    ],
    "created": "2026-12-21T16:31:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20595,7 +20595,7 @@
     }
    ],
    "created": "2026-12-21T16:31:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20623,7 +20623,7 @@
     }
    ],
    "created": "2026-12-21T16:31:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20651,7 +20651,7 @@
     }
    ],
    "created": "2026-12-21T16:31:23Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25175,7 +25175,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T08:12:59Z",
+   "wave_at": "2026-12-22T08:23:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26317,12 +26317,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T02:07:42Z",
-   "story": "be797321a3",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের মধ্যে নেই এবং সূত্রের ঘটনার চেয়ে একটি সাধারণ দীর্ঘকালীন মূল্যায়নের মতো শোনাচ্ছে; খসড়ায় এমন কিছু অতিরিক্ত বিশেষণ বা শব্দ ব্যবহার করা হয়েছে যা সূত্রে নেই (যেমন 'চরম দুর্ভোগে', 'জটিল', 'কেন্দ্রবিন্দুতে', 'মারাত্মকভাবে')"
-  },
   {
    "t": "2026-12-22T02:07:52Z",
    "story": "35fd507841",
@@ -27816,67 +27810,73 @@
    "story": "87e4dbde82",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T08:23:11Z",
+   "story": "87e4dbde82",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T08:18:46Z",
+   "t": "2026-12-22T08:27:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:19:03Z",
+   "t": "2026-12-22T08:28:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:19:19Z",
+   "t": "2026-12-22T08:28:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:19:35Z",
+   "t": "2026-12-22T08:28:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:19:52Z",
+   "t": "2026-12-22T08:28:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:20:08Z",
+   "t": "2026-12-22T08:29:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:20:25Z",
+   "t": "2026-12-22T08:29:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:20:41Z",
+   "t": "2026-12-22T08:29:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:20:58Z",
+   "t": "2026-12-22T08:30:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:21:14Z",
+   "t": "2026-12-22T08:30:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:21:31Z",
+   "t": "2026-12-22T08:30:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:21:47Z",
+   "t": "2026-12-22T08:30:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:22:04Z",
+   "t": "2026-12-22T08:31:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:22:20Z",
+   "t": "2026-12-22T08:31:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T08:22:37Z",
+   "t": "2026-12-22T08:31:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28236,7 +28236,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T08:23:01Z",
+ "main_next_at": "2026-12-22T08:33:14Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
