@@ -22695,7 +22695,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T20:04:12Z",
+   "wave_at": "2026-12-22T20:14:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23789,12 +23789,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:23:11Z",
-   "story": "87e4dbde82",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-22T08:33:26Z",
    "story": "87e4dbde82",
@@ -25288,67 +25282,73 @@
    "story": "dc1cf51942",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা ce041735fc, মিল 0.75): সাইবার হামলা"
+  },
+  {
+   "t": "2026-12-22T20:14:14Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T20:07:23Z",
+   "t": "2026-12-22T20:16:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:07:39Z",
+   "t": "2026-12-22T20:16:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:07:55Z",
+   "t": "2026-12-22T20:17:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:08:11Z",
+   "t": "2026-12-22T20:17:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:08:27Z",
+   "t": "2026-12-22T20:17:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:08:43Z",
+   "t": "2026-12-22T20:17:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:08:59Z",
+   "t": "2026-12-22T20:18:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:09:15Z",
+   "t": "2026-12-22T20:18:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:09:31Z",
+   "t": "2026-12-22T20:18:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:09:46Z",
+   "t": "2026-12-22T20:19:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:10:02Z",
+   "t": "2026-12-22T20:19:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:10:18Z",
+   "t": "2026-12-22T20:19:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:10:34Z",
+   "t": "2026-12-22T20:19:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:10:50Z",
+   "t": "2026-12-22T20:20:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:11:06Z",
+   "t": "2026-12-22T20:20:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25708,7 +25708,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T20:14:13Z",
+ "main_next_at": "2026-12-22T20:24:15Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
