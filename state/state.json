@@ -7501,346 +7501,6 @@
   }
  },
  "stories": {
-  "5541c6bcee": {
-   "id": "5541c6bcee",
-   "event": "খুলনা বিভাগে মানবতা ও ক্ষমতার সংঘর্ষ",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/free-thinking/509163/",
-     "title": "মানবতার মুখোশে ক্ষমতার রাজনীতি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "84a042fb32",
-   "event_link": "related"
-  },
-  "8cd6affb91": {
-   "id": "8cd6affb91",
-   "event": "গোপালগঞ্জে আ.লীগ ও যৌথ বাহিনীর সংঘর্ষ",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
-     "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতার ইটাভাটা চালাচ্ছেন বিএনপি নেতা, দখলে বিদ্যালয়ের মাঠও",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/o1zhi2lb/cumilla-2.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/506572",
-     "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে আ. লীগের সংঘর্ষ, নিহত বেড়ে ৯ গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে যৌথ বাহিনীর দফায় দফায় সংঘর্ষ হয়েছে। এ ঘটনায় এখন পর্যন্ত ৯ জন নিহত...",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/গোপালগঞ্জে-ফের-অবরোধ-দুই-মহাসড়কে-যান-চলাচল-বন্ধ",
-     "title": "গোপালগঞ্জে ফের অবরোধ, দুই মহাসড়কে যান চলাচল বন্ধ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f4f72936-cdb0-4374-941d-e2fb951075d5-M6XccF.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3
-  },
-  "481e7858c4": {
-   "id": "481e7858c4",
-   "event": "নারায়ণগঞ্জে গ্যাস লিকেজে আগুন",
-   "region": "ঢাকা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নারায়ণগঞ্জে-গ্যাস-লিকেজ-থেকে-আগুন-শিশুসহ-একই-পরিবারের-তিনজন-দগ্ধ",
-     "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুন, শিশুসহ একই পরিবারের তিনজন দগ্ধ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/82e11a16-0c15-4d65-a815-e1f5396d1ecf-siNSvt.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "3c325a0a8d",
-   "event_link": "related"
-  },
-  "67e5fa3aa9": {
-   "id": "67e5fa3aa9",
-   "event": "বিএনপির নেতাদের গ্রেফতার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/শীর্ষ-সন্ত্রাসী-রায়হান-আলম-গ্রেফতার",
-     "title": "শীর্ষ সন্ত্রাসী রায়হান আলম গ্রেফতার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/6b8b9e7e-23d6-4c5a-a0bd-5cb7c5df9fda-UxqOBc.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "0ec6be8968",
-   "event_link": "update"
-  },
-  "e249c93461": {
-   "id": "e249c93461",
-   "event": "নিঃসঙ্গতা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/onnoalo/poem/ov6qbxr6mj",
-     "title": "নিঃসঙ্গতা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/74a76ieb/WhatsApp-Image-2026-12-20-at-12.45.39-AM.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "970a3bbb81": {
-   "id": "970a3bbb81",
-   "event": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তরে চাকরির সুযোগ",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/chakri/employment/bxcrl9s69y",
-     "title": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তরে ১০৮ জনের চাকরির সুযোগ, আবেদন ২১ ডিসেম্বর থেকে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-06-02/y16586e6/%E0%A6%9A%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%BF-%E0%A7%A7.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e48df9c6ad",
-   "event_link": "related"
-  },
-  "0fabb8f74d": {
-   "id": "0fabb8f74d",
-   "event": "জড়িতদের ধরুন, কঠোর সাজা দিন",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/opinion/editorial/jlbw5wxjkq",
-     "title": "জড়িতদের ধরুন, কঠোর সাজা দিন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2020-10/1d63e6da-a8a2-4b30-a01c-0443c6229cd7/editorial_3.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "9b2f6d6169": {
-   "id": "9b2f6d6169",
-   "event": "যুক্তরাজ্যের ৭৩ বিশ্ববিদ্যালয় ঝুঁকিতে",
-   "region": "আন্তর্জাতিক",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/education/higher-education/cy106mbkof",
-     "title": "যুক্তরাজ্যের ৭৩ বিশ্ববিদ্যালয় ঝুঁকিতে, বিপাকে প্রায় ৩ লাখ ৯৪ হাজার শিক্ষার্থী",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-10/b1b22286-1fcc-4a8a-8707-8f4f985e1a5c/317.JPG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "ca18e99d50": {
-   "id": "ca18e99d50",
-   "event": "কোন জাদুতে ঘুরে দাঁড়াল হলিউড সিনেমা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/entertainment/hollywood/oh1wzj942t",
-     "title": "কোন জাদুতে ঘুরে দাঁড়াল হলিউড সিনেমা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/q8w9vqxu/e2b65dda-c515-40df-90ba-8bed14d1a7a9.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b95f6c2526": {
-   "id": "b95f6c2526",
-   "event": "সাগরপথে সেন্ট মার্টিন, সাত ঘণ্টার ভ্রমণে জাহাজে কী করেন পর্যটকেরা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/4dkuu9d703",
-     "title": "সাগরপথে সেন্ট মার্টিন, সাত ঘণ্টার ভ্রমণে জাহাজে কী করেন পর্যটকেরা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/9iavw7ey/WhatsApp-Image-2026-12-19-at-11.13.44-PM.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d1f979fb9c",
-   "event_link": "related"
-  },
-  "eaaaf97535": {
-   "id": "eaaaf97535",
-   "event": "পরপারে ভালো থাকুক আমাদের সুদীপ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.bondhushava.com/writings/m8ncag7l2p",
-     "title": "পরপারে ভালো থাকুক আমাদের সুদীপ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/10p2jhge/Watercolor-Tribute-Two-Musical-Memories.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "7c4261b3c5",
-   "event_link": "related"
-  },
-  "4ceb267d3f": {
-   "id": "4ceb267d3f",
-   "event": "ম্যাচ চলাকালীন সংঘর্ষে রক্তাক্ত বার্সার গোলরক্ষক",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ম্যাচ-চলাকালীন-সংঘর্ষে-রক্তাক্ত-বার্সার-গোলরক্ষক",
-     "title": "ম্যাচ চলাকালীন সংঘর্ষে রক্তাক্ত বার্সার গোলরক্ষক",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4a1ff481-8051-4efe-a203-325ee2d05d0e-vlSbym.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T03:49:07Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "5df26c9728": {
    "id": "5df26c9728",
    "event": "১৩৫ প্লাটুন বিজিবি মোতায়েন",
@@ -20395,7 +20055,8 @@
    },
    "held_at": "2026-12-22T01:47:40Z",
    "review_msg": 2252,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় সূত্রে না থাকা তথ্য (সাইবার হামলা নিয়ে বড় সতর্কতা জারি) অন্তর্ভুক্ত; শিরোনাম সূত্রের সাথে মিলছে না"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় সূত্রে না থাকা তথ্য (সাইবার হামলা নিয়ে বড় সতর্কতা জারি) অন্তর্ভুক্ত; শিরোনাম সূত্রের সাথে মিলছে না",
+   "reminded": true
   },
   "036ba13262": {
    "id": "036ba13262",
@@ -25678,7 +25339,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T03:38:17Z",
+   "wave_at": "2026-12-22T03:48:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26352,12 +26013,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T00:29:21Z",
-   "story": "b2c446d2dc",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনামটি সংবাদের স্বাভাবিক শেষ‑পদ (যেমন নিহত, মৃত্যু, দগ্ধ ইত্যাদি) ব্যবহার করে না; এটি ‘বৈঠক’ নামে একটি নামবাচক শব্দে শেষ হয়েছে, যা শিরোনাম‑নীতিমালার লঙ্ঘন।"
-  },
   {
    "t": "2026-12-22T00:29:23Z",
    "story": "0826755602",
@@ -27851,13 +27506,15 @@
    "story": "ba110bb8c3",
    "what": "মেইন পেজের পালা",
    "why": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের সর্বশেষ হামলার পর ৬ দিনের মধ্যে ফের কুয়েতের আলী আল-সালেম ঘাঁটিতে ক্ষেপণাস্ত্র নিক্ষেপ করেছে ইরানের প্রতিরক্ষা বাহিনীর অভিজাত শাখা ইসলামিক... → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T03:48:17Z",
+   "story": "ba110bb8c3",
+   "what": "মেইন পেজের পালা",
+   "why": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের সর্বশেষ হামলার পর ৬ দিনের মধ্যে ফের কুয়েতের আলী আল-সালেম ঘাঁটিতে ক্ষেপণাস্ত্র নিক্ষেপ করেছে ইরানের প্রতিরক্ষা বাহিনীর অভিজাত শাখা ইসলামিক... → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-21T23:59:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-21T23:59:26Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27912,6 +27569,10 @@
   },
   {
    "t": "2026-12-22T03:38:17Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-22T03:48:17Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -28271,7 +27932,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T03:48:17Z",
+ "main_next_at": "2026-12-22T03:58:17Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
