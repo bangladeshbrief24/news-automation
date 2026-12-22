@@ -20057,7 +20057,7 @@
     }
    ],
    "created": "2026-12-21T19:31:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20083,7 +20083,7 @@
     }
    ],
    "created": "2026-12-21T19:31:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20109,7 +20109,7 @@
     }
    ],
    "created": "2026-12-21T19:31:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20135,7 +20135,7 @@
     }
    ],
    "created": "2026-12-21T19:31:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20161,7 +20161,7 @@
     }
    ],
    "created": "2026-12-21T19:31:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20249,7 +20249,7 @@
     }
    ],
    "created": "2026-12-21T19:31:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23772,7 +23772,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T11:16:33Z",
+   "wave_at": "2026-12-22T11:26:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26413,12 +26413,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-22T03:37:15Z",
-   "story": "995de6b8d7",
-   "what": "queued",
-   "why": "আইসিইউতে বিএনপি নেতা রফিকুল ইসলাম মিয়া | সূত্র 1 | স্কোর 7"
-  },
-  {
    "t": "2026-12-22T03:38:17Z",
    "story": "ba110bb8c3",
    "what": "মেইন পেজের পালা",
@@ -27911,67 +27905,73 @@
    "story": "87e4dbde82",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T11:26:44Z",
+   "story": "87e4dbde82",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T11:20:07Z",
+   "t": "2026-12-22T11:30:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:20:23Z",
+   "t": "2026-12-22T11:30:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:20:40Z",
+   "t": "2026-12-22T11:30:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:20:56Z",
+   "t": "2026-12-22T11:31:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:21:13Z",
+   "t": "2026-12-22T11:31:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:21:29Z",
+   "t": "2026-12-22T11:31:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:21:45Z",
+   "t": "2026-12-22T11:32:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:22:02Z",
+   "t": "2026-12-22T11:32:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:22:18Z",
+   "t": "2026-12-22T11:32:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:22:34Z",
+   "t": "2026-12-22T11:32:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:22:51Z",
+   "t": "2026-12-22T11:33:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:23:07Z",
+   "t": "2026-12-22T11:33:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:23:23Z",
+   "t": "2026-12-22T11:33:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:23:40Z",
+   "t": "2026-12-22T11:33:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T11:23:56Z",
+   "t": "2026-12-22T11:34:11Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28331,7 +28331,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T11:26:35Z",
+ "main_next_at": "2026-12-22T11:36:49Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
