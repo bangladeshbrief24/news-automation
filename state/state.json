@@ -17900,7 +17900,7 @@
     }
    ],
    "created": "2026-12-22T01:06:31Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23683,7 +23683,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T16:49:22Z",
+   "wave_at": "2026-12-22T16:59:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24607,12 +24607,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T07:38:13Z",
-   "story": "7d38320b19",
-   "what": "queued",
-   "why": "মেসি-এমবাপেকে পেছনে ফেলে শীর্ষে হালান্ড, তালিকায় আছেন এশিয়ান ক্রিকেটারও | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-22T07:38:13Z",
    "story": "2a77b28e3b",
@@ -26106,67 +26100,73 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T16:59:44Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T16:54:34Z",
+   "t": "2026-12-22T17:05:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:54:50Z",
+   "t": "2026-12-22T17:05:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:55:05Z",
+   "t": "2026-12-22T17:05:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:55:21Z",
+   "t": "2026-12-22T17:06:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:55:37Z",
+   "t": "2026-12-22T17:06:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:55:53Z",
+   "t": "2026-12-22T17:06:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:56:09Z",
+   "t": "2026-12-22T17:06:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:56:25Z",
+   "t": "2026-12-22T17:07:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:56:40Z",
+   "t": "2026-12-22T17:07:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:56:56Z",
+   "t": "2026-12-22T17:07:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:57:12Z",
+   "t": "2026-12-22T17:07:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:57:28Z",
+   "t": "2026-12-22T17:08:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:57:44Z",
+   "t": "2026-12-22T17:08:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:58:00Z",
+   "t": "2026-12-22T17:08:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T16:58:16Z",
+   "t": "2026-12-22T17:08:58Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26526,7 +26526,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T16:59:30Z",
+ "main_next_at": "2026-12-22T17:09:51Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
