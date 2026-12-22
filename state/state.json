@@ -3292,7 +3292,8 @@
   "https://www.prothomalo.com/business/economics/rsrg82510h": "2026-12-22T21:11:29Z",
   "https://timestodaybd.com/details/রাজধানীতে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-গ্রেফতার": "2026-12-22T21:11:39Z",
   "https://www.prothomalo.com/world/india/pcb3zmth5k": "2026-12-22T21:41:30Z",
-  "https://www.prothomalo.com/world/europe/hf9lsbwmkh": "2026-12-22T22:11:37Z"
+  "https://www.prothomalo.com/world/europe/hf9lsbwmkh": "2026-12-22T22:11:37Z",
+  "https://timestodaybd.com/details/মোহাম্মদপুরে-নিষিদ্ধ-আলীগের-দুই-নেতা-গ্রেফতার": "2026-12-22T22:42:00Z"
  },
  "candidates": {
   "144cd18e58": {
@@ -19007,7 +19008,7 @@
     }
    ],
    "created": "2026-12-22T06:39:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19050,7 +19051,7 @@
     }
    ],
    "created": "2026-12-22T06:39:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -19078,7 +19079,7 @@
     }
    ],
    "created": "2026-12-22T06:39:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19104,7 +19105,7 @@
     }
    ],
    "created": "2026-12-22T06:39:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19130,7 +19131,7 @@
     }
    ],
    "created": "2026-12-22T06:39:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22256,7 +22257,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T22:25:50Z",
+   "wave_at": "2026-12-22T22:35:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23193,6 +23194,35 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "5718c14308": {
+   "id": "5718c14308",
+   "event": "মোহাম্মদপুরে নিষিদ্ধ আ.লীগের দুই নেতা গ্রেফতার",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/মোহাম্মদপুরে-নিষিদ্ধ-আলীগের-দুই-নেতা-গ্রেফতার",
+     "title": "মোহাম্মদপুরে নিষিদ্ধ আ.লীগের দুই নেতা গ্রেফতার",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/21e79d82-a355-4369-835a-55a5f370b87d-3hwvxx.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-22T22:42:12Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "786d661703",
+   "event_link": "related",
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
   }
  },
  "pages": {
@@ -23348,8 +23378,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-22",
-   "req": 6,
-   "tok": 54675,
+   "req": 7,
+   "tok": 63658,
    "cool_until": "2026-12-22T19:39:41Z"
   },
   "zai-glm-flash": {
@@ -23371,7 +23401,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-22T22:11:35Z",
+ "last_scan": "2026-12-22T22:41:47Z",
  "last_global_post": "2026-12-22T02:35:01Z",
  "pending_msgs": {
   "151": {
@@ -23457,24 +23487,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "e598b67b3f",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা b4ff167d6b, মিল 0.49): প্রাইম ব্যাংকে চাকরির সুযোগ, আবেদন করবেন যেভাবে"
-  },
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "e598b67b3f",
-   "what": "queued",
-   "why": "প্রাইম ব্যাংকে চাকরির সুযোগ, আবেদন করবেন যেভাবে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "82876bf5d2",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা ac8786b2ae, মিল 0.48): যুবদলের নয়নরা জেগে আছে বলেই ঢাকা শহরে আমরা শান্তিতে ঘুমাতে পারি: রাশেদ খাঁন"
-  },
   {
    "t": "2026-12-22T08:38:23Z",
    "story": "82876bf5d2",
@@ -24956,67 +24968,85 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T22:35:56Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T22:42:12Z",
+   "story": "5718c14308",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 786d661703, মিল 0.42): মোহাম্মদপুরে নিষিদ্ধ আ.লীগের দুই নেতা গ্রেফতার"
+  },
+  {
+   "t": "2026-12-22T22:42:12Z",
+   "story": "5718c14308",
+   "what": "needs_review",
+   "why": "মোহাম্মদপুরে নিষিদ্ধ আ.লীগের দুই নেতা গ্রেফতার | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T22:28:46Z",
+   "t": "2026-12-22T22:38:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:29:02Z",
+   "t": "2026-12-22T22:38:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:29:17Z",
+   "t": "2026-12-22T22:39:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:29:33Z",
+   "t": "2026-12-22T22:39:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:29:49Z",
+   "t": "2026-12-22T22:39:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:30:05Z",
+   "t": "2026-12-22T22:39:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:30:21Z",
+   "t": "2026-12-22T22:40:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:30:37Z",
+   "t": "2026-12-22T22:40:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:30:53Z",
+   "t": "2026-12-22T22:40:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:31:09Z",
+   "t": "2026-12-22T22:41:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:31:25Z",
+   "t": "2026-12-22T22:41:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:31:40Z",
+   "t": "2026-12-22T22:41:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:31:56Z",
+   "t": "2026-12-22T22:41:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:32:12Z",
+   "t": "2026-12-22T22:42:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:32:28Z",
+   "t": "2026-12-22T22:42:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25376,7 +25406,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T22:35:51Z",
+ "main_next_at": "2026-12-22T22:45:59Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
@@ -25386,40 +25416,6 @@
   "expired": 1
  },
  "events": {
-  "88f30974e5": {
-   "tokens": [
-    "উপজ",
-    "জধ",
-    "ফত",
-    "রম"
-   ],
-   "headline": "রাজধানীতে সাবেক উপজেলা চেয়ারম্যান গ্রেফতার",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-19T22:14:01Z",
-   "urls": [
-    "https://timestodaybd.com/details/রাজধানীতে-সাবেক-উপজেলা-চেয়ারম্যান-গ্রেফতার",
-    "https://timestodaybd.com/details/রাজধানীতে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-গ্রেফতার"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "69e443f922": {
-   "tokens": [
-    "জধ",
-    "ণক",
-    "তর"
-   ],
-   "headline": "রাজধানীতে দোকানে ঢুকে তরুণকে গুলি",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-19T22:14:01Z",
-   "urls": [
-    "https://timestodaybd.com/details/রাজধানীতে-দোকানে-ঢুকে-তরুণকে-গুলি"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "30f46bc325": {
    "tokens": [
     "আওয"
@@ -36989,6 +36985,21 @@
    "created": "2026-12-22T21:41:53Z",
    "urls": [
     "https://www.prothomalo.com/world/india/pcb3zmth5k"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "5718c14308": {
+   "tokens": [
+    "ফত",
+    "মদপ"
+   ],
+   "headline": "মোহাম্মদপুরে নিষিদ্ধ আ.লীগের দুই নেতা গ্রেফতার",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-22T22:42:12Z",
+   "urls": [
+    "https://timestodaybd.com/details/মোহাম্মদপুরে-নিষিদ্ধ-আলীগের-দুই-নেতা-গ্রেফতার"
    ],
    "updates": [],
    "status": "seen"
