@@ -3290,7 +3290,8 @@
   "https://www.dhakapost.com/national/507305": "2026-12-22T20:41:27Z",
   "https://www.prothomalo.com/bangladesh/0m711gvymi": "2026-12-22T21:11:29Z",
   "https://www.prothomalo.com/business/economics/rsrg82510h": "2026-12-22T21:11:29Z",
-  "https://timestodaybd.com/details/রাজধানীতে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-গ্রেফতার": "2026-12-22T21:11:39Z"
+  "https://timestodaybd.com/details/রাজধানীতে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-গ্রেফতার": "2026-12-22T21:11:39Z",
+  "https://www.prothomalo.com/world/india/pcb3zmth5k": "2026-12-22T21:41:30Z"
  },
  "candidates": {
   "144cd18e58": {
@@ -18800,7 +18801,7 @@
     }
    ],
    "created": "2026-12-22T05:38:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18834,7 +18835,7 @@
     }
    ],
    "created": "2026-12-22T05:38:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18860,7 +18861,7 @@
     }
    ],
    "created": "2026-12-22T05:38:33Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18886,7 +18887,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18914,7 +18915,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18942,7 +18943,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18970,7 +18971,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18996,7 +18997,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19048,7 +19049,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19076,7 +19077,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19102,7 +19103,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19128,7 +19129,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19156,7 +19157,7 @@
     }
    ],
    "created": "2026-12-22T05:38:34Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22431,7 +22432,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T21:24:58Z",
+   "wave_at": "2026-12-22T21:35:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23316,6 +23317,32 @@
    "n_sources": 1,
    "event_ref": "77d0a877ce",
    "event_link": "related"
+  },
+  "bc7e9a3017": {
+   "id": "bc7e9a3017",
+   "event": "সিসিটিভিতে গাড়িতে ধাক্কা",
+   "region": "আন্তর্জাতিক",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/india/pcb3zmth5k",
+     "title": "সিসিটিভিতে হাসিখুশি চালক, হঠাৎ একের পর এক গাড়িতে ধাক্কায় আটজন নিহত, কী হয়েছিল",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/tzzuo8al/india-bus.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-22T21:41:53Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23471,8 +23498,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-22",
-   "req": 4,
-   "tok": 36772,
+   "req": 5,
+   "tok": 45729,
    "cool_until": "2026-12-22T19:39:41Z"
   },
   "zai-glm-flash": {
@@ -23494,7 +23521,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-22T21:11:26Z",
+ "last_scan": "2026-12-22T21:41:26Z",
  "last_global_post": "2026-12-22T02:35:01Z",
  "pending_msgs": {
   "151": {
@@ -23580,18 +23607,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "6f80bce654",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): আমলকী খেলে নাকি মাথায় মাখলে চুলের বেশি উপকার হয়"
-  },
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "fe9daf14ea",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 77d0a877ce, মিল 0.44): দ্রুত তদন্ত প্রতিবেদন জমা দেওয়া হবে: জাহেদ উর রহমান"
-  },
   {
    "t": "2026-12-22T08:38:23Z",
    "story": "fe9daf14ea",
@@ -25079,67 +25094,79 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T21:35:05Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T21:41:53Z",
+   "story": "bc7e9a3017",
+   "what": "queued",
+   "why": "সিসিটিভিতে গাড়িতে ধাক্কা | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T21:27:54Z",
+   "t": "2026-12-22T21:37:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:28:10Z",
+   "t": "2026-12-22T21:38:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:28:26Z",
+   "t": "2026-12-22T21:38:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:28:42Z",
+   "t": "2026-12-22T21:38:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:28:57Z",
+   "t": "2026-12-22T21:38:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:29:13Z",
+   "t": "2026-12-22T21:39:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:29:29Z",
+   "t": "2026-12-22T21:39:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:29:45Z",
+   "t": "2026-12-22T21:39:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:30:01Z",
+   "t": "2026-12-22T21:39:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:30:17Z",
+   "t": "2026-12-22T21:40:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:30:33Z",
+   "t": "2026-12-22T21:40:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:30:48Z",
+   "t": "2026-12-22T21:40:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:31:04Z",
+   "t": "2026-12-22T21:40:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:31:20Z",
+   "t": "2026-12-22T21:41:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:31:36Z",
+   "t": "2026-12-22T21:41:26Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25170,7 +25197,7 @@
   },
   "rumorscanner": {
    "homepage": true,
-   "retry_at": "2026-12-22T21:32:27Z"
+   "retry_at": "2026-12-23T21:41:46Z"
   },
   "khulnagazette": "https://khulnagazette.com/feed/",
   "purbanchal": "https://purbanchal.com/feed/"
@@ -25499,7 +25526,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T21:34:59Z",
+ "main_next_at": "2026-12-22T21:45:05Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
@@ -37100,6 +37127,18 @@
    "created": "2026-12-22T21:11:51Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/0m711gvymi"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "bc7e9a3017": {
+   "tokens": [],
+   "headline": "সিসিটিভিতে গাড়িতে ধাক্কা",
+   "region": "আন্তর্জাতিক",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-22T21:41:53Z",
+   "urls": [
+    "https://www.prothomalo.com/world/india/pcb3zmth5k"
    ],
    "updates": [],
    "status": "seen"
