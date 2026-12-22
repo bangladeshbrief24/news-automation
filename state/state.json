@@ -19386,7 +19386,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19412,7 +19412,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19440,7 +19440,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19494,7 +19494,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19522,7 +19522,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19548,7 +19548,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19574,7 +19574,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19602,7 +19602,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19630,7 +19630,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19656,7 +19656,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19684,7 +19684,7 @@
     }
    ],
    "created": "2026-12-21T08:37:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23819,7 +23819,8 @@
    "posted_pages": [
     "main",
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_22.html",
    "n_sources": 1,
@@ -23876,7 +23877,8 @@
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153783199085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122133326978692424",
-    "dhaka": "https://www.facebook.com/122140110062772872/posts/122142091796772872"
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122142091796772872",
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152539998737459"
    },
    "ig": {
     "main": "ok"
@@ -24457,7 +24459,7 @@
    "day": "2026-12-22",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-22T00:40:27Z"
+   "cool_until": "2026-12-22T00:47:16Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24491,8 +24493,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-22",
-   "req": 4,
-   "tok": 5415,
+   "req": 5,
+   "tok": 6774,
    "cool_until": null
   },
   "cohere-command": {
@@ -24503,7 +24505,7 @@
   }
  },
  "last_scan": "2026-12-22T00:34:54Z",
- "last_global_post": "2026-12-22T00:35:40Z",
+ "last_global_post": "2026-12-22T00:42:30Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24588,18 +24590,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-21T12:30:09Z",
-   "story": "22bc331541",
-   "what": "queued",
-   "why": "আরব সংগীতের কিংবদন্তি মোহাম্মদ মুনির আর নেই | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-21T12:35:23Z",
-   "story": "f2ea9d47ce",
-   "what": "মেইন পেজের পালা",
-   "why": "এক ব্যাংক থেকে ৯২ কোটি রুপি চুরি → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-21T12:45:23Z",
    "story": "f2ea9d47ce",
@@ -26087,6 +26077,18 @@
    "story": "0826755602",
    "what": "পোস্ট",
    "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_22.html"
+  },
+  {
+   "t": "2026-12-22T00:42:19Z",
+   "story": "0826755602",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-22T00:42:29Z",
+   "story": "0826755602",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_22.html"
   }
  ],
  "errors": [
@@ -26355,7 +26357,8 @@
    "মিশরে গাজার নতুন পুলিশ বাহিনীর প্রশিক্ষণের চুক্তি সই",
    "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা",
    "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই",
-   "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে দুর্বৃত্তের অগ্নিসংযোগ"
+   "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে দুর্বৃত্তের অগ্নিসংযোগ",
+   "উরুমকিতে মার্স সংক্রমণে একের মৃত্যু, তিন রোগে শনাক্ত"
   ],
   "sylhet": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26506,10 +26509,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_22.html",
    "pending": [
     {
-     "page": "rajshahi",
-     "kind": "national"
-    },
-    {
      "page": "sylhet",
      "kind": "national"
     },
@@ -26528,12 +26527,13 @@
    ],
    "done": [
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-22T00:19:51Z",
-   "last_at": "2026-12-22T00:35:40Z",
+   "last_at": "2026-12-22T00:42:30Z",
    "status": "queued",
    "error": ""
   },
@@ -26581,7 +26581,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-22T00:42:03Z",
+ "regional_next_at": "2026-12-22T00:50:43Z",
  "regional_stats": {
   "done": 77,
   "failed": 1,
