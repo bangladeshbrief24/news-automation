@@ -3275,7 +3275,15 @@
   "https://bangla.thedailystar.net/economy/news-3992501": "2026-12-22T19:11:02Z",
   "https://www.dhakapost.com/national/507300": "2026-12-22T19:11:08Z",
   "https://www.dhakapost.com/country/507297": "2026-12-22T19:11:08Z",
-  "https://www.dhakapost.com/national/507298": "2026-12-22T19:11:08Z"
+  "https://www.dhakapost.com/national/507298": "2026-12-22T19:11:08Z",
+  "https://www.prothomalo.com/world/43teuzmpg8": "2026-12-22T19:40:59Z",
+  "https://www.prothomalo.com/world/middle-east/c4t0cmfc4q": "2026-12-22T19:40:59Z",
+  "https://www.prothomalo.com/video/bangladesh/t9iaff581o": "2026-12-22T19:40:59Z",
+  "https://www.prothomalo.com/video/bangladesh/0e9faz7vf8": "2026-12-22T19:40:59Z",
+  "https://www.prothomalo.com/politics/oozqe5zm4h": "2026-12-22T19:40:59Z",
+  "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3992506": "2026-12-22T19:41:03Z",
+  "https://timestodaybd.com/details/মোহাম্মদপুরে-ককটেল-বিস্ফোরণ-আহত-এক": "2026-12-22T19:41:09Z",
+  "https://www.npbnews.com/religion-news/islam/67042": "2026-12-22T19:41:11Z"
  },
  "candidates": {
   "144cd18e58": {
@@ -22778,7 +22786,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T19:33:55Z",
+   "wave_at": "2026-12-22T19:44:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23546,6 +23554,42 @@
    "n_sources": 1,
    "event_ref": "481e7858c4",
    "event_link": "related"
+  },
+  "f0cb8a3409": {
+   "id": "f0cb8a3409",
+   "event": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত ১",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/মোহাম্মদপুরে-ককটেল-বিস্ফোরণ-আহত-এক",
+     "title": "মোহাম্মদপুরে ককটেল বিস্ফোরণ, আহত এক",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/52ad36c4-cfcb-4dee-beca-6296a38c520e-kO1xIT.webp",
+     "kind": "news"
+    },
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/religion-news/islam/67042",
+     "title": "পবিত্র মসজিদুল হারামের সাবেক ইমাম শায়খ আবদুর রব ফয়জুল্লাহ আর নেই",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-22T19:41:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2,
+   "event_ref": "616d1b0a63",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23701,8 +23745,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-22",
-   "req": 0,
-   "tok": 0,
+   "req": 1,
+   "tok": 9564,
    "cool_until": "2026-12-22T19:39:41Z"
   },
   "zai-glm-flash": {
@@ -23724,7 +23768,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-22T19:10:55Z",
+ "last_scan": "2026-12-22T19:40:56Z",
  "last_global_post": "2026-12-22T02:35:01Z",
  "pending_msgs": {
   "151": {
@@ -23810,24 +23854,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:08:17Z",
-   "story": "8b24f14cfe",
-   "what": "queued",
-   "why": "সৌদির কাছে ১২ বিলিয়ন ডলারের সামরিক সরঞ্জাম বিক্রি করছে যুক্তরাষ্ট্র | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-22T08:08:17Z",
-   "story": "cc0027e270",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d6972419b5, মিল 0.42): ফিল্ড অফিসার পদে চাকরি দেবে ব্র্যাক ইউনিভার্সিটি"
-  },
-  {
-   "t": "2026-12-22T08:08:17Z",
-   "story": "cc0027e270",
-   "what": "queued",
-   "why": "ফিল্ড অফিসার পদে চাকরি দেবে ব্র্যাক ইউনিভার্সিটি | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-22T08:08:17Z",
    "story": "842127768e",
@@ -25309,67 +25335,85 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T19:41:21Z",
+   "story": "f0cb8a3409",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 616d1b0a63, মিল 0.59): কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত ১"
+  },
+  {
+   "t": "2026-12-22T19:41:21Z",
+   "story": "f0cb8a3409",
+   "what": "queued",
+   "why": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত ১ | সূত্র 2 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-22T19:44:00Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T19:36:56Z",
+   "t": "2026-12-22T19:47:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:37:12Z",
+   "t": "2026-12-22T19:47:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:37:28Z",
+   "t": "2026-12-22T19:47:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:37:43Z",
+   "t": "2026-12-22T19:47:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:37:59Z",
+   "t": "2026-12-22T19:48:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:38:15Z",
+   "t": "2026-12-22T19:48:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:38:31Z",
+   "t": "2026-12-22T19:48:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:38:47Z",
+   "t": "2026-12-22T19:49:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:39:03Z",
+   "t": "2026-12-22T19:49:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:39:18Z",
+   "t": "2026-12-22T19:49:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:39:34Z",
+   "t": "2026-12-22T19:49:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:39:50Z",
+   "t": "2026-12-22T19:50:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:40:06Z",
+   "t": "2026-12-22T19:50:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:40:22Z",
+   "t": "2026-12-22T19:50:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T19:40:38Z",
+   "t": "2026-12-22T19:50:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25729,7 +25773,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T19:43:56Z",
+ "main_next_at": "2026-12-22T19:54:01Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
@@ -25739,66 +25783,6 @@
   "expired": 1
  },
  "events": {
-  "328fdd0dfd": {
-   "tokens": [
-    "আল",
-    "বছ",
-    "ভবন",
-    "মল",
-    "রদ",
-    "শন"
-   ],
-   "headline": "হামলার এক বছর পর পোড়া ভবনে শিল্প প্রদর্শনী ‘আলো: ২’",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-19T19:15:14Z",
-   "urls": [
-    "https://www.prothomalo.com/video/bangladesh/jpuh3gbm0m"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "18ad88a348": {
-   "tokens": [
-    "11",
-    "চল",
-    "পদ",
-    "বন",
-    "লগঞ"
-   ],
-   "headline": "গোপালগঞ্জে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "created": "2026-12-19T19:15:14Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/news-3991591",
-    "https://timestodaybd.com/details/গোপালগঞ্জ-হয়ে-১১-জেলার-বাস-চলাচল-বন্ধ-পদ্মা-সেতুতে-সেনা-মোতায়েন",
-    "https://timestodaybd.com/details/১৫-জেলার-সাথে-গোপালগঞ্জের-যান-চলাচল-বন্ধ",
-    "https://www.prothomalo.com/bangladesh/district/s3ofbbp77o",
-    "https://www.prothomalo.com/video/bangladesh/76bah81w57"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "2e88cc1560": {
-   "tokens": [
-    "আজহ",
-    "আটক",
-    "ইল",
-    "বর",
-    "সহ",
-    "হফ"
-   ],
-   "headline": "আজহারীর মাহফিলে মোবাইল-স্বর্ণালংকার চুরি, নারীসহ আটক ৯",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-19T19:15:14Z",
-   "urls": [
-    "https://timestodaybd.com/details/আজহারীর-মাহফিলে-মোবাইল-স্বর্ণালংকার-চুরি-নারীসহ-আটক-৯"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "5cdedc81aa": {
    "tokens": [
     "23ট",
@@ -37346,7 +37330,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-22T16:40:39Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/nrimnsa89m"
+    "https://www.prothomalo.com/bangladesh/nrimnsa89m",
+    "https://www.prothomalo.com/video/bangladesh/0e9faz7vf8"
    ],
    "updates": [],
    "status": "seen"
@@ -37439,6 +37424,24 @@
    "created": "2026-12-22T19:12:02Z",
    "urls": [
     "https://www.dhakapost.com/country/507297"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "f0cb8a3409": {
+   "tokens": [
+    "আহত",
+    "ককট",
+    "গঞ",
+    "রণ"
+   ],
+   "headline": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত ১",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-22T19:41:21Z",
+   "urls": [
+    "https://timestodaybd.com/details/মোহাম্মদপুরে-ককটেল-বিস্ফোরণ-আহত-এক",
+    "https://www.npbnews.com/religion-news/islam/67042"
    ],
    "updates": [],
    "status": "seen"
