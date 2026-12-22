@@ -6982,58 +6982,6 @@
   }
  },
  "stories": {
-  "e6202dfbd3": {
-   "id": "e6202dfbd3",
-   "event": "হিজবুল্লাহর ভবিষ্যৎ বিশ্লেষণ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/analysis/news-3991876",
-     "title": "বিশ্লেষণ / দুর্বল হলেও হারিয়ে যায়নি হিজবুল্লাহ, ভবিষ্যৎ কী?",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T18:54:58Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "2e2339190e": {
-   "id": "2e2339190e",
-   "event": "আ.লীগ নেতা গ্রেফতার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/আত্মগোপন-থেকে-বেরিয়ে-মিছিলে-আলীগ-নেতা-গ্রেফতার",
-     "title": "আত্মগোপন থেকে বেরিয়ে মিছিলে, আ.লীগ নেতা গ্রেফতার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5aba6a93-58dd-40b9-b915-31b27bc0dcb3-iJFXce.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T18:54:58Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "a5c0ebabaa": {
    "id": "a5c0ebabaa",
    "event": "দুই লাখ টাকা জরিমানার বিষয়টি তদন্ত ও আদায় করা অর্থ ফেরত চেয়ে আবেদন নিষ্পত্তির নির্দেশ",
@@ -23042,7 +22990,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T18:43:13Z",
+   "wave_at": "2026-12-22T18:53:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23967,12 +23915,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:08:17Z",
-   "story": "91aec87b3e",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 136cd8bb0a, মিল 0.45): এআই কি ভেঙে ফেলতে পারবে ব্যাংকে রাখা আপনার টাকার নিরাপত্তার তালা"
-  },
   {
    "t": "2026-12-22T08:08:17Z",
    "story": "91aec87b3e",
@@ -25466,67 +25408,73 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T18:53:24Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T18:46:25Z",
+   "t": "2026-12-22T18:56:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:46:41Z",
+   "t": "2026-12-22T18:56:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:46:56Z",
+   "t": "2026-12-22T18:56:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:47:13Z",
+   "t": "2026-12-22T18:57:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:47:29Z",
+   "t": "2026-12-22T18:57:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:47:44Z",
+   "t": "2026-12-22T18:57:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:48:00Z",
+   "t": "2026-12-22T18:58:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:48:17Z",
+   "t": "2026-12-22T18:58:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:48:33Z",
+   "t": "2026-12-22T18:58:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:48:49Z",
+   "t": "2026-12-22T18:58:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:49:05Z",
+   "t": "2026-12-22T18:59:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:49:20Z",
+   "t": "2026-12-22T18:59:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:49:36Z",
+   "t": "2026-12-22T18:59:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:49:52Z",
+   "t": "2026-12-22T19:00:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T18:50:08Z",
+   "t": "2026-12-22T19:00:21Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25886,7 +25834,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T18:53:14Z",
+ "main_next_at": "2026-12-22T19:03:34Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
