@@ -7006,32 +7006,6 @@
   }
  },
  "stories": {
-  "9563a1796a": {
-   "id": "9563a1796a",
-   "event": "কৃষক পরিবারের সন্তান বিসিএস সড়ক ও জনপথ ক্যাডারে সুপারিশপ্রাপ্ত হওয়া",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/কৃষক-পরিবারের-সন্তান-থেকে-বিসিএসে-সড়ক-ও-জনপথ-ক্যাডারে-সুপারিশপ্রাপ্ত-হওয়ার-গল্প",
-     "title": "কৃষক পরিবারের সন্তান থেকে বিসিএসে সড়ক ও জনপথ ক্যাডারে সুপারিশপ্রাপ্ত হওয়ার গল্প",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4ce44637-6880-433d-86c7-e6bab9c23a7f-PFwp6s.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T23:26:28Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "c2388f78c7": {
    "id": "c2388f78c7",
    "event": "হরমুজ প্রণালীতে মাইন বিস্ফোরণ, ২ ট্যাংকারে আগুন",
@@ -22230,7 +22204,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T23:16:37Z",
+   "wave_at": "2026-12-22T23:26:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23486,12 +23460,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:53:46Z",
-   "story": "87e4dbde82",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-22T09:03:55Z",
    "story": "87e4dbde82",
@@ -24985,67 +24953,73 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T23:26:45Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T23:19:01Z",
+   "t": "2026-12-22T23:29:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:19:17Z",
+   "t": "2026-12-22T23:29:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:19:33Z",
+   "t": "2026-12-22T23:29:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:19:49Z",
+   "t": "2026-12-22T23:29:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:20:05Z",
+   "t": "2026-12-22T23:30:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:20:21Z",
+   "t": "2026-12-22T23:30:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:20:36Z",
+   "t": "2026-12-22T23:30:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:20:52Z",
+   "t": "2026-12-22T23:31:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:21:08Z",
+   "t": "2026-12-22T23:31:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:21:24Z",
+   "t": "2026-12-22T23:31:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:21:40Z",
+   "t": "2026-12-22T23:31:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:21:56Z",
+   "t": "2026-12-22T23:32:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:22:12Z",
+   "t": "2026-12-22T23:32:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:22:28Z",
+   "t": "2026-12-22T23:32:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T23:22:44Z",
+   "t": "2026-12-22T23:32:51Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25405,7 +25379,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T23:26:38Z",
+ "main_next_at": "2026-12-22T23:36:45Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
