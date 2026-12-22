@@ -20516,7 +20516,7 @@
     }
    ],
    "created": "2026-12-21T17:31:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20606,7 +20606,7 @@
     }
    ],
    "created": "2026-12-21T17:31:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20632,7 +20632,7 @@
     }
    ],
    "created": "2026-12-21T17:31:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20816,7 +20816,7 @@
     }
    ],
    "created": "2026-12-21T17:31:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24978,7 +24978,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T09:14:08Z",
+   "wave_at": "2026-12-22T09:24:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26538,12 +26538,6 @@
  "decisions": [
   {
    "t": "2026-12-22T02:36:57Z",
-   "story": "2006460ca6",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 041a5d073c, মিল 0.67): পেট্রাপোল সীমান্তে হাসিনা কাদের-মায়াকে নিয়ে এসেছিলেন"
-  },
-  {
-   "t": "2026-12-22T02:36:57Z",
    "story": "2b63408784",
    "what": "queued",
    "why": "পুরোনো সাইকেলের হাটে ক্রেতা বাড়ছে, দামও | সূত্র 1 | স্কোর 5"
@@ -28035,67 +28029,73 @@
    "story": "87e4dbde82",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T09:24:24Z",
+   "story": "87e4dbde82",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T09:18:20Z",
+   "t": "2026-12-22T09:29:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:18:36Z",
+   "t": "2026-12-22T09:29:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:18:53Z",
+   "t": "2026-12-22T09:29:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:19:09Z",
+   "t": "2026-12-22T09:29:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:19:26Z",
+   "t": "2026-12-22T09:30:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:19:42Z",
+   "t": "2026-12-22T09:30:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:19:58Z",
+   "t": "2026-12-22T09:30:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:20:15Z",
+   "t": "2026-12-22T09:31:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:20:31Z",
+   "t": "2026-12-22T09:31:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:20:48Z",
+   "t": "2026-12-22T09:31:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:21:04Z",
+   "t": "2026-12-22T09:31:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:21:20Z",
+   "t": "2026-12-22T09:32:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:21:37Z",
+   "t": "2026-12-22T09:32:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:21:53Z",
+   "t": "2026-12-22T09:32:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T09:22:09Z",
+   "t": "2026-12-22T09:32:54Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28455,7 +28455,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T09:24:09Z",
+ "main_next_at": "2026-12-22T09:34:30Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
