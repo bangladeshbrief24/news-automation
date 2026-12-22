@@ -17771,7 +17771,7 @@
     }
    ],
    "created": "2026-12-22T01:36:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17799,7 +17799,7 @@
     }
    ],
    "created": "2026-12-22T01:36:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23390,7 +23390,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T17:20:16Z",
+   "wave_at": "2026-12-22T17:30:35Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24314,12 +24314,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T07:38:13Z",
-   "story": "3315ab36be",
-   "what": "queued",
-   "why": "৯০ লাখ শিশুকে স্পেসএক্সের শেয়ার উপহার দিলেন ইলন মাস্ক | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-22T07:38:13Z",
    "story": "80193102c0",
@@ -25813,67 +25807,73 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T17:30:35Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T17:25:29Z",
+   "t": "2026-12-22T17:35:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:25:45Z",
+   "t": "2026-12-22T17:35:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:26:01Z",
+   "t": "2026-12-22T17:36:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:26:17Z",
+   "t": "2026-12-22T17:36:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:26:33Z",
+   "t": "2026-12-22T17:36:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:26:49Z",
+   "t": "2026-12-22T17:37:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:27:05Z",
+   "t": "2026-12-22T17:37:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:27:21Z",
+   "t": "2026-12-22T17:37:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:27:37Z",
+   "t": "2026-12-22T17:37:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:27:53Z",
+   "t": "2026-12-22T17:38:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:28:09Z",
+   "t": "2026-12-22T17:38:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:28:25Z",
+   "t": "2026-12-22T17:38:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:28:41Z",
+   "t": "2026-12-22T17:38:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:28:57Z",
+   "t": "2026-12-22T17:39:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:29:13Z",
+   "t": "2026-12-22T17:39:26Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26233,7 +26233,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T17:30:26Z",
+ "main_next_at": "2026-12-22T17:40:39Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
