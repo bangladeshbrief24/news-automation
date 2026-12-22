@@ -20446,7 +20446,7 @@
     }
    ],
    "created": "2026-12-21T14:31:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20472,7 +20472,7 @@
     }
    ],
    "created": "2026-12-21T14:31:00Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20534,7 +20534,7 @@
     }
    ],
    "created": "2026-12-21T14:31:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20621,7 +20621,7 @@
     }
    ],
    "created": "2026-12-21T14:31:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20649,7 +20649,7 @@
     }
    ],
    "created": "2026-12-21T14:31:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20703,7 +20703,7 @@
     }
    ],
    "created": "2026-12-21T14:31:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20729,7 +20729,7 @@
     }
    ],
    "created": "2026-12-21T14:31:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20858,7 +20858,7 @@
     }
    ],
    "created": "2026-12-21T14:31:01Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20887,7 +20887,7 @@
     }
    ],
    "created": "2026-12-21T14:31:01Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25377,7 +25377,7 @@
    "event_ref": "5e3ce1aef1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T06:20:24Z",
+   "wave_at": "2026-12-22T06:30:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25993,12 +25993,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T01:35:26Z",
-   "story": "4c79358553",
-   "what": "মেইন পেজের পালা",
-   "why": "দোজখের আগুন যাঁদের জন্য হারাম: নবীজির শেখানো ৭ আমল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-22T01:35:31Z",
    "story": "4c79358553",
@@ -27492,67 +27486,73 @@
    "story": "bb698e77fb",
    "what": "মেইন পেজের পালা",
    "why": "অবরুদ্ধ গোপালগঞ্জ, অচলাবস্থায় জনজীবন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T06:30:25Z",
+   "story": "bb698e77fb",
+   "what": "মেইন পেজের পালা",
+   "why": "অবরুদ্ধ গোপালগঞ্জ, অচলাবস্থায় জনজীবন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T06:17:39Z",
+   "t": "2026-12-22T06:27:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:17:55Z",
+   "t": "2026-12-22T06:28:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:18:11Z",
+   "t": "2026-12-22T06:28:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:18:28Z",
+   "t": "2026-12-22T06:28:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:18:44Z",
+   "t": "2026-12-22T06:29:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:19:02Z",
+   "t": "2026-12-22T06:29:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:19:19Z",
+   "t": "2026-12-22T06:29:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:19:35Z",
+   "t": "2026-12-22T06:29:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:19:52Z",
+   "t": "2026-12-22T06:30:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:20:08Z",
+   "t": "2026-12-22T06:30:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:20:24Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-22T06:20:25Z",
+   "t": "2026-12-22T06:30:26Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:20:42Z",
+   "t": "2026-12-22T06:30:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:20:58Z",
+   "t": "2026-12-22T06:30:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T06:21:14Z",
+   "t": "2026-12-22T06:31:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-22T06:31:36Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27912,7 +27912,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T06:30:25Z",
+ "main_next_at": "2026-12-22T06:40:26Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
