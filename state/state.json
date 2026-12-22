@@ -18564,7 +18564,7 @@
     }
    ],
    "created": "2026-12-21T23:34:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20462,7 +20462,8 @@
    ],
    "held_at": "2026-12-22T13:29:18Z",
    "review_msg": 2307,
-   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "reminded": true
   },
   "e6cb80d930": {
    "id": "e6cb80d930",
@@ -21283,7 +21284,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T15:27:26Z",
+   "wave_at": "2026-12-22T15:37:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24738,12 +24739,6 @@
   {
    "t": "2026-12-22T05:38:34Z",
    "story": "ec4d26380e",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 80cf531a41, মিল 0.44): সূর্য ও পৃথিবীর মাঝখানে ঘটে যাওয়া বিস্ময়কর ঘটনার রহস্য উন্মোচন"
-  },
-  {
-   "t": "2026-12-22T05:38:34Z",
-   "story": "ec4d26380e",
    "what": "queued",
    "why": "সূর্য ও পৃথিবীর মাঝখানে ঘটে যাওয়া বিস্ময়কর ঘটনার রহস্য উন্মোচন | সূত্র 1 | স্কোর 4"
   },
@@ -26234,67 +26229,73 @@
    "story": "87e4dbde82",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T15:37:37Z",
+   "story": "87e4dbde82",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T15:24:31Z",
+   "t": "2026-12-22T15:34:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:24:47Z",
+   "t": "2026-12-22T15:34:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:25:02Z",
+   "t": "2026-12-22T15:35:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:25:18Z",
+   "t": "2026-12-22T15:35:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:25:34Z",
+   "t": "2026-12-22T15:35:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:25:51Z",
+   "t": "2026-12-22T15:36:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:26:07Z",
+   "t": "2026-12-22T15:36:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:26:22Z",
+   "t": "2026-12-22T15:36:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:26:38Z",
+   "t": "2026-12-22T15:36:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:26:54Z",
+   "t": "2026-12-22T15:37:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:27:10Z",
+   "t": "2026-12-22T15:37:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:27:26Z",
+   "t": "2026-12-22T15:37:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:27:31Z",
+   "t": "2026-12-22T15:37:43Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:27:48Z",
+   "t": "2026-12-22T15:37:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T15:28:04Z",
+   "t": "2026-12-22T15:38:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26653,7 +26654,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T15:37:31Z",
+ "main_next_at": "2026-12-22T15:47:43Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
