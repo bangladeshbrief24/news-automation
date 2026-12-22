@@ -17600,7 +17600,7 @@
     }
    ],
    "created": "2026-12-22T02:06:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23165,7 +23165,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T17:52:28Z",
+   "wave_at": "2026-12-22T18:02:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23830,95 +23830,95 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "posted": {
-    "total": 3,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 3
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "posted": {
-    "total": 3,
+    "total": 0,
     "regional": 0,
-    "national": 3,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "posted": {
-    "total": 3,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 3
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -24090,12 +24090,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T07:52:31Z",
-   "story": "87e4dbde82",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-22T08:02:46Z",
    "story": "87e4dbde82",
@@ -25589,67 +25583,73 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T18:02:34Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T17:55:48Z",
+   "t": "2026-12-22T18:05:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:56:04Z",
+   "t": "2026-12-22T18:06:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:56:20Z",
+   "t": "2026-12-22T18:06:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:56:36Z",
+   "t": "2026-12-22T18:06:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:56:52Z",
+   "t": "2026-12-22T18:06:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:57:08Z",
+   "t": "2026-12-22T18:07:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:57:24Z",
+   "t": "2026-12-22T18:07:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:57:40Z",
+   "t": "2026-12-22T18:07:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:57:56Z",
+   "t": "2026-12-22T18:07:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:58:13Z",
+   "t": "2026-12-22T18:08:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:58:30Z",
+   "t": "2026-12-22T18:08:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:58:46Z",
+   "t": "2026-12-22T18:08:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:59:02Z",
+   "t": "2026-12-22T18:09:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:59:18Z",
+   "t": "2026-12-22T18:09:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T17:59:34Z",
+   "t": "2026-12-22T18:09:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26009,7 +26009,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T18:02:32Z",
+ "main_next_at": "2026-12-22T18:12:38Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
