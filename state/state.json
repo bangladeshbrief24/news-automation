@@ -7005,34 +7005,6 @@
   }
  },
  "stories": {
-  "7cfe913f80": {
-   "id": "7cfe913f80",
-   "event": "রাজধানীর সব থানার ওসিদের সতর্ক থাকার নির্দেশ",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/রাজধানীর-সব-থানার-ওসিদের-সতর্ক-থাকার-নির্দেশ",
-     "title": "রাজধানীর সব থানার ওসিদের সতর্ক থাকার নির্দেশ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f6041a6f-284b-4527-8aa2-3ada07e7da43-r7gxL3.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T22:55:50Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "c32a5410bc",
-   "event_link": "related"
-  },
   "9563a1796a": {
    "id": "9563a1796a",
    "event": "কৃষক পরিবারের সন্তান বিসিএস সড়ক ও জনপথ ক্যাডারে সুপারিশপ্রাপ্ত হওয়া",
@@ -22257,7 +22229,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T22:46:12Z",
+   "wave_at": "2026-12-22T22:56:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23487,12 +23459,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "877482e67a",
-   "what": "queued",
-   "why": "জনবল নিয়োগ দেবে সিম্ফনি, বেতন ছাড়াও আছে অন্যান্য সুবিধা | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-22T08:38:23Z",
    "story": "afc8518bcb",
@@ -24986,67 +24952,73 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T22:56:20Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T22:48:04Z",
+   "t": "2026-12-22T22:58:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:48:20Z",
+   "t": "2026-12-22T22:58:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:48:36Z",
+   "t": "2026-12-22T22:59:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:48:52Z",
+   "t": "2026-12-22T22:59:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:49:07Z",
+   "t": "2026-12-22T22:59:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:49:23Z",
+   "t": "2026-12-22T23:00:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:49:39Z",
+   "t": "2026-12-22T23:00:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:49:55Z",
+   "t": "2026-12-22T23:00:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:50:11Z",
+   "t": "2026-12-22T23:00:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:50:27Z",
+   "t": "2026-12-22T23:01:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:50:43Z",
+   "t": "2026-12-22T23:01:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:50:59Z",
+   "t": "2026-12-22T23:01:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:51:14Z",
+   "t": "2026-12-22T23:01:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:51:30Z",
+   "t": "2026-12-22T23:02:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T22:51:46Z",
+   "t": "2026-12-22T23:02:26Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25406,7 +25378,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T22:56:13Z",
+ "main_next_at": "2026-12-22T23:06:21Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
