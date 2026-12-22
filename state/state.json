@@ -22063,7 +22063,8 @@
    "posted_pages": [
     "main",
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_245.html",
    "n_sources": 1,
@@ -22125,7 +22126,8 @@
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153784075085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122133330386692424",
-    "dhaka": "https://www.facebook.com/122140110062772872/posts/122142094886772872"
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122142094886772872",
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152545326737459"
    },
    "ig": {
     "main": "ok"
@@ -25019,7 +25021,7 @@
    "day": "2026-12-22",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-22T01:40:40Z"
+   "cool_until": "2026-12-22T01:49:51Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -25053,8 +25055,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-22",
-   "req": 13,
-   "tok": 17641,
+   "req": 14,
+   "tok": 18999,
    "cool_until": null
   },
   "cohere-command": {
@@ -25065,7 +25067,7 @@
   }
  },
  "last_scan": "2026-12-22T01:36:13Z",
- "last_global_post": "2026-12-22T01:37:32Z",
+ "last_global_post": "2026-12-22T01:45:05Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -25150,18 +25152,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-21T16:31:23Z",
-   "story": "2523cbb430",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6c98180253, মিল 0.45): রাষ্ট্রায়ত্ত ব্যাংক ও আর্থিক প্রতিষ্ঠানের ৭০ কর্মকর্তার জিএম পদে পদোন্নতি"
-  },
-  {
-   "t": "2026-12-21T16:31:23Z",
-   "story": "2523cbb430",
-   "what": "queued",
-   "why": "রাষ্ট্রায়ত্ত ব্যাংক ও আর্থিক প্রতিষ্ঠানের ৭০ কর্মকর্তার জিএম পদে পদোন্নতি | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-21T16:31:23Z",
    "story": "6601bfe2ef",
@@ -26649,6 +26639,18 @@
    "story": "35fd507841",
    "what": "পোস্ট",
    "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_245.html"
+  },
+  {
+   "t": "2026-12-22T01:44:53Z",
+   "story": "35fd507841",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-22T01:45:04Z",
+   "story": "35fd507841",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_245.html"
   }
  ],
  "errors": [
@@ -26920,7 +26922,8 @@
    "বকশীগঞ্জে মাদ্রাসা পরিচালকের ওপর ধর্ষণচেষ্টা করা",
    "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই",
    "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে দুর্বৃত্তের অগ্নিসংযোগ",
-   "উরুমকিতে মার্স সংক্রমণে একের মৃত্যু, তিন রোগে শনাক্ত"
+   "উরুমকিতে মার্স সংক্রমণে একের মৃত্যু, তিন রোগে শনাক্ত",
+   "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ"
   ],
   "sylhet": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -27074,10 +27077,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_245.html",
    "pending": [
     {
-     "page": "rajshahi",
-     "kind": "national"
-    },
-    {
      "page": "sylhet",
      "kind": "national"
     },
@@ -27096,17 +27095,18 @@
    ],
    "done": [
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-22T00:34:05Z",
-   "last_at": "2026-12-22T01:37:32Z",
+   "last_at": "2026-12-22T01:45:05Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-22T01:44:42Z",
+ "regional_next_at": "2026-12-22T01:52:33Z",
  "regional_stats": {
   "done": 78,
   "failed": 1,
