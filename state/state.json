@@ -20192,7 +20192,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_650.html",
    "n_sources": 1,
@@ -20245,7 +20246,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797905636/bb24/card-1797905636.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122153789259085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122133335432692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133335432692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122139714326883930"
    },
    "ig": {
     "main": "ok"
@@ -23745,7 +23747,8 @@
    },
    "held_at": "2026-12-22T00:29:21Z",
    "review_msg": 2225,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামটি সংবাদের স্বাভাবিক শেষ‑পদ (যেমন নিহত, মৃত্যু, দগ্ধ ইত্যাদি) ব্যবহার করে না; এটি ‘বৈঠক’ নামে একটি নামবাচক শব্দে শেষ হয়েছে, যা শিরোনাম‑নীতিমালার লঙ্ঘন।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামটি সংবাদের স্বাভাবিক শেষ‑পদ (যেমন নিহত, মৃত্যু, দগ্ধ ইত্যাদি) ব্যবহার করে না; এটি ‘বৈঠক’ নামে একটি নামবাচক শব্দে শেষ হয়েছে, যা শিরোনাম‑নীতিমালার লঙ্ঘন।",
+   "reminded": true
   },
   "e5e903db57": {
    "id": "e5e903db57",
@@ -24932,7 +24935,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-22T02:27:09Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "f41ebf8cd2": {
    "id": "f41ebf8cd2",
@@ -25473,8 +25482,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-22",
-   "req": 2,
-   "tok": 7563,
+   "req": 3,
+   "tok": 11828,
    "cool_until": null
   },
   "groq-qwen": {
@@ -25487,7 +25496,7 @@
    "day": "2026-12-22",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-22T02:30:26Z"
+   "cool_until": "2026-12-22T02:39:43Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -25497,8 +25506,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-22",
-   "req": 101,
-   "tok": 248052,
+   "req": 102,
+   "tok": 251086,
    "cool_until": "2026-12-22T01:52:38Z"
   },
   "cloudflare-gptoss-120b": {
@@ -25521,8 +25530,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-22",
-   "req": 21,
-   "tok": 28440,
+   "req": 22,
+   "tok": 29796,
    "cool_until": null
   },
   "cohere-command": {
@@ -25533,7 +25542,7 @@
   }
  },
  "last_scan": "2026-12-22T02:06:28Z",
- "last_global_post": "2026-12-22T02:25:49Z",
+ "last_global_post": "2026-12-22T02:35:01Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -25618,30 +25627,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-21T19:31:58Z",
-   "story": "8b44d8137b",
-   "what": "queued",
-   "why": "স্নায়ুরোগ চিকিৎসায় বাংলাদেশের অগ্রগতির প্রতীক এসএনবি | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-21T19:40:13Z",
-   "story": "f2ff66eb23",
-   "what": "মেইন পেজের পালা",
-   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-21T19:50:20Z",
-   "story": "f2ff66eb23",
-   "what": "মেইন পেজের পালা",
-   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-21T20:00:36Z",
-   "story": "f2ff66eb23",
-   "what": "মেইন পেজের পালা",
-   "why": "নিখোঁজ বিএনপি নেতার লাশ মিলল নদীতে, দড়ি দিয়ে খুঁটিতে বেঁধে পুঁতে রাখা হয় ডুবোচরে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-21T20:03:55Z",
    "story": "819cbd3cce",
@@ -27117,13 +27102,33 @@
    "story": "829b0685c3",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_650.html"
+  },
+  {
+   "t": "2026-12-22T02:27:09Z",
+   "story": "3ae07ad99d",
+   "what": "মেইন পেজের পালা",
+   "why": "পটুয়াখালী লঞ্চঘাটে সড়ক বন্ধ ও উপচেপড়া ভিড় → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T02:27:22Z",
+   "story": "3ae07ad99d",
+   "what": "সম্পাদক আপত্তি",
+   "why": "Draft contains information not present in the source (e.g., ‘বয়সভিত্তিক’ instead of ‘বয়স্ক’, ‘রোটেশন পদ্ধতিতে দৈনিক মাত্র একটি লঞ্চ চলাচল করছে’), mismatches in key details (missing ‘আওয়ামী লীগ’), and the title does not follow the prescribed structure of ‘স্থান + কে/কী + ঘটনা + ফলাফল’."
+  },
+  {
+   "t": "2026-12-22T02:34:49Z",
+   "story": "829b0685c3",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-22T02:35:00Z",
+   "story": "829b0685c3",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_650.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-21T23:57:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-21T23:57:17Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27179,6 +27184,10 @@
   {
    "t": "2026-12-22T01:48:47Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-22T02:27:22Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -27216,7 +27225,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-21T23:05:24Z",
+  "llm": "2026-12-22T02:27:22Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -27461,7 +27470,6 @@
    "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ"
   ],
   "bangladeshbrief": [
-   "শেরেবাংলা নগরে ববি হাজ্জাজের ঐক্যবদ্ধ থাকার আহ্বান",
    "যশোরে থার্মাল ড্রোন মোতায়েনের মাধ্যমে বর্ডার গার্ড সর্বোচ্চ সতর্কতা জারি",
    "গোবিন্দগঞ্জে সমাবেশে ফ্যামিলি কার্ড দেওয়ার কথা বললেন তারেক রহমান",
    "স্পেনে সেল্তা ভিগোকে হারিয়ে বার্সেলোনার চার গোল জয়",
@@ -27520,7 +27528,8 @@
    "সিলেটে শাহজালাল মাজারের দানবাক্সে মিলল ১ কোটি ৫ লাখ টাকা",
    "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে দুর্বৃত্তের অগ্নিসংযোগ",
    "উরুমকিতে মার্স সংক্রমণে একের মৃত্যু, তিন রোগে শনাক্ত",
-   "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ"
+   "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ",
+   "লেবাননে বন্দর বিস্ফোরণের ঘটনায় চার জ্যেষ্ঠ কর্মকর্তা গ্রেপ্তার"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -27537,7 +27546,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T02:26:56Z",
+ "main_next_at": "2026-12-22T02:37:22Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [
   {
@@ -27545,24 +27554,20 @@
    "sid": "829b0685c3",
    "headline": "লেবাননে বন্দর বিস্ফোরণের ঘটনায় চার জ্যেষ্ঠ কর্মকর্তা গ্রেপ্তার",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_650.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-22T02:14:22Z",
-   "last_at": "2026-12-22T02:25:49Z",
+   "last_at": "2026-12-22T02:35:01Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-22T02:34:41Z",
+ "regional_next_at": "2026-12-22T02:42:21Z",
  "regional_stats": {
   "done": 79,
   "failed": 1,
