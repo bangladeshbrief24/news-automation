@@ -20791,7 +20791,7 @@
     }
    ],
    "created": "2026-12-21T15:31:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20817,7 +20817,7 @@
     }
    ],
    "created": "2026-12-21T15:31:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20845,7 +20845,7 @@
     }
    ],
    "created": "2026-12-21T15:31:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20871,7 +20871,7 @@
     }
    ],
    "created": "2026-12-21T15:31:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20897,7 +20897,7 @@
     }
    ],
    "created": "2026-12-21T15:31:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20923,7 +20923,7 @@
     }
    ],
    "created": "2026-12-21T15:31:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25637,7 +25637,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-22T07:22:00Z",
+   "wave_at": "2026-12-22T07:32:09Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26019,12 +26019,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T01:36:35Z",
-   "story": "ceae5748e9",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 80ed03489d, মিল 0.53): দেশে আজ নির্ধারিত স্বর্ণের নতুন দাম প্রকাশ"
-  },
   {
    "t": "2026-12-22T01:36:35Z",
    "story": "ceae5748e9",
@@ -27518,67 +27512,73 @@
    "story": "87e4dbde82",
    "what": "মেইন পেজের পালা",
    "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-22T07:32:09Z",
+   "story": "87e4dbde82",
+   "what": "মেইন পেজের পালা",
+   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T07:18:27Z",
+   "t": "2026-12-22T07:28:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:18:44Z",
+   "t": "2026-12-22T07:28:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:19:00Z",
+   "t": "2026-12-22T07:29:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:19:16Z",
+   "t": "2026-12-22T07:29:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:19:33Z",
+   "t": "2026-12-22T07:29:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:19:49Z",
+   "t": "2026-12-22T07:29:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:20:06Z",
+   "t": "2026-12-22T07:30:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:20:22Z",
+   "t": "2026-12-22T07:30:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:20:38Z",
-   "m": "review-draft: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
-  },
-  {
-   "t": "2026-12-22T07:20:55Z",
+   "t": "2026-12-22T07:30:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:21:11Z",
+   "t": "2026-12-22T07:31:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:21:27Z",
+   "t": "2026-12-22T07:31:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:21:44Z",
+   "t": "2026-12-22T07:31:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:22:00Z",
+   "t": "2026-12-22T07:31:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T07:22:01Z",
+   "t": "2026-12-22T07:32:09Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-22T07:32:10Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27938,7 +27938,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T07:32:01Z",
+ "main_next_at": "2026-12-22T07:42:10Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
