@@ -18598,7 +18598,7 @@
     }
    ],
    "created": "2026-12-22T05:07:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18626,7 +18626,7 @@
     }
    ],
    "created": "2026-12-22T05:07:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18654,7 +18654,7 @@
     }
    ],
    "created": "2026-12-22T05:07:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18682,7 +18682,7 @@
     }
    ],
    "created": "2026-12-22T05:07:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18710,7 +18710,7 @@
     }
    ],
    "created": "2026-12-22T05:07:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18736,7 +18736,7 @@
     }
    ],
    "created": "2026-12-22T05:07:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22455,7 +22455,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T20:54:42Z",
+   "wave_at": "2026-12-22T21:04:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23576,12 +23576,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "d94c5c7df0",
-   "what": "queued",
-   "why": "সাইবার হামলা ঠেকাতে ১০ দিনের মধ্যে পরিকল্পনা তৈরির উদ্যোগ | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-22T08:38:23Z",
    "story": "5815e00d82",
@@ -25075,67 +25069,73 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T21:04:45Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T20:58:05Z",
+   "t": "2026-12-22T21:07:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:58:21Z",
+   "t": "2026-12-22T21:07:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:58:37Z",
+   "t": "2026-12-22T21:07:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:58:53Z",
+   "t": "2026-12-22T21:07:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:59:09Z",
+   "t": "2026-12-22T21:08:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:59:25Z",
+   "t": "2026-12-22T21:08:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:59:41Z",
+   "t": "2026-12-22T21:08:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T20:59:57Z",
+   "t": "2026-12-22T21:09:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:00:13Z",
+   "t": "2026-12-22T21:09:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:00:29Z",
+   "t": "2026-12-22T21:09:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:00:45Z",
+   "t": "2026-12-22T21:09:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:01:00Z",
+   "t": "2026-12-22T21:10:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:01:16Z",
+   "t": "2026-12-22T21:10:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:01:32Z",
+   "t": "2026-12-22T21:10:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:01:48Z",
+   "t": "2026-12-22T21:10:51Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25495,7 +25495,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T21:04:43Z",
+ "main_next_at": "2026-12-22T21:14:45Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
