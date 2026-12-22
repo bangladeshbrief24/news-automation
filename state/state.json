@@ -7002,33 +7002,6 @@
   }
  },
  "stories": {
-  "8d85e82018": {
-   "id": "8d85e82018",
-   "event": "ফ্যাসিস্ট হাসিনার সন্ত্রাসী বাহিনীর বিরুদ্ধে বিবেকবান মানুষদের রুখে দাঁড়াতে হবে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/opinion/66703",
-     "title": "ফ্যাসিস্ট হাসিনার সন্ত্রাসী বাহিনীর বিরুদ্ধে বিবেকবান মানুষদের রুখে দাঁড়াতে হবে",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-20T21:24:41Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
   "9227c23b5e": {
    "id": "9227c23b5e",
    "event": "বিএফডিসির বাসে আগুন",
@@ -22458,7 +22431,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-22T21:14:52Z",
+   "wave_at": "2026-12-22T21:24:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23607,12 +23580,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T08:38:23Z",
-   "story": "9440dffda6",
-   "what": "queued",
-   "why": "অভিনেতা ইমরানের মতো বিদেশিরা আর ভারতে বিক্ষোভ করতে পারবেন না | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-22T08:38:23Z",
    "story": "6f80bce654",
@@ -25106,67 +25073,73 @@
    "story": "8aac3552e1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
+  },
+  {
+   "t": "2026-12-22T21:24:58Z",
+   "story": "8aac3552e1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-22T21:17:47Z",
+   "t": "2026-12-22T21:27:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:18:03Z",
+   "t": "2026-12-22T21:28:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:18:19Z",
+   "t": "2026-12-22T21:28:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:18:35Z",
+   "t": "2026-12-22T21:28:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:18:51Z",
+   "t": "2026-12-22T21:28:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:19:07Z",
+   "t": "2026-12-22T21:29:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:19:22Z",
+   "t": "2026-12-22T21:29:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:19:38Z",
+   "t": "2026-12-22T21:29:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:19:54Z",
+   "t": "2026-12-22T21:30:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:20:10Z",
+   "t": "2026-12-22T21:30:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:20:26Z",
+   "t": "2026-12-22T21:30:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:20:42Z",
+   "t": "2026-12-22T21:30:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:20:58Z",
+   "t": "2026-12-22T21:31:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:21:13Z",
+   "t": "2026-12-22T21:31:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-22T21:21:29Z",
+   "t": "2026-12-22T21:31:36Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25526,7 +25499,7 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
   ]
  },
- "main_next_at": "2026-12-22T21:24:53Z",
+ "main_next_at": "2026-12-22T21:34:59Z",
  "main_last_at": "2026-12-22T02:14:22Z",
  "regional": [],
  "regional_next_at": "2026-12-22T02:42:21Z",
