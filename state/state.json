@@ -3916,7 +3916,8 @@
   "https://www.dhakapost.com/country/507596": "2026-12-23T21:23:59Z",
   "https://www.dhakapost.com/country/507597": "2026-12-23T22:21:41Z",
   "https://timestodaybd.com/details/চিরিরবন্দরে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-ও-যুবলীগের-দুই-নেতা-আটক": "2026-12-23T23:22:26Z",
-  "https://timestodaybd.com/details/আজ-দেশজুড়ে-বই-বিতরণ-উৎসব-উদ্বোধন-করবেন-প্রধানমন্ত্রী": "2026-12-23T23:22:26Z"
+  "https://timestodaybd.com/details/আজ-দেশজুড়ে-বই-বিতরণ-উৎসব-উদ্বোধন-করবেন-প্রধানমন্ত্রী": "2026-12-23T23:22:26Z",
+  "https://timestodaybd.com/details/সংবিধান-অনুযায়ী-প্রাণভিক্ষারও-সুযোগ-নেই-শেখ-হাসিনার-আইনমন্ত্রী": "2026-12-23T23:54:59Z"
  },
  "candidates": {
   "a3239e5889": {
@@ -7702,6 +7703,17 @@
    "kind": "news",
    "image": null,
    "added": "2026-12-23T22:21:41Z"
+  },
+  "2159be00aa": {
+   "id": "2159be00aa",
+   "url": "https://timestodaybd.com/details/সংবিধান-অনুযায়ী-প্রাণভিক্ষারও-সুযোগ-নেই-শেখ-হাসিনার-আইনমন্ত্রী",
+   "title": "সংবিধান অনুযায়ী প্রাণভিক্ষারও সুযোগ নেই শেখ হাসিনার: আইনমন্ত্রী",
+   "source": "timestoday",
+   "source_name": "টাইমস টুডে",
+   "hint_region": null,
+   "kind": "news",
+   "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4771250a-1199-4d23-8682-71b0168d3677-y4t28D.webp",
+   "added": "2026-12-23T23:54:59Z"
   }
  },
  "stories": {
@@ -19601,7 +19613,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T23:44:33Z",
+   "wave_at": "2026-12-23T23:56:32Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23071,8 +23083,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-23",
-   "req": 13,
-   "tok": 153774,
+   "req": 14,
+   "tok": 164314,
    "cool_until": "2026-12-23T07:55:35Z"
   },
   "gemini-vision": {
@@ -23088,7 +23100,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T23:21:48Z",
+ "last_scan": "2026-12-23T23:51:57Z",
  "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
@@ -23174,12 +23186,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T10:48:51Z",
-   "story": "a05fcbe643",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 73ad8e384a, মিল 0.50): শেখ হাসিনার ফেরার আলোচনা ও সংশ্লিষ্ট রাজনৈতিক মন্তব্য"
-  },
   {
    "t": "2026-12-23T10:48:51Z",
    "story": "a05fcbe643",
@@ -24673,68 +24679,74 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T23:56:32Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T23:43:30Z",
+   "t": "2026-12-23T23:48:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:43:45Z",
+   "t": "2026-12-23T23:48:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:44:01Z",
+   "t": "2026-12-23T23:49:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:44:17Z",
+   "t": "2026-12-23T23:49:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:44:33Z",
+   "t": "2026-12-23T23:49:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:44:34Z",
+   "t": "2026-12-23T23:49:51Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:50:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:50:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:50:38Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:50:54Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:51:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:51:25Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:51:41Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:51:57Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:56:59Z",
    "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:44:50Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:45:05Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:45:21Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:45:37Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:45:53Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:46:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:46:24Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:46:40Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:46:56Z",
-   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25094,7 +25106,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T23:54:34Z",
+ "main_next_at": "2026-12-24T00:06:59Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
