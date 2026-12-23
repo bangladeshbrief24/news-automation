@@ -21125,7 +21125,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T17:43:18Z",
+   "wave_at": "2026-12-23T17:53:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23927,12 +23927,6 @@
  "decisions": [
   {
    "t": "2026-12-23T08:48:21Z",
-   "story": "7813a747ec",
-   "what": "queued",
-   "why": "খুলনায় চাঁদাবাজ ও সন্ত্রাসীদের বিরুদ্ধে কঠোর ব্যবস্থা চান গোলাম পরওয়ার | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-23T08:48:21Z",
    "story": "4dfeffb0e3",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা ceb4964748, মিল 0.58): কুয়াশা বাড়লেও শীত বাড়বে, নাকি কমবে?"
@@ -25424,67 +25418,73 @@
    "story": "df0086ea84",
    "what": "needs_review",
    "why": "ভাড়া বাসা থেকে নারীর গলাকাটা লাশ উদ্ধার | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-23T17:53:28Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T17:47:03Z",
+   "t": "2026-12-23T17:57:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:47:19Z",
+   "t": "2026-12-23T17:57:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:47:35Z",
+   "t": "2026-12-23T17:58:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:47:51Z",
+   "t": "2026-12-23T17:58:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:48:07Z",
+   "t": "2026-12-23T17:58:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:48:22Z",
+   "t": "2026-12-23T17:58:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:48:38Z",
+   "t": "2026-12-23T17:59:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:48:54Z",
+   "t": "2026-12-23T17:59:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:49:10Z",
+   "t": "2026-12-23T17:59:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:49:26Z",
+   "t": "2026-12-23T17:59:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:49:42Z",
+   "t": "2026-12-23T18:00:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:49:58Z",
+   "t": "2026-12-23T18:00:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:50:31Z",
+   "t": "2026-12-23T18:00:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:50:47Z",
+   "t": "2026-12-23T18:00:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:51:03Z",
+   "t": "2026-12-23T18:01:11Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25846,7 +25846,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T17:53:21Z",
+ "main_next_at": "2026-12-23T18:03:31Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
