@@ -3321,7 +3321,16 @@
   "https://www.prothomalo.com/bangladesh/maz1hlf0p3": "2026-12-23T02:15:58Z",
   "https://www.dhakapost.com/economy/507319": "2026-12-23T02:16:07Z",
   "https://www.dhakapost.com/national/507316": "2026-12-23T02:16:07Z",
-  "https://timestodaybd.com/details/আজ-যে-দামে-বিক্রি-হচ্ছে-স্বর্ণ-20": "2026-12-23T02:16:08Z"
+  "https://timestodaybd.com/details/আজ-যে-দামে-বিক্রি-হচ্ছে-স্বর্ণ-20": "2026-12-23T02:16:08Z",
+  "https://khulnagazette.com/international/509590/": "2026-12-23T02:46:07Z",
+  "https://www.prothomalo.com/bangladesh/district/t2e5aa03bi": "2026-12-23T02:46:09Z",
+  "https://www.prothomalo.com/business/world-business/xj3pgfc795": "2026-12-23T02:46:09Z",
+  "https://www.prothomalo.com/onnoalo/treatise/r5g9bledzi": "2026-12-23T02:46:09Z",
+  "https://bangla.thedailystar.net/news/bangladesh/agriculture/news-3992516": "2026-12-23T02:46:12Z",
+  "https://www.dhakapost.com/national/507325": "2026-12-23T02:46:17Z",
+  "https://timestodaybd.com/details/রূপপুরের-প্রথম-ইউনিটে-ট্রায়াল-অপারেশনের-প্রস্তুতি-বায়েরার-কাছে-অনুমোদনের-আবেদন": "2026-12-23T02:46:18Z",
+  "https://timestodaybd.com/details/বাংলাদেশ-নিউজিল্যান্ড-ম্যাচসহ-আজ-টিভিতে-খেলার-ব্যস্ত-সূচি": "2026-12-23T02:46:18Z",
+  "https://timestodaybd.com/details/আজ-টানা-১৬-ঘণ্টা-গ্যাস-থাকবে-না-যেসব-এলাকায়-2": "2026-12-23T02:46:18Z"
  },
  "candidates": {
   "144cd18e58": {
@@ -24766,7 +24775,7 @@
    "event_ref": "9f2790277b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T02:36:39Z",
+   "wave_at": "2026-12-23T02:46:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24793,6 +24802,164 @@
     }
    ],
    "created": "2026-12-23T02:16:14Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "89c2895a6f": {
+   "id": "89c2895a6f",
+   "event": "ইরান নিয়ে পরিকল্পনা নেই",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/international/509590/",
+     "title": "ইরান নিয়ে এই মুহূর্তে কোনো পরিকল্পনা নেই, আইজেনকোটকে ট্রাম্প",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T02:46:24Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "fe97077af5",
+   "event_link": "related"
+  },
+  "c113de7d2a": {
+   "id": "c113de7d2a",
+   "event": "স্বামীর মৃত্যু, ক্যানসার",
+   "region": "জাতীয়",
+   "category": "স্বাস্থ্য",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/t2e5aa03bi",
+     "title": "স্বামীর মৃত্যু, ক্যানসার—কোনো বাধাই দমাতে পারেনি কানিজকে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/408i1eo5/tangail-1.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T02:46:24Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "d472761cf6": {
+   "id": "d472761cf6",
+   "event": "বেতনের ক্রয়ক্ষমতায় ঢাকার চেয়ে এগিয়ে চট্টগ্রাম, কলকাতা, দিল্লি",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/business/world-business/xj3pgfc795",
+     "title": "বেতনের ক্রয়ক্ষমতায় ঢাকার চেয়ে এগিয়ে চট্টগ্রাম, কলকাতা, দিল্লি, কার অবস্থান কত",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/bcaktzym/WhatsApp-Image-2026-12-22-at-7.21.06-PM.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T02:46:24Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "ee2c259e3b": {
+   "id": "ee2c259e3b",
+   "event": "নজরুল ইসলাম ও মহাত্মা গান্ধী",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/onnoalo/treatise/r5g9bledzi",
+     "title": "নজরুল ইসলাম ও মহাত্মা গান্ধী",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/okoxwsn7/WhatsApp-Image-2026-12-23-at-1.16.49-AM.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T02:46:24Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "162ab7ddf7": {
+   "id": "162ab7ddf7",
+   "event": "অসময়ের বৃষ্টিতে ৯ জেলায় ক্ষতিগ্রস্ত ৫০ হাজার কৃষক",
+   "region": "জাতীয়",
+   "category": "আঞ্চলিক",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/agriculture/news-3992516",
+     "title": "অসময়ের বৃষ্টিতে ৯ জেলায় ক্ষতিগ্রস্ত ৫০ হাজার কৃষক",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T02:46:24Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "4448fe2972": {
+   "id": "4448fe2972",
+   "event": "রূপপুরের প্রথম ইউনিটে ট্রায়াল অপারেশনের প্রস্তুতি, বায়েরার কাছে অনুমোদনের আবেদন",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/রূপপুরের-প্রথম-ইউনিটে-ট্রায়াল-অপারেশনের-প্রস্তুতি-বায়েরার-কাছে-অনুমোদনের-আবেদন",
+     "title": "রূপপুরের প্রথম ইউনিটে ট্রায়াল অপারেশনের প্রস্তুতি, বায়েরার কাছে অনুমোদনের আবেদন",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/edccc4a0-33ab-4586-b9e8-62818697cd0c-qLfQ7L.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T02:46:24Z",
    "status": "queued",
    "posted_pages": [],
    "blog": null,
@@ -24915,8 +25082,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-23",
-   "req": 3,
-   "tok": 12385,
+   "req": 4,
+   "tok": 16208,
    "cool_until": null
   },
   "groq-qwen": {
@@ -24974,7 +25141,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T02:15:55Z",
+ "last_scan": "2026-12-23T02:46:04Z",
  "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
@@ -25060,54 +25227,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T17:52:28Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T18:02:34Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T18:12:38Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T18:22:52Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T18:33:07Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T18:43:13Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T18:53:24Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T19:03:34Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
   {
    "t": "2026-12-22T19:12:02Z",
    "story": "7acdb47628",
@@ -26559,13 +26678,57 @@
    "story": "ffe29c06c4",
    "what": "মেইন পেজের পালা",
    "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-23T02:46:24Z",
+   "story": "89c2895a6f",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা fe97077af5, মিল 0.50): ইরান নিয়ে পরিকল্পনা নেই"
+  },
+  {
+   "t": "2026-12-23T02:46:24Z",
+   "story": "89c2895a6f",
+   "what": "queued",
+   "why": "ইরান নিয়ে পরিকল্পনা নেই | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-23T02:46:24Z",
+   "story": "c113de7d2a",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা b5005ff605, মিল 0.62): স্বামীর মৃত্যু, ক্যানসার"
+  },
+  {
+   "t": "2026-12-23T02:46:24Z",
+   "story": "d472761cf6",
+   "what": "queued",
+   "why": "বেতনের ক্রয়ক্ষমতায় ঢাকার চেয়ে এগিয়ে চট্টগ্রাম, কলকাতা, দিল্লি | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-23T02:46:24Z",
+   "story": "ee2c259e3b",
+   "what": "queued",
+   "why": "নজরুল ইসলাম ও মহাত্মা গান্ধী | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-23T02:46:24Z",
+   "story": "162ab7ddf7",
+   "what": "queued",
+   "why": "অসময়ের বৃষ্টিতে ৯ জেলায় ক্ষতিগ্রস্ত ৫০ হাজার কৃষক | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-23T02:46:24Z",
+   "story": "4448fe2972",
+   "what": "queued",
+   "why": "রূপপুরের প্রথম ইউনিটে ট্রায়াল অপারেশনের প্রস্তুতি, বায়েরার কাছে অনুমোদনের আবেদন | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-23T02:46:40Z",
+   "story": "ffe29c06c4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-22T23:57:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-22T23:57:16Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26620,6 +26783,10 @@
   },
   {
    "t": "2026-12-23T02:36:39Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T02:46:40Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26981,7 +27148,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T02:46:39Z",
+ "main_next_at": "2026-12-23T02:56:40Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
@@ -31002,7 +31169,8 @@
    "category": "খেলাধুলা",
    "created": "2026-12-21T02:28:01Z",
    "urls": [
-    "https://timestodaybd.com/details/বাংলাদেশ–নিউজিল্যান্ড-ম্যাচসহ-আজ-টিভিতে-যত-খেলা"
+    "https://timestodaybd.com/details/বাংলাদেশ–নিউজিল্যান্ড-ম্যাচসহ-আজ-টিভিতে-যত-খেলা",
+    "https://timestodaybd.com/details/বাংলাদেশ-নিউজিল্যান্ড-ম্যাচসহ-আজ-টিভিতে-খেলার-ব্যস্ত-সূচি"
    ],
    "updates": [],
    "status": "seen"
@@ -31319,7 +31487,8 @@
    "category": "স্বাস্থ্য",
    "created": "2026-12-21T03:29:45Z",
    "urls": [
-    "https://timestodaybd.com/details/অস্থির-মনকে-শান্ত-রাখতে-নিয়মিত-ধ্যানের-প্রয়োজন"
+    "https://timestodaybd.com/details/অস্থির-মনকে-শান্ত-রাখতে-নিয়মিত-ধ্যানের-প্রয়োজন",
+    "https://www.prothomalo.com/bangladesh/district/t2e5aa03bi"
    ],
    "updates": [],
    "status": "seen"
@@ -31972,7 +32141,8 @@
    "urls": [
     "https://www.dhakapost.com/national/506820",
     "https://www.dhakapost.com/national/507054",
-    "https://timestodaybd.com/details/ঢাকার-বাতাস-আজ-‘খুবই-অস্বাস্থ্যকর’"
+    "https://timestodaybd.com/details/ঢাকার-বাতাস-আজ-‘খুবই-অস্বাস্থ্যকর’",
+    "https://www.dhakapost.com/national/507325"
    ],
    "updates": [],
    "status": "seen"
@@ -36243,7 +36413,8 @@
     "https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3992246",
     "https://timestodaybd.com/details/বুধবার-টানা-১৬-ঘণ্টা-গ্যাস-থাকবে-না-যেসব-এলাকায়",
     "https://timestodaybd.com/details/বুধবার-২-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়",
-    "https://timestodaybd.com/details/আজ-২-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়"
+    "https://timestodaybd.com/details/আজ-২-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়",
+    "https://timestodaybd.com/details/আজ-টানা-১৬-ঘণ্টা-গ্যাস-থাকবে-না-যেসব-এলাকায়-2"
    ],
    "updates": [],
    "status": "seen"
@@ -38810,6 +38981,98 @@
    "created": "2026-12-23T02:16:14Z",
    "urls": [
     "https://www.dhakapost.com/national/507316"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "89c2895a6f": {
+   "tokens": [
+    "ইর",
+    "কল",
+    "পন"
+   ],
+   "headline": "ইরান নিয়ে পরিকল্পনা নেই",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-23T02:46:24Z",
+   "urls": [
+    "https://khulnagazette.com/international/509590/"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d472761cf6": {
+   "tokens": [
+    "এগ",
+    "কলক",
+    "চট",
+    "টগ",
+    "তন",
+    "রয়ক",
+    "ষমত"
+   ],
+   "headline": "বেতনের ক্রয়ক্ষমতায় ঢাকার চেয়ে এগিয়ে চট্টগ্রাম, কলকাতা, দিল্লি",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-23T02:46:24Z",
+   "urls": [
+    "https://www.prothomalo.com/business/world-business/xj3pgfc795"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "ee2c259e3b": {
+   "tokens": [
+    "ইসল",
+    "নজ",
+    "মহ"
+   ],
+   "headline": "নজরুল ইসলাম ও মহাত্মা গান্ধী",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-23T02:46:24Z",
+   "urls": [
+    "https://www.prothomalo.com/onnoalo/treatise/r5g9bledzi"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "162ab7ddf7": {
+   "tokens": [
+    "50",
+    "অসময",
+    "রস",
+    "ষক",
+    "ষত"
+   ],
+   "headline": "অসময়ের বৃষ্টিতে ৯ জেলায় ক্ষতিগ্রস্ত ৫০ হাজার কৃষক",
+   "region": "জাতীয়",
+   "category": "আঞ্চলিক",
+   "created": "2026-12-23T02:46:24Z",
+   "urls": [
+    "https://bangla.thedailystar.net/news/bangladesh/agriculture/news-3992516"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "4448fe2972": {
+   "tokens": [
+    "অন",
+    "অপ",
+    "আব",
+    "ইউন",
+    "দন",
+    "পপ",
+    "রথম",
+    "রস",
+    "শন"
+   ],
+   "headline": "রূপপুরের প্রথম ইউনিটে ট্রায়াল অপারেশনের প্রস্তুতি, বায়েরার কাছে অনুমোদনের আবেদন",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-23T02:46:24Z",
+   "urls": [
+    "https://timestodaybd.com/details/রূপপুরের-প্রথম-ইউনিটে-ট্রায়াল-অপারেশনের-প্রস্তুতি-বায়েরার-কাছে-অনুমোদনের-আবেদন"
    ],
    "updates": [],
    "status": "seen"
