@@ -20183,7 +20183,7 @@
     }
    ],
    "created": "2026-12-22T15:40:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20211,7 +20211,7 @@
     }
    ],
    "created": "2026-12-22T15:40:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20237,7 +20237,7 @@
     }
    ],
    "created": "2026-12-22T15:40:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22384,7 +22384,7 @@
    "event_ref": "9f2790277b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T07:26:19Z",
+   "wave_at": "2026-12-23T07:36:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24349,12 +24349,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-23T01:33:30Z",
-   "story": "0bf986d5db",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং সূত্রের সঙ্গে হুবহু মেলে না।; খসড়ায় এমন কিছু তথ্য ও বাক্য যোগ করা হয়েছে যা মূল সূত্রে নেই (যেমন: পঞ্চম অনুচ্ছেদে 'বিশেষজ্ঞরা মনে করেন', সপ্তম অনুচ্ছেদে 'গবেষকদের মতে', দশম অনুচ্ছেদে 'দ্রুত আরাম দিতেও কার্যকর ভূমিকা পালন করে', একাদশ অনুচ্ছেদে 'নিখুঁত "
-  },
-  {
    "t": "2026-12-23T01:33:35Z",
    "story": "0bf986d5db",
    "what": "সম্পাদক আপত্তি",
@@ -25847,67 +25841,73 @@
    "story": "ffe29c06c4",
    "what": "মেইন পেজের পালা",
    "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-23T07:36:27Z",
+   "story": "ffe29c06c4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T07:31:37Z",
+   "t": "2026-12-23T07:41:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:31:53Z",
+   "t": "2026-12-23T07:42:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:32:09Z",
+   "t": "2026-12-23T07:42:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:32:24Z",
+   "t": "2026-12-23T07:42:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:32:40Z",
+   "t": "2026-12-23T07:42:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:32:56Z",
+   "t": "2026-12-23T07:43:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:33:12Z",
+   "t": "2026-12-23T07:43:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:33:28Z",
+   "t": "2026-12-23T07:43:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:33:44Z",
+   "t": "2026-12-23T07:43:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:34:01Z",
+   "t": "2026-12-23T07:44:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:34:16Z",
+   "t": "2026-12-23T07:44:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:34:32Z",
+   "t": "2026-12-23T07:44:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:34:48Z",
+   "t": "2026-12-23T07:44:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:35:05Z",
+   "t": "2026-12-23T07:45:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:35:21Z",
+   "t": "2026-12-23T07:45:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26268,7 +26268,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T07:36:20Z",
+ "main_next_at": "2026-12-23T07:46:27Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
