@@ -18800,7 +18800,7 @@
     }
    ],
    "created": "2026-12-22T22:42:12Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22230,7 +22230,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T14:28:45Z",
+   "wave_at": "2026-12-23T14:39:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23061,12 +23061,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T03:34:39Z",
-   "story": "867c0f0e97",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-23T03:37:21Z",
    "story": "ffe29c06c4",
@@ -24560,68 +24554,74 @@
    "story": "85a026209c",
    "what": "অনুমতির জন্য আটকানো",
    "why": "কড়া সম্পাদকের আপত্তি: শিরোনামে তারিখ নেই; শিরোনামে কী ঘটেছে তা স্পষ্ট নয়; শিরোনামে অবরোধকারীর পরিচয় নেই; শিরোনামে অবরোধের কারণ নেই; শিরোনামে ফলাফল নেই"
+  },
+  {
+   "t": "2026-12-23T14:39:29Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T14:14:21Z",
+   "t": "2026-12-23T14:38:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:14:37Z",
+   "t": "2026-12-23T14:38:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:14:53Z",
+   "t": "2026-12-23T14:39:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:15:09Z",
+   "t": "2026-12-23T14:39:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:15:25Z",
+   "t": "2026-12-23T14:39:55Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T14:40:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:15:40Z",
+   "t": "2026-12-23T14:40:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:15:56Z",
+   "t": "2026-12-23T14:40:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:16:12Z",
+   "t": "2026-12-23T14:40:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:18:24Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-23T14:41:13Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:19:26Z",
-   "m": "reviews: 'list' object has no attribute 'get'"
+   "t": "2026-12-23T14:41:29Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:25:16Z",
-   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+   "t": "2026-12-23T14:41:45Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:27:42Z",
-   "m": "reviews: 'list' object has no attribute 'get'"
+   "t": "2026-12-23T14:42:01Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:28:45Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-23T14:42:16Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T14:29:19Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
-  },
-  {
-   "t": "2026-12-23T14:32:17Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-23T14:42:32Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24982,7 +24982,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T14:39:19Z",
+ "main_next_at": "2026-12-23T14:49:55Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
