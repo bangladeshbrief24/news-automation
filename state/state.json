@@ -3384,7 +3384,16 @@
   "https://timestodaybd.com/details/ঋণ-করে-সৌদি-আরবে-পাঠানো-দুই-ছেলের-লাশের-অপেক্ষায়-মা-বাবা": "2026-12-23T04:17:31Z",
   "https://timestodaybd.com/details/অবশেষে-ম্যাচ-ফিক্সিংয়ের-দায়ে-১০-ফুটবলারকে-১০০-বছরের-নিষেধাজ্ঞা": "2026-12-23T04:17:31Z",
   "https://timestodaybd.com/details/গভীর-রাতে-সীমান্ত-দিয়ে-এলো-ভারতের-১২-প্রশিক্ষিত-ঘোড়া": "2026-12-23T04:17:31Z",
-  "https://www.npbnews.com/sports-news/football/66914": "2026-12-23T04:17:32Z"
+  "https://www.npbnews.com/sports-news/football/66914": "2026-12-23T04:17:32Z",
+  "https://khulnagazette.com/free-thinking/509612/": "2026-12-23T04:46:45Z",
+  "https://www.prothomalo.com/bangladesh/nreykc3soh": "2026-12-23T04:46:48Z",
+  "https://www.prothomalo.com/business/analysis/b0vwduymau": "2026-12-23T04:46:48Z",
+  "https://www.prothomalo.com/onnoalo/translation/jaxhvr547p": "2026-12-23T04:46:48Z",
+  "https://bangla.thedailystar.net/sports/cricket/news-3992541": "2026-12-23T04:46:49Z",
+  "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3992546": "2026-12-23T04:46:49Z",
+  "https://bangla.thedailystar.net/author/%E0%A6%AE%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%B2-%E0%A6%96%E0%A6%BE%E0%A6%A8": "2026-12-23T04:46:49Z",
+  "https://timestodaybd.com/details/লংকাবাংলা-ফাইন্যান্সে-চাকরির-সুযোগ-কর্মস্থল-ঢাকা": "2026-12-23T04:46:55Z",
+  "https://timestodaybd.com/details/ঢাকা-সিলেট-মহাসড়কে-বাস-ট্রাক-সংঘর্ষে-নিহত-২": "2026-12-23T04:46:55Z"
  },
  "candidates": {
   "144cd18e58": {
@@ -19292,7 +19301,7 @@
     }
    ],
    "created": "2026-12-22T10:38:57Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19622,7 +19631,7 @@
     }
    ],
    "created": "2026-12-22T10:38:57Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20198,7 +20207,7 @@
     }
    ],
    "created": "2026-12-22T11:09:08Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23802,7 +23811,7 @@
    "event_ref": "9f2790277b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T04:39:07Z",
+   "wave_at": "2026-12-23T04:49:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24456,6 +24465,166 @@
    "n_sources": 2,
    "event_ref": "96bdc08ad5",
    "event_link": "related"
+  },
+  "269ee58b52": {
+   "id": "269ee58b52",
+   "event": "শিক্ষা ব্যবস্থার সংকট",
+   "region": "খুলনা বিভাগ",
+   "category": "শিক্ষা",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/free-thinking/509612/",
+     "title": "কমছে শিক্ষার্থী বাড়ছে প্রতিষ্ঠান, শিক্ষাব্যবস্থার সংকট ভয়াবহ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T04:46:59Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "6fc531ee06": {
+   "id": "6fc531ee06",
+   "event": "সকালের খবর",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/nreykc3soh",
+     "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T04:46:59Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "d12a6f78be": {
+   "id": "d12a6f78be",
+   "event": "সাইবার নিরাপত্তা বিনিয়োগ",
+   "region": "জাতীয়",
+   "category": "প্রযুক্তি",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/business/analysis/b0vwduymau",
+     "title": "সাইবার নিরাপত্তার ব্যয়কে বিনিয়োগ ভাবতে হবে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/c0npqjch/mamun.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T04:46:59Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "18188511d9",
+   "event_link": "related"
+  },
+  "a998efe77c": {
+   "id": "a998efe77c",
+   "event": "বই পড়ার হ্রাস",
+   "region": "জাতীয়",
+   "category": "শিক্ষা",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/onnoalo/translation/jaxhvr547p",
+     "title": "বই পড়া কমছে, চিন্তার গভীরতাও কি হারাচ্ছে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/t05jlx1w/WhatsApp-Image-2026-12-23-at-1.14.31-AM-1.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T04:46:59Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "89127c3e93": {
+   "id": "89127c3e93",
+   "event": "নিউজিল্যান্ডে হোয়াইটওয়াশড বাংলাদেশ",
+   "region": "আন্তর্জাতিক",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/sports/cricket/news-3992541",
+     "title": "আরেকটি বাজে হার, নিউজিল্যান্ডের কাছে হোয়াইটওয়াশড বাংলাদেশ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T04:46:59Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "01a56731c7": {
+   "id": "01a56731c7",
+   "event": "লংকাবাংলা ফাইন্যান্সে চাকরির সুযোগ",
+   "region": "ঢাকা বিভাগ",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/লংকাবাংলা-ফাইন্যান্সে-চাকরির-সুযোগ-কর্মস্থল-ঢাকা",
+     "title": "লংকাবাংলা ফাইন্যান্সে চাকরির সুযোগ, কর্মস্থল ঢাকা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a1142933-82de-405d-9570-d666681fe327-dbIGMg.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T04:46:59Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "ab4547ad0a",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -24574,8 +24743,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-23",
-   "req": 7,
-   "tok": 31621,
+   "req": 8,
+   "tok": 35433,
    "cool_until": null
   },
   "groq-qwen": {
@@ -24633,7 +24802,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T04:16:31Z",
+ "last_scan": "2026-12-23T04:46:44Z",
  "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
@@ -24719,78 +24888,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T00:24:55Z",
-   "story": "5ea1002624",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় 'বহু সপ্তাহ আগে' বলা হয়েছে, তবে সূত্রে 'কয়েক সপ্তাহ পর' উল্লেখ আছে; সময়ের বর্ণনা মিলছে না।; খসড়ায় ইমরান খানের অংশগ্রহণের বর্ণনায় 'নির্বাচনের পদত্যাগের দাবিতে' বলা হয়েছে, তবে সূত্রে 'প্রধান নির্বাচন কমিশনার জ্ঞানেশ কুমারের পদত্যাগের দাবিতে' স্পষ্টভাবে উল্লেখ আছে; নাম ও পদবী বাদ পড়েছে।"
-  },
-  {
-   "t": "2026-12-23T00:24:56Z",
-   "story": "5ea1002624",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় 'বহু সপ্তাহ আগে' বলা হয়েছে, তবে সূত্রে 'কয়েক সপ্তাহ পর' উল্লেখ আছে; সময়ের বর্ণনা মিলছে না।; খসড়ায় ইমরান খানের অংশগ্রহণের বর্ণনায় 'নির্বাচনের পদত্যাগের দাবিতে' বলা হয়েছে, তবে সূত্রে 'প্রধান নির্বাচন কমিশনার জ্ঞানেশ কুমারের পদত্যাগের দাবিতে' স্পষ্টভাবে উল্লেখ আছে;"
-  },
-  {
-   "t": "2026-12-23T00:25:59Z",
-   "story": "5a9ad43107",
-   "what": "মেইন পেজের পালা",
-   "why": "আওয়ামী লীগের শতাধিক নেতা প্লেন টিকিট বুক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T00:27:03Z",
-   "story": "5a9ad43107",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে ‘শতাধিক নেতা’ ব্যবহার করা হয়েছে, যদিও সূত্রে ‘প্রায় ১০০ নেতা’ উল্লেখ আছে; সংখ্যা অমিল।; শিরোনাম ৭-১১ শব্দের সীমা ও কাঠামো (স্থান + কে/কী + ঘটনা + ফলাফল) অনুসরণ করে না।; খসড়ায় ‘মো. সাইফুল ইসলাম’ সম্পর্কে অতিরিক্ত তথ্য (আশুলিয়া থানা ইউনিটের সাধারণ সম্পাদক, ২০২৪ নির্বাচনে স্বতন্ত্র প্রার্থী) "
-  },
-  {
-   "t": "2026-12-23T00:29:07Z",
-   "story": "5a9ad43107",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় এএনআইকে টেলিফোনে দেওয়া সাক্ষাৎকারের উল্লেখ আছে, যা সূত্রে নেই; খসড়ায় টিকিট বুকিংয়ের সময় ও সংখ্যা সম্পর্কে অতিরিক্ত অনুমান ও বিশদ যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই"
-  },
-  {
-   "t": "2026-12-23T00:29:08Z",
-   "story": "5a9ad43107",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় এএনআইকে টেলিফোনে দেওয়া সাক্ষাৎকারের উল্লেখ আছে, যা সূত্রে নেই; খসড়ায় টিকিট বুকিংয়ের সময় ও সংখ্যা সম্পর্কে অতিরিক্ত অনুমান ও বিশদ যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই"
-  },
-  {
-   "t": "2026-12-23T00:30:10Z",
-   "story": "bc7e9a3017",
-   "what": "মেইন পেজের পালা",
-   "why": "সিসিটিভিতে গাড়িতে ধাক্কা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T00:31:15Z",
-   "story": "bc7e9a3017",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার প্রথম অনুচ্ছেদে ঘটনার দিন 'মঙ্গলবার' উল্লেখ করা হয়েছে, তবে সূত্রে ঘটনাটি 'সোমবার' ঘটেছে; সময়ের অসঙ্গতি।; শিরোনারে আহত সংখ্যার উল্লেখ নেই, যদিও সূত্রে ৩৬ জন আহত হয়েছে; শিরোনারে মূল সংখ্যা (হতাহতের সংখ্যা) অন্তর্ভুক্ত করা প্রয়োজন।"
-  },
-  {
-   "t": "2026-12-23T00:33:19Z",
-   "story": "bc7e9a3017",
-   "what": "স্বয়ংক্রিয় যাচাই আপত্তি",
-   "why": "সূত্রে হুবহু নেই এমন উদ্ধৃতি: সড়ক নিরাপত্তা বিধি লঙ্ঘন করা চালকদের বিরুদ্ধে কঠো"
-  },
-  {
-   "t": "2026-12-23T00:33:20Z",
-   "story": "bc7e9a3017",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "স্বয়ংক্রিয় যাচাই: সূত্রে হুবহু নেই এমন উদ্ধৃতি: সড়ক নিরাপত্তা বিধি লঙ্ঘন করা চালকদের বিরুদ্ধে কঠো"
-  },
-  {
-   "t": "2026-12-23T00:34:27Z",
-   "story": "867c0f0e97",
-   "what": "মেইন পেজের পালা",
-   "why": "হাসিনাকে ট্রাভেল ডকুমেন্ট দেওয়ার অধিকার ভারতের নেই → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T00:34:28Z",
-   "story": "867c0f0e97",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-23T00:35:30Z",
    "story": "bb1653288f",
@@ -26218,13 +26315,81 @@
    "story": "3a164aa7f3",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T04:46:59Z",
+   "story": "269ee58b52",
+   "what": "queued",
+   "why": "শিক্ষা ব্যবস্থার সংকট | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-23T04:46:59Z",
+   "story": "6fc531ee06",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 0826755602, মিল 0.67): সকালের খবর"
+  },
+  {
+   "t": "2026-12-23T04:46:59Z",
+   "story": "d12a6f78be",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 18188511d9, মিল 0.58): সাইবার নিরাপত্তা বিনিয়োগ"
+  },
+  {
+   "t": "2026-12-23T04:46:59Z",
+   "story": "d12a6f78be",
+   "what": "queued",
+   "why": "সাইবার নিরাপত্তা বিনিয়োগ | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-23T04:46:59Z",
+   "story": "a998efe77c",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা ec4403ae7b, মিল 0.67): বই পড়ার হ্রাস"
+  },
+  {
+   "t": "2026-12-23T04:46:59Z",
+   "story": "89127c3e93",
+   "what": "queued",
+   "why": "নিউজিল্যান্ডে হোয়াইটওয়াশড বাংলাদেশ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-23T04:46:59Z",
+   "story": "01a56731c7",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা ab4547ad0a, মিল 0.61): লংকাবাংলা ফাইন্যান্সে চাকরির সুযোগ"
+  },
+  {
+   "t": "2026-12-23T04:46:59Z",
+   "story": "01a56731c7",
+   "what": "queued",
+   "why": "লংকাবাংলা ফাইন্যান্সে চাকরির সুযোগ | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-23T04:47:15Z",
+   "story": "20aac00132",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T04:48:07Z",
+   "story": "34e4728fec",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T04:49:13Z",
+   "story": "9b8b413fb7",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T04:49:14Z",
+   "story": "ffe29c06c4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-23T02:16:14Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-23T02:26:27Z",
    "m": "AI: no provider with a key is configured"
@@ -26280,6 +26445,10 @@
   {
    "t": "2026-12-23T04:39:07Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T04:49:14Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -26311,7 +26480,8 @@
    "homepage": true,
    "retry_at": "2026-12-23T21:41:46Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/",
+  "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -26639,7 +26809,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T04:49:07Z",
+ "main_next_at": "2026-12-23T04:59:14Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
@@ -32858,7 +33028,8 @@
    "created": "2026-12-21T12:30:09Z",
    "urls": [
     "https://timestodaybd.com/details/আরব-সংগীতের-কিংবদন্তি-মোহাম্মদ-মুনির-আর-নেই",
-    "https://www.prothomalo.com/world/middle-east/vvi9t4qmlv"
+    "https://www.prothomalo.com/world/middle-east/vvi9t4qmlv",
+    "https://bangla.thedailystar.net/author/%E0%A6%AE%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%B2-%E0%A6%96%E0%A6%BE%E0%A6%A8"
    ],
    "updates": [],
    "status": "seen"
@@ -34330,7 +34501,8 @@
    "category": "স্বাস্থ্য",
    "created": "2026-12-21T22:02:43Z",
    "urls": [
-    "https://timestodaybd.com/details/১১-বছর-পর-চীনে-ফের-সক্রিয়-প্রাণঘাতী-ভাইরাস-‘মার্স’-কতটা-শক্তিশালী"
+    "https://timestodaybd.com/details/১১-বছর-পর-চীনে-ফের-সক্রিয়-প্রাণঘাতী-ভাইরাস-‘মার্স’-কতটা-শক্তিশালী",
+    "https://www.prothomalo.com/bangladesh/nreykc3soh"
    ],
    "updates": [],
    "status": "seen"
@@ -35790,7 +35962,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-22T07:38:13Z",
    "urls": [
-    "https://www.prothomalo.com/world/middle-east/xsue1x6xyx"
+    "https://www.prothomalo.com/world/middle-east/xsue1x6xyx",
+    "https://timestodaybd.com/details/ঢাকা-সিলেট-মহাসড়কে-বাস-ট্রাক-সংঘর্ষে-নিহত-২"
    ],
    "updates": [],
    "status": "seen"
@@ -37138,7 +37311,8 @@
    "category": "আঞ্চলিক",
    "created": "2026-12-22T13:39:43Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/yici04w3u9"
+    "https://www.prothomalo.com/bangladesh/district/yici04w3u9",
+    "https://www.prothomalo.com/onnoalo/translation/jaxhvr547p"
    ],
    "updates": [],
    "status": "seen"
@@ -38473,6 +38647,67 @@
    "urls": [
     "https://timestodaybd.com/details/কামালসহ-১-হাজার-জনের-দেশে-ফেরার-টিকিট-যা-বলছে-সরকার",
     "https://www.npbnews.com/sports-news/football/66914"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "269ee58b52": {
+   "tokens": [
+    "কট",
+    "যবস"
+   ],
+   "headline": "শিক্ষা ব্যবস্থার সংকট",
+   "region": "খুলনা বিভাগ",
+   "category": "শিক্ষা",
+   "created": "2026-12-23T04:46:59Z",
+   "urls": [
+    "https://khulnagazette.com/free-thinking/509612/"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d12a6f78be": {
+   "tokens": [
+    "ইব",
+    "পত"
+   ],
+   "headline": "সাইবার নিরাপত্তা বিনিয়োগ",
+   "region": "জাতীয়",
+   "category": "প্রযুক্তি",
+   "created": "2026-12-23T04:46:59Z",
+   "urls": [
+    "https://www.prothomalo.com/business/analysis/b0vwduymau"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "89127c3e93": {
+   "tokens": [
+    "ইটওয",
+    "উজ",
+    "শড"
+   ],
+   "headline": "নিউজিল্যান্ডে হোয়াইটওয়াশড বাংলাদেশ",
+   "region": "আন্তর্জাতিক",
+   "category": "অন্যান্য",
+   "created": "2026-12-23T04:46:59Z",
+   "urls": [
+    "https://bangla.thedailystar.net/sports/cricket/news-3992541"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "01a56731c7": {
+   "tokens": [
+    "ইন",
+    "কর"
+   ],
+   "headline": "লংকাবাংলা ফাইন্যান্সে চাকরির সুযোগ",
+   "region": "ঢাকা বিভাগ",
+   "category": "অর্থনীতি",
+   "created": "2026-12-23T04:46:59Z",
+   "urls": [
+    "https://timestodaybd.com/details/লংকাবাংলা-ফাইন্যান্সে-চাকরির-সুযোগ-কর্মস্থল-ঢাকা"
    ],
    "updates": [],
    "status": "seen"
