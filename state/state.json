@@ -22794,7 +22794,7 @@
    "event_ref": "9f2790277b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T06:55:56Z",
+   "wave_at": "2026-12-23T07:06:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24598,12 +24598,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-23T01:29:52Z",
-   "story": "ec5914813c",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি রাজনৈতিক সংঘর্ষ বা সংবেদনশীল ঘটনার আওতাভুক্ত হওয়ায় নীতিমালার শর্তানুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশের অনুপযুক্ত (sensitive=true)"
-  },
-  {
    "t": "2026-12-23T01:29:53Z",
    "story": "ec5914813c",
    "what": "অনুমতির জন্য আটকানো",
@@ -26096,67 +26090,73 @@
    "story": "ffe29c06c4",
    "what": "মেইন পেজের পালা",
    "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-23T07:06:08Z",
+   "story": "ffe29c06c4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T06:59:40Z",
+   "t": "2026-12-23T07:09:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T06:59:56Z",
+   "t": "2026-12-23T07:10:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:00:11Z",
+   "t": "2026-12-23T07:10:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:00:27Z",
+   "t": "2026-12-23T07:10:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:00:43Z",
+   "t": "2026-12-23T07:10:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:00:59Z",
+   "t": "2026-12-23T07:11:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:01:15Z",
+   "t": "2026-12-23T07:11:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:01:31Z",
+   "t": "2026-12-23T07:11:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:01:47Z",
+   "t": "2026-12-23T07:11:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:02:03Z",
+   "t": "2026-12-23T07:12:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:02:18Z",
+   "t": "2026-12-23T07:12:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:02:34Z",
+   "t": "2026-12-23T07:12:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:02:50Z",
+   "t": "2026-12-23T07:13:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:03:06Z",
+   "t": "2026-12-23T07:13:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T07:03:27Z",
+   "t": "2026-12-23T07:13:34Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26517,7 +26517,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T07:05:57Z",
+ "main_next_at": "2026-12-23T07:16:08Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
