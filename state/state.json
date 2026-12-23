@@ -3888,7 +3888,12 @@
   "https://www.dhakapost.com/national/507581": "2026-12-23T18:20:21Z",
   "https://www.dhakapost.com/national/507582": "2026-12-23T18:20:21Z",
   "https://timestodaybd.com/details/রাজবাড়ীতে-সড়ক-দুর্ঘটনায়-প্রাণ-গেল-ছাত্র-অধিকার-পরিষদ-নেতার": "2026-12-23T18:20:21Z",
-  "https://timestodaybd.com/details/কবি-নজরুল-ইনস্টিটিউটের-নির্বাহী-পরিচালক-হলেন-কণ্ঠশিল্পী-কনকচাঁপা": "2026-12-23T18:20:21Z"
+  "https://timestodaybd.com/details/কবি-নজরুল-ইনস্টিটিউটের-নির্বাহী-পরিচালক-হলেন-কণ্ঠশিল্পী-কনকচাঁপা": "2026-12-23T18:20:21Z",
+  "https://www.prothomalo.com/bangladesh/rgbpcq9jqg": "2026-12-23T18:51:13Z",
+  "https://www.prothomalo.com/bangladesh/district/s415m1990i": "2026-12-23T18:51:13Z",
+  "https://www.prothomalo.com/entertainment/7bbyzfqfxa": "2026-12-23T18:51:13Z",
+  "https://www.prothomalo.com/bangladesh/district/kuakxlb795": "2026-12-23T18:51:13Z",
+  "https://timestodaybd.com/details/টুপ-করে-বর্ডার-দিয়ে-চলে-আসবেন-আর-দেশের-মানুষ-আঙুল-চুষবে-রিজভী": "2026-12-23T18:51:22Z"
  },
  "candidates": {
   "a3239e5889": {
@@ -18222,7 +18227,7 @@
     }
    ],
    "created": "2026-12-23T02:46:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18276,7 +18281,7 @@
     }
    ],
    "created": "2026-12-23T02:46:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18302,7 +18307,7 @@
     }
    ],
    "created": "2026-12-23T02:46:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18328,7 +18333,7 @@
     }
    ],
    "created": "2026-12-23T02:46:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18354,7 +18359,7 @@
     }
    ],
    "created": "2026-12-23T02:46:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20939,7 +20944,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T18:34:17Z",
+   "wave_at": "2026-12-23T18:44:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23669,6 +23674,90 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "c283353c51": {
+   "id": "c283353c51",
+   "event": "সিলেটের কদমতলী বাস টার্মিনালে আগুন",
+   "region": "সিলেট বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/s415m1990i",
+     "title": "সিলেটের কদমতলী বাস টার্মিনালে দাঁড় করিয়ে রাখা দুটি বাসে আগুন",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/8xhw59y8/sylhet-bus-pic-001.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T18:51:27Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "9227c23b5e",
+   "event_link": "related"
+  },
+  "40a5684f25": {
+   "id": "40a5684f25",
+   "event": "বাংলা একাডেমির ডিজি মারুফ মল্লিক, নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক কনক চাঁপা",
+   "region": "জাতীয়",
+   "category": "আঞ্চলিক",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/rgbpcq9jqg",
+     "title": "বাংলা একাডেমির ডিজি মারুফ মল্লিক, নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক কনক চাঁপা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/3zukona6/collage.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T18:51:27Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "ce041735fc",
+   "event_link": "related"
+  },
+  "ca5af20d83": {
+   "id": "ca5af20d83",
+   "event": "বছরের দীর্ঘতম রাতে কেন তরমুজ ও ডালিম খান ইরানিরা",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/entertainment/7bbyzfqfxa",
+     "title": "বছরের দীর্ঘতম রাতে কেন তরমুজ ও ডালিম খান ইরানিরা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/0a3a0r32/Yalda-Night-in-Dhaka-Poetry-Pomegranates-and-Light-1.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T18:51:27Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "b6ec43d7d3",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23787,8 +23876,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-23",
-   "req": 37,
-   "tok": 171791,
+   "req": 38,
+   "tok": 175321,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23846,7 +23935,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T18:20:11Z",
+ "last_scan": "2026-12-23T18:50:21Z",
  "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
@@ -23932,48 +24021,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T08:48:21Z",
-   "story": "0a8b8ae14b",
-   "what": "queued",
-   "why": "মাদারীপুরের পরিস্থিতি স্বাভাবিক, খুলতে শুরু করেছে দোকানপাট | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-23T08:48:21Z",
-   "story": "5f837ee595",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা a9d1aee835, মিল 0.53): ডিফেন্স সার্ভিসেস কমান্ড অ্যান্ড স্টাফ কলেজের ২০২৬ সালের বিভিন্ন কোর্স সম্পন্নকারী ৩৪৮ জন দেশি-বিদেশি কর্মকর্তার মধ্যে সনদপত্র বিতরণ প্রধানমন্ত্রীর"
-  },
-  {
-   "t": "2026-12-23T08:48:21Z",
-   "story": "5f837ee595",
-   "what": "queued",
-   "why": "ডিফেন্স সার্ভিসেস কমান্ড অ্যান্ড স্টাফ কলেজের ২০২৬ সালের বিভিন্ন কোর্স সম্পন্নকারী ৩৪৮ জন দেশি-বিদেশি কর্মকর্তার মধ্যে সনদপত্র বিতরণ প্রধানমন্ত্রীর | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-23T08:48:21Z",
-   "story": "5ac1e507ce",
-   "what": "queued",
-   "why": "হাসিনার ফেরার আশায়<|channel|>আওয়ামী লীগ নেতাকর্মীরা, বাস্তবতা আসলে কী | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-23T08:57:26Z",
-   "story": "7813a747ec",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় চাঁদাবাজ ও সন্ত্রাসীদের বিরুদ্ধে কঠোর ব্যবস্থা চান গোলাম পরওয়ার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T09:07:40Z",
-   "story": "7813a747ec",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় চাঁদাবাজ ও সন্ত্রাসীদের বিরুদ্ধে কঠোর ব্যবস্থা চান গোলাম পরওয়ার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T09:17:52Z",
-   "story": "7813a747ec",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় চাঁদাবাজ ও সন্ত্রাসীদের বিরুদ্ধে কঠোর ব্যবস্থা চান গোলাম পরওয়ার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-23T09:18:24Z",
    "story": "d4c9155847",
@@ -25431,67 +25478,109 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T18:44:29Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T18:51:27Z",
+   "story": "c283353c51",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 9227c23b5e, মিল 0.42): সিলেটের কদমতলী বাস টার্মিনালে আগুন"
+  },
+  {
+   "t": "2026-12-23T18:51:27Z",
+   "story": "c283353c51",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-23T18:51:27Z",
+   "story": "40a5684f25",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা ce041735fc, মিল 0.58): বাংলা একাডেমির ডিজি মারুফ মল্লিক, নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক কনক চাঁপা"
+  },
+  {
+   "t": "2026-12-23T18:51:27Z",
+   "story": "40a5684f25",
+   "what": "queued",
+   "why": "বাংলা একাডেমির ডিজি মারুফ মল্লিক, নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক কনক চাঁপা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-23T18:51:27Z",
+   "story": "ca5af20d83",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা b6ec43d7d3, মিল 0.53): বছরের দীর্ঘতম রাতে কেন তরমুজ ও ডালিম খান ইরানিরা"
+  },
+  {
+   "t": "2026-12-23T18:51:27Z",
+   "story": "ca5af20d83",
+   "what": "queued",
+   "why": "বছরের দীর্ঘতম রাতে কেন তরমুজ ও ডালিম খান ইরানিরা | সূত্র 1 | স্কোর 4"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T18:38:18Z",
+   "t": "2026-12-23T18:47:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:38:34Z",
+   "t": "2026-12-23T18:47:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:38:49Z",
+   "t": "2026-12-23T18:47:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:39:05Z",
+   "t": "2026-12-23T18:48:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:39:21Z",
+   "t": "2026-12-23T18:48:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:39:37Z",
+   "t": "2026-12-23T18:48:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:39:53Z",
+   "t": "2026-12-23T18:49:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:40:09Z",
+   "t": "2026-12-23T18:49:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:40:25Z",
+   "t": "2026-12-23T18:49:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:40:41Z",
+   "t": "2026-12-23T18:49:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:40:56Z",
+   "t": "2026-12-23T18:50:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:41:12Z",
+   "t": "2026-12-23T18:50:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:41:28Z",
+   "t": "2026-12-23T18:51:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:41:44Z",
+   "t": "2026-12-23T18:51:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:42:00Z",
+   "t": "2026-12-23T18:52:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25524,7 +25613,6 @@
    "homepage": true,
    "retry_at": "2026-12-23T21:41:46Z"
   },
-  "purbanchal": "https://purbanchal.com/feed/",
   "khulnagazette": "https://khulnagazette.com/feed/"
  },
  "alerts": {
@@ -25853,7 +25941,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T18:44:20Z",
+ "main_next_at": "2026-12-23T18:54:31Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
@@ -25863,105 +25951,6 @@
   "expired": 1
  },
  "events": {
-  "cae8a8d7ae": {
-   "tokens": [
-    "এত",
-    "হল"
-   ],
-   "headline": "মাহিয়া মাহি এত দিন তাহলে কোথায় ছিলেন",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-20T18:23:50Z",
-   "urls": [
-    "https://www.prothomalo.com/entertainment/dhallywood/ts5rfcq8ro",
-    "https://nagorik.prothomalo.com/ayojon/rbznzu3isa"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ca9ca133c4": {
-   "tokens": [
-    "আল",
-    "কল",
-    "দর",
-    "ভব",
-    "রথম",
-    "রদ",
-    "শন",
-    "সম",
-    "সযজ"
-   ],
-   "headline": "প্রাণ থাকলে যেকোনো ধ্বংসযজ্ঞ পেরিয়েও ঘুরে দাঁড়ানো সম্ভব: প্রথম আলোর প্রদর্শনীতে দর্শনার্থীরা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-20T18:23:50Z",
-   "urls": [
-    "https://www.prothomalo.com/video/bangladesh/mftf1850ir"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "24c4d7fbcd": {
-   "tokens": [
-    "উজ",
-    "মহ",
-    "রব",
-    "রস"
-   ],
-   "headline": "রবীন্দ্রসংগীত শিল্পী মহিউজ্জামান মারা গেছেন",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-20T18:23:50Z",
-   "urls": [
-    "https://bangla.thedailystar.net/entertainment/music/news-3991871"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "18188511d9": {
-   "tokens": [
-    "অর",
-    "অস",
-    "আতঙ",
-    "আশঙ",
-    "ইব",
-    "কর",
-    "নদ",
-    "পত",
-    "বন",
-    "মল",
-    "রত",
-    "হকদ",
-    "হচ"
-   ],
-   "headline": "সাইবার আতঙ্কে ব্যাংকিং খাতে অস্থিরতা, বন্ধ হচ্ছে একের পর এক ডিজিটাল সেবা সাইবার হামলার আশঙ্কায় দেশের ব্যাংকিং খাতে একের পর এক বন্ধ ও সীমিত করা হচ্ছে ডিজিটাল লেনদেন। গ্রাহকদের অর্থের নিরাপত্তা নিশ্চিত.",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "created": "2026-12-20T18:23:50Z",
-   "urls": [
-    "https://www.dhakapost.com/economy/506783"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "59db1920e7": {
-   "tokens": [
-    "ইশ",
-    "একজন",
-    "বপ",
-    "রথম",
-    "হওয়"
-   ],
-   "headline": "মেডিকেলে প্রথম ইশরার স্বপ্ন একজন ভালো মানুষ হওয়ার",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "created": "2026-12-20T18:23:50Z",
-   "urls": [
-    "https://timestodaybd.com/details/মেডিকেলে-প্রথম-ইশরার-স্বপ্ন-একজন-ভালো-মানুষ-হওয়ার"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "e6202dfbd3": {
    "tokens": [
     "জব",
@@ -36431,7 +36420,8 @@
    "category": "বিনোদন",
    "created": "2026-12-23T15:20:17Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/ed4k6wt6p9"
+    "https://www.prothomalo.com/bangladesh/district/ed4k6wt6p9",
+    "https://timestodaybd.com/details/টুপ-করে-বর্ডার-দিয়ে-চলে-আসবেন-আর-দেশের-মানুষ-আঙুল-চুষবে-রিজভী"
    ],
    "updates": [],
    "status": "seen"
@@ -37447,6 +37437,42 @@
    "created": "2026-12-23T18:20:29Z",
    "urls": [
     "https://timestodaybd.com/details/রাজবাড়ীতে-সড়ক-দুর্ঘটনায়-প্রাণ-গেল-ছাত্র-অধিকার-পরিষদ-নেতার"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "40a5684f25": {
+   "tokens": [
+    "ইনস",
+    "উট",
+    "কনক",
+    "নজ",
+    "মল",
+    "লক"
+   ],
+   "headline": "বাংলা একাডেমির ডিজি মারুফ মল্লিক, নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক কনক চাঁপা",
+   "region": "জাতীয়",
+   "category": "আঞ্চলিক",
+   "created": "2026-12-23T18:51:27Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/rgbpcq9jqg"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "ca5af20d83": {
+   "tokens": [
+    "ইর",
+    "ঘতম",
+    "তরম",
+    "বছ"
+   ],
+   "headline": "বছরের দীর্ঘতম রাতে কেন তরমুজ ও ডালিম খান ইরানিরা",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-23T18:51:27Z",
+   "urls": [
+    "https://www.prothomalo.com/entertainment/7bbyzfqfxa"
    ],
    "updates": [],
    "status": "seen"
