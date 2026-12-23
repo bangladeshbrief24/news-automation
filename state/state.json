@@ -3824,7 +3824,22 @@
   "https://bangla.thedailystar.net/sports/football/news-3992751": "2026-12-23T15:49:46Z",
   "https://bangla.thedailystar.net/international/news-3992746": "2026-12-23T15:49:46Z",
   "https://timestodaybd.com/details/ট্রাম্পের-সাথে-বৈঠক-করেই-ইরানকে-কড়া-হুঁশিয়ারি-আইজেনকটের": "2026-12-23T15:49:51Z",
-  "https://timestodaybd.com/details/মহাসড়কে-নিষিদ্ধ-আলীগের-অবরোধ-পুলিশের-টিয়ারশেলে-ছত্রভঙ্গ": "2026-12-23T15:49:51Z"
+  "https://timestodaybd.com/details/মহাসড়কে-নিষিদ্ধ-আলীগের-অবরোধ-পুলিশের-টিয়ারশেলে-ছত্রভঙ্গ": "2026-12-23T15:49:51Z",
+  "https://khulnagazette.com/bangladesh/509722/": "2026-12-23T16:19:49Z",
+  "https://www.prothomalo.com/video/entertainment/s7y81pl8gh": "2026-12-23T16:19:50Z",
+  "https://www.prothomalo.com/bangladesh/district/z7gnm6janw": "2026-12-23T16:19:50Z",
+  "https://www.prothomalo.com/video/entertainment/2qt90wtmnd": "2026-12-23T16:19:50Z",
+  "https://www.prothomalo.com/video/entertainment/8tofusdmts": "2026-12-23T16:19:50Z",
+  "https://www.prothomalo.com/bangladesh/haoskzsy57": "2026-12-23T16:19:50Z",
+  "https://www.prothomalo.com/bangladesh/oi41t1sr40": "2026-12-23T16:19:50Z",
+  "https://www.prothomalo.com/world/middle-east/z75hfqv5gb": "2026-12-23T16:19:50Z",
+  "https://www.prothomalo.com/video/international/gbg5a1ahe2": "2026-12-23T16:19:50Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3992761": "2026-12-23T16:19:53Z",
+  "https://bangla.thedailystar.net/entertainment/news-3992756": "2026-12-23T16:19:53Z",
+  "https://timestodaybd.com/details/গুলিস্তানে-ককটেল-বিস্ফোরণ-আহত-ব্যবসায়ী": "2026-12-23T16:19:58Z",
+  "https://timestodaybd.com/details/সীমান্তে-ভারতীয়-ড্রোন-দেখেই-গুলি-ছুড়ল-বিজিবি": "2026-12-23T16:19:58Z",
+  "https://timestodaybd.com/details/গোপালগঞ্জে-নিষিদ্ধ-আলীগের-হাতে-হেনস্তার-শিকার-বিশ্ববিদ্যালয়-শিক্ষার্থী": "2026-12-23T16:19:58Z",
+  "https://www.npbnews.com/sports-news/football/67075": "2026-12-23T16:19:59Z"
  },
  "candidates": {
   "a3239e5889": {
@@ -18377,7 +18392,7 @@
     }
    ],
    "created": "2026-12-23T00:16:32Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21690,7 +21705,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T16:01:50Z",
+   "wave_at": "2026-12-23T16:12:09Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23314,6 +23329,281 @@
    "n_sources": 1,
    "event_ref": "85a026209c",
    "event_link": "related"
+  },
+  "1cc9f21a6f": {
+   "id": "1cc9f21a6f",
+   "event": "গোপালগঞ্জে হেনস্থা ও ব্যাংক ভাঙচুর",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "অপরাধ-আদালত ও হেনস্থা",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/bangladesh/509722/",
+     "title": "গোপালগঞ্জকে কোনোভাবেই ‘হিন্দুস্তান’ বানানো যাবে না : রিজভী",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/গোপালগঞ্জে-নিষিদ্ধ-আলীগের-হাতে-হেনস্তার-শিকার-বিশ্ববিদ্যালয়-শিক্ষার্থী",
+     "title": "গোপালগঞ্জে নিষিদ্ধ আ.লীগের হাতে হেনস্তার শিকার বিশ্ববিদ্যালয় শিক্ষার্থী",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/862ce605-f1db-40a9-9980-0f25dc200fb1-Jnumd4.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2,
+   "review_reason": "সংবেদনশীল: অপরাধ-আদালত ও হেনস্থা"
+  },
+  "f8b17ab847": {
+   "id": "f8b17ab847",
+   "event": "মাহি, পরীমনি ও ফারিয়া গ্রেপ্তার ও কারাবাস",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/video/entertainment/2qt90wtmnd",
+     "title": "মাহি, পরীমনি ও ফারিয়া: তিন নায়িকার গ্রেপ্তার ও কারাবাস",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/c18psgmk/WEB.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "ac8786b2ae",
+   "event_link": "update"
+  },
+  "e136b7d5af": {
+   "id": "e136b7d5af",
+   "event": "মাদক কারবারের অভিযোগে চৌদ্দগ্রামে টহল পুলিশের ওপর হামলা",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/z7gnm6janw",
+     "title": "মাদক কারবারের অভিযোগে আটকের সময় চৌদ্দগ্রামে টহল পুলিশের ওপর হামলা, আহত ৩",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/1y87eblh/cumilla-police-1.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "ce041735fc",
+   "event_link": "related"
+  },
+  "3ae826db83": {
+   "id": "3ae826db83",
+   "event": "শেখ হাসিনা সংবিধানের অধীনে কোনো সুবিধা পাবেন না",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/haoskzsy57",
+     "title": "শেখ হাসিনা সংবিধানের অধীনে কোনো সুবিধা পাবেন না, এমনকি প্রাণভিক্ষাও: আইনমন্ত্রী",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/zoaql1mu/Law-Minister-01.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "5bf47975c1": {
+   "id": "5bf47975c1",
+   "event": "ঢাকায় ‘ওয়াক ফর হিউম্যানিটি’ দলকে অভ্যর্থনা",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/oi41t1sr40",
+     "title": "ঢাকায় ‘ওয়াক ফর হিউম্যানিটি’ দলকে অভ্যর্থনা, প্রধানমন্ত্রীর সঙ্গে সাক্ষাতের আশা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/8h6snxci/walk-for-humanity.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "1f6c12cdfa",
+   "event_link": "related"
+  },
+  "c691dce7c4": {
+   "id": "c691dce7c4",
+   "event": "সৌদিকে ১২০০ কোটি ডলারের আগাম ক্ষেপণাস্ত্র সতর্কব্যবস্থা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 9,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/middle-east/z75hfqv5gb",
+     "title": "সৌদিকে ১২০০ কোটি ডলারের আগাম ক্ষেপণাস্ত্র সতর্কব্যবস্থা দিচ্ছে যুক্তরাষ্ট্র",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/vovgzu07/saudi-01.avif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "3bddedfd2a": {
+   "id": "3bddedfd2a",
+   "event": "স্বাস্থ্য ও ডিজিটাল সেবা উন্নয়নে ৩৭৮ মিলিয়ন ডলার ঋণ দিচ্ছে বিশ্বব্যাংক",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3992761",
+     "title": "স্বাস্থ্য ও ডিজিটাল সেবা উন্নয়নে ৩৭৮ মিলিয়ন ডলার ঋণ দিচ্ছে বিশ্বব্যাংক",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "fca74a8207": {
+   "id": "fca74a8207",
+   "event": "বছর শেষে নতুন রহস্য নিয়ে ‘প্রাণভোমরা’",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/entertainment/news-3992756",
+     "title": "বছর শেষে নতুন রহস্য নিয়ে ‘প্রাণভোমরা’",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "b103b773a7": {
+   "id": "b103b773a7",
+   "event": "ম্যারাডোনার চিকিৎসায় অবহেলা, ছয় স্বাস্থ্যকর্মীর কারাদণ্ড",
+   "region": "জাতীয়",
+   "category": "স্বাস্থ্য",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/sports-news/football/67075",
+     "title": "ম্যারাডোনার চিকিৎসায় অবহেলা, ছয় স্বাস্থ্যকর্মীর কারাদণ্ড",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "598de6aa10": {
+   "id": "598de6aa10",
+   "event": "টয়লেটে বিগ বসের ট্রফি ফেলে দিলেন বিজয়ী, মুছলেন সালমানের সঙ্গে ছবিও",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/video/entertainment/s7y81pl8gh",
+     "title": "টয়লেটে বিগ বসের ট্রফি ফেলে দিলেন বিজয়ী, মুছলেন সালমানের সঙ্গে ছবিও",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/ak3kv4h0/SN.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T16:20:02Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23432,8 +23722,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-23",
-   "req": 32,
-   "tok": 149884,
+   "req": 33,
+   "tok": 154303,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23491,7 +23781,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T15:49:39Z",
+ "last_scan": "2026-12-23T16:19:48Z",
  "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
@@ -23577,90 +23867,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T05:17:06Z",
-   "story": "e76ad7468e",
-   "what": "queued",
-   "why": "সৌদি আরব ইসরায়েলের সাথে সম্পর্ক স্বাভাবিক করার দ্বারপ্রান্তে | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-23T05:17:06Z",
-   "story": "080bb0a3a2",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 0919348889, মিল 0.39): অস্কারজয়ী অভিনেতা ক্লিন্ট ইস্টউড মারা গেছেন"
-  },
-  {
-   "t": "2026-12-23T05:17:06Z",
-   "story": "080bb0a3a2",
-   "what": "queued",
-   "why": "অস্কারজয়ী অভিনেতা ক্লিন্ট ইস্টউড মারা গেছেন | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-23T05:17:06Z",
-   "story": "424fd7167a",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 3ea8b64b18, মিল 0.49): ঢাকা-বরিশাল মহাসড়কে যান চলাচল পাঁচ দিনেও স্বাভাবিক হয়নি"
-  },
-  {
-   "t": "2026-12-23T05:17:06Z",
-   "story": "424fd7167a",
-   "what": "queued",
-   "why": "ঢাকা-বরিশাল মহাসড়কে যান চলাচল পাঁচ দিনেও স্বাভাবিক হয়নি | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-23T05:17:06Z",
-   "story": "d4914ef9b2",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা c5076c2f35, মিল 0.50): ইসলামিক ফাউন্ডেশন নিয়োগ দেবে"
-  },
-  {
-   "t": "2026-12-23T05:17:06Z",
-   "story": "d4914ef9b2",
-   "what": "queued",
-   "why": "ইসলামিক ফাউন্ডেশন নিয়োগ দেবে | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-23T05:17:06Z",
-   "story": "fa615b7ed4",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 7c9896c4c0, মিল 0.67): মার্কিন ফুটবল খেলোয়াড় ডি পলের জীবনসাথী"
-  },
-  {
-   "t": "2026-12-23T05:19:32Z",
-   "story": "ffe29c06c4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-23T05:29:45Z",
-   "story": "ffe29c06c4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-23T05:39:56Z",
-   "story": "ffe29c06c4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-23T05:48:12Z",
-   "story": "1351ca1b8d",
-   "what": "queued",
-   "why": "শাহরুখ–প্রভাস নন, ভারতের সবচেয়ে বেশি পারিশ্রমিক পাওয়া নায়ক কে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-23T05:48:12Z",
-   "story": "d24757007a",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-23T05:48:12Z",
-   "story": "6646518dda",
-   "what": "queued",
-   "why": "গোপালগঞ্জ ইস্যু: রাষ্ট্রের সক্রিয়তা মানেই কি নাগরিকের প্রাণহানি | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-23T05:48:12Z",
    "story": "fdc0ab7f58",
@@ -25076,67 +25282,151 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T16:12:09Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "1cc9f21a6f",
+   "what": "needs_review",
+   "why": "গোপালগঞ্জে হেনস্থা ও ব্যাংক ভাঙচুর | সূত্র 2 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "f8b17ab847",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা ac8786b2ae, মিল 0.67): মাহি, পরীমনি ও ফারিয়া গ্রেপ্তার ও কারাবাস"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "f8b17ab847",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "e136b7d5af",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা ce041735fc, মিল 0.58): মাদক কারবারের অভিযোগে চৌদ্দগ্রামে টহল পুলিশের ওপর হামলা"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "e136b7d5af",
+   "what": "queued",
+   "why": "মাদক কারবারের অভিযোগে চৌদ্দগ্রামে টহল পুলিশের ওপর হামলা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "3ae826db83",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 867c0f0e97, মিল 0.62): শেখ হাসিনা সংবিধানের অধীনে কোনো সুবিধা পাবেন না"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "5bf47975c1",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 1f6c12cdfa, মিল 0.56): ঢাকায় ‘ওয়াক ফর হিউম্যানিটি’ দলকে অভ্যর্থনা"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "5bf47975c1",
+   "what": "queued",
+   "why": "ঢাকায় ‘ওয়াক ফর হিউম্যানিটি’ দলকে অভ্যর্থনা | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "c691dce7c4",
+   "what": "queued",
+   "why": "সৌদিকে ১২০০ কোটি ডলারের আগাম ক্ষেপণাস্ত্র সতর্কব্যবস্থা | সূত্র 1 | স্কোর 9"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "3bddedfd2a",
+   "what": "queued",
+   "why": "স্বাস্থ্য ও ডিজিটাল সেবা উন্নয়নে ৩৭৮ মিলিয়ন ডলার ঋণ দিচ্ছে বিশ্বব্যাংক | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "fca74a8207",
+   "what": "queued",
+   "why": "বছর শেষে নতুন রহস্য নিয়ে ‘প্রাণভোমরা’ | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "b103b773a7",
+   "what": "queued",
+   "why": "ম্যারাডোনার চিকিৎসায় অবহেলা, ছয় স্বাস্থ্যকর্মীর কারাদণ্ড | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-23T16:20:02Z",
+   "story": "598de6aa10",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): টয়লেটে বিগ বসের ট্রফি ফেলে দিলেন বিজয়ী, মুছলেন সালমানের সঙ্গে ছবিও"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T16:06:10Z",
+   "t": "2026-12-23T16:16:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:06:27Z",
+   "t": "2026-12-23T16:16:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:06:43Z",
+   "t": "2026-12-23T16:16:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:06:59Z",
+   "t": "2026-12-23T16:16:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:07:14Z",
+   "t": "2026-12-23T16:17:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:07:30Z",
+   "t": "2026-12-23T16:17:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:07:46Z",
+   "t": "2026-12-23T16:17:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:08:02Z",
+   "t": "2026-12-23T16:17:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:08:17Z",
+   "t": "2026-12-23T16:18:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:08:33Z",
+   "t": "2026-12-23T16:18:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:08:49Z",
+   "t": "2026-12-23T16:18:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:09:04Z",
+   "t": "2026-12-23T16:19:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:09:20Z",
+   "t": "2026-12-23T16:19:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:09:36Z",
+   "t": "2026-12-23T16:19:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:09:59Z",
+   "t": "2026-12-23T16:19:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25498,7 +25788,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T16:11:54Z",
+ "main_next_at": "2026-12-23T16:22:10Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
@@ -25508,27 +25798,6 @@
   "expired": 1
  },
  "events": {
-  "34e3deea9e": {
-   "tokens": [
-    "কর",
-    "মক",
-    "ষমত"
-   ],
-   "headline": "বিজিবিতে থাকা সেনা কর্মকর্তারা ম্যাজিস্ট্রেসি ক্ষমতা পেলেন",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-20T15:53:35Z",
-   "urls": [
-    "https://khulnagazette.com/bangladesh/509294/",
-    "https://bangla.thedailystar.net/news/bangladesh/news-3991841",
-    "https://www.prothomalo.com/bangladesh/unwqdm35yw",
-    "https://www.dhakapost.com/national/506757",
-    "https://timestodaybd.com/details/বিজিবিতে-কর্মরত-সেনা-কর্মকর্তাদের-বিশেষ-ম্যাজিস্ট্রেসি-ক্ষমতা-দিয়ে-প্রজ্ঞাপন",
-    "https://www.prothomalo.com/lifestyle/health/26o7hgs6cu"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "42a99723cc": {
    "tokens": [
     "অভ",
@@ -33962,7 +34231,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-22T16:10:34Z",
    "urls": [
-    "https://khulnagazette.com/khulnanchal/chuadanga/509572/"
+    "https://khulnagazette.com/khulnanchal/chuadanga/509572/",
+    "https://timestodaybd.com/details/সীমান্তে-ভারতীয়-ড্রোন-দেখেই-গুলি-ছুড়ল-বিজিবি"
    ],
    "updates": [],
    "status": "seen"
@@ -34114,7 +34384,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-22T16:40:39Z",
    "urls": [
-    "https://www.prothomalo.com/video/bangladesh/uenfi20vnu"
+    "https://www.prothomalo.com/video/bangladesh/uenfi20vnu",
+    "https://www.prothomalo.com/bangladesh/haoskzsy57"
    ],
    "updates": [],
    "status": "seen"
@@ -34296,7 +34567,8 @@
     "https://timestodaybd.com/details/মোহাম্মদপুরে-ককটেল-বিস্ফোরণ-আহত-এক",
     "https://www.npbnews.com/religion-news/islam/67042",
     "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3992666",
-    "https://timestodaybd.com/details/বাসায়-ককটেল-তৈরির-সময়-বিস্ফোরণ-আহত-যুবকের-মৃত্যু"
+    "https://timestodaybd.com/details/বাসায়-ককটেল-তৈরির-সময়-বিস্ফোরণ-আহত-যুবকের-মৃত্যু",
+    "https://timestodaybd.com/details/গুলিস্তানে-ককটেল-বিস্ফোরণ-আহত-ব্যবসায়ী"
    ],
    "updates": [],
    "status": "seen"
@@ -34415,7 +34687,8 @@
    "urls": [
     "https://www.prothomalo.com/world/middle-east/uwetr7ggwk",
     "https://www.prothomalo.com/video/international/uuc84vydsf",
-    "https://www.prothomalo.com/video/international/bf3wufr7fb"
+    "https://www.prothomalo.com/video/international/bf3wufr7fb",
+    "https://www.prothomalo.com/video/international/gbg5a1ahe2"
    ],
    "updates": [],
    "status": "seen"
@@ -37051,6 +37324,138 @@
    "created": "2026-12-23T15:49:56Z",
    "urls": [
     "https://timestodaybd.com/details/মহাসড়কে-নিষিদ্ধ-আলীগের-অবরোধ-পুলিশের-টিয়ারশেলে-ছত্রভঙ্গ"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "1cc9f21a6f": {
+   "tokens": [
+    "ঙচ",
+    "নস",
+    "লগঞ"
+   ],
+   "headline": "গোপালগঞ্জে হেনস্থা ও ব্যাংক ভাঙচুর",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-23T16:20:02Z",
+   "urls": [
+    "https://khulnagazette.com/bangladesh/509722/",
+    "https://timestodaybd.com/details/গোপালগঞ্জে-নিষিদ্ধ-আলীগের-হাতে-হেনস্তার-শিকার-বিশ্ববিদ্যালয়-শিক্ষার্থী"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "e136b7d5af": {
+   "tokens": [
+    "অভ",
+    "টহল",
+    "দক",
+    "দগ",
+    "মল",
+    "রব"
+   ],
+   "headline": "মাদক কারবারের অভিযোগে চৌদ্দগ্রামে টহল পুলিশের ওপর হামলা",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-23T16:20:02Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/z7gnm6janw"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "5bf47975c1": {
+   "tokens": [
+    "অভ",
+    "উম",
+    "ওয",
+    "থন",
+    "দলক",
+    "ফর",
+    "যর"
+   ],
+   "headline": "ঢাকায় ‘ওয়াক ফর হিউম্যানিটি’ দলকে অভ্যর্থনা",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-23T16:20:02Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/oi41t1sr40"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c691dce7c4": {
+   "tokens": [
+    "1200",
+    "আগ",
+    "কব",
+    "ডল",
+    "পণ",
+    "যবস",
+    "সত"
+   ],
+   "headline": "সৌদিকে ১২০০ কোটি ডলারের আগাম ক্ষেপণাস্ত্র সতর্কব্যবস্থা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-23T16:20:02Z",
+   "urls": [
+    "https://www.prothomalo.com/world/middle-east/z75hfqv5gb"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "3bddedfd2a": {
+   "tokens": [
+    "378",
+    "উন",
+    "ঋণ",
+    "ডল",
+    "নয়ন",
+    "বব",
+    "য়ন"
+   ],
+   "headline": "স্বাস্থ্য ও ডিজিটাল সেবা উন্নয়নে ৩৭৮ মিলিয়ন ডলার ঋণ দিচ্ছে বিশ্বব্যাংক",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-23T16:20:02Z",
+   "urls": [
+    "https://bangla.thedailystar.net/news/bangladesh/news-3992761"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "fca74a8207": {
+   "tokens": [
+    "ণভ",
+    "নত",
+    "বছ",
+    "মর",
+    "রহস"
+   ],
+   "headline": "বছর শেষে নতুন রহস্য নিয়ে ‘প্রাণভোমরা’",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-23T16:20:02Z",
+   "urls": [
+    "https://bangla.thedailystar.net/entertainment/news-3992756"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b103b773a7": {
+   "tokens": [
+    "অবহ",
+    "ছয",
+    "দণ",
+    "যক",
+    "ৎস"
+   ],
+   "headline": "ম্যারাডোনার চিকিৎসায় অবহেলা, ছয় স্বাস্থ্যকর্মীর কারাদণ্ড",
+   "region": "জাতীয়",
+   "category": "স্বাস্থ্য",
+   "created": "2026-12-23T16:20:02Z",
+   "urls": [
+    "https://www.npbnews.com/sports-news/football/67075"
    ],
    "updates": [],
    "status": "seen"
