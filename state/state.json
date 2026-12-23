@@ -7148,76 +7148,6 @@
   }
  },
  "stories": {
-  "a34a383368": {
-   "id": "a34a383368",
-   "event": "খুলনা বিভাগে সোনা ডাকাতি, পেট্রোল বোমা হামলা ও অবৈধ অস্ত্র",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/satkhira/509356/",
-     "title": "কলারোয়ায় ৪০ ভরি সোনা ডাকাতির অভিযোগে দুই পুলিশ সদস্যসহ গ্রেপ্তার ৩",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "pratidinkhulna",
-     "name": "প্রতিদিনের খুলনা",
-     "url": "https://pratidinkhulna.com/news/13768",
-     "title": "গোপালগঞ্জে হাতে হাতে অবৈধ অস্ত্র",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T05:28:34Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "25fe8c4e53": {
-   "id": "25fe8c4e53",
-   "event": "খুলনা বিভাগে ১৩৫ প্লাটুন বিজিবি মোতায়েন",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509350/",
-     "title": "দেশের ১১ জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মাদারীপুরসহ-১১-জেলায়-১৩৫-প্লাটুন-বিজিবি-মোতায়েন",
-     "title": "মাদারীপুরসহ ১১ জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/8fa3b889-9f64-4401-a18a-50049527ef74-23OLMO.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T05:28:34Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "c781c01dac",
-   "event_link": "related"
-  },
   "fce05c0b26": {
    "id": "fce05c0b26",
    "event": "বিগ বস ২০‑এর ট্রফি জিতলেন ইয়াং",
@@ -23656,7 +23586,7 @@
    "event_ref": "9f2790277b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T05:19:32Z",
+   "wave_at": "2026-12-23T05:29:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25063,12 +24993,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T01:05:46Z",
-   "story": "1782b7b00b",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: প্রথম আলো: অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com"
-  },
   {
    "t": "2026-12-23T01:06:49Z",
    "story": "8fba0f7c95",
@@ -26562,67 +26486,73 @@
    "story": "ffe29c06c4",
    "what": "মেইন পেজের পালা",
    "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-23T05:29:45Z",
+   "story": "ffe29c06c4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T05:23:37Z",
+   "t": "2026-12-23T05:32:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:23:53Z",
+   "t": "2026-12-23T05:33:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:24:09Z",
+   "t": "2026-12-23T05:33:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:24:25Z",
+   "t": "2026-12-23T05:33:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:24:41Z",
+   "t": "2026-12-23T05:34:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:24:56Z",
+   "t": "2026-12-23T05:34:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:25:12Z",
+   "t": "2026-12-23T05:34:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:25:28Z",
+   "t": "2026-12-23T05:34:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:25:44Z",
+   "t": "2026-12-23T05:35:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:26:00Z",
+   "t": "2026-12-23T05:35:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:26:16Z",
+   "t": "2026-12-23T05:35:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:26:32Z",
+   "t": "2026-12-23T05:35:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:26:48Z",
+   "t": "2026-12-23T05:36:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:27:04Z",
+   "t": "2026-12-23T05:36:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T05:27:20Z",
+   "t": "2026-12-23T05:36:40Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26984,7 +26914,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T05:29:32Z",
+ "main_next_at": "2026-12-23T05:39:45Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
