@@ -3901,7 +3901,11 @@
   "https://www.dhakapost.com/national/507580": "2026-12-23T19:20:39Z",
   "https://timestodaybd.com/details/রাজধানী-থেকে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-নেতা-গ্রেফতার": "2026-12-23T19:20:40Z",
   "https://timestodaybd.com/details/যাত্রাবাড়ী-থানার-সামনে-পরপর-৩টি-ককটেল-বিস্ফোরণ": "2026-12-23T19:20:40Z",
-  "https://www.dhakapost.com/national/507588": "2026-12-23T19:50:42Z"
+  "https://www.dhakapost.com/national/507588": "2026-12-23T19:50:42Z",
+  "https://www.prothomalo.com/bangladesh/2m5mxmv3gt": "2026-12-23T20:21:06Z",
+  "https://www.prothomalo.com/bangladesh/crime/kyiz35ymf8": "2026-12-23T20:21:06Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3992811": "2026-12-23T20:21:09Z",
+  "https://timestodaybd.com/details/সিলেটের-কদমতলী-বাস-টার্মিনালে-দাঁড়িয়ে-থাকা-দুই-বাসে-আগুন": "2026-12-23T20:21:14Z"
  },
  "candidates": {
   "a3239e5889": {
@@ -18125,7 +18129,7 @@
     }
    ],
    "created": "2026-12-23T04:17:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18151,7 +18155,7 @@
     }
    ],
    "created": "2026-12-23T04:17:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18235,7 +18239,7 @@
     }
    ],
    "created": "2026-12-23T04:17:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18271,7 +18275,7 @@
     }
    ],
    "created": "2026-12-23T04:17:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -20362,7 +20366,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T20:05:41Z",
+   "wave_at": "2026-12-23T20:15:53Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23346,6 +23350,89 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "5b14920c7c": {
+   "id": "5b14920c7c",
+   "event": "দুদক সাবেক কাস্টমস কর্মকর্তার দুর্নীতির অভিযোগ নিষ্পত্তির সুপারিশ করেছে",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "আর্থিক দুর্নীতির অভিযোগ",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/2m5mxmv3gt",
+     "title": "অনুসন্ধান শেষে সাবেক কাস্টমস কর্মকর্তার দুর্নীতির অভিযোগ নিষ্পত্তির সুপারিশ দুদকের",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/db054fus/Anti-Corruption.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T20:23:24Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "dfb7803d21",
+   "event_link": "related",
+   "review_reason": "সংবেদনশীল: আর্থিক দুর্নীতির অভিযোগ"
+  },
+  "abfdf1c84f": {
+   "id": "abfdf1c84f",
+   "event": "মিরপুরের সনি স্কয়ারের ছাদ থেকে ককটেল নিক্ষেপে গাড়ির ছাদে ছিদ্র",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/kyiz35ymf8",
+     "title": "মিরপুরের সনি স্কয়ারের ছাদ থেকে ককটেল নিক্ষেপ, ছিদ্র হলো নিচে পার্ক করা গাড়ির ছাদ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/r0lwdf4h/cocktail.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T20:23:24Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "8e938418ec": {
+   "id": "8e938418ec",
+   "event": "সিলেটের কদমতলী বাস টার্মিনালে দাঁড়িয়ে থাকা দুই বাসে আগুন",
+   "region": "সিলেট বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/সিলেটের-কদমতলী-বাস-টার্মিনালে-দাঁড়িয়ে-থাকা-দুই-বাসে-আগুন",
+     "title": "সিলেটের কদমতলী বাস টার্মিনালে দাঁড়িয়ে থাকা দুই বাসে আগুন",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/9ed30068-cf30-4712-9222-723e5dbe6b45-t4VBXZ.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T20:23:24Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "9227c23b5e",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23464,14 +23551,14 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-23",
-   "req": 40,
-   "tok": 182383,
+   "req": 41,
+   "tok": 187129,
    "cool_until": null
   },
   "groq-qwen": {
    "day": "2026-12-23",
-   "req": 2,
-   "tok": 11177,
+   "req": 3,
+   "tok": 15896,
    "cool_until": null
   },
   "groq-vision": {
@@ -23523,7 +23610,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T19:50:31Z",
+ "last_scan": "2026-12-23T20:20:39Z",
  "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
@@ -23609,42 +23696,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T09:18:24Z",
-   "story": "2ca0a6da55",
-   "what": "queued",
-   "why": "গাজীপুরে শ্রমিকদল নেতাকে হত্যার ঘটনায় বিএনপি নেতার পদ স্থগিত ও স্বেচ্ছাসেবক দল নেতা বহিষ্কার | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-23T09:28:00Z",
-   "story": "7813a747ec",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় চাঁদাবাজ ও সন্ত্রাসীদের বিরুদ্ধে কঠোর ব্যবস্থা চান গোলাম পরওয়ার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T09:38:09Z",
-   "story": "7813a747ec",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় চাঁদাবাজ ও সন্ত্রাসীদের বিরুদ্ধে কঠোর ব্যবস্থা চান গোলাম পরওয়ার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T09:48:32Z",
-   "story": "cd8bab13e1",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 137fa76e33, মিল 0.53): খুলনা গেজেট: খুলনা বিভাগে বিএনপির প্রার্থী মিজান ও মিতুলের কার্যক্রম"
-  },
-  {
-   "t": "2026-12-23T09:48:32Z",
-   "story": "cd8bab13e1",
-   "what": "queued",
-   "why": "খুলনা গেজেট: খুলনা বিভাগে বিএনপির প্রার্থী মিজান ও মিতুলের কার্যক্রম | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-23T09:48:32Z",
-   "story": "53a39aa824",
-   "what": "queued",
-   "why": "খুলনা গেজেট: এস আলমের ৬৬৩ ব্যাংক হিসাব খুলে দেওয়ার আদালতের নির্দেশ | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-23T09:48:32Z",
    "story": "8505f3d7a0",
@@ -25108,67 +25159,103 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T20:15:53Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T20:23:24Z",
+   "story": "5b14920c7c",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা dfb7803d21, মিল 0.40): দুদক সাবেক কাস্টমস কর্মকর্তার দুর্নীতির অভিযোগ নিষ্পত্তির সুপারিশ করেছে"
+  },
+  {
+   "t": "2026-12-23T20:23:24Z",
+   "story": "5b14920c7c",
+   "what": "needs_review",
+   "why": "দুদক সাবেক কাস্টমস কর্মকর্তার দুর্নীতির অভিযোগ নিষ্পত্তির সুপারিশ করেছে | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-23T20:23:24Z",
+   "story": "abfdf1c84f",
+   "what": "queued",
+   "why": "মিরপুরের সনি স্কয়ারের ছাদ থেকে ককটেল নিক্ষেপে গাড়ির ছাদে ছিদ্র | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-23T20:23:24Z",
+   "story": "8e938418ec",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 9227c23b5e, মিল 0.42): সিলেটের কদমতলী বাস টার্মিনালে দাঁড়িয়ে থাকা দুই বাসে আগুন"
+  },
+  {
+   "t": "2026-12-23T20:23:24Z",
+   "story": "8e938418ec",
+   "what": "queued",
+   "why": "সিলেটের কদমতলী বাস টার্মিনালে দাঁড়িয়ে থাকা দুই বাসে আগুন | সূত্র 1 | স্কোর 7"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T20:09:09Z",
+   "t": "2026-12-23T20:16:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:09:25Z",
+   "t": "2026-12-23T20:17:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:09:41Z",
+   "t": "2026-12-23T20:17:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:09:57Z",
+   "t": "2026-12-23T20:17:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:10:12Z",
+   "t": "2026-12-23T20:17:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:10:31Z",
+   "t": "2026-12-23T20:18:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:10:46Z",
+   "t": "2026-12-23T20:18:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:11:02Z",
+   "t": "2026-12-23T20:18:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:11:18Z",
+   "t": "2026-12-23T20:18:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:11:34Z",
+   "t": "2026-12-23T20:19:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:11:52Z",
+   "t": "2026-12-23T20:19:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:12:08Z",
+   "t": "2026-12-23T20:19:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:12:24Z",
+   "t": "2026-12-23T20:20:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:12:40Z",
+   "t": "2026-12-23T20:20:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:12:56Z",
+   "t": "2026-12-23T20:20:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25201,7 +25288,6 @@
    "homepage": true,
    "retry_at": "2026-12-23T21:41:46Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/",
   "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
@@ -25530,7 +25616,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T20:15:43Z",
+ "main_next_at": "2026-12-23T20:26:19Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
@@ -25540,46 +25626,6 @@
   "expired": 1
  },
  "events": {
-  "56943fec00": {
-   "tokens": [
-    "এমপ",
-    "কম",
-    "কর",
-    "মক",
-    "শন",
-    "সত",
-    "সর"
-   ],
-   "headline": "পুলিশ কর্মকর্তাদের সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-20T19:59:54Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/0q3xbf856g"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "48180fb54f": {
-   "tokens": [
-    "আগ",
-    "রপ"
-   ],
-   "headline": "মিরপুরে বাসে আগুন",
-   "region": "ঢাকা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-20T19:59:54Z",
-   "urls": [
-    "https://timestodaybd.com/details/মিরপুরে-বাসে-আগুন",
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3992461",
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3992476",
-    "https://www.prothomalo.com/bangladesh/capital/dfjlju964w",
-    "https://www.prothomalo.com/bangladesh/crime/ugahi8eukt",
-    "https://www.dhakapost.com/national/507364"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "427dd05f0a": {
    "tokens": [
     "ধত",
@@ -36536,7 +36582,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-23T17:50:15Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/y0pwbzt5b3"
+    "https://www.prothomalo.com/bangladesh/district/y0pwbzt5b3",
+    "https://bangla.thedailystar.net/news/bangladesh/news-3992811"
    ],
    "updates": [],
    "status": "seen"
@@ -36997,6 +37044,57 @@
    "created": "2026-12-23T19:50:48Z",
    "urls": [
     "https://www.dhakapost.com/national/507588"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "5b14920c7c": {
+   "tokens": [
+    "অভ",
+    "কর",
+    "টমস",
+    "দক",
+    "পত",
+    "মক"
+   ],
+   "headline": "দুদক সাবেক কাস্টমস কর্মকর্তার দুর্নীতির অভিযোগ নিষ্পত্তির সুপারিশ করেছে",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-23T20:23:24Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/2m5mxmv3gt"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "abfdf1c84f": {
+   "tokens": [
+    "ককট",
+    "কয",
+    "রপ",
+    "সন"
+   ],
+   "headline": "মিরপুরের সনি স্কয়ারের ছাদ থেকে ককটেল নিক্ষেপে গাড়ির ছাদে ছিদ্র",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-23T20:23:24Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/crime/kyiz35ymf8"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "8e938418ec": {
+   "tokens": [
+    "আগ",
+    "কদমতল"
+   ],
+   "headline": "সিলেটের কদমতলী বাস টার্মিনালে দাঁড়িয়ে থাকা দুই বাসে আগুন",
+   "region": "সিলেট বিভাগ",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-23T20:23:24Z",
+   "urls": [
+    "https://timestodaybd.com/details/সিলেটের-কদমতলী-বাস-টার্মিনালে-দাঁড়িয়ে-থাকা-দুই-বাসে-আগুন"
    ],
    "updates": [],
    "status": "seen"
