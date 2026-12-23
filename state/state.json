@@ -7058,258 +7058,6 @@
   }
  },
  "stories": {
-  "71e0af3c59": {
-   "id": "71e0af3c59",
-   "event": "সাইবার ঝুঁকিতে ২২ ব্যাংকের ডিজিটাল সেবা বন্ধ",
-   "region": "খুলনা বিভাগ",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509326/",
-     "title": "সাইবার ঝুঁকিতে একযোগে ২২ ব্যাংকের ডিজিটাল সেবা বন্ধ",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/cyber-attack.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T03:29:45Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "5f3bfe95ec",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-21T06:44:00Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-21T06:44:25Z",
-   "review_msg": 2182,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "060429f5b1": {
-   "id": "060429f5b1",
-   "event": "পরিবার ও ইতিহাস সংক্রান্ত বিভিন্ন ঘটনা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/oezn2b6v2j",
-     "title": "‘এমন ঘটনা এলাকায় আগে কখনো ঘটেনি, পরিবারটি এভাবেই শেষ হয়ে গেল’",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/ugnbs4bt/ctg-deth.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T03:29:45Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "52ee707813",
-   "event_link": "related"
-  },
-  "f17c94d25a": {
-   "id": "f17c94d25a",
-   "event": "শরণার্থী ও সাহিত্যিক প্রকাশনা সংক্রান্ত ঘটনা",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.bondhushava.com/feature/h3avvdnh60",
-     "title": "শরণার্থীদের জন্য বিশাল শহর গড়ার পরিকল্পনা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/8tydenzs/proposed-Refugee-City.webp",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/এবার-উপন্যাস-হিসেবে-আসছে-‘দার-ই-নিজাত’",
-     "title": "এবার উপন্যাস হিসেবে আসছে ‘দার-ই-নিজাত’",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e4ef26fe-c47d-4958-925b-92b47a24cccd-Vu71Q1.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T03:29:45Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "793f5f8907",
-   "event_link": "related"
-  },
-  "71fa0c521c": {
-   "id": "71fa0c521c",
-   "event": "সংগীত ও ক্রিকেট টুর্নামেন্ট সংক্রান্ত ঘটনা",
-   "region": "আন্তর্জাতিক",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/entertainment/song/hyy373qfr6",
-     "title": "‘পাতার বাঁশরি’ থেকে ‘বিলেত রাজা’, সবচেয়ে বেশি ভিউ হওয়া ১০ গান কোনগুলো",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-19/4au8al4o/fbb3cd98-85aa-44ae-9097-dc6d766806c2.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/আইপিএল-সিপিএলের-পর-এবার-আমিরাতেও-চ্যাম্পিয়ন-নাইট-রাইডার্স",
-     "title": "আইপিএল-সিপিএলের পর এবার আমিরাতেও চ্যাম্পিয়ন নাইট রাইডার্স",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5e39d248-14d0-4303-8f12-0960a3a90b02-gdzZoB.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T03:29:45Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "d981c73d25": {
-   "id": "d981c73d25",
-   "event": "শিক্ষা, চাকরি ও স্বাস্থ্য সেবা সংক্রান্ত ঘটনা",
-   "region": "আন্তর্জাতিক",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/education/higher-education/1g47e4bp4u",
-     "title": "কানাডা বিদেশি শিক্ষার্থী ধরে রাখায় এগিয়ে; আমেরিকা, অস্ট্রেলিয়া, জার্মানির অবস্থান কোাথায়",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-20/7nw6tssl/23.ImageStudy-Abroad-Fair.jpeg",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/health/news-3991891",
-     "title": "একীভূত কাঠামোয় আনা হচ্ছে ৩ শ্রেণির স্বাস্থ্যকর্মীদের",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T03:29:45Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "060429f5b1",
-   "event_link": "related"
-  },
-  "be7575a399": {
-   "id": "be7575a399",
-   "event": "সরকারের বিচক্ষণতা সংক্রান্ত ঘটনা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/opinion/editorial/ht48sjo1rv",
-     "title": "সরকারকে বিচক্ষণতার পরিচয় দিতে হবে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2020-10/1029114c-37fd-4c36-a816-595983984828/editorial_5.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T03:29:45Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "1fd68f6d40": {
-   "id": "1fd68f6d40",
-   "event": "অর্থনৈতিক লেনদেন ও দুর্ঘটনা সংক্রান্ত ঘটনা",
-   "region": "ঢাকা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/২৭-কোটি-টাকায়-দল-পেয়েই-সতর্কবার্তা-পেলেন-সিদ্ধার্থ",
-     "title": "২৭ কোটি টাকায় দল পেয়েই সতর্কবার্তা পেলেন সিদ্ধার্থ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/eeb0b761-6549-4dbd-9e38-136b032b145b-njJfek.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T03:29:45Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b5005ff605": {
-   "id": "b5005ff605",
-   "event": "মানসিক স্বাস্থ্য ও ধ্যানের প্রয়োজনীয়তা সংক্রান্ত ঘটনা",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/অস্থির-মনকে-শান্ত-রাখতে-নিয়মিত-ধ্যানের-প্রয়োজন",
-     "title": "অস্থির মনকে শান্ত রাখতে নিয়মিত ধ্যানের প্রয়োজন",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/593594cb-3f4e-4cc8-9d22-722c65273287-GeYiId.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T03:29:45Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "6cc6b966b2",
-   "event_link": "related"
-  },
   "c6aa9ccf66": {
    "id": "c6aa9ccf66",
    "event": "সুন্দরবনে দস্যুদের রসদ পৌঁছে দেওয়ার অভিযোগে আটক ৬, জব্দ ২ নৌযান",
@@ -19563,7 +19311,8 @@
    },
    "held_at": "2026-12-23T01:26:10Z",
    "review_msg": 2335,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের সীমার মধ্যে নেই (শিরোনামটি ৯ শব্দের হলেও হাইলাইট বা কাঠামোগত কিছু ত্রুটি রয়েছে); খসড়ার শেষ অনুচ্ছেদে 'ঘটনার পর এলাকায় উত্তেজনা বিরাজ করছে এবং অপ্রীতিকর পরিস্থিতি এড়াতে কারখানার আশপাশে নজরদারি বাড়ানো হয়েছে' শীর্ষক তথ্যটি মূল সূত্রে অনুপস্থিত"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের সীমার মধ্যে নেই (শিরোনামটি ৯ শব্দের হলেও হাইলাইট বা কাঠামোগত কিছু ত্রুটি রয়েছে); খসড়ার শেষ অনুচ্ছেদে 'ঘটনার পর এলাকায় উত্তেজনা বিরাজ করছে এবং অপ্রীতিকর পরিস্থিতি এড়াতে কারখানার আশপাশে নজরদারি বাড়ানো হয়েছে' শীর্ষক তথ্যটি মূল সূত্রে অনুপস্থিত",
+   "reminded": true
   },
   "8106cb6528": {
    "id": "8106cb6528",
@@ -19841,7 +19590,8 @@
    },
    "held_at": "2026-12-23T01:27:24Z",
    "review_msg": 2336,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবেদনশীল বিষয় (জাতীয় নিরাপত্তা সংক্রান্ত দাবি) হওয়ায় সংবাদটি স্বয়ংক্রিয়ভাবে ছাপা যাবে না।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবেদনশীল বিষয় (জাতীয় নিরাপত্তা সংক্রান্ত দাবি) হওয়ায় সংবাদটি স্বয়ংক্রিয়ভাবে ছাপা যাবে না।",
+   "reminded": true
   },
   "ead4f7d795": {
    "id": "ead4f7d795",
@@ -20666,7 +20416,7 @@
     }
    ],
    "created": "2026-12-22T11:09:08Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21363,7 +21113,8 @@
    },
    "held_at": "2026-12-23T01:28:37Z",
    "review_msg": 2337,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম ৭ থেকে ১১ শব্দের সীমার মধ্যে নেই (খসড়া শিরোনামে শব্দসংখ্যা ১২)।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম ৭ থেকে ১১ শব্দের সীমার মধ্যে নেই (খসড়া শিরোনামে শব্দসংখ্যা ১২)।",
+   "reminded": true
   },
   "f7b5bf8b8f": {
    "id": "f7b5bf8b8f",
@@ -22994,7 +22745,8 @@
    },
    "held_at": "2026-12-23T01:33:35Z",
    "review_msg": 2341,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মে পড়েনি এবং এতে অপ্রয়োজনীয় সূত্র উল্লেখ করা হয়েছে।; খসড়ায় এমন কিছু অতিরিক্ত তথ্য ও বাক্য যোগ করা হয়েছে যা মূল সূত্রে সম্পূর্ণ অনুপস্থিত।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মে পড়েনি এবং এতে অপ্রয়োজনীয় সূত্র উল্লেখ করা হয়েছে।; খসড়ায় এমন কিছু অতিরিক্ত তথ্য ও বাক্য যোগ করা হয়েছে যা মূল সূত্রে সম্পূর্ণ অনুপস্থিত।",
+   "reminded": true
   },
   "dd020a80cc": {
    "id": "dd020a80cc",
@@ -23079,7 +22831,7 @@
     }
    ],
    "created": "2026-12-22T16:40:39Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23190,7 +22942,8 @@
    },
    "held_at": "2026-12-23T01:34:46Z",
    "review_msg": 2342,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং খসড়ায় এমন অনেক তথ্য ও বাক্য যোগ করা হয়েছে যা মূল সূত্রে ছিল না (যেমন শেষ তিনটি অনুচ্ছেদ)।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং খসড়ায় এমন অনেক তথ্য ও বাক্য যোগ করা হয়েছে যা মূল সূত্রে ছিল না (যেমন শেষ তিনটি অনুচ্ছেদ)।",
+   "reminded": true
   },
   "b2da2c3449": {
    "id": "b2da2c3449",
@@ -23701,7 +23454,8 @@
    },
    "held_at": "2026-12-23T01:32:20Z",
    "review_msg": 2340,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ ও সংবেদনশীল ঘটনার সঙ্গে জড়িত, যা নির্দেশিকা অনুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true)।; খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে নয় এবং নিয়মানুযায়ী হাইলাইট ও শেষ পদের গঠন মানা হয়নি।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ ও সংবেদনশীল ঘটনার সঙ্গে জড়িত, যা নির্দেশিকা অনুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true)।; খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে নয় এবং নিয়মানুযায়ী হাইলাইট ও শেষ পদের গঠন মানা হয়নি।",
+   "reminded": true
   },
   "dc1cf51942": {
    "id": "dc1cf51942",
@@ -23819,7 +23573,8 @@
    },
    "held_at": "2026-12-23T01:31:05Z",
    "review_msg": 2339,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামে '৫২ হাজার' সংখ্যা ব্যবহার করা হয়েছে যা সূত্রের নির্দিষ্ট সংখ্যা '৫১ হাজার ৯৯৬' এর সঙ্গে হুবহু মেলে না।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামে '৫২ হাজার' সংখ্যা ব্যবহার করা হয়েছে যা সূত্রের নির্দিষ্ট সংখ্যা '৫১ হাজার ৯৯৬' এর সঙ্গে হুবহু মেলে না।",
+   "reminded": true
   },
   "bc7e9a3017": {
    "id": "bc7e9a3017",
@@ -23842,7 +23597,7 @@
     }
    ],
    "created": "2026-12-22T21:41:53Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23996,7 +23751,8 @@
    },
    "held_at": "2026-12-23T01:29:53Z",
    "review_msg": 2338,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ বা সংবেদনশীল ঘটনার আওতাভুক্ত হওয়ায় নীতিমালার শর্তানুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশের অনুপযুক্ত (sensitive=true)"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ বা সংবেদনশীল ঘটনার আওতাভুক্ত হওয়ায় নীতিমালার শর্তানুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশের অনুপযুক্ত (sensitive=true)",
+   "reminded": true
   },
   "df4b163586": {
    "id": "df4b163586",
@@ -24554,7 +24310,7 @@
    "event_ref": "9f2790277b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T03:17:08Z",
+   "wave_at": "2026-12-23T03:27:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25328,30 +25084,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T21:45:14Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T21:55:18Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T22:05:28Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
-  {
-   "t": "2026-12-22T22:12:00Z",
-   "story": "1caea49273",
-   "what": "বাদ",
-   "why": "স্কোর কম (2): আলেকজান্ডারের ‘স্বর্গোদ্যানে’ পাওয়া গেল মোজাইক"
-  },
   {
    "t": "2026-12-22T22:15:44Z",
    "story": "8aac3552e1",
@@ -26827,13 +26559,33 @@
    "story": "5ea1002624",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T03:27:11Z",
+   "story": "ffe29c06c4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-23T03:29:19Z",
+   "story": "5a9ad43107",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T03:33:34Z",
+   "story": "bc7e9a3017",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T03:34:39Z",
+   "story": "867c0f0e97",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-22T23:57:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-22T23:58:07Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26888,6 +26640,10 @@
   },
   {
    "t": "2026-12-23T03:17:08Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T03:27:11Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27249,7 +27005,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T03:27:08Z",
+ "main_next_at": "2026-12-23T03:37:11Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
