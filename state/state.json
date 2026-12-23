@@ -18829,7 +18829,8 @@
    ],
    "held_at": "2026-12-23T14:26:37Z",
    "review_msg": 2408,
-   "hold_reason": "সংবেদনশীল: শিশু নির্যাতন"
+   "hold_reason": "সংবেদনশীল: শিশু নির্যাতন",
+   "reminded": true
   },
   "8362d8219b": {
    "id": "8362d8219b",
@@ -19556,7 +19557,8 @@
    },
    "held_at": "2026-12-23T14:24:27Z",
    "review_msg": 2407,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: Draft contains additional information not present in the source (e.g., mention of BNP protest, security review, forensic team deployment)."
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: Draft contains additional information not present in the source (e.g., mention of BNP protest, security review, forensic team deployment).",
+   "reminded": true
   },
   "a55d6624bc": {
    "id": "a55d6624bc",
@@ -21705,7 +21707,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T16:12:09Z",
+   "wave_at": "2026-12-23T16:22:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23869,12 +23871,6 @@
  "decisions": [
   {
    "t": "2026-12-23T05:48:12Z",
-   "story": "fdc0ab7f58",
-   "what": "queued",
-   "why": "নানা বিতর্কের মাঝেও বছরজুড়ে পার্টি লুক সার্ভ করে যাচ্ছেন এই সুন্দরী অভিনেত্রী, দেখুন ১০টি ছবি | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-23T05:48:12Z",
    "story": "5159f01d44",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 96bdc08ad5, মিল 0.48): পুলিশের জন্য ভারত থেকে আনা হলো কোটি টাকার ১২ প্রশিক্ষিত ঘোড়া"
@@ -25366,67 +25362,73 @@
    "story": "598de6aa10",
    "what": "বাদ",
    "why": "স্কোর কম (3): টয়লেটে বিগ বসের ট্রফি ফেলে দিলেন বিজয়ী, মুছলেন সালমানের সঙ্গে ছবিও"
+  },
+  {
+   "t": "2026-12-23T16:22:10Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T16:16:06Z",
+   "t": "2026-12-23T16:26:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:16:22Z",
+   "t": "2026-12-23T16:26:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:16:38Z",
+   "t": "2026-12-23T16:27:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:16:54Z",
+   "t": "2026-12-23T16:27:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:17:09Z",
+   "t": "2026-12-23T16:27:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:17:25Z",
+   "t": "2026-12-23T16:27:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:17:42Z",
+   "t": "2026-12-23T16:28:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:17:58Z",
+   "t": "2026-12-23T16:28:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:18:14Z",
+   "t": "2026-12-23T16:28:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:18:29Z",
+   "t": "2026-12-23T16:28:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:18:45Z",
+   "t": "2026-12-23T16:29:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:19:01Z",
+   "t": "2026-12-23T16:29:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:19:17Z",
+   "t": "2026-12-23T16:29:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:19:32Z",
+   "t": "2026-12-23T16:29:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T16:19:48Z",
+   "t": "2026-12-23T16:30:09Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25788,7 +25790,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T16:22:10Z",
+ "main_next_at": "2026-12-23T16:32:13Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
