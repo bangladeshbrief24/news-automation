@@ -18588,7 +18588,7 @@
     }
    ],
    "created": "2026-12-23T02:16:14Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19322,7 +19322,7 @@
     }
    ],
    "created": "2026-12-23T04:17:57Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21507,7 +21507,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T17:12:42Z",
+   "wave_at": "2026-12-23T17:22:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23958,24 +23958,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-23T07:06:08Z",
-   "story": "ffe29c06c4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-23T07:16:17Z",
-   "story": "ffe29c06c4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
-   "t": "2026-12-23T07:24:17Z",
-   "story": "c61604335d",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা ce041735fc, মিল 0.58): সাইবার হামলা ও প্রধানমন্ত্রীর খুলনা সফর"
-  },
-  {
    "t": "2026-12-23T07:24:17Z",
    "story": "c61604335d",
    "what": "queued",
@@ -25456,67 +25438,85 @@
    "story": "57691fa78d",
    "what": "queued",
    "why": "সাইবার হামলার ঝুঁকি কাটিয়ে ডিজিটাল লেনদেনে ফিরল ১০ ব্যাংক | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-23T17:22:55Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T17:24:31Z",
+   "story": "db4f2515c6",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T17:26:37Z",
+   "story": "dd6b5a6670",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T17:16:25Z",
+   "t": "2026-12-23T17:26:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:16:40Z",
+   "t": "2026-12-23T17:26:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:16:56Z",
+   "t": "2026-12-23T17:26:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:17:12Z",
+   "t": "2026-12-23T17:27:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:17:27Z",
+   "t": "2026-12-23T17:27:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:17:43Z",
+   "t": "2026-12-23T17:27:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:17:59Z",
+   "t": "2026-12-23T17:27:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:18:15Z",
+   "t": "2026-12-23T17:28:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:18:30Z",
+   "t": "2026-12-23T17:28:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:18:46Z",
+   "t": "2026-12-23T17:28:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:19:02Z",
+   "t": "2026-12-23T17:29:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:19:17Z",
+   "t": "2026-12-23T17:29:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:19:33Z",
+   "t": "2026-12-23T17:29:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:19:49Z",
+   "t": "2026-12-23T17:29:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:20:31Z",
+   "t": "2026-12-23T17:30:03Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25878,7 +25878,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T17:22:44Z",
+ "main_next_at": "2026-12-23T17:32:56Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
