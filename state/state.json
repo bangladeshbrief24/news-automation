@@ -3913,7 +3913,8 @@
   "https://www.prothomalo.com/world/vj1smbeyj0": "2026-12-23T21:23:50Z",
   "https://www.prothomalo.com/bangladesh/crime/agofh1lnar": "2026-12-23T21:23:50Z",
   "https://www.prothomalo.com/business/jx4rgau75o": "2026-12-23T21:23:50Z",
-  "https://www.dhakapost.com/country/507596": "2026-12-23T21:23:59Z"
+  "https://www.dhakapost.com/country/507596": "2026-12-23T21:23:59Z",
+  "https://www.dhakapost.com/country/507597": "2026-12-23T22:21:41Z"
  },
  "candidates": {
   "a3239e5889": {
@@ -7688,6 +7689,17 @@
    "kind": "news",
    "image": null,
    "added": "2026-12-23T14:19:43Z"
+  },
+  "c0148d7a3d": {
+   "id": "c0148d7a3d",
+   "url": "https://www.dhakapost.com/country/507597",
+   "title": "শামীম ওসমানের শ্যালক ও ঘনিষ্ঠ বন্ধু গ্রেপ্তার নারায়ণগঞ্জ শহরের জামতলা এলাকা থেকে এ কে এম শামীম ওসমানের শ্যালক আদিয়াত ও তার ঘনিষ্ঠ বন্ধু হিসেবে পরিচিত নারায়ণগঞ্জ...",
+   "source": "dhakapost",
+   "source_name": "ঢাকা পোস্ট",
+   "hint_region": null,
+   "kind": "news",
+   "image": null,
+   "added": "2026-12-23T22:21:41Z"
   }
  },
  "stories": {
@@ -19885,7 +19897,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T22:11:49Z",
+   "wave_at": "2026-12-23T22:22:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23263,7 +23275,8 @@
    "day": "2026-12-23",
    "req": 5,
    "tok": 25516,
-   "cool_until": null
+   "cool_until": null,
+   "tpm_limit": 800
   },
   "groq-vision": {
    "day": "2026-12-23",
@@ -23297,8 +23310,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-23",
-   "req": 11,
-   "tok": 132906,
+   "req": 12,
+   "tok": 143582,
    "cool_until": "2026-12-23T07:55:35Z"
   },
   "gemini-vision": {
@@ -23314,7 +23327,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T21:51:18Z",
+ "last_scan": "2026-12-23T22:21:25Z",
  "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
@@ -23400,12 +23413,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T10:20:16Z",
-   "story": "d8d8b5dec1",
-   "what": "queued",
-   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা | সূত্র 2 | স্কোর 8"
-  },
   {
    "t": "2026-12-23T10:20:16Z",
    "story": "c51ccc833b",
@@ -24899,67 +24906,73 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T22:22:30Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T22:12:22Z",
+   "t": "2026-12-23T22:22:31Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T22:22:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:12:37Z",
+   "t": "2026-12-23T22:23:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:12:53Z",
+   "t": "2026-12-23T22:23:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:13:09Z",
+   "t": "2026-12-23T22:23:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:13:25Z",
+   "t": "2026-12-23T22:23:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:13:41Z",
+   "t": "2026-12-23T22:24:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:13:57Z",
+   "t": "2026-12-23T22:24:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:14:13Z",
+   "t": "2026-12-23T22:24:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:14:29Z",
+   "t": "2026-12-23T22:24:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:14:45Z",
+   "t": "2026-12-23T22:25:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:15:01Z",
+   "t": "2026-12-23T22:25:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:15:16Z",
+   "t": "2026-12-23T22:25:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:15:32Z",
+   "t": "2026-12-23T22:25:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T22:15:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T22:16:04Z",
+   "t": "2026-12-23T22:26:14Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24990,7 +25003,7 @@
   },
   "rumorscanner": {
    "homepage": true,
-   "retry_at": "2026-12-23T21:41:46Z"
+   "retry_at": "2026-12-24T22:21:46Z"
   },
   "purbanchal": "https://purbanchal.com/feed/"
  },
@@ -25320,7 +25333,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T22:21:50Z",
+ "main_next_at": "2026-12-23T22:32:31Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
