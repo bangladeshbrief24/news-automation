@@ -7705,34 +7705,6 @@
   }
  },
  "stories": {
-  "f41ebf8cd2": {
-   "id": "f41ebf8cd2",
-   "event": "শীতকালে তিনটি রোগের ঝুঁকি বৃদ্ধির সতর্কতা",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/শীতে-যে-৩-রোগের-ঝুঁকি-বাড়ে-সচেতন-না-হলে-বড়-বিপদ",
-     "title": "শীতে যে ৩ রোগের ঝুঁকি বাড়ে, সচেতন না হলে বড় বিপদ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b416be51-edda-4b36-8714-4f9fea37432b-Npdc5y.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T23:34:45Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "06437bbb07",
-   "event_link": "related"
-  },
   "7b1ec6042b": {
    "id": "7b1ec6042b",
    "event": "কুয়েতের ক্ষেপণাস্ত্র ঘাঁটিতে ইরানের হামলা",
@@ -19629,7 +19601,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T23:23:50Z",
+   "wave_at": "2026-12-23T23:34:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23204,12 +23176,6 @@
  "decisions": [
   {
    "t": "2026-12-23T10:48:51Z",
-   "story": "542e00e812",
-   "what": "queued",
-   "why": "কোটালীপাড়ায় সেচ পাম্পে জড়িয়ে শ্রমিকের মৃত্যু | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-23T10:48:51Z",
    "story": "7da6ec167c",
    "what": "queued",
    "why": "শ্যামনগরে পুকুরে ডুবে শিশুর মৃত্যু | সূত্র 1 | স্কোর 7"
@@ -24701,67 +24667,73 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T23:34:07Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T23:21:01Z",
+   "t": "2026-12-23T23:32:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:21:17Z",
+   "t": "2026-12-23T23:33:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:21:32Z",
+   "t": "2026-12-23T23:33:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:21:48Z",
+   "t": "2026-12-23T23:33:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:23:35Z",
+   "t": "2026-12-23T23:33:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:23:50Z",
+   "t": "2026-12-23T23:34:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:23:52Z",
+   "t": "2026-12-23T23:34:33Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:24:08Z",
+   "t": "2026-12-23T23:34:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:24:23Z",
+   "t": "2026-12-23T23:35:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:24:39Z",
+   "t": "2026-12-23T23:35:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:24:55Z",
+   "t": "2026-12-23T23:35:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:25:11Z",
+   "t": "2026-12-23T23:35:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:25:26Z",
+   "t": "2026-12-23T23:36:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:25:42Z",
+   "t": "2026-12-23T23:36:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:25:58Z",
+   "t": "2026-12-23T23:36:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25122,7 +25094,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T23:33:52Z",
+ "main_next_at": "2026-12-23T23:44:33Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
