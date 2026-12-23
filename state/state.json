@@ -20781,7 +20781,7 @@
     }
    ],
    "created": "2026-12-22T11:09:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20807,7 +20807,7 @@
     }
    ],
    "created": "2026-12-22T11:09:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20835,7 +20835,7 @@
     }
    ],
    "created": "2026-12-22T11:09:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20863,7 +20863,7 @@
     }
    ],
    "created": "2026-12-22T11:09:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21017,7 +21017,7 @@
     }
    ],
    "created": "2026-12-22T11:09:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21045,7 +21045,7 @@
     }
    ],
    "created": "2026-12-22T11:09:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21071,7 +21071,7 @@
     }
    ],
    "created": "2026-12-22T11:09:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22137,7 +22137,7 @@
     }
    ],
    "created": "2026-12-22T15:17:08Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22288,7 +22288,7 @@
     }
    ],
    "created": "2026-12-22T15:40:24Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24538,7 +24538,7 @@
    "event_ref": "9f2790277b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T02:56:49Z",
+   "wave_at": "2026-12-23T03:06:53Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24990,24 +24990,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T19:12:02Z",
-   "story": "d47f72fa4e",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 481e7858c4, মিল 0.42): সাবেক প্রেসসচিবের গ্রামের বাড়িতে আগুন"
-  },
-  {
-   "t": "2026-12-22T19:12:02Z",
-   "story": "d47f72fa4e",
-   "what": "queued",
-   "why": "সাবেক প্রেসসচিবের গ্রামের বাড়িতে আগুন | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-22T19:13:37Z",
-   "story": "8aac3552e1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন → মেইন: business | আঞ্চলিক সারি: khulna, business"
-  },
   {
    "t": "2026-12-22T19:23:43Z",
    "story": "8aac3552e1",
@@ -26489,13 +26471,27 @@
    "story": "137fa76e33",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T03:06:53Z",
+   "story": "ffe29c06c4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেয়ারবাজারে আশাজাগানিয়া একটি বছর, প্রাপ্তি কম হলেও সম্ভাবনা অনেক দীর্ঘদিনের দরপতন, আস্থার সংকট ও স্থবিরতা কাটিয়ে ২০২৬ সালে ঘুরে দাঁড়ানোর আভাস দিয়েছে দেশের শেয়ারবাজার → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-23T03:07:57Z",
+   "story": "f385ae3970",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-23T03:12:10Z",
+   "story": "8aac3552e1",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-22T23:57:16Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-22T23:57:36Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26551,6 +26547,10 @@
   {
    "t": "2026-12-23T02:56:49Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T03:06:53Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -26588,7 +26588,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-22T23:57:16Z",
+  "llm": "2026-12-23T03:06:53Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -26911,7 +26911,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T03:06:49Z",
+ "main_next_at": "2026-12-23T03:16:54Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
