@@ -3905,7 +3905,8 @@
   "https://www.prothomalo.com/bangladesh/2m5mxmv3gt": "2026-12-23T20:21:06Z",
   "https://www.prothomalo.com/bangladesh/crime/kyiz35ymf8": "2026-12-23T20:21:06Z",
   "https://bangla.thedailystar.net/news/bangladesh/news-3992811": "2026-12-23T20:21:09Z",
-  "https://timestodaybd.com/details/সিলেটের-কদমতলী-বাস-টার্মিনালে-দাঁড়িয়ে-থাকা-দুই-বাসে-আগুন": "2026-12-23T20:21:14Z"
+  "https://timestodaybd.com/details/সিলেটের-কদমতলী-বাস-টার্মিনালে-দাঁড়িয়ে-থাকা-দুই-বাসে-আগুন": "2026-12-23T20:21:14Z",
+  "https://www.dhakapost.com/national/507593": "2026-12-23T20:53:49Z"
  },
  "candidates": {
   "a3239e5889": {
@@ -18277,7 +18278,7 @@
     }
    ],
    "created": "2026-12-23T04:46:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18329,7 +18330,7 @@
     }
    ],
    "created": "2026-12-23T04:46:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18383,7 +18384,7 @@
     }
    ],
    "created": "2026-12-23T04:46:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18409,7 +18410,7 @@
     }
    ],
    "created": "2026-12-23T04:46:59Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20340,7 +20341,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T20:36:54Z",
+   "wave_at": "2026-12-23T20:47:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23407,6 +23408,32 @@
    "n_sources": 1,
    "event_ref": "9227c23b5e",
    "event_link": "related"
+  },
+  "2619985041": {
+   "id": "2619985041",
+   "event": "উত্তরা ক্লাবের সামনে ২টি ককটেল বিস্ফোরণ ও ৬টি অবিস্ফোরিত ককটেল উদ্ধার",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/507593",
+     "title": "উত্তরা ক্লাবের সামনে ২টি ককটেল বিস্ফোরণ, ৬ টি অবিস্ফোরিত ককটেল উদ্ধার",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T20:54:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23531,8 +23558,8 @@
   },
   "groq-qwen": {
    "day": "2026-12-23",
-   "req": 3,
-   "tok": 15896,
+   "req": 4,
+   "tok": 20234,
    "cool_until": null
   },
   "groq-vision": {
@@ -23563,12 +23590,12 @@
    "day": "2026-12-23",
    "req": 9,
    "tok": 88779,
-   "cool_until": "2026-12-23T20:49:56Z"
+   "cool_until": "2026-12-24T02:53:56Z"
   },
   "zai-glm-flash": {
    "day": "2026-12-23",
-   "req": 9,
-   "tok": 111494,
+   "req": 10,
+   "tok": 121957,
    "cool_until": "2026-12-23T07:55:35Z"
   },
   "gemini-vision": {
@@ -23584,7 +23611,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T20:20:39Z",
+ "last_scan": "2026-12-23T20:50:49Z",
  "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
@@ -23670,18 +23697,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T09:48:32Z",
-   "story": "856932deb6",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 22697c945c, মিল 0.50): প্রথম আলো: প্রথমবারের মতো ডিম রপ্তানিতে বাংলাদেশ, ভুটানে যাচ্ছে ৩ লাখ ডিম"
-  },
-  {
-   "t": "2026-12-23T09:48:32Z",
-   "story": "856932deb6",
-   "what": "queued",
-   "why": "প্রথম আলো: প্রথমবারের মতো ডিম রপ্তানিতে বাংলাদেশ, ভুটানে যাচ্ছে ৩ লাখ ডিম | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-23T09:48:32Z",
    "story": "b1f83cd365",
@@ -25169,67 +25184,79 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T20:47:26Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T20:54:51Z",
+   "story": "2619985041",
+   "what": "queued",
+   "why": "উত্তরা ক্লাবের সামনে ২টি ককটেল বিস্ফোরণ ও ৬টি অবিস্ফোরিত ককটেল উদ্ধার | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T20:40:15Z",
+   "t": "2026-12-23T20:46:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:40:31Z",
+   "t": "2026-12-23T20:47:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:40:47Z",
+   "t": "2026-12-23T20:47:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:41:03Z",
+   "t": "2026-12-23T20:47:52Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T20:48:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:41:19Z",
+   "t": "2026-12-23T20:48:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:41:35Z",
+   "t": "2026-12-23T20:48:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:41:50Z",
+   "t": "2026-12-23T20:48:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:42:06Z",
+   "t": "2026-12-23T20:49:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:42:22Z",
+   "t": "2026-12-23T20:49:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:42:38Z",
+   "t": "2026-12-23T20:49:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:42:54Z",
+   "t": "2026-12-23T20:49:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:43:10Z",
+   "t": "2026-12-23T20:50:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:43:26Z",
+   "t": "2026-12-23T20:50:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:43:41Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T20:43:57Z",
+   "t": "2026-12-23T20:50:49Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25590,7 +25617,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T20:47:20Z",
+ "main_next_at": "2026-12-23T20:57:52Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
@@ -25600,78 +25627,6 @@
   "expired": 1
  },
  "events": {
-  "427dd05f0a": {
-   "tokens": [
-    "ধত",
-    "মতভ"
-   ],
-   "headline": "হাদিসের বৈধতা নিয়ে মতভেদ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-20T20:24:21Z",
-   "urls": [
-    "https://www.prothomalo.com/religion/islam/hcim20t0pj"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "7c9896c4c0": {
-   "tokens": [
-    "পল"
-   ],
-   "headline": "শিক্ষার্থী নেতা পলাশ গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-20T20:24:21Z",
-   "urls": [
-    "https://www.npbnews.com/political-news/awami-league/66699",
-    "https://www.haal.fashion/celeb/look/48awxypewb",
-    "https://www.prothomalo.com/fun/mk4lt5c997",
-    "https://pratidinkhulna.com/news/13779",
-    "https://timestodaybd.com/details/কে-হলেন-বিশ্বকাপজয়ী-ডি-পলের-জীবনসাথী-বিয়ের-সাক্ষী-মেসি-ডি-মারিয়ারা",
-    "https://www.npbnews.com/sports-news/football/67063",
-    "https://www.prothomalo.com/fun/4n0swr8ru6"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "672b764f10": {
-   "tokens": [
-    "ঘন",
-    "নক",
-    "ফত",
-    "রল",
-    "সহয"
-   ],
-   "headline": "নানকের ঘনিষ্ঠ সহযোগী ছাত্রলীগ নেতা গ্রেফতার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-20T20:54:34Z",
-   "urls": [
-    "https://timestodaybd.com/details/নানকের-ঘনিষ্ঠ-সহযোগী-ছাত্রলীগ-নেতা-গ্রেফতার"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "129a5b52e1": {
-   "tokens": [
-    "এশ",
-    "তম",
-    "দক",
-    "নগ",
-    "লন",
-    "হত"
-   ],
-   "headline": "দ্বিতীয় বৃহত্তম নগর পরিচালনায় দক্ষিণ এশীয় বংশোদ্ভূত নারী",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-20T20:54:34Z",
-   "urls": [
-    "https://www.prothomalo.com/world/usa/6hy26xozhy"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "8d85e82018": {
    "tokens": [
     "কব",
@@ -37069,6 +37024,28 @@
    "created": "2026-12-23T20:23:24Z",
    "urls": [
     "https://timestodaybd.com/details/সিলেটের-কদমতলী-বাস-টার্মিনালে-দাঁড়িয়ে-থাকা-দুই-বাসে-আগুন"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "2619985041": {
+   "tokens": [
+    "2ট",
+    "6ট",
+    "অব",
+    "উত",
+    "উদ",
+    "ককট",
+    "তর",
+    "মন",
+    "রণ"
+   ],
+   "headline": "উত্তরা ক্লাবের সামনে ২টি ককটেল বিস্ফোরণ ও ৬টি অবিস্ফোরিত ককটেল উদ্ধার",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-23T20:54:51Z",
+   "urls": [
+    "https://www.dhakapost.com/national/507593"
    ],
    "updates": [],
    "status": "seen"
