@@ -20817,7 +20817,8 @@
    "created": "2026-12-22T10:38:57Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "business"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_429.html",
    "n_sources": 1,
@@ -20864,7 +20865,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797988026/bb24/card-1797988025.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153876727085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153876727085510",
+    "business": "https://www.facebook.com/122150702703343368/posts/122154190269343368"
    },
    "ig": {
     "main": "ok"
@@ -23970,8 +23972,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-23",
-   "req": 5,
-   "tok": 6758,
+   "req": 6,
+   "tok": 8116,
    "cool_until": null
   },
   "cohere-command": {
@@ -23982,7 +23984,7 @@
   }
  },
  "last_scan": "2026-12-23T00:45:32Z",
- "last_global_post": "2026-12-23T01:07:27Z",
+ "last_global_post": "2026-12-23T01:07:59Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24067,18 +24069,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-22T11:09:09Z",
-   "story": "1bbdd022b2",
-   "what": "queued",
-   "why": "রান্নার মসলা থেকে স্বাস্থ্যসুরক্ষা | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-22T11:09:09Z",
-   "story": "5d01186e0b",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 2e796463cd, মিল 0.57): অ্যাম্বুলেন্সে খেয়ালখুশি ভাড়া"
-  },
   {
    "t": "2026-12-22T11:09:09Z",
    "story": "5d01186e0b",
@@ -25566,6 +25556,18 @@
    "story": "8fba0f7c95",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_429.html"
+  },
+  {
+   "t": "2026-12-23T01:07:48Z",
+   "story": "8fba0f7c95",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-23T01:07:58Z",
+   "story": "8fba0f7c95",
+   "what": "পোস্ট",
+   "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_429.html"
   }
  ],
  "errors": [
@@ -25984,7 +25986,8 @@
    "মায়ামিতে ট্রাম্পের ভারতীয় বাণিজ্য চুক্তি স্বাক্ষর ঘোষিত",
    "বিআইডব্লিউটিএতে ১৭ ক্যাটাগরিতে ১৩৮ জনের নিয়োগ বিজ্ঞপ্তি প্রকাশ",
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ",
-   "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ"
+   "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ",
+   "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
  "main_next_at": "2026-12-23T01:25:49Z",
@@ -25995,22 +25998,19 @@
    "sid": "8fba0f7c95",
    "headline": "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_429.html",
-   "pending": [
-    {
-     "page": "business",
-     "kind": "business"
-    }
+   "pending": [],
+   "done": [
+    "business"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2026-12-23T01:07:27Z",
-   "last_at": null,
+   "last_at": "2026-12-23T01:07:59Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-23T01:06:45Z",
+ "regional_next_at": "2026-12-23T01:13:57Z",
  "regional_stats": {
   "done": 81,
   "failed": 1,
