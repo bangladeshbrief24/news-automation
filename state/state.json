@@ -3297,7 +3297,14 @@
   "https://timestodaybd.com/details/সিলেটে-প্রবাসীকল্যাণমন্ত্রীর-বাসার-সামনে-বিস্ফোরণ": "2026-12-22T23:12:11Z",
   "https://timestodaybd.com/details/কুমিল্লার-চৌদ্দগ্রামে-টহল-পুলিশের-ওপর-নিষিদ্ধ-ছাত্রলীগের-হামলা-আহত-৪": "2026-12-22T23:42:21Z",
   "https://www.npbnews.com/opinion/67048": "2026-12-23T00:16:27Z",
-  "https://timestodaybd.com/details/জবি-ছাত্রদল-কর্তৃক-নিষিদ্ধ-ছাত্রলীগকর্মী-আটক-পুলিশে-সোপর্দ": "2026-12-23T00:45:47Z"
+  "https://timestodaybd.com/details/জবি-ছাত্রদল-কর্তৃক-নিষিদ্ধ-ছাত্রলীগকর্মী-আটক-পুলিশে-সোপর্দ": "2026-12-23T00:45:47Z",
+  "https://www.prothomalo.com/world/middle-east/uwetr7ggwk": "2026-12-23T01:15:41Z",
+  "https://www.kishoralo.com/feature/wmc3priny9": "2026-12-23T01:15:41Z",
+  "https://www.prothomalo.com/fun/5vqau0p4nm": "2026-12-23T01:15:41Z",
+  "https://www.prothomalo.com/sports/e7atg30k3r": "2026-12-23T01:15:41Z",
+  "https://www.prothomalo.com/entertainment/entertainment-interview/t48v5bs0rd": "2026-12-23T01:15:41Z",
+  "https://timestodaybd.com/details/আজ-২-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়": "2026-12-23T01:15:52Z",
+  "https://timestodaybd.com/details/বুধবার-রাজধানীর-যেসব-এলাকায়-মার্কেট-বন্ধ-3": "2026-12-23T01:15:52Z"
  },
  "candidates": {
   "144cd18e58": {
@@ -20815,7 +20822,7 @@
     }
    ],
    "created": "2026-12-22T10:38:57Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "business"
@@ -23806,6 +23813,139 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "a0377d8afe": {
+   "id": "a0377d8afe",
+   "event": "ট্রাম্পের সঙ্গে ভালো আলাপের কথা জানালেন আইজেনকট",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "আন্তর্জাতিক রাজনীতি ও সংঘর্ষ সংশ্লিষ্ট",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/middle-east/uwetr7ggwk",
+     "title": "ট্রাম্পের সঙ্গে ‘ভালো আলাপের’ কথা জানালেন আইজেনকট, ইরান-গাজা নিয়ে কী সিদ্ধান্ত হলো",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/sjo9yez9/2026-12-23T003326Z989711193HP1EMCM1QTP0GRTRMADP3USA-TRUMP.JPG.JPG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T01:16:00Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "c16e772902",
+   "event_link": "related",
+   "review_reason": "সংবেদনশীল: আন্তর্জাতিক রাজনীতি ও সংঘর্ষ সংশ্লিষ্ট"
+  },
+  "295a95ce11": {
+   "id": "295a95ce11",
+   "event": "বিশ্ব ব্যাডমিন্টন চ্যাম্পিয়নকে হারাল চীনের রোবট",
+   "region": "আন্তর্জাতিক",
+   "category": "খেলাধুলা",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.kishoralo.com/feature/wmc3priny9",
+     "title": "বিশ্ব ব্যাডমিন্টন চ্যাম্পিয়নকে ২১-৪ গোলে হারাল চীনের রোবট",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/xmnmjjxb/853fb756-7c29-4bd2-b72c-0892a079c7ac2e16d310.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T01:16:00Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "513e6b0ad8": {
+   "id": "513e6b0ad8",
+   "event": "ব্যাংক ছাড়া নিরাপদে টাকা জমানোর উপায়",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/fun/5vqau0p4nm",
+     "title": "ব্যাংক ছাড়া নিরাপদে টাকা জমানোর উপায় (নিরুপায়)!",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/kui4af8b/bank-chara-fb.jpg.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T01:16:00Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "bd8d5e358f": {
+   "id": "bd8d5e358f",
+   "event": "আজ টিভিতে যা দেখবেন",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 2,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/sports/e7atg30k3r",
+     "title": "আজ টিভিতে যা দেখবেন (২৩ ডিসেম্বর ২০২৬)",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/y4dqorrc/WhatsApp-Image-2025-09-07-at-18.49.36c164e40f.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T01:16:00Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "1cff638e89": {
+   "id": "1cff638e89",
+   "event": "বিয়ে পরেও সবকিছু আগের মতোই চালিয়ে যেতে চাই: আইশা খান",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/entertainment/entertainment-interview/t48v5bs0rd",
+     "title": "বিয়ের পরও সবকিছু আগের মতোই চালিয়ে যেতে চাই: আইশা খান",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2024-11-17/s861ou7a/46602075423133195824013887769307674670327873n.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T01:16:00Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23948,8 +24088,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-23",
-   "req": 10,
-   "tok": 22793,
+   "req": 11,
+   "tok": 25849,
    "cool_until": null
   },
   "cloudflare-gptoss-120b": {
@@ -23983,7 +24123,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T00:45:32Z",
+ "last_scan": "2026-12-23T01:15:38Z",
  "last_global_post": "2026-12-23T01:07:59Z",
  "pending_msgs": {
   "151": {
@@ -24069,42 +24209,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-22T11:09:09Z",
-   "story": "5d01186e0b",
-   "what": "queued",
-   "why": "অ্যাম্বুলেন্সে খেয়ালখুশি ভাড়া | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-22T11:16:33Z",
-   "story": "87e4dbde82",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-22T11:26:44Z",
-   "story": "87e4dbde82",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-22T11:36:58Z",
-   "story": "87e4dbde82",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-22T11:47:17Z",
-   "story": "87e4dbde82",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-22T11:57:32Z",
-   "story": "87e4dbde82",
-   "what": "মেইন পেজের পালা",
-   "why": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-22T12:07:47Z",
    "story": "87e4dbde82",
@@ -25568,6 +25672,42 @@
    "story": "8fba0f7c95",
    "what": "পোস্ট",
    "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_429.html"
+  },
+  {
+   "t": "2026-12-23T01:16:00Z",
+   "story": "a0377d8afe",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা c16e772902, মিল 0.39): ট্রাম্পের সঙ্গে ভালো আলাপের কথা জানালেন আইজেনকট"
+  },
+  {
+   "t": "2026-12-23T01:16:00Z",
+   "story": "a0377d8afe",
+   "what": "needs_review",
+   "why": "ট্রাম্পের সঙ্গে ভালো আলাপের কথা জানালেন আইজেনকট | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-23T01:16:00Z",
+   "story": "295a95ce11",
+   "what": "queued",
+   "why": "বিশ্ব ব্যাডমিন্টন চ্যাম্পিয়নকে হারাল চীনের রোবট | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-23T01:16:00Z",
+   "story": "513e6b0ad8",
+   "what": "বাদ",
+   "why": "পরামর্শমূলক বা প্রচারমূলক বিষয়"
+  },
+  {
+   "t": "2026-12-23T01:16:00Z",
+   "story": "bd8d5e358f",
+   "what": "বাদ",
+   "why": "বিজ্ঞাপন বা অনুষ্ঠানসূচি"
+  },
+  {
+   "t": "2026-12-23T01:16:00Z",
+   "story": "1cff638e89",
+   "what": "queued",
+   "why": "বিয়ে পরেও সবকিছু আগের মতোই চালিয়ে যেতে চাই: আইশা খান | সূত্র 1 | স্কোর 4"
   }
  ],
  "errors": [
@@ -25992,63 +26132,14 @@
  },
  "main_next_at": "2026-12-23T01:25:49Z",
  "main_last_at": "2026-12-23T01:07:27Z",
- "regional": [
-  {
-   "id": "j84",
-   "sid": "8fba0f7c95",
-   "headline": "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_429.html",
-   "pending": [],
-   "done": [
-    "business"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-23T01:07:27Z",
-   "last_at": "2026-12-23T01:07:59Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-23T01:13:57Z",
  "regional_stats": {
-  "done": 81,
+  "done": 82,
   "failed": 1,
   "expired": 1
  },
  "events": {
-  "2f032c58d6": {
-   "tokens": [
-    "আগ",
-    "গম",
-    "মহ",
-    "লয"
-   ],
-   "headline": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে আগুন",
-   "region": "রাজশাহী বিভাগ",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-20T00:48:15Z",
-   "urls": [
-    "https://timestodaybd.com/details/নাটোরে-বেগম-খালেদা-জিয়া-মহাবিদ্যালয়ে-আগুন"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "aecbdff8ec": {
-   "tokens": [
-    "23",
-    "হচ"
-   ],
-   "headline": "১ জানুয়ারি থেকে আরও ২৩ রুটে চালু হচ্ছে কোম্পানিভিত্তিক বাস",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "created": "2026-12-20T00:48:15Z",
-   "urls": [
-    "https://timestodaybd.com/details/১-জানুয়ারি-থেকে-আরও-২৩-রুটে-চালু-হচ্ছে-কোম্পানিভিত্তিক-বাস"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "de8abbf460": {
    "tokens": [
     "ইভ",
@@ -26080,7 +26171,8 @@
    "created": "2026-12-20T01:18:29Z",
    "urls": [
     "https://timestodaybd.com/details/রবিবার-রাজধানীর-যেসব-মার্কেট-বন্ধ-9",
-    "https://timestodaybd.com/details/সোমবার-রাজধার-যেসব-এলাকার-মার্কেট-বন্ধ"
+    "https://timestodaybd.com/details/সোমবার-রাজধার-যেসব-এলাকার-মার্কেট-বন্ধ",
+    "https://timestodaybd.com/details/বুধবার-রাজধানীর-যেসব-এলাকায়-মার্কেট-বন্ধ-3"
    ],
    "updates": [],
    "status": "seen"
@@ -35370,7 +35462,8 @@
    "urls": [
     "https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3992246",
     "https://timestodaybd.com/details/বুধবার-টানা-১৬-ঘণ্টা-গ্যাস-থাকবে-না-যেসব-এলাকায়",
-    "https://timestodaybd.com/details/বুধবার-২-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়"
+    "https://timestodaybd.com/details/বুধবার-২-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়",
+    "https://timestodaybd.com/details/আজ-২-ঘণ্টা-বিদ্যুৎ-থাকবে-না-যেসব-এলাকায়"
    ],
    "updates": [],
    "status": "seen"
@@ -37627,6 +37720,58 @@
    ],
    "updates": [],
    "status": "seen"
+  },
+  "a0377d8afe": {
+   "tokens": [
+    "আইজ",
+    "আল",
+    "কথ",
+    "নকট",
+    "সঙ"
+   ],
+   "headline": "ট্রাম্পের সঙ্গে ভালো আলাপের কথা জানালেন আইজেনকট",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "created": "2026-12-23T01:16:00Z",
+   "urls": [
+    "https://www.prothomalo.com/world/middle-east/uwetr7ggwk"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "295a95ce11": {
+   "tokens": [
+    "টন",
+    "ডম",
+    "নক",
+    "বট"
+   ],
+   "headline": "বিশ্ব ব্যাডমিন্টন চ্যাম্পিয়নকে হারাল চীনের রোবট",
+   "region": "আন্তর্জাতিক",
+   "category": "খেলাধুলা",
+   "created": "2026-12-23T01:16:00Z",
+   "urls": [
+    "https://www.kishoralo.com/feature/wmc3priny9"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "1cff638e89": {
+   "tokens": [
+    "আইশ",
+    "আগ",
+    "মত",
+    "সবক"
+   ],
+   "headline": "বিয়ে পরেও সবকিছু আগের মতোই চালিয়ে যেতে চাই: আইশা খান",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-23T01:16:00Z",
+   "urls": [
+    "https://www.prothomalo.com/entertainment/entertainment-interview/t48v5bs0rd"
+   ],
+   "updates": [],
+   "status": "seen"
   }
  },
  "editorial": {
@@ -38012,17 +38157,6 @@
  "seq_job": 84,
  "regional_recent": [
   {
-   "id": "j69",
-   "sid": "f268069772",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-19T02:29:30Z"
-  },
-  {
    "id": "j70",
    "sid": "47628e37fb",
    "status": "complete",
@@ -38189,6 +38323,16 @@
    ],
    "failed": [],
    "t": "2026-12-23T01:07:27Z"
+  },
+  {
+   "id": "j84",
+   "sid": "8fba0f7c95",
+   "status": "complete",
+   "done": [
+    "business"
+   ],
+   "failed": [],
+   "t": "2026-12-23T01:14:23Z"
   }
  ]
 }
