@@ -22831,7 +22831,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T13:32:53Z",
+   "wave_at": "2026-12-23T13:43:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23465,12 +23465,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T03:15:43Z",
-   "story": "7acdb47628",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-23T03:16:37Z",
    "story": "d88662a780",
@@ -24964,67 +24958,73 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T13:43:00Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T13:34:48Z",
+   "t": "2026-12-23T13:44:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:35:04Z",
+   "t": "2026-12-23T13:45:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:35:20Z",
+   "t": "2026-12-23T13:45:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:35:36Z",
+   "t": "2026-12-23T13:45:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:35:52Z",
+   "t": "2026-12-23T13:45:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:36:07Z",
+   "t": "2026-12-23T13:46:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:36:23Z",
+   "t": "2026-12-23T13:46:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:36:39Z",
+   "t": "2026-12-23T13:46:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:36:55Z",
+   "t": "2026-12-23T13:46:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:37:11Z",
+   "t": "2026-12-23T13:47:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:37:26Z",
+   "t": "2026-12-23T13:47:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:37:42Z",
+   "t": "2026-12-23T13:47:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:37:58Z",
+   "t": "2026-12-23T13:48:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:38:14Z",
+   "t": "2026-12-23T13:48:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T13:38:29Z",
+   "t": "2026-12-23T13:48:33Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25386,7 +25386,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T13:42:58Z",
+ "main_next_at": "2026-12-23T13:53:02Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
