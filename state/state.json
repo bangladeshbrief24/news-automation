@@ -7019,32 +7019,6 @@
   }
  },
  "stories": {
-  "8506f0a8a6": {
-   "id": "8506f0a8a6",
-   "event": "আজ কেমন থাকবে আবহাওয়া",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/আজ-কেমন-থাকবে-আবহাওয়া-জানাল-আবহাওয়া-অফিস",
-     "title": "আজ কেমন থাকবে আবহাওয়া, জানাল আবহাওয়া অফিস",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a1f4f91e-e090-4c36-b38c-734b5a08f302-SsCRxq.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T01:57:51Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "7d20d0785b": {
    "id": "7d20d0785b",
    "event": "হাইপারসনিক ক্ষেপণাস্ত্র কী, কার হাতে আছে বিশ্বের সবচেয়ে ভয়ংকর এই অস্ত্র?",
@@ -20973,7 +20947,8 @@
    "created": "2026-12-22T10:38:57Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_995.html",
    "n_sources": 1,
@@ -21026,7 +21001,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1797990637/bb24/card-1797990636.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122153879313085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122153879313085510",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122139856538883930"
    },
    "ig": {
     "main": "ok"
@@ -24800,7 +24776,7 @@
    "day": "2026-12-23",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-23T01:55:27Z"
+   "cool_until": "2026-12-23T02:05:49Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24834,8 +24810,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-23",
-   "req": 7,
-   "tok": 9477,
+   "req": 8,
+   "tok": 10838,
    "cool_until": null
   },
   "cohere-command": {
@@ -24846,7 +24822,7 @@
   }
  },
  "last_scan": "2026-12-23T01:45:51Z",
- "last_global_post": "2026-12-23T01:51:03Z",
+ "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24931,18 +24907,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-22T16:10:34Z",
-   "story": "7cfd1e71a3",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6c9ea8ba01, মিল 0.39): ম্যারাডোনার মৃত্যুতে চিকিৎসক লুকের ১০ বছরের কারাদণ্ড"
-  },
-  {
-   "t": "2026-12-22T16:10:34Z",
-   "story": "7cfd1e71a3",
-   "what": "queued",
-   "why": "ম্যারাডোনার মৃত্যুতে চিকিৎসক লুকের ১০ বছরের কারাদণ্ড | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-22T16:10:34Z",
    "story": "93ab407d5c",
@@ -26430,6 +26394,18 @@
    "story": "83c720d2f5",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_995.html"
+  },
+  {
+   "t": "2026-12-23T02:00:50Z",
+   "story": "83c720d2f5",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-23T02:01:03Z",
+   "story": "83c720d2f5",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_995.html"
   }
  ],
  "errors": [
@@ -26775,7 +26751,6 @@
    "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ"
   ],
   "bangladeshbrief": [
-   "গোবিন্দগঞ্জে সমাবেশে ফ্যামিলি কার্ড দেওয়ার কথা বললেন তারেক রহমান",
    "স্পেনে সেল্তা ভিগোকে হারিয়ে বার্সেলোনার চার গোল জয়",
    "খুলনা রেলস্টেশনে গালিগালাজের পর দোকান পুনরায় খোলা",
    "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
@@ -26834,7 +26809,8 @@
    "উরুমকিতে মার্স সংক্রমণে একের মৃত্যু, তিন রোগে শনাক্ত",
    "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ",
    "লেবাননে বন্দর বিস্ফোরণের ঘটনায় চার জ্যেষ্ঠ কর্মকর্তা গ্রেপ্তার",
-   "খুলনার খালিশপুরে আনিকা প্লাস্টিক কারখানায় বিশাল অগ্নিকাণ্ডে স্টক নষ্ট"
+   "খুলনার খালিশপুরে আনিকা প্লাস্টিক কারখানায় বিশাল অগ্নিকাণ্ডে স্টক নষ্ট",
+   "যুক্তরাষ্ট্রে র‍্যাংকিং জালিয়াতিতে বিশ্ববিদ্যালয়কে ৩০৬ কোটি টাকা ক্ষতিপূরণ নির্দেশ"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26860,22 +26836,19 @@
    "sid": "83c720d2f5",
    "headline": "যুক্তরাষ্ট্রে র‍্যাংকিং জালিয়াতিতে বিশ্ববিদ্যালয়কে ৩০৬ কোটি টাকা ক্ষতিপূরণ নির্দেশ",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_995.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
+   "pending": [],
+   "done": [
+    "bangladeshbrief"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2026-12-23T01:51:03Z",
-   "last_at": null,
+   "last_at": "2026-12-23T02:01:04Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-23T02:00:45Z",
+ "regional_next_at": "2026-12-23T02:10:40Z",
  "regional_stats": {
   "done": 82,
   "failed": 1,
