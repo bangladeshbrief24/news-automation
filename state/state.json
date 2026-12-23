@@ -20579,7 +20579,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T19:45:29Z",
+   "wave_at": "2026-12-23T19:55:33Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23828,12 +23828,6 @@
  "decisions": [
   {
    "t": "2026-12-23T09:18:24Z",
-   "story": "cdd853c9d3",
-   "what": "queued",
-   "why": "এইচএসসি পাসে চাকরি দেবে ওয়ালটন | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-23T09:18:24Z",
    "story": "2ca0a6da55",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা df896ee106, মিল 0.42): গাজীপুরে শ্রমিকদল নেতাকে হত্যার ঘটনায় বিএনপি নেতার পদ স্থগিত ও স্বেচ্ছাসেবক দল নেতা বহিষ্কার"
@@ -25325,67 +25319,73 @@
    "story": "a9b3d4c2f6",
    "what": "queued",
    "why": "চট্টগ্রাম রেলস্টেশনে নাশকতার চেষ্টা, আটক ২ | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-23T19:55:33Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T19:48:41Z",
+   "t": "2026-12-23T19:58:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:48:56Z",
+   "t": "2026-12-23T19:58:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:49:12Z",
+   "t": "2026-12-23T19:59:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:49:28Z",
+   "t": "2026-12-23T19:59:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:49:44Z",
+   "t": "2026-12-23T19:59:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:49:59Z",
+   "t": "2026-12-23T19:59:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:50:15Z",
+   "t": "2026-12-23T20:00:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:50:31Z",
+   "t": "2026-12-23T20:00:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:51:04Z",
+   "t": "2026-12-23T20:00:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:51:19Z",
+   "t": "2026-12-23T20:00:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:51:35Z",
+   "t": "2026-12-23T20:01:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:51:51Z",
+   "t": "2026-12-23T20:01:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:52:07Z",
+   "t": "2026-12-23T20:01:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:52:22Z",
+   "t": "2026-12-23T20:01:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T19:52:38Z",
+   "t": "2026-12-23T20:02:09Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25747,7 +25747,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T19:55:31Z",
+ "main_next_at": "2026-12-23T20:05:35Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
