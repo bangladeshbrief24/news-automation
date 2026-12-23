@@ -3914,7 +3914,9 @@
   "https://www.prothomalo.com/bangladesh/crime/agofh1lnar": "2026-12-23T21:23:50Z",
   "https://www.prothomalo.com/business/jx4rgau75o": "2026-12-23T21:23:50Z",
   "https://www.dhakapost.com/country/507596": "2026-12-23T21:23:59Z",
-  "https://www.dhakapost.com/country/507597": "2026-12-23T22:21:41Z"
+  "https://www.dhakapost.com/country/507597": "2026-12-23T22:21:41Z",
+  "https://timestodaybd.com/details/চিরিরবন্দরে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-ও-যুবলীগের-দুই-নেতা-আটক": "2026-12-23T23:22:26Z",
+  "https://timestodaybd.com/details/আজ-দেশজুড়ে-বই-বিতরণ-উৎসব-উদ্বোধন-করবেন-প্রধানমন্ত্রী": "2026-12-23T23:22:26Z"
  },
  "candidates": {
   "a3239e5889": {
@@ -18450,7 +18452,7 @@
     }
    ],
    "created": "2026-12-23T07:24:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18478,7 +18480,7 @@
     }
    ],
    "created": "2026-12-23T07:24:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18504,7 +18506,7 @@
     }
    ],
    "created": "2026-12-23T07:24:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18530,7 +18532,7 @@
     }
    ],
    "created": "2026-12-23T07:24:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19627,7 +19629,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T23:13:36Z",
+   "wave_at": "2026-12-23T23:23:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22879,6 +22881,63 @@
    "event_ref": "85e5544607",
    "event_link": "update",
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+  },
+  "78077be869": {
+   "id": "78077be869",
+   "event": "চিরিরবন্দরে কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ ও যুবলীগের দুই নেতা আটক",
+   "region": "খুলনা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/চিরিরবন্দরে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-ও-যুবলীগের-দুই-নেতা-আটক",
+     "title": "চিরিরবন্দরে কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ ও যুবলীগের দুই নেতা আটক",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/1ee5ad8f-7027-4a70-b234-a12897b9322d-LIet4H.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T23:23:19Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "7496475048",
+   "event_link": "update",
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+  },
+  "21cc6ea87b": {
+   "id": "21cc6ea87b",
+   "event": "দেশজুড়ে বই বিতরণ উৎসব, উদ্বোধন করবেন প্রধানমন্ত্রী",
+   "region": "জাতীয়",
+   "category": "শিক্ষা",
+   "business": false,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/আজ-দেশজুড়ে-বই-বিতরণ-উৎসব-উদ্বোধন-করবেন-প্রধানমন্ত্রী",
+     "title": "আজ দেশজুড়ে বই বিতরণ উৎসব, উদ্বোধন করবেন প্রধানমন্ত্রী",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/9098dea3-bd10-40d8-adbd-d4d972c0164a-FZj538.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-23T23:23:19Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "087ac94259",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23040,8 +23099,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-23",
-   "req": 12,
-   "tok": 143582,
+   "req": 13,
+   "tok": 153774,
    "cool_until": "2026-12-23T07:55:35Z"
   },
   "gemini-vision": {
@@ -23057,7 +23116,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-23T22:51:40Z",
+ "last_scan": "2026-12-23T23:21:48Z",
  "last_global_post": "2026-12-23T02:01:04Z",
  "pending_msgs": {
   "151": {
@@ -23143,36 +23202,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T10:20:16Z",
-   "story": "fea5a998a2",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 72e6aee70f, মিল 0.75): অর্থনীতি, অপরাধ, স্বাস্থ্য ও ক্রীড়া সংক্রান্ত ঘটনা"
-  },
-  {
-   "t": "2026-12-23T10:20:16Z",
-   "story": "d8d8b5dec1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T10:30:18Z",
-   "story": "d8d8b5dec1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T10:40:22Z",
-   "story": "d8d8b5dec1",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-23T10:48:51Z",
-   "story": "c85218e909",
-   "what": "queued",
-   "why": "ঈদুল ফিতর উপলক্ষে মার্কেট-দোকানপাট খোলা রাখার নতুন নির্দেশনা | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-23T10:48:51Z",
    "story": "542e00e812",
@@ -24642,67 +24671,97 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T23:23:19Z",
+   "story": "78077be869",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা 7496475048, মিল 0.47): চিরিরবন্দরে কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ ও যুবলীগের দুই নেতা আটক"
+  },
+  {
+   "t": "2026-12-23T23:23:19Z",
+   "story": "78077be869",
+   "what": "needs_review",
+   "why": "চিরিরবন্দরে কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ ও যুবলীগের দুই নেতা আটক | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-23T23:23:19Z",
+   "story": "21cc6ea87b",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 087ac94259, মিল 0.60): দেশজুড়ে বই বিতরণ উৎসব, উদ্বোধন করবেন প্রধানমন্ত্রী"
+  },
+  {
+   "t": "2026-12-23T23:23:19Z",
+   "story": "21cc6ea87b",
+   "what": "queued",
+   "why": "দেশজুড়ে বই বিতরণ উৎসব, উদ্বোধন করবেন প্রধানমন্ত্রী | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-23T23:23:50Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T23:13:05Z",
+   "t": "2026-12-23T23:21:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:13:20Z",
+   "t": "2026-12-23T23:21:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:13:36Z",
+   "t": "2026-12-23T23:21:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:13:38Z",
+   "t": "2026-12-23T23:21:48Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:23:35Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:23:50Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-23T23:23:52Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:13:53Z",
+   "t": "2026-12-23T23:24:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:14:09Z",
+   "t": "2026-12-23T23:24:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:14:25Z",
+   "t": "2026-12-23T23:24:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:14:41Z",
+   "t": "2026-12-23T23:24:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:14:57Z",
+   "t": "2026-12-23T23:25:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:15:12Z",
+   "t": "2026-12-23T23:25:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:15:28Z",
+   "t": "2026-12-23T23:25:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T23:15:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:16:00Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:16:15Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-23T23:16:31Z",
+   "t": "2026-12-23T23:25:58Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25063,7 +25122,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T23:23:38Z",
+ "main_next_at": "2026-12-23T23:33:52Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
@@ -25073,76 +25132,6 @@
   "expired": 1
  },
  "events": {
-  "9227c23b5e": {
-   "tokens": [
-    "আগ",
-    "এফড"
-   ],
-   "headline": "বিএফডিসির বাসে আগুন",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-20T21:54:44Z",
-   "urls": [
-    "https://www.dhakapost.com/national/506789"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9a7c87ac06": {
-   "tokens": [
-    "গয়",
-    "বর",
-    "রলব"
-   ],
-   "headline": "গয়েশ্বর রায়ের বাড়িতে পেট্রলবোমা নিক্ষেপ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-20T21:54:44Z",
-   "urls": [
-    "https://timestodaybd.com/details/গয়েশ্বর-রায়ের-বাড়িতে-পেট্রলবোমা-নিক্ষেপ",
-    "https://www.prothomalo.com/bangladesh/capital/3pt11ivyhr"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "0f83319147": {
-   "tokens": [
-    "ওঠ",
-    "গড",
-    "ময"
-   ],
-   "headline": "ঢাকায় পাহাড়ের চেয়েও উঁচু ময়লার স্তূপ গড়ে ওঠা",
-   "region": "ঢাকা বিভাগ",
-   "category": "আঞ্চলিক",
-   "created": "2026-12-20T22:25:40Z",
-   "urls": [
-    "https://www.prothomalo.com/photo/bangladesh/qmgx20o3ra"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "d80597db49": {
-   "tokens": [
-    "ইজত",
-    "ইয",
-    "এজল",
-    "এব",
-    "দপন",
-    "রদ",
-    "শন",
-    "ষণ",
-    "সব"
-   ],
-   "headline": "সাদপন্থিরা বিশ্ব ইজতেমার তারিখ ঘোষণা এবং সুপ্রিম কোর্টের সব এজলাসে কালেমা তাইয়্যেবা প্রদর্শনের নির্দেশ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-20T22:25:40Z",
-   "urls": [
-    "https://timestodaybd.com/details/বিশ্ব-ইজতেমার-তারিখ-ঘোষণা-করল-সাদপন্থিরা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "9563a1796a": {
    "tokens": [
     "এস",
@@ -36592,6 +36581,48 @@
    "created": "2026-12-23T21:25:06Z",
    "urls": [
     "https://www.dhakapost.com/country/507596"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "78077be869": {
+   "tokens": [
+    "আটক",
+    "দর",
+    "বক",
+    "বল",
+    "যক",
+    "রবন",
+    "রম"
+   ],
+   "headline": "চিরিরবন্দরে কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগ ও যুবলীগের দুই নেতা আটক",
+   "region": "খুলনা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-23T23:23:19Z",
+   "urls": [
+    "https://timestodaybd.com/details/চিরিরবন্দরে-কার্যক্রম-নিষিদ্ধ-স্বেচ্ছাসেবক-লীগ-ও-যুবলীগের-দুই-নেতা-আটক"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "21cc6ea87b": {
+   "tokens": [
+    "উদ",
+    "উৎসব",
+    "করব",
+    "তরণ",
+    "ধন",
+    "নমন",
+    "বই",
+    "রধ",
+    "শজ"
+   ],
+   "headline": "দেশজুড়ে বই বিতরণ উৎসব, উদ্বোধন করবেন প্রধানমন্ত্রী",
+   "region": "জাতীয়",
+   "category": "শিক্ষা",
+   "created": "2026-12-23T23:23:19Z",
+   "urls": [
+    "https://timestodaybd.com/details/আজ-দেশজুড়ে-বই-বিতরণ-উৎসব-উদ্বোধন-করবেন-প্রধানমন্ত্রী"
    ],
    "updates": [],
    "status": "seen"
