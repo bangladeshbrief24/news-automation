@@ -7361,40 +7361,6 @@
   }
  },
  "stories": {
-  "6e2a00f2c3": {
-   "id": "6e2a00f2c3",
-   "event": "মাহিয়া মাহি ৫ দিনের রিমান্ড",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/crime/s66hu07cvc",
-     "title": "অন্তঃসত্ত্বা মাহিয়া মাহির ৫ দিনের রিমান্ড মঞ্জুর",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-21/ratsdrd1/WhatsApp-Image-2026-12-21-at-3.02.08-PM.jpeg",
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/ncp/66773",
-     "title": "এনসিপির জাতীয় স্বেচ্ছাসেবক শক্তির পূর্ণাঙ্গ কমিটি ঘোষণা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T10:00:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "f888970227": {
    "id": "f888970227",
    "event": "২০২৭ সালের শিক্ষাপ্রতিষ্ঠানে ছুটি তালিকা প্রকাশ",
@@ -23446,7 +23412,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-23T09:48:32Z",
+   "wave_at": "2026-12-23T09:58:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24570,12 +24536,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T02:09:02Z",
-   "story": "4eb255d36a",
-   "what": "মেইন পেজের পালা",
-   "why": "কৃষিতে নারীদের অবৈতনিক শ্রমের বার্ষিক মূল্য সর্বোচ্চ ৮৬ হাজার টাকা → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-23T02:10:37Z",
    "story": "4eb255d36a",
@@ -26069,67 +26029,73 @@
    "story": "7813a747ec",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় চাঁদাবাজ ও সন্ত্রাসীদের বিরুদ্ধে কঠোর ব্যবস্থা চান গোলাম পরওয়ার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T09:58:40Z",
+   "story": "7813a747ec",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় চাঁদাবাজ ও সন্ত্রাসীদের বিরুদ্ধে কঠোর ব্যবস্থা চান গোলাম পরওয়ার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T09:52:15Z",
+   "t": "2026-12-23T10:02:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:52:31Z",
+   "t": "2026-12-23T10:03:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:52:47Z",
+   "t": "2026-12-23T10:03:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:53:03Z",
+   "t": "2026-12-23T10:03:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:53:19Z",
+   "t": "2026-12-23T10:03:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:53:35Z",
+   "t": "2026-12-23T10:04:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:53:50Z",
+   "t": "2026-12-23T10:04:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:54:06Z",
+   "t": "2026-12-23T10:04:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:54:23Z",
+   "t": "2026-12-23T10:04:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:54:39Z",
+   "t": "2026-12-23T10:05:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:54:55Z",
+   "t": "2026-12-23T10:05:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:55:11Z",
+   "t": "2026-12-23T10:05:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:55:27Z",
+   "t": "2026-12-23T10:06:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:55:43Z",
+   "t": "2026-12-23T10:06:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T09:55:59Z",
+   "t": "2026-12-23T10:06:36Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26491,7 +26457,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T09:58:32Z",
+ "main_next_at": "2026-12-23T10:08:40Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
