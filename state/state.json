@@ -7683,32 +7683,6 @@
   }
  },
  "stories": {
-  "b94418710e": {
-   "id": "b94418710e",
-   "event": "Sweet Bonanza Dice Free Spins, Multipliers, and RTP",
-   "region": "খুলনা বিভাগ",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 2,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/509457/",
-     "title": "Sweet Bonanza Dice Free Spins, Multipliers, and RTP",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T20:38:11Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "b10d7f4794": {
    "id": "b10d7f4794",
    "event": "মিরপুরে বাসার ভেতরে ৮০ বছর বয়সী নারীকে কুপিয়ে হত্যা",
@@ -20366,7 +20340,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T20:26:21Z",
+   "wave_at": "2026-12-23T20:36:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23698,12 +23672,6 @@
  "decisions": [
   {
    "t": "2026-12-23T09:48:32Z",
-   "story": "8505f3d7a0",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-23T09:48:32Z",
    "story": "856932deb6",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 22697c945c, মিল 0.50): প্রথম আলো: প্রথমবারের মতো ডিম রপ্তানিতে বাংলাদেশ, ভুটানে যাচ্ছে ৩ লাখ ডিম"
@@ -25195,67 +25163,73 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T20:36:54Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T20:29:58Z",
+   "t": "2026-12-23T20:40:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:30:14Z",
+   "t": "2026-12-23T20:40:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:30:30Z",
+   "t": "2026-12-23T20:40:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:30:46Z",
+   "t": "2026-12-23T20:41:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:31:02Z",
+   "t": "2026-12-23T20:41:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:31:18Z",
+   "t": "2026-12-23T20:41:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:31:33Z",
+   "t": "2026-12-23T20:41:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:31:49Z",
+   "t": "2026-12-23T20:42:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:32:05Z",
+   "t": "2026-12-23T20:42:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:32:21Z",
+   "t": "2026-12-23T20:42:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:32:37Z",
+   "t": "2026-12-23T20:42:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:32:53Z",
+   "t": "2026-12-23T20:43:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:33:09Z",
+   "t": "2026-12-23T20:43:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:33:25Z",
+   "t": "2026-12-23T20:43:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T20:33:41Z",
+   "t": "2026-12-23T20:43:57Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25616,7 +25590,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T20:36:47Z",
+ "main_next_at": "2026-12-23T20:47:20Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
