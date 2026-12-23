@@ -7656,56 +7656,6 @@
   }
  },
  "stories": {
-  "3410a7200e": {
-   "id": "3410a7200e",
-   "event": "বিভিন্ন স্থানে বিভিন্ন ঘটনা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/khulna/509447/",
-     "title": "খুলনা-ঢাকা নয়া রুটে বেড়েছে সময় ও ভাড়া, কমে‌ছে যাত্রী!",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/capital/21x11gluib",
-     "title": "সড়ক বন্ধ, সদরঘাটে আবার লঞ্চমুখী দক্ষিণের যাত্রীরা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-21/xkdj9ry7/sadarghat-1.jpeg",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3992196",
-     "title": "পুলিশ পরিচয়ে সিএনজিচালিত অটোরিকশা থেকে নামিয়ে মাদ্রাসাছাত্রীকে ধর্ষণের অভিযোগ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/দুর্গম-পাহাড়ে-হামে-দুই-শিশুর-মৃত্যু-৬-ঘণ্টা-হেঁটে-পৌঁছাল-মেডিকেল-টিম",
-     "title": "দুর্গম পাহাড়ে হামে দুই শিশুর মৃত্যু, ৬ ঘণ্টা হেঁটে পৌঁছাল মেডিকেল টিম",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/1de2adf6-872a-47c8-a5cc-d54b5b180ded-aP2aTm.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-21T18:02:43Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 4
-  },
   "95c1f23f6e": {
    "id": "95c1f23f6e",
    "event": "জাতীয় প্রেসক্লাব প্রাঙ্গণে বিশ্ব মেডিটেশন দিবস উদ্‌যাপিত",
@@ -21125,7 +21075,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T17:53:28Z",
+   "wave_at": "2026-12-23T18:03:36Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23666,21 +23616,21 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "posted": {
-    "total": 3,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
-    "any": 2
+    "business": 0,
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "posted": {
-    "total": 1,
-    "regional": 1,
+    "total": 0,
+    "regional": 0,
     "national": 0,
     "business": 0,
     "any": 0
@@ -23688,7 +23638,7 @@
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -23699,7 +23649,7 @@
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -23710,7 +23660,7 @@
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -23721,7 +23671,7 @@
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -23732,7 +23682,7 @@
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -23743,23 +23693,23 @@
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 2
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
+    "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:18:13Z"
@@ -23925,12 +23875,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-23T08:48:21Z",
-   "story": "4dfeffb0e3",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা ceb4964748, মিল 0.58): কুয়াশা বাড়লেও শীত বাড়বে, নাকি কমবে?"
-  },
   {
    "t": "2026-12-23T08:48:21Z",
    "story": "4dfeffb0e3",
@@ -25424,67 +25368,73 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T18:03:36Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T17:57:29Z",
+   "t": "2026-12-23T18:07:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:57:45Z",
+   "t": "2026-12-23T18:07:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:58:01Z",
+   "t": "2026-12-23T18:08:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:58:17Z",
+   "t": "2026-12-23T18:08:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:58:33Z",
+   "t": "2026-12-23T18:08:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:58:49Z",
+   "t": "2026-12-23T18:08:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:59:05Z",
+   "t": "2026-12-23T18:09:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:59:20Z",
+   "t": "2026-12-23T18:09:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:59:36Z",
+   "t": "2026-12-23T18:09:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T17:59:52Z",
+   "t": "2026-12-23T18:10:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:00:08Z",
+   "t": "2026-12-23T18:10:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:00:24Z",
+   "t": "2026-12-23T18:10:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:00:40Z",
+   "t": "2026-12-23T18:10:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:00:55Z",
+   "t": "2026-12-23T18:11:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T18:01:11Z",
+   "t": "2026-12-23T18:11:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25846,7 +25796,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T18:03:31Z",
+ "main_next_at": "2026-12-23T18:13:39Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
