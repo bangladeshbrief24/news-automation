@@ -20341,7 +20341,7 @@
    "event_ref": "52ee707813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-23T20:58:05Z",
+   "wave_at": "2026-12-23T21:08:31Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23699,12 +23699,6 @@
  "decisions": [
   {
    "t": "2026-12-23T09:48:32Z",
-   "story": "b1f83cd365",
-   "what": "queued",
-   "why": "প্রথম আলো: জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার সময়সূচি প্রকাশ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-23T09:48:32Z",
    "story": "3281d187a0",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 22697c945c, মিল 0.44): প্রথম আলো: কবি মাহমুদা খাতুন সিদ্দিকার জন্মবার্ষিকীতে কলকাতায় নানা আয়োজন"
@@ -25196,67 +25190,73 @@
    "story": "d8d8b5dec1",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-23T21:08:31Z",
+   "story": "d8d8b5dec1",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে পরীক্ষাকেন্দ্র ও শিক্ষার্থীর দাবি-আশঙ্কা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-23T21:01:56Z",
+   "t": "2026-12-23T21:12:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:02:12Z",
+   "t": "2026-12-23T21:12:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:02:28Z",
+   "t": "2026-12-23T21:12:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:02:44Z",
+   "t": "2026-12-23T21:12:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:02:59Z",
+   "t": "2026-12-23T21:13:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:03:15Z",
+   "t": "2026-12-23T21:13:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:03:31Z",
+   "t": "2026-12-23T21:13:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:03:47Z",
+   "t": "2026-12-23T21:13:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:04:02Z",
+   "t": "2026-12-23T21:14:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:04:18Z",
+   "t": "2026-12-23T21:14:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:04:34Z",
+   "t": "2026-12-23T21:14:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:04:49Z",
+   "t": "2026-12-23T21:15:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:05:05Z",
+   "t": "2026-12-23T21:15:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:05:21Z",
+   "t": "2026-12-23T21:15:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-23T21:05:37Z",
+   "t": "2026-12-23T21:15:47Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25617,7 +25617,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-23T21:08:31Z",
+ "main_next_at": "2026-12-23T21:18:58Z",
  "main_last_at": "2026-12-23T01:51:03Z",
  "regional": [],
  "regional_next_at": "2026-12-23T02:10:40Z",
