@@ -17512,7 +17512,7 @@
     }
    ],
    "created": "2026-12-23T19:21:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17540,7 +17540,7 @@
     }
    ],
    "created": "2026-12-23T19:21:07Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21729,7 +21729,7 @@
    "event_ref": "d8d8b5dec1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T11:07:58Z",
+   "wave_at": "2026-12-24T11:18:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22783,12 +22783,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T03:26:10Z",
-   "story": "d03c1684df",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-24T03:26:10Z",
    "story": "51a6cbe49b",
@@ -24282,67 +24276,73 @@
    "story": "0152de74d6",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T11:18:13Z",
+   "story": "0152de74d6",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T11:09:06Z",
+   "t": "2026-12-24T11:19:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:09:22Z",
+   "t": "2026-12-24T11:20:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:09:38Z",
+   "t": "2026-12-24T11:20:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:09:53Z",
+   "t": "2026-12-24T11:20:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:10:09Z",
+   "t": "2026-12-24T11:20:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:10:25Z",
+   "t": "2026-12-24T11:21:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:10:41Z",
+   "t": "2026-12-24T11:21:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:10:56Z",
+   "t": "2026-12-24T11:21:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:11:12Z",
+   "t": "2026-12-24T11:21:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:11:28Z",
+   "t": "2026-12-24T11:22:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:11:44Z",
+   "t": "2026-12-24T11:22:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:12:00Z",
+   "t": "2026-12-24T11:22:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:12:16Z",
+   "t": "2026-12-24T11:23:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:12:31Z",
+   "t": "2026-12-24T11:23:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T11:12:47Z",
+   "t": "2026-12-24T11:23:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24712,7 +24712,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T11:17:59Z",
+ "main_next_at": "2026-12-24T11:28:13Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
