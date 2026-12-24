@@ -7445,42 +7445,6 @@
   }
  },
  "stories": {
-  "6df5093a9f": {
-   "id": "6df5093a9f",
-   "event": "মেয়ের বিয়ের জন্য ব্যাংকে জমা রাখা ১০ লাখ টাকা এক রাতে উধাও",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khela/509550/",
-     "title": "একসঙ্গে অনেক দলের অনুশীলন করা নিয়ে যা বললেন মাহমুদউল্লাহ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "pratidinkhulna",
-     "name": "প্রতিদিনের খুলনা",
-     "url": "https://pratidinkhulna.com/news/13782",
-     "title": "মেয়ের বিয়ের জন্য ব্যাংকে জমা রাখা ১০ লাখ টাকা এক রাতে উধাও",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T14:40:46Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "9533297cd8",
-   "event_link": "related"
-  },
   "373a73de9f": {
    "id": "373a73de9f",
    "event": "খুলনা বিভাগে বিভিন্ন ঘটনা",
@@ -21305,18 +21269,21 @@
     }
    ],
    "created": "2026-12-24T08:56:09Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "d8d8b5dec1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T14:29:48Z",
+   "wave_at": "2026-12-24T14:39:59Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-24T14:40:50Z",
+   "review_msg": 2528,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "0aecb13869": {
    "id": "0aecb13869",
@@ -22850,7 +22817,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/international/507795",
      "title": "১৪ থেকে ২১ জানুয়ারির মধ্যে ভারতে যেতে পারেন প্রধানমন্ত্রী বাংলাদেশের প্রধানমন্ত্রী তারেক রহমান আগামী ১৪ থেকে ২১ জানুয়ারির মধ্যে তিন দিনের সফরে ভারতে যেতে পারেন বলে প্রত্যাশা করা...",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/pm-tariq-rahman-20261224201607.jpg?cid=507795",
      "kind": "news"
     }
    ],
@@ -22860,7 +22827,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "a9d1aee835",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-24T14:41:54Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "b64aaa0703": {
    "id": "b64aaa0703",
@@ -23156,24 +23129,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T04:28:00Z",
-   "story": "92f335f301",
-   "what": "মেইন পেজের পালা",
-   "why": "ইউক্রেনে রুশ হামলায় অন্তত ২০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-24T04:29:21Z",
-   "story": "6782aba9ac",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-24T04:30:09Z",
-   "story": "9e8c828f86",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-24T04:31:11Z",
    "story": "1623228843",
@@ -24655,67 +24610,85 @@
    "story": "0152de74d6",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T14:39:59Z",
+   "story": "0152de74d6",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T14:40:50Z",
+   "story": "0152de74d6",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-24T14:41:54Z",
+   "story": "e84ca9c955",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রী বাংলাদেশে ১৪ থেকে ২১ জানুয়ারির মধ্যে ভারতে সফর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T14:30:37Z",
+   "t": "2026-12-24T14:41:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:30:53Z",
+   "t": "2026-12-24T14:41:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:31:09Z",
+   "t": "2026-12-24T14:41:54Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T14:42:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:31:25Z",
+   "t": "2026-12-24T14:42:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:31:42Z",
+   "t": "2026-12-24T14:42:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:31:58Z",
+   "t": "2026-12-24T14:42:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:32:14Z",
+   "t": "2026-12-24T14:43:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:32:30Z",
+   "t": "2026-12-24T14:43:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:32:46Z",
+   "t": "2026-12-24T14:43:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:33:03Z",
+   "t": "2026-12-24T14:44:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:33:19Z",
+   "t": "2026-12-24T14:44:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:33:35Z",
+   "t": "2026-12-24T14:44:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:33:51Z",
+   "t": "2026-12-24T14:44:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:34:07Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T14:34:23Z",
+   "t": "2026-12-24T14:45:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25085,7 +25058,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T14:39:48Z",
+ "main_next_at": "2026-12-24T14:51:54Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
