@@ -16921,7 +16921,7 @@
     }
    ],
    "created": "2026-12-23T14:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16947,7 +16947,7 @@
     }
    ],
    "created": "2026-12-23T14:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16973,7 +16973,7 @@
     }
    ],
    "created": "2026-12-23T14:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16999,7 +16999,7 @@
     }
    ],
    "created": "2026-12-23T14:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17025,7 +17025,7 @@
     }
    ],
    "created": "2026-12-23T14:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17114,7 +17114,7 @@
     }
    ],
    "created": "2026-12-23T14:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17140,7 +17140,7 @@
     }
    ],
    "created": "2026-12-23T14:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17168,7 +17168,7 @@
     }
    ],
    "created": "2026-12-23T14:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17194,7 +17194,7 @@
     }
    ],
    "created": "2026-12-23T14:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23373,7 +23373,7 @@
    "event_ref": "821827e49d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T06:40:22Z",
+   "wave_at": "2026-12-24T06:50:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23725,12 +23725,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-24T01:28:52Z",
-   "story": "6782aba9ac",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবেদনশীল রাজনৈতিক সংঘর্ষের ঘটনা হওয়ায় এটি নিয়ম অনুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয় (sensitive=true)।"
-  },
   {
    "t": "2026-12-24T01:28:53Z",
    "story": "6782aba9ac",
@@ -25224,67 +25218,73 @@
    "story": "ccdf2b8ae6",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকা আন্তর্জাতিক বাণিজ্য মেলার তারিখ ঘোষণা → মেইন: business | আঞ্চলিক সারি: dhaka, business"
+  },
+  {
+   "t": "2026-12-24T06:50:27Z",
+   "story": "ccdf2b8ae6",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকা আন্তর্জাতিক বাণিজ্য মেলার তারিখ ঘোষণা → মেইন: business | আঞ্চলিক সারি: dhaka, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T06:37:22Z",
+   "t": "2026-12-24T06:47:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:37:38Z",
+   "t": "2026-12-24T06:47:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:37:54Z",
+   "t": "2026-12-24T06:48:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:38:11Z",
+   "t": "2026-12-24T06:48:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:38:27Z",
+   "t": "2026-12-24T06:48:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:38:43Z",
+   "t": "2026-12-24T06:48:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:39:00Z",
+   "t": "2026-12-24T06:49:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:39:16Z",
+   "t": "2026-12-24T06:49:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:39:32Z",
+   "t": "2026-12-24T06:49:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:39:48Z",
+   "t": "2026-12-24T06:49:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:40:05Z",
+   "t": "2026-12-24T06:50:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:40:22Z",
+   "t": "2026-12-24T06:50:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:40:22Z",
+   "t": "2026-12-24T06:50:27Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:40:39Z",
+   "t": "2026-12-24T06:50:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:40:55Z",
+   "t": "2026-12-24T06:51:00Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25652,7 +25652,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-24T06:50:22Z",
+ "main_next_at": "2026-12-24T07:00:27Z",
  "main_last_at": "2026-12-24T02:03:00Z",
  "regional": [],
  "regional_next_at": "2026-12-24T03:07:18Z",
