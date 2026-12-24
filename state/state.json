@@ -7174,362 +7174,6 @@
   }
  },
  "stories": {
-  "acb599a032": {
-   "id": "acb599a032",
-   "event": "ম্যারাডোনার শেষ ২৪ ঘণ্টা",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/football/y8xiyvxstb",
-     "title": "ম্যারাডোনার শেষ ২৪ ঘণ্টা: পাশে কারা ছিলেন, মৃত্যুর আগে সেই বাড়িতে কী ঘটেছিল",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-05-01/dls6c2q7/FILES-ARGENTINA-FBL-MARADONA-DEATH-TRIAL-203737.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ম্যারাডোনার-শেষ-২৪-ঘণ্টায়-পাশে-কারা-ছিলেন-ও-বাড়িতে-কী-ঘটেছিল-সামনে-এলো-সেই-অজানা-রহস্য",
-     "title": "ম্যারাডোনার শেষ ২৪ ঘণ্টায় কী ঘটেছিল, সামনে এলো অজানা রহস্য",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/c5287ad9-be4d-4b80-8bc2-1ccbe5b1bc98-PkmjT6.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "61b9416d56": {
-   "id": "61b9416d56",
-   "event": "আজকের বিনিময় হার",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 7,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/bank/vr7kmrdp3g",
-     "title": "আজকের বিনিময় হার",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "136cd8bb0a": {
-   "id": "136cd8bb0a",
-   "event": "আপনার তথ্য আপনার সম্পত্তি—নতুন আইনে এআই–যুগের অধিকার",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/technology/artificial-intelligence/v432aekfu8",
-     "title": "আপনার তথ্য আপনার সম্পত্তি—নতুন আইনে এআই–যুগের অধিকার",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/9xaotaw7/DailyAI074.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "91aec87b3e": {
-   "id": "91aec87b3e",
-   "event": "এআই কি ভেঙে ফেলতে পারবে ব্যাংকে রাখা আপনার টাকার নিরাপত্তার তালা",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": true,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/bank/5ca60xxxx6",
-     "title": "এআই কি ভেঙে ফেলতে পারবে ব্যাংকে রাখা আপনার টাকার নিরাপত্তার তালা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-11/d0459a7f-1720-4010-a7ea-d05478e1a17b/bank_2.JPG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "136cd8bb0a",
-   "event_link": "related"
-  },
-  "c689b03053": {
-   "id": "c689b03053",
-   "event": "২০ বছর আগে গোপনে গর্ভপাত, নতুন বিতর্কে ব্রিটনি–টিম্বারলেক",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/entertainment/song/583nfzngnv",
-     "title": "২০ বছর আগে গোপনে গর্ভপাত, নতুন বিতর্কে ব্রিটনি–টিম্বারলেক",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/whahf1x6/9946.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "0b97b3bf4e": {
-   "id": "0b97b3bf4e",
-   "event": "ঢাকা বিশ্ববিদ্যালয়ে ব্যবসা শিক্ষা ইউনিটে ভর্তি পরীক্ষা-২০২৬: মডেল টেস্ট–১",
-   "region": "ঢাকা বিভাগ",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/education/examination/9534psg1rk",
-     "title": "ঢাকা বিশ্ববিদ্যালয়ে ব্যবসা শিক্ষা ইউনিটে ভর্তি পরীক্ষা-২০২৬: মডেল টেস্ট–১",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-01-25/em01sqeh/WhatsApp-Image-2025-01-25-at-3.28.01-PM.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b6a8847bae": {
-   "id": "b6a8847bae",
-   "event": "জাতিসংঘের অন্তবর্তীকালীন মহাসচিব হচ্ছেন ক্যাথরিন পোলার্ড",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/international/507125",
-     "title": "জাতিসংঘের অন্তবর্তীকালীন মহাসচিব হচ্ছেন ক্যাথরিন পোলার্ড",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "6ae0cfc369",
-   "event_link": "related"
-  },
-  "c303173cd4": {
-   "id": "c303173cd4",
-   "event": "এইচএসসি পাসেই চাকরি দেবে সিভিল সার্জনের কার্যালয়",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/এইচএসসি-পাসেই-চাকরি-দেবে-সিভিল-সার্জনের-কার্যালয়",
-     "title": "এইচএসসি পাসেই চাকরি দেবে সিভিল সার্জনের কার্যালয়",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f6f47caa-c896-4f28-9a29-58f6c9e614d4-4vA472.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "73590396a9",
-   "event_link": "related"
-  },
-  "a7ea8f9561": {
-   "id": "a7ea8f9561",
-   "event": "দখলেই ঢাকার ফুটপাত",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/দখলেই-ঢাকার-ফুটপাত",
-     "title": "দখলেই ঢাকার ফুটপাত",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/129ea27c-5adf-486d-9a5e-38cde2cc9416-zNeCzs.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b8d9b94542": {
-   "id": "b8d9b94542",
-   "event": "যে কারণে রাতভর হাসপাতালে সাবিলা নুর",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/যে-কারণে-রাাতভর-হাসপাতালে-সাবিলা-নুর",
-     "title": "যে কারণে রাতভর হাসপাতালে সাবিলা নুর",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/77494aa4-47c6-4cb3-a526-46ec8116c29b-2pVgkK.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "8b24f14cfe": {
-   "id": "8b24f14cfe",
-   "event": "সৌদির কাছে ১২ বিলিয়ন ডলারের সামরিক সরঞ্জাম বিক্রি করছে যুক্তরাষ্ট্র",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": true,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/সৌদির-কাছে-১২-বিলিয়ন-ডলারের-সামরিক-সরঞ্জাম-বিক্রি-করছে-যুক্তরাষ্ট্র-1",
-     "title": "সৌদির কাছে ১২ বিলিয়ন ডলারের সামরিক সরঞ্জাম বিক্রি করছে যুক্তরাষ্ট্র",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/798864de-6f34-4fd4-9a55-4916fb6262a3-ilFl6q.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "cc0027e270": {
-   "id": "cc0027e270",
-   "event": "ফিল্ড অফিসার পদে চাকরি দেবে ব্র্যাক ইউনিভার্সিটি",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ফিল্ড-অফিসার-পদে-চাকরি-দেবে-ব্র্যাক-ইউনিভার্সিটি",
-     "title": "ফিল্ড অফিসার পদে চাকরি দেবে ব্র্যাক ইউনিভার্সিটি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/7dc916c6-df64-4240-9b58-fa103010696f-HCKdBV.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d6972419b5",
-   "event_link": "related"
-  },
-  "842127768e": {
-   "id": "842127768e",
-   "event": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে দুই দিনের কর্মসূচি ঘোষণা বিএনপির",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/bnp/66927",
-     "title": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে দুই দিনের কর্মসূচি ঘোষণা বিএনপির",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T08:08:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "c4d017d0ac",
-   "event_link": "related"
-  },
   "a440851073": {
    "id": "a440851073",
    "event": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক",
@@ -23477,7 +23121,7 @@
    "event_ref": "aa87fe2a39",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T08:05:39Z",
+   "wave_at": "2026-12-24T08:15:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24019,12 +23663,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T01:52:08Z",
-   "story": "f8855252e4",
-   "what": "মেইন পেজের পালা",
-   "why": "উড়োজাহাজের টিকিট কাটছেন শেখ হাসিনা, দিনক্ষণ জানালেন তার মুখপাত্র → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-24T01:52:41Z",
    "story": "9428c7e0b6",
@@ -25518,67 +25156,73 @@
    "story": "0aead6fe30",
    "what": "মেইন পেজের পালা",
    "why": "নীতি সুদহার কমানোর সুফল পেতে স্প্রেড কমাতে হবে → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-24T08:15:55Z",
+   "story": "0aead6fe30",
+   "what": "মেইন পেজের পালা",
+   "why": "নীতি সুদহার কমানোর সুফল পেতে স্প্রেড কমাতে হবে → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T08:03:49Z",
+   "t": "2026-12-24T08:14:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:04:06Z",
+   "t": "2026-12-24T08:14:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:04:24Z",
+   "t": "2026-12-24T08:14:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:04:41Z",
+   "t": "2026-12-24T08:15:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:04:59Z",
+   "t": "2026-12-24T08:15:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:05:17Z",
+   "t": "2026-12-24T08:15:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:05:39Z",
+   "t": "2026-12-24T08:15:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:05:39Z",
+   "t": "2026-12-24T08:15:55Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:05:56Z",
+   "t": "2026-12-24T08:16:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:06:13Z",
+   "t": "2026-12-24T08:16:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:06:30Z",
+   "t": "2026-12-24T08:16:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:06:46Z",
+   "t": "2026-12-24T08:17:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:07:04Z",
+   "t": "2026-12-24T08:17:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:07:21Z",
+   "t": "2026-12-24T08:17:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:07:37Z",
+   "t": "2026-12-24T08:17:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25948,7 +25592,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T08:15:39Z",
+ "main_next_at": "2026-12-24T08:25:55Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
