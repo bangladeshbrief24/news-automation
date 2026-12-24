@@ -17597,7 +17597,7 @@
     }
    ],
    "created": "2026-12-23T17:20:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17625,7 +17625,7 @@
     }
    ],
    "created": "2026-12-23T17:20:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17653,7 +17653,7 @@
     }
    ],
    "created": "2026-12-23T17:20:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17745,7 +17745,7 @@
     }
    ],
    "created": "2026-12-23T17:20:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23218,7 +23218,7 @@
    "event_ref": "d8d8b5dec1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T09:06:36Z",
+   "wave_at": "2026-12-24T09:16:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23550,12 +23550,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T02:26:35Z",
-   "story": "7fb5f98c2f",
-   "what": "queued",
-   "why": "আপনার এনআইডি দিয়ে অন্য কেউ সিম চালাচ্ছেন না তো, যেভাবে জানবেন | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-24T02:26:35Z",
    "story": "e7bf9b0401",
@@ -25049,67 +25043,73 @@
    "story": "0152de74d6",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T09:16:44Z",
+   "story": "0152de74d6",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T09:08:43Z",
+   "t": "2026-12-24T09:18:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:08:59Z",
+   "t": "2026-12-24T09:19:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:09:15Z",
+   "t": "2026-12-24T09:19:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:09:31Z",
+   "t": "2026-12-24T09:19:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:09:47Z",
+   "t": "2026-12-24T09:19:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:10:03Z",
+   "t": "2026-12-24T09:20:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:10:19Z",
+   "t": "2026-12-24T09:20:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:10:35Z",
+   "t": "2026-12-24T09:20:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:10:51Z",
+   "t": "2026-12-24T09:20:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:11:07Z",
+   "t": "2026-12-24T09:21:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:11:23Z",
+   "t": "2026-12-24T09:21:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:11:39Z",
+   "t": "2026-12-24T09:21:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:11:55Z",
+   "t": "2026-12-24T09:22:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:12:11Z",
+   "t": "2026-12-24T09:22:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T09:12:27Z",
+   "t": "2026-12-24T09:22:34Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25479,7 +25479,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T09:16:36Z",
+ "main_next_at": "2026-12-24T09:26:44Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
