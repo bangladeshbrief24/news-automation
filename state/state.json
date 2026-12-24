@@ -23246,7 +23246,7 @@
     }
    ],
    "created": "2026-12-24T06:24:18Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "dhaka",
@@ -23477,7 +23477,7 @@
    "event_ref": "aa87fe2a39",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T07:55:23Z",
+   "wave_at": "2026-12-24T08:05:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24019,12 +24019,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T01:51:05Z",
-   "story": "24646254f2",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রে অমিল/অস্পষ্টতা: দিনের সেরা বোলার তাফসির আরাফাত তাসিবের বোলিং পরিসংখ্যানের বিস্তারিত তথ্য সূত্রটিতে অসম্পূর্ণ রয়েছে।"
-  },
   {
    "t": "2026-12-24T01:52:08Z",
    "story": "f8855252e4",
@@ -25518,67 +25512,73 @@
    "story": "ccdf2b8ae6",
    "what": "পোস্ট",
    "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_960.html"
+  },
+  {
+   "t": "2026-12-24T08:05:39Z",
+   "story": "0aead6fe30",
+   "what": "মেইন পেজের পালা",
+   "why": "নীতি সুদহার কমানোর সুফল পেতে স্প্রেড কমাতে হবে → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T07:53:06Z",
+   "t": "2026-12-24T08:03:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:53:24Z",
+   "t": "2026-12-24T08:04:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:53:41Z",
+   "t": "2026-12-24T08:04:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:53:58Z",
+   "t": "2026-12-24T08:04:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:54:16Z",
+   "t": "2026-12-24T08:04:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:54:49Z",
+   "t": "2026-12-24T08:05:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:55:06Z",
+   "t": "2026-12-24T08:05:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:55:23Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:55:23Z",
+   "t": "2026-12-24T08:05:39Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:55:41Z",
+   "t": "2026-12-24T08:05:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:55:58Z",
+   "t": "2026-12-24T08:06:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:56:16Z",
+   "t": "2026-12-24T08:06:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:56:33Z",
+   "t": "2026-12-24T08:06:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:56:50Z",
+   "t": "2026-12-24T08:07:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:57:07Z",
+   "t": "2026-12-24T08:07:21Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T08:07:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25948,30 +25948,12 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T08:05:24Z",
+ "main_next_at": "2026-12-24T08:15:39Z",
  "main_last_at": "2026-12-24T07:42:28Z",
- "regional": [
-  {
-   "id": "j87",
-   "sid": "ccdf2b8ae6",
-   "headline": "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_960.html",
-   "pending": [],
-   "done": [
-    "dhaka",
-    "business"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-24T07:42:28Z",
-   "last_at": "2026-12-24T07:57:24Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
  "regional_stats": {
-  "done": 84,
+  "done": 85,
   "failed": 1,
   "expired": 1
  },
@@ -37771,17 +37753,6 @@
  "seq_job": 87,
  "regional_recent": [
   {
-   "id": "j72",
-   "sid": "69775e0702",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-19T07:18:56Z"
-  },
-  {
    "id": "j73",
    "sid": "bafd6372b9",
    "status": "complete",
@@ -37952,6 +37923,17 @@
    ],
    "failed": [],
    "t": "2026-12-24T03:07:18Z"
+  },
+  {
+   "id": "j87",
+   "sid": "ccdf2b8ae6",
+   "status": "complete",
+   "done": [
+    "dhaka",
+    "business"
+   ],
+   "failed": [],
+   "t": "2026-12-24T08:03:32Z"
   }
  ]
 }
