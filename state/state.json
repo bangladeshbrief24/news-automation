@@ -7152,32 +7152,6 @@
   }
  },
  "stories": {
-  "df4b163586": {
-   "id": "df4b163586",
-   "event": "কুমিল্লার চৌদ্দগ্রামে টহল পুলিশের ওপর নিষিদ্ধ ছাত্রলীগের হামলা",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/কুমিল্লার-চৌদ্দগ্রামে-টহল-পুলিশের-ওপর-নিষিদ্ধ-ছাত্রলীগের-হামলা-আহত-৪",
-     "title": "কুমিল্লার চৌদ্দগ্রামে টহল পুলিশের ওপর নিষিদ্ধ ছাত্রলীগের হামলা, আহত ৪",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a6bda278-8269-40b1-990c-3d91f7309188-vh9UeV.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T23:42:31Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "8311690b53": {
    "id": "8311690b53",
    "event": "জুলাই বিপ্লবের অজানা সমীকরণ ও সুশাসনের অনিবার্য পাঠ",
@@ -22993,7 +22967,7 @@
    "event_ref": "aa6d51e813",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T23:37:36Z",
+   "wave_at": "2026-12-24T23:47:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23265,12 +23239,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T12:18:58Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-24T12:28:59Z",
    "story": "0152de74d6",
@@ -24764,67 +24732,73 @@
    "story": "558655d439",
    "what": "মেইন পেজের পালা",
    "why": "ইউপি নির্বাচনে ৫৭ হাজার ১৪৫ মনোনয়নপত্র জমা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T23:47:43Z",
+   "story": "558655d439",
+   "what": "মেইন পেজের পালা",
+   "why": "ইউপি নির্বাচনে ৫৭ হাজার ১৪৫ মনোনয়নপত্র জমা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T23:37:36Z",
+   "t": "2026-12-24T23:46:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:37:37Z",
+   "t": "2026-12-24T23:47:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T23:47:27Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T23:47:43Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T23:47:44Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:37:53Z",
+   "t": "2026-12-24T23:48:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:38:08Z",
+   "t": "2026-12-24T23:48:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:38:24Z",
+   "t": "2026-12-24T23:48:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:38:40Z",
+   "t": "2026-12-24T23:48:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:38:56Z",
+   "t": "2026-12-24T23:49:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:39:12Z",
+   "t": "2026-12-24T23:49:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:39:28Z",
+   "t": "2026-12-24T23:49:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:39:44Z",
+   "t": "2026-12-24T23:49:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:40:00Z",
+   "t": "2026-12-24T23:50:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:40:16Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T23:40:31Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T23:40:47Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T23:41:03Z",
+   "t": "2026-12-24T23:50:23Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25194,7 +25168,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T23:47:37Z",
+ "main_next_at": "2026-12-24T23:57:44Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
