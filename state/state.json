@@ -7457,335 +7457,6 @@
   }
  },
  "stories": {
-  "373a73de9f": {
-   "id": "373a73de9f",
-   "event": "খুলনা বিভাগে বিভিন্ন ঘটনা",
-   "region": "খুলনা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509561/",
-     "title": "প্রতিটি ইউপি ভোটকেন্দ্রে মোতায়েন থাকবে ২৩ সদস্যের নিরাপত্তা বাহিনী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T15:17:08Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "85e5544607": {
-   "id": "85e5544607",
-   "event": "বিনোদন ও আলোচনা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.haal.fashion/lifestyle/relationships/py7sil9a1t",
-     "title": "ভালোবাসার মানুষকে কামড়ে দিতে ইচ্ছা করে কেন? দুয়া লিপা-প্রিয়াঙ্কার ছবি ঘিরে আলোচনায় ‘কিউট অ্যাগ্রেশন’",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/ion0nml7/collage-28.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T15:17:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e2a2f5d07f",
-   "event_link": "related"
-  },
-  "c804ed52ac": {
-   "id": "c804ed52ac",
-   "event": "বিভিন্ন ঘটনা ও খবর",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/international/eju3yw3sci",
-     "title": "জালে আটকা পড়া তিনটি বিশাল তিমি হাঙর উদ্ধার করলেন জেলেরা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/reevgnqn/web.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T15:17:08Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "96bdc08ad5": {
-   "id": "96bdc08ad5",
-   "event": "ভারতের সাথে রাজনৈতিক বিষয়",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/haasinaake-ttraabhel-ddkumentt-deoyyaar-adhikaar-bhaarter-nei",
-     "title": "হাসিনাকে ট্রাভেল ডকুমেন্ট দেওয়ার অধিকার ভারতের নেই",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2F0sgvka2q%2FJayswal.png?rect=0%2C21%2C1168%2C613&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T15:17:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "73590396a9",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "draft": {
-    "headline": "নয়াদিল্লিতে ভারতের মুখপাত্রের বলা, হাসিনার ট্রাভেল ডকুমেন্ট প্রদান করা যাবে না",
-    "highlights": [
-     "নয়াদিল্লিতে",
-     "প্রদান করা যাবে না"
-    ],
-    "paragraphs": [
-     "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সোয়াল নয়াদিল্লিতে একটি ব্রিফিংয়ে জানিয়ে দেন যে শেখ হাসিনার জন্য ট্রাভেল ডকুমেন্ট প্রদান করার অধিকার কেবল বাংলাদেশই রাখে।",
-     "ব্রিফিং চলাকালে জয়সোয়াল হাসিনার সম্ভাব্য প্রত্যাবর্তন ও প্রত্যর্পণ সংক্রান্ত প্রশ্ন এড়িয়ে গেছেন, ফলে বিষয়টি স্পষ্টভাবে আলোচনা করা হয়নি।",
-     "মুখপাত্রের মতে, যদি বাংলাদেশ সরকার ভ্রমণ নথি ইস্যু করতে ইচ্ছুক হয়, তবে তা একমাত্র অনুমোদিত প্রক্রিয়া হবে এবং ভারতের কোনো ভূমিকা নেই।",
-     "এদিকে, জয়সোয়াল সাম্প্রতিক বাংলাদেশে ঘটিত সহিংসতা ও প্রাণহানির ঘটনাগুলোর প্রতি উদ্বেগ প্রকাশ করে সকল পক্ষকে সংযত থাকার আহ্বান জানান।",
-     "তিনি গণতান্ত্রিক পরিসর রক্ষার গুরুত্বের ওপর জোর দিয়ে উল্লেখ করেন যে, কোনো পক্ষের অতিরিক্ত পদক্ষেপ পরিস্থিতি আরও জটিল করতে পারে।",
-     "ব্রিফিংয়ে উল্লেখিত সহিংসতা ও প্রাণহানি ঘটনা সম্পর্কে বিশদ তথ্য না থাকলেও, জয়সোয়াল এই বিষয়গুলোকে আন্তর্জাতিক পর্যবেক্ষণের দৃষ্টিতে তুলে ধরেছেন।",
-     "বাংলাদেশের পররাষ্ট্র মন্ত্রণালয় এখনও এই বিষয়ে কোনো আনুষ্ঠানিক মন্তব্য বা পদক্ষেপ প্রকাশ করেনি, ফলে পরবর্তী সময়ে কী হবে তা অনিশ্চিত রয়ে গেছে।",
-     "বিশ্লেষকরা বলছেন, যদি বাংলাদেশ সরকার ট্রাভেল ডকুমেন্ট ইস্যু করে, তবে তা আন্তর্জাতিক কূটনৈতিক সম্পর্কের একটি গুরুত্বপূর্ণ পদক্ষেপ হিসেবে বিবেচিত হবে।"
-    ],
-    "topic_labels": [
-     "আন্তর্জাতিক",
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#বাংলাদেশ",
-     "#ভারত"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "labels": [
-    "সর্বশেষ",
-    "আজকের খবর",
-    "আন্তর্জাতিক",
-    "রাজনীতি",
-    "বাংলাদেশ"
-   ],
-   "held_at": "2026-12-23T00:03:08Z",
-   "review_msg": 2316,
-   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "reminded": true
-  },
-  "137fa76e33": {
-   "id": "137fa76e33",
-   "event": "গোপালগঞ্জে আ.লীগের কার্যক্রম নিষিদ্ধ",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/ksqdt3kht0",
-     "title": "রামদা–ঢাল–সড়কি নিয়ে গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর টহল দলকে বাধা দিল কার্যক্রম নিষিদ্ধ আ.লীগ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fem0lx856%2FWhatsApp-Image-2026-12-22-at-6.09.48-PM.jpeg?rect=0%2C30%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T15:17:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "f6ddd07537",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "draft": {
-    "headline": "গোপালগঞ্জে লঞ্চঘাটে টহল দলকে বাধা, দুই সিপাহী ও এক পুলিশ আহত",
-    "highlights": [
-     "গোপালগঞ্জে",
-     "দুই সিপাহী"
-    ],
-    "paragraphs": [
-     "মঙ্গলবার বিকেল ৫টায় গোপালগঞ্জ জেলা শহরের লঞ্চঘাট এলাকায় বিজিবি, এসআরবি ও পুলিশের সমন্বয়ে গঠিত যৌথ টহল দলকে প্রায় দেড় থেকে দুই হাজার জনতা বাধা দেয় এবং টহল দলকে ফিরে যেতে বাধ্য করে।",
-     "টহল দলকে আক্রমণের চেষ্টা করা হয় এবং সড়কের পাশের উঁচু ভবন থেকে ইট-পাটকেল নিক্ষেপ করা হয়, যার ফলে বিজিবির দুইজন সিপাহী, সাবেদ ও সাহেদ, এবং পুলিশের এক সদস্য আহত হন।",
-     "বিজিবি জানায়, টহল দলের সদস্যদের আহত হওয়ার পরেও টহল কাজ অব্যাহত রয়েছে এবং মাইকিংয়ের মাধ্যমে জনসাধারণকে সচেতন করা হচ্ছে।",
-     "বিজিবি আরও জানিয়েছে, লঞ্চঘাট এলাকায় সড়কে অবরোধ সৃষ্টি হওয়ায় যানবাহনের চলাচল ব্যাহত হয়েছে এবং সাধারণ মানুষকে অসুবিধা হচ্ছে।",
-     "বিজিবি, এসআরবি ও পুলিশ যৌথভাবে সড়কে যান চলাচল স্বাভাবিক রাখতে টহল অব্যাহত রাখবে বলে জানিয়েছে।",
-     "এই ঘটনায় টহল দলের সদস্যদের আহত হওয়া এবং জনতার প্রতিবাদকে কেন্দ্র করে গোপালগঞ্জে আইনশৃঙ্খলা বজায় রাখতে অতিরিক্ত নিরাপত্তা ব্যবস্থার প্রয়োজনীয়তা তুলে ধরা হয়েছে।",
-     "অধিক তথ্য না পাওয়া পর্যন্ত টহল দলকে কীভাবে পরিচালনা করা হবে এবং আহতদের চিকিৎসা সংক্রান্ত আপডেটের অপেক্ষা করা হচ্ছে।"
-    ],
-    "topic_labels": [
-     "রাজনীতি",
-     "জাতীয়",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#গোপালগঞ্জ",
-     "#বিজিবি"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "labels": [
-    "সর্বশেষ",
-    "আজকের খবর",
-    "রাজনীতি",
-    "জাতীয়",
-    "বাংলাদেশ",
-    "ঢাকা বিভাগ"
-   ],
-   "held_at": "2026-12-23T00:04:28Z",
-   "review_msg": 2317,
-   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "reminded": true
-  },
-  "8295261529": {
-   "id": "8295261529",
-   "event": "বিভিন্ন ঘটনা ও খবর",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/হরমুজে-চার-তেলবাহী-ট্যাংকারে-বিস্ফোরণ-ইরান",
-     "title": "হরমুজে চার তেলবাহী ট্যাংকারে বিস্ফোরণ: ইরান",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/0eab5cc7-5ad4-4f70-8d05-fc54a12bd131-Mww40i.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T15:17:08Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "f385ae3970": {
-   "id": "f385ae3970",
-   "event": "খালেদা জিয়ার রাজনৈতিক ইতিহাস",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/opinion/67014",
-     "title": "বাংলাদেশের রাজনীতিতে খালেদা জিয়া: চার দশকের সংগ্রাম ও ইতিহাসের মূল্যায়ন",
-     "image": "https://img.npbnews.com/resize/1200x630x2/assets/news_photos/2026/12/22/image-67014-1797950770.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T15:17:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "060429f5b1",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "draft": {
-    "headline": "বাংলাদেশে বিএনপি চেয়ারপারসন খালেদা জিয়ার ২০২৫ সালের মৃত্যু",
-    "highlights": [
-     "বাংলাদেশে",
-     "মৃত্যু"
-    ],
-    "paragraphs": [
-     "খালেদা জিয়া, বাংলাদেশ জাতীয় পার্টির (বিএনপি) চেয়ারপারসন, ১৫ আগস্ট ১৯৪৬-এ জন্ম নিয়ে ৩০ ডিসেম্বর ২০২৫-এ মৃত্যুবরণ করেন; তার মৃত্যুবার্ষিকীর প্রাক্কালে রাজনৈতিক বিশ্লেষকরা চার দশকের অবদান মূল্যায়ন করছেন।",
-     "১৯৮১ সালে রাষ্ট্রপতি জিয়াউর রহমানের হত্যাকাণ্ডের পর তার পরিবারে শোক ও অনিশ্চয়তা দেখা দেয়, যা থেকে তার রাজনৈতিক যাত্রা শুরু হয়; তিনি গৃহবধূ থেকে দলের শীর্ষে ওঠেন।",
-     "১৯৮৪ সালে তিনি বিএনপির চেয়ারপারসনের দায়িত্ব গ্রহণ করেন, যখন বাংলাদেশ সামরিক শাসনের অধীনে ছিল এবং রাজনৈতিক অবস্থা অস্থির ছিল; তিনি দলের ঐক্য রক্ষা ও বিরোধী আন্দোলনের নেতৃত্ব দেন।",
-     "দলীয় অভ্যন্তরে ও বহিরে নানা শঙ্কা ও বিরোধের মুখে তিনি ‘আপোষহীন’ শব্দের সঙ্গে যুক্ত হন এবং নারীরূপে রাজনৈতিক নেতৃত্বের একটি নতুন মডেল স্থাপন করেন।",
-     "খালেদা জিয়ার নেতৃত্বে ১৯৮০-এর দশকের শেষের দিকে বিএনপি পুনরায় সংগঠিত হয় এবং গণতান্ত্রিক অধিকার পুনরুদ্ধারের সময় জাতীয় রাজনীতিতে গুরুত্বপূর্ণ ভূমিকা পালন করে।",
-     "তার মৃত্যুর পর, বিএনপি ও দেশের বিভিন্ন রাজনৈতিক বিশ্লেষক তার অবদানকে ‘রাজনৈতিক স্থিতিশীলতা ও দলীয় ঐক্যের প্রতীক’ হিসেবে উল্লেখ করেছেন।",
-     "বর্তমানে, খালেদা জিয়ার রাজনৈতিক উত্তরাধিকারকে কীভাবে সংরক্ষণ করা হবে এবং ভবিষ্যৎ নেতা কীভাবে তার পথ অনুসরণ করবে, তা নিয়ে আলোচনা চলছে।",
-     "বিশ্লেষকরা উল্লেখ করেন যে, তার নেতৃত্বের নীতি ও কৌশল ভবিষ্যৎ প্রজন্মের জন্য রেফারেন্স হিসেবে কাজ করবে, তবে দলীয় কাঠামো ও কৌশলগত দিকনির্দেশনা পুনর্গঠন প্রয়োজন।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#BNP",
-     "#KhaledaZia"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-23T00:07:55Z",
-   "review_msg": 2318,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় বিশ্লেষক, দলীয় অভ্যন্তরীণ শঙ্কা, ‘আপোষহীন’ শব্দের ব্যবহার ইত্যাদি তথ্য রয়েছে যা সূত্রে উল্লেখ নেই; খসড়ার কিছু বিবরণ (যেমন ভবিষ্যৎ নেতা, দলীয় কাঠামো পুনর্গঠন) সূত্রে নেই",
-   "reminded": true
-  },
-  "d32b205c18": {
-   "id": "d32b205c18",
-   "event": "নিষিদ্ধ আ.লীগ নেতারা দেশে ফিরতে টিকিট কেটেছেন",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/social-media-news/67019",
-     "title": "দেশে ফিরতে টিকিট কেটেছেন নিষিদ্ধ আ. লীগ নেতারা, ডিসেন্টের ফ্যাক্টচেক",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T15:17:08Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "5ea1002624": {
    "id": "5ea1002624",
    "event": "খুলনা বিভাগে সরকারবিরোধী বিক্ষোভে বিদেশিদের অংশগ্রহণে নিষেধাজ্ঞা",
@@ -17801,7 +17472,7 @@
     }
    ],
    "created": "2026-12-23T23:23:19Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17830,7 +17501,7 @@
     }
    ],
    "created": "2026-12-23T23:23:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19903,7 +19574,7 @@
      "name": "দ্য ডেইলি স্টার বাংলা",
      "url": "https://bangla.thedailystar.net/literature/history-tradition/history/news-3990011",
      "title": "পরাজয় নিশ্চিত জেনে বুদ্ধিজীবী হত্যা, দায় এড়াতে একে অপরকে দুষেছেন পাকিস্তানি জেনারেলরা",
-     "image": null,
+     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Rao-Farman.jpg",
      "kind": "news"
     }
    ],
@@ -22841,7 +22512,7 @@
    "event_ref": "a9d1aee835",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T15:11:58Z",
+   "wave_at": "2026-12-24T15:22:03Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23177,12 +22848,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T04:46:33Z",
-   "story": "9150e6b73e",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-24T04:47:38Z",
    "story": "5322cbb50c",
@@ -24676,67 +24341,73 @@
    "story": "e84ca9c955",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রী বাংলাদেশে ১৪ থেকে ২১ জানুয়ারির মধ্যে ভারতে সফর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T15:22:03Z",
+   "story": "e84ca9c955",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রী বাংলাদেশে ১৪ থেকে ২১ জানুয়ারির মধ্যে ভারতে সফর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T15:11:58Z",
+   "t": "2026-12-24T15:21:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:11:58Z",
+   "t": "2026-12-24T15:21:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T15:22:03Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T15:22:03Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:12:14Z",
+   "t": "2026-12-24T15:22:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:12:30Z",
+   "t": "2026-12-24T15:22:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:12:46Z",
+   "t": "2026-12-24T15:22:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:13:03Z",
+   "t": "2026-12-24T15:23:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:13:19Z",
+   "t": "2026-12-24T15:23:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:13:35Z",
+   "t": "2026-12-24T15:23:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:13:51Z",
+   "t": "2026-12-24T15:23:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:14:07Z",
+   "t": "2026-12-24T15:24:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:14:23Z",
+   "t": "2026-12-24T15:24:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:14:39Z",
+   "t": "2026-12-24T15:24:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T15:14:55Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T15:15:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T15:15:28Z",
+   "t": "2026-12-24T15:24:59Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25105,7 +24776,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T15:21:58Z",
+ "main_next_at": "2026-12-24T15:32:03Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
