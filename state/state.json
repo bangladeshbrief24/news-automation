@@ -17974,7 +17974,7 @@
     }
    ],
    "created": "2026-12-23T18:51:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18002,7 +18002,7 @@
     }
    ],
    "created": "2026-12-23T18:51:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22283,7 +22283,7 @@
    "event_ref": "d8d8b5dec1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T10:37:28Z",
+   "wave_at": "2026-12-24T10:47:35Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22907,12 +22907,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T02:55:57Z",
-   "story": "adba718f27",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 0a93bc9847, মিল 0.42): সংরক্ষণ ও আইনের শাসনের জরুরি পরীক্ষা"
-  },
   {
    "t": "2026-12-24T02:55:57Z",
    "story": "adba718f27",
@@ -24406,67 +24400,73 @@
    "story": "df0086ea84",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-24T10:47:35Z",
+   "story": "0152de74d6",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T10:39:19Z",
+   "t": "2026-12-24T10:49:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:39:35Z",
+   "t": "2026-12-24T10:49:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:39:51Z",
+   "t": "2026-12-24T10:49:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:40:07Z",
+   "t": "2026-12-24T10:50:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:40:23Z",
+   "t": "2026-12-24T10:50:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:40:39Z",
+   "t": "2026-12-24T10:50:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:40:55Z",
+   "t": "2026-12-24T10:51:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:41:11Z",
+   "t": "2026-12-24T10:51:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:41:27Z",
+   "t": "2026-12-24T10:51:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:41:43Z",
+   "t": "2026-12-24T10:51:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:41:58Z",
+   "t": "2026-12-24T10:52:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:42:15Z",
+   "t": "2026-12-24T10:52:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:42:31Z",
+   "t": "2026-12-24T10:52:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:42:47Z",
+   "t": "2026-12-24T10:52:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T10:43:03Z",
+   "t": "2026-12-24T10:53:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24836,7 +24836,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T10:47:28Z",
+ "main_next_at": "2026-12-24T10:57:35Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
