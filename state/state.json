@@ -16949,7 +16949,7 @@
     }
    ],
    "created": "2026-12-23T13:49:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17041,7 +17041,7 @@
     }
    ],
    "created": "2026-12-23T13:49:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17067,7 +17067,7 @@
     }
    ],
    "created": "2026-12-23T13:49:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17093,7 +17093,7 @@
     }
    ],
    "created": "2026-12-23T13:49:39Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23120,7 +23120,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-24T05:38:42Z",
+   "wave_at": "2026-12-24T05:48:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23575,12 +23575,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-24T01:22:27Z",
-   "story": "35a9bbe1ee",
-   "what": "বাদ",
-   "why": "ঐতিহাসিক বা জীবনমুখী ফিচার প্রতিবেদন"
-  },
   {
    "t": "2026-12-24T01:22:27Z",
    "story": "d4637a4abd",
@@ -25074,67 +25068,73 @@
    "story": "3b2e5aef47",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T05:48:57Z",
+   "story": "3b2e5aef47",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T05:37:04Z",
+   "t": "2026-12-24T05:47:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:37:21Z",
+   "t": "2026-12-24T05:47:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:37:38Z",
+   "t": "2026-12-24T05:47:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:37:54Z",
+   "t": "2026-12-24T05:48:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:38:10Z",
+   "t": "2026-12-24T05:48:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:38:26Z",
+   "t": "2026-12-24T05:48:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:38:42Z",
+   "t": "2026-12-24T05:48:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:38:43Z",
+   "t": "2026-12-24T05:48:58Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:38:59Z",
+   "t": "2026-12-24T05:49:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:39:15Z",
+   "t": "2026-12-24T05:49:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:39:31Z",
+   "t": "2026-12-24T05:49:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:39:47Z",
+   "t": "2026-12-24T05:50:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:40:03Z",
+   "t": "2026-12-24T05:50:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:40:19Z",
+   "t": "2026-12-24T05:50:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:40:35Z",
+   "t": "2026-12-24T05:50:50Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25501,7 +25501,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-24T05:48:43Z",
+ "main_next_at": "2026-12-24T05:58:58Z",
  "main_last_at": "2026-12-24T02:03:00Z",
  "regional": [],
  "regional_next_at": "2026-12-24T03:07:18Z",
