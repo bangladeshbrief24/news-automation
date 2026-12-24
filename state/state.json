@@ -21662,7 +21662,7 @@
     }
    ],
    "created": "2026-12-23T18:20:29Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21998,7 +21998,7 @@
     }
    ],
    "created": "2026-12-23T19:21:07Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22432,7 +22432,7 @@
     }
    ],
    "created": "2026-12-23T21:25:06Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24184,7 +24184,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T04:38:13Z",
+   "wave_at": "2026-12-24T04:48:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24644,30 +24644,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-24T01:07:10Z",
-   "story": "856932deb6",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার প্রথম ও দ্বিতীয় অনুচ্ছেদে এমন কিছু তথ্য ও শব্দ যোগ করা হয়েছে যা মূল সূত্রে ছিল না, যেমন 'জাতীয় পর্যায়ে দেশের ইতিহাসে', 'আনুষ্ঠানিকভাবে', 'প্রাথমিক পদক্ষেপ নেওয়া হয়েছে' ইত্যাদি। এছাড়াও শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে চলে গেছে এবং মূল সূত্রের সঙ্গে হুবহু মিল নেই।"
-  },
-  {
-   "t": "2026-12-24T01:08:17Z",
-   "story": "f6e625dd0b",
-   "what": "মেইন পেজের পালা",
-   "why": "চৌকিতে শিশুর গলাকাটা লাশ পাওয়া, মা হাসপাতালে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-24T01:08:21Z",
-   "story": "f6e625dd0b",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবেদনশীলতা: শিশু বা নারী নির্যাতন সম্পর্কিত সংবাদের নিয়ম এবং সূত্রের বাইরে অতিরিক্ত তথ্য বা সাজিয়ে লেখার ত্রুটি।"
-  },
-  {
-   "t": "2026-12-24T01:08:25Z",
-   "story": "f6e625dd0b",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিশুকন্যা বা শিশু হত্যা এবং নারী নির্যাতনের ঘটনাটি অত্যন্ত সংবেদনশীল হওয়ায় এই সংবাদটি স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true নীতিমালার আওতাভুক্ত)।"
-  },
   {
    "t": "2026-12-24T01:08:25Z",
    "story": "f6e625dd0b",
@@ -26143,61 +26119,33 @@
    "story": "92f335f301",
    "what": "মেইন পেজের পালা",
    "why": "ইউক্রেনে রুশ হামলায় অন্তত ২০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T04:46:33Z",
+   "story": "9150e6b73e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-24T04:47:38Z",
+   "story": "5322cbb50c",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-24T04:48:28Z",
+   "story": "92f335f301",
+   "what": "মেইন পেজের পালা",
+   "why": "ইউক্রেনে রুশ হামলায় অন্তত ২০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T04:48:44Z",
+   "story": "f6308c648a",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-24T02:13:46Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T02:26:35Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T02:36:49Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T02:46:55Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T02:56:59Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T03:07:02Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T03:17:11Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T03:27:15Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T03:37:21Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T03:47:32Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T03:57:39Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T04:07:46Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T04:17:53Z",
-   "m": "AI: no provider with a key is configured"
-  },
   {
    "t": "2026-12-24T04:28:01Z",
    "m": "AI: no provider with a key is configured"
@@ -26205,6 +26153,58 @@
   {
    "t": "2026-12-24T04:38:13Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:46:34Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:46:50Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:47:06Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:47:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:47:39Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:47:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:48:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:48:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:48:28Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:48:45Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:49:01Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:49:18Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T04:49:34Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -26571,7 +26571,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-24T04:48:14Z",
+ "main_next_at": "2026-12-24T04:58:28Z",
  "main_last_at": "2026-12-24T02:03:00Z",
  "regional": [],
  "regional_next_at": "2026-12-24T03:07:18Z",
