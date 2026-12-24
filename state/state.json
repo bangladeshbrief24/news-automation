@@ -21367,7 +21367,7 @@
    "event_ref": "d8d8b5dec1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T13:09:15Z",
+   "wave_at": "2026-12-24T13:19:15Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22594,7 +22594,7 @@
    "day": "2026-12-24",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-24T13:17:34Z"
+   "cool_until": "2026-12-25T01:17:38Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-24",
@@ -22747,12 +22747,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T03:53:27Z",
-   "story": "306d582551",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6ae0cfc369, মিল 0.58): খলিলুর রহমানের কাছে জাতিসংঘের অন্তর্বর্তীকালীন মহাসচিবের শপথ গ্রহণ"
-  },
   {
    "t": "2026-12-24T03:53:27Z",
    "story": "306d582551",
@@ -24246,67 +24240,73 @@
    "story": "0152de74d6",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T13:19:15Z",
+   "story": "0152de74d6",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T13:10:36Z",
+   "t": "2026-12-24T13:20:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:10:52Z",
+   "t": "2026-12-24T13:21:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:11:08Z",
+   "t": "2026-12-24T13:21:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:11:24Z",
+   "t": "2026-12-24T13:21:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:11:40Z",
+   "t": "2026-12-24T13:21:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:11:57Z",
+   "t": "2026-12-24T13:22:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:12:13Z",
+   "t": "2026-12-24T13:22:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:12:29Z",
+   "t": "2026-12-24T13:22:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:12:45Z",
+   "t": "2026-12-24T13:23:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:13:01Z",
+   "t": "2026-12-24T13:23:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:13:17Z",
+   "t": "2026-12-24T13:23:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:13:34Z",
+   "t": "2026-12-24T13:23:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:13:50Z",
+   "t": "2026-12-24T13:24:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:14:06Z",
+   "t": "2026-12-24T13:24:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:14:22Z",
+   "t": "2026-12-24T13:24:40Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24676,7 +24676,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T13:19:15Z",
+ "main_next_at": "2026-12-24T13:29:15Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
