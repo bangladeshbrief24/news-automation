@@ -22257,7 +22257,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T20:25:16Z",
+   "wave_at": "2026-12-24T20:35:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23334,12 +23334,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "5c106e4593",
-   "what": "queued",
-   "why": "আড়াই হাজার টাকা দিয়ে শুরু, ৭০-এ এসে নেন ১০ কোটি | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-24T10:55:33Z",
    "story": "65d8695148",
@@ -24833,67 +24827,73 @@
    "story": "aac1b336e5",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা aa6d51e813, মিল 0.70): ইউপি নির্বাচনে মনোনয়নপত্র জমা"
+  },
+  {
+   "t": "2026-12-24T20:35:24Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T20:25:00Z",
+   "t": "2026-12-24T20:35:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:25:16Z",
+   "t": "2026-12-24T20:36:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:25:16Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T20:25:32Z",
+   "t": "2026-12-24T20:36:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:25:47Z",
+   "t": "2026-12-24T20:36:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:26:03Z",
+   "t": "2026-12-24T20:36:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:26:19Z",
+   "t": "2026-12-24T20:37:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:26:35Z",
+   "t": "2026-12-24T20:37:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:26:51Z",
+   "t": "2026-12-24T20:37:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:27:07Z",
+   "t": "2026-12-24T20:38:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:27:39Z",
+   "t": "2026-12-24T20:38:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:27:55Z",
+   "t": "2026-12-24T20:38:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:28:11Z",
+   "t": "2026-12-24T20:38:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:28:27Z",
+   "t": "2026-12-24T20:39:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:28:42Z",
+   "t": "2026-12-24T20:39:19Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T20:39:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25263,7 +25263,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T20:35:16Z",
+ "main_next_at": "2026-12-24T20:45:24Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
