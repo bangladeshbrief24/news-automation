@@ -21269,7 +21269,7 @@
    "event_ref": "d8d8b5dec1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T13:39:31Z",
+   "wave_at": "2026-12-24T13:49:32Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22532,7 +22532,7 @@
    "day": "2026-12-24",
    "req": 22,
    "tok": 101116,
-   "cool_until": "2026-12-24T13:45:37Z"
+   "cool_until": "2026-12-24T19:45:44Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-24",
@@ -22649,12 +22649,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T03:53:27Z",
-   "story": "3cac6b52d2",
-   "what": "queued",
-   "why": "ইমরান হাশমি ভৌতিক সিনেমায় রুহ দিয়ে বিরতি ভাঙা | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-24T03:53:27Z",
    "story": "22994c2a93",
@@ -24148,67 +24142,73 @@
    "story": "0152de74d6",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T13:49:32Z",
+   "story": "0152de74d6",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T13:40:20Z",
+   "t": "2026-12-24T13:50:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:40:36Z",
+   "t": "2026-12-24T13:51:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:40:52Z",
+   "t": "2026-12-24T13:51:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:41:08Z",
+   "t": "2026-12-24T13:51:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:41:24Z",
+   "t": "2026-12-24T13:51:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:41:41Z",
+   "t": "2026-12-24T13:52:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:41:57Z",
+   "t": "2026-12-24T13:52:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:42:13Z",
+   "t": "2026-12-24T13:52:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:42:29Z",
+   "t": "2026-12-24T13:53:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:42:45Z",
+   "t": "2026-12-24T13:53:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:43:01Z",
+   "t": "2026-12-24T13:53:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:43:18Z",
+   "t": "2026-12-24T13:53:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:43:34Z",
+   "t": "2026-12-24T13:54:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:43:50Z",
+   "t": "2026-12-24T13:54:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T13:44:06Z",
+   "t": "2026-12-24T13:54:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24578,7 +24578,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T13:49:31Z",
+ "main_next_at": "2026-12-24T13:59:32Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
