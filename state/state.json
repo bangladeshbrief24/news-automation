@@ -23149,7 +23149,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-24T08:36:15Z",
+   "wave_at": "2026-12-24T08:46:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23661,12 +23661,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T02:26:35Z",
-   "story": "bd2fc4d78a",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা dcee634756, মিল 0.48): কম্পিউটার বাজারে বেড়েছে গ্রাফিকস কার্ডের দাম"
-  },
   {
    "t": "2026-12-24T02:26:35Z",
    "story": "bd2fc4d78a",
@@ -25160,67 +25154,73 @@
    "story": "d6b593e466",
    "what": "মেইন পেজের পালা",
    "why": "জোটের বড় শরিক চলে গেলেও এ যাত্রায় ক্ষমতায় টিকে গেলেন আনোয়ার ইব্রাহিম → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T08:46:23Z",
+   "story": "d6b593e466",
+   "what": "মেইন পেজের পালা",
+   "why": "জোটের বড় শরিক চলে গেলেও এ যাত্রায় ক্ষমতায় টিকে গেলেন আনোয়ার ইব্রাহিম → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T08:37:49Z",
+   "t": "2026-12-24T08:48:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:38:05Z",
+   "t": "2026-12-24T08:48:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:38:21Z",
+   "t": "2026-12-24T08:49:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:38:38Z",
+   "t": "2026-12-24T08:49:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:38:54Z",
+   "t": "2026-12-24T08:49:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:39:10Z",
+   "t": "2026-12-24T08:49:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:39:26Z",
+   "t": "2026-12-24T08:50:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:39:41Z",
+   "t": "2026-12-24T08:50:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:39:57Z",
+   "t": "2026-12-24T08:50:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:40:13Z",
+   "t": "2026-12-24T08:50:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:40:28Z",
+   "t": "2026-12-24T08:51:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:40:44Z",
+   "t": "2026-12-24T08:51:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:41:00Z",
+   "t": "2026-12-24T08:51:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:41:16Z",
+   "t": "2026-12-24T08:51:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T08:41:31Z",
+   "t": "2026-12-24T08:52:12Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25590,7 +25590,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T08:46:15Z",
+ "main_next_at": "2026-12-24T08:56:23Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
