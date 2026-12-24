@@ -17151,7 +17151,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17177,7 +17177,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17203,7 +17203,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17331,7 +17331,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17357,7 +17357,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17385,7 +17385,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17483,7 +17483,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17509,7 +17509,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17535,7 +17535,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17624,7 +17624,7 @@
     }
    ],
    "created": "2026-12-23T15:20:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23304,7 +23304,7 @@
    "event_ref": "821827e49d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T07:10:35Z",
+   "wave_at": "2026-12-24T07:20:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23656,12 +23656,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-24T01:29:57Z",
-   "story": "9e8c828f86",
-   "what": "মেইন পেজের পালা",
-   "why": "কোটালীপাড়া–উজিরপুর সংযোগ সড়ক কেটে দিলেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-24T01:30:01Z",
    "story": "9e8c828f86",
@@ -25155,67 +25149,73 @@
    "story": "ccdf2b8ae6",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকা আন্তর্জাতিক বাণিজ্য মেলার তারিখ ঘোষণা → মেইন: business | আঞ্চলিক সারি: dhaka, business"
+  },
+  {
+   "t": "2026-12-24T07:20:40Z",
+   "story": "ccdf2b8ae6",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকা আন্তর্জাতিক বাণিজ্য মেলার তারিখ ঘোষণা → মেইন: business | আঞ্চলিক সারি: dhaka, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T07:07:37Z",
+   "t": "2026-12-24T07:17:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:07:53Z",
+   "t": "2026-12-24T07:17:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:08:09Z",
+   "t": "2026-12-24T07:18:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:08:25Z",
+   "t": "2026-12-24T07:18:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:08:42Z",
+   "t": "2026-12-24T07:18:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:08:58Z",
+   "t": "2026-12-24T07:19:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:09:14Z",
+   "t": "2026-12-24T07:19:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:09:30Z",
+   "t": "2026-12-24T07:19:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:09:47Z",
+   "t": "2026-12-24T07:19:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:10:03Z",
+   "t": "2026-12-24T07:20:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:10:19Z",
+   "t": "2026-12-24T07:20:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:10:35Z",
+   "t": "2026-12-24T07:20:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:10:36Z",
+   "t": "2026-12-24T07:20:41Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:10:52Z",
+   "t": "2026-12-24T07:20:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T07:11:09Z",
+   "t": "2026-12-24T07:21:13Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25583,7 +25583,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-24T07:20:36Z",
+ "main_next_at": "2026-12-24T07:30:41Z",
  "main_last_at": "2026-12-24T02:03:00Z",
  "regional": [],
  "regional_next_at": "2026-12-24T03:07:18Z",
