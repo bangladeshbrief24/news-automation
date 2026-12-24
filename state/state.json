@@ -22557,7 +22557,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T18:23:49Z",
+   "wave_at": "2026-12-24T18:34:03Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23210,12 +23210,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T08:56:09Z",
-   "story": "0152de74d6",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d8d8b5dec1, মিল 0.42): খুলনা বিভাগে বিভিন্ন ঘটনা"
-  },
   {
    "t": "2026-12-24T08:56:09Z",
    "story": "0152de74d6",
@@ -24709,67 +24703,73 @@
    "story": "b683eca1ac",
    "what": "queued",
    "why": "বিটিভিকে দেশের এক নম্বর টেলিভিশন চ্যানেল হিসেবে প্রতিষ্ঠিত করতে হবে | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-24T18:34:03Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T18:24:20Z",
+   "t": "2026-12-24T18:34:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:24:36Z",
+   "t": "2026-12-24T18:35:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:24:52Z",
+   "t": "2026-12-24T18:35:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:25:07Z",
+   "t": "2026-12-24T18:35:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:25:23Z",
+   "t": "2026-12-24T18:35:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:25:39Z",
+   "t": "2026-12-24T18:36:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:25:54Z",
+   "t": "2026-12-24T18:36:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:26:10Z",
+   "t": "2026-12-24T18:36:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:26:26Z",
+   "t": "2026-12-24T18:36:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:26:41Z",
+   "t": "2026-12-24T18:37:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:27:13Z",
+   "t": "2026-12-24T18:37:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:27:28Z",
+   "t": "2026-12-24T18:37:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:27:44Z",
+   "t": "2026-12-24T18:37:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:28:00Z",
+   "t": "2026-12-24T18:38:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:28:15Z",
+   "t": "2026-12-24T18:38:30Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25139,7 +25139,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T18:33:49Z",
+ "main_next_at": "2026-12-24T18:44:03Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
