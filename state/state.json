@@ -22829,7 +22829,7 @@
    "event_ref": "a9d1aee835",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T14:41:54Z",
+   "wave_at": "2026-12-24T14:51:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23129,12 +23129,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T04:31:11Z",
-   "story": "1623228843",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-24T04:32:30Z",
    "story": "ffdaf064d5",
@@ -24628,67 +24622,73 @@
    "story": "e84ca9c955",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রী বাংলাদেশে ১৪ থেকে ২১ জানুয়ারির মধ্যে ভারতে সফর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T14:51:55Z",
+   "story": "e84ca9c955",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রী বাংলাদেশে ১৪ থেকে ২১ জানুয়ারির মধ্যে ভারতে সফর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T14:41:38Z",
+   "t": "2026-12-24T14:51:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:41:54Z",
+   "t": "2026-12-24T14:51:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:41:54Z",
+   "t": "2026-12-24T14:51:55Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:42:11Z",
+   "t": "2026-12-24T14:52:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:42:27Z",
+   "t": "2026-12-24T14:52:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:42:43Z",
+   "t": "2026-12-24T14:52:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:42:59Z",
+   "t": "2026-12-24T14:53:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:43:15Z",
+   "t": "2026-12-24T14:53:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:43:31Z",
+   "t": "2026-12-24T14:53:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:43:47Z",
+   "t": "2026-12-24T14:53:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:44:03Z",
+   "t": "2026-12-24T14:54:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:44:19Z",
+   "t": "2026-12-24T14:54:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:44:35Z",
+   "t": "2026-12-24T14:54:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:44:52Z",
+   "t": "2026-12-24T14:54:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T14:45:08Z",
+   "t": "2026-12-24T14:55:09Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25058,7 +25058,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T14:51:54Z",
+ "main_next_at": "2026-12-24T15:01:55Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
