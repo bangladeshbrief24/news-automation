@@ -7133,32 +7133,6 @@
   }
  },
  "stories": {
-  "dc1cf51942": {
-   "id": "dc1cf51942",
-   "event": "সাইবার হামলা",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "pratidinkhulna",
-     "name": "প্রতিদিনের খুলনা",
-     "url": "https://pratidinkhulna.com/news/13785",
-     "title": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T20:11:34Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "eda1cfabfa": {
    "id": "eda1cfabfa",
    "event": "নিষিদ্ধ আওয়ামী লীগের দুই নেতা গ্রেপ্তার",
@@ -22273,7 +22247,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T20:04:56Z",
+   "wave_at": "2026-12-24T20:15:09Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23324,12 +23298,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "585ec2e885",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 641b410a11, মিল 0.45): ঢাকা বিশ্ববিদ্যালয়ে ভালো ফল করা প্রার্থীদের বাদ দিয়ে প্রভাষক নিয়োগের অভিযোগ"
-  },
   {
    "t": "2026-12-24T10:55:33Z",
    "story": "585ec2e885",
@@ -24823,67 +24791,73 @@
    "story": "59eef234bc",
    "what": "মেইন পেজের পালা",
    "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T20:15:09Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T20:05:36Z",
+   "t": "2026-12-24T20:15:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:05:51Z",
+   "t": "2026-12-24T20:15:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:06:08Z",
+   "t": "2026-12-24T20:16:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:06:24Z",
+   "t": "2026-12-24T20:16:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:06:39Z",
+   "t": "2026-12-24T20:16:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:06:55Z",
+   "t": "2026-12-24T20:17:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:07:11Z",
+   "t": "2026-12-24T20:17:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:07:27Z",
+   "t": "2026-12-24T20:17:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:07:43Z",
+   "t": "2026-12-24T20:17:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:07:59Z",
+   "t": "2026-12-24T20:18:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:08:14Z",
+   "t": "2026-12-24T20:18:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:08:30Z",
+   "t": "2026-12-24T20:18:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:08:46Z",
+   "t": "2026-12-24T20:18:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:09:02Z",
+   "t": "2026-12-24T20:19:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:09:18Z",
+   "t": "2026-12-24T20:19:24Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25253,7 +25227,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T20:14:58Z",
+ "main_next_at": "2026-12-24T20:25:09Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
