@@ -21912,7 +21912,7 @@
     }
    ],
    "created": "2026-12-24T01:52:41Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23023,7 +23023,7 @@
    "event_ref": "ce041735fc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T05:08:30Z",
+   "wave_at": "2026-12-24T05:18:32Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23781,18 +23781,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-24T01:16:07Z",
-   "story": "fba2223a65",
-   "what": "মেইন পেজের পালা",
-   "why": "বিএনপি আবারও সেই তত্ত্বাবধায়ক সরকার ইস্যুতেই নয়-ছয় করা শুরু করেছে: ইসলামী আন্দোলন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-24T01:16:16Z",
-   "story": "fba2223a65",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে নয় এবং তা মানসম্মত ছাপা-সাংবাদিকতার কাঠামোগত নিয়ম (স্থান + কে/কী + ঘটনা + ফলাফল) মেনে তৈরি হয়নি।"
-  },
   {
    "t": "2026-12-24T01:17:41Z",
    "story": "fba2223a65",
@@ -25280,67 +25268,79 @@
    "story": "92f335f301",
    "what": "মেইন পেজের পালা",
    "why": "ইউক্রেনে রুশ হামলায় অন্তত ২০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T05:12:35Z",
+   "story": "433e670595",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-24T05:18:32Z",
+   "story": "92f335f301",
+   "what": "মেইন পেজের পালা",
+   "why": "ইউক্রেনে রুশ হামলায় অন্তত ২০ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T05:06:37Z",
+   "t": "2026-12-24T05:15:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:06:53Z",
+   "t": "2026-12-24T05:16:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:07:09Z",
+   "t": "2026-12-24T05:16:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:07:25Z",
+   "t": "2026-12-24T05:16:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:07:42Z",
+   "t": "2026-12-24T05:16:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:07:58Z",
+   "t": "2026-12-24T05:17:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:08:14Z",
+   "t": "2026-12-24T05:17:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:08:30Z",
+   "t": "2026-12-24T05:17:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:08:30Z",
+   "t": "2026-12-24T05:18:00Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T05:18:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T05:18:32Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T05:18:32Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:08:47Z",
+   "t": "2026-12-24T05:18:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:09:03Z",
+   "t": "2026-12-24T05:19:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T05:09:19Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T05:09:35Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T05:09:51Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T05:10:07Z",
+   "t": "2026-12-24T05:19:21Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25708,7 +25708,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-24T05:18:30Z",
+ "main_next_at": "2026-12-24T05:28:32Z",
  "main_last_at": "2026-12-24T02:03:00Z",
  "regional": [],
  "regional_next_at": "2026-12-24T03:07:18Z",
