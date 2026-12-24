@@ -17513,7 +17513,7 @@
     }
    ],
    "created": "2026-12-23T20:23:24Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17542,7 +17542,7 @@
     }
    ],
    "created": "2026-12-23T20:23:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21489,7 +21489,7 @@
    "event_ref": "d8d8b5dec1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T12:08:56Z",
+   "wave_at": "2026-12-24T12:18:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22571,12 +22571,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T03:26:10Z",
-   "story": "8850da2b3b",
-   "what": "queued",
-   "why": "চলতি বছর বিদেশে কর্মী যাওয়া কমতে পারে ৪ লাখ | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-24T03:26:10Z",
    "story": "7ec9405aea",
@@ -24070,67 +24064,73 @@
    "story": "0152de74d6",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T12:18:58Z",
+   "story": "0152de74d6",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T12:10:16Z",
+   "t": "2026-12-24T12:20:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:10:31Z",
+   "t": "2026-12-24T12:20:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:10:47Z",
+   "t": "2026-12-24T12:20:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:11:03Z",
+   "t": "2026-12-24T12:21:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:11:19Z",
+   "t": "2026-12-24T12:21:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:11:34Z",
+   "t": "2026-12-24T12:21:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:11:50Z",
+   "t": "2026-12-24T12:21:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:12:06Z",
+   "t": "2026-12-24T12:22:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:12:22Z",
+   "t": "2026-12-24T12:22:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:12:38Z",
+   "t": "2026-12-24T12:22:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:12:53Z",
+   "t": "2026-12-24T12:22:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:13:09Z",
+   "t": "2026-12-24T12:23:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:13:25Z",
+   "t": "2026-12-24T12:23:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:13:40Z",
+   "t": "2026-12-24T12:23:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:13:56Z",
+   "t": "2026-12-24T12:23:58Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24500,7 +24500,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T12:18:57Z",
+ "main_next_at": "2026-12-24T12:28:58Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
