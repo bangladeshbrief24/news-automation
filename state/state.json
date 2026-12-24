@@ -3530,7 +3530,9 @@
   "https://www.prothomalo.com/world/middle-east/lttmw6ztuh": "2026-12-24T20:27:09Z",
   "https://timestodaybd.com/details/ইরানের-হয়ে-মোসাদের-সদর-দফতরে-গুপ্তচরবৃত্তি-দোষ-স্বীকার-‘ইসরায়েলি’-দম্পতির": "2026-12-24T20:27:15Z",
   "https://timestodaybd.com/details/ইয়েমেনি-বাহিনীর-হামলায়-৫৪৬-ইরানপন্থী-যোদ্ধা-‘নিষ্ক্রিয়’": "2026-12-24T20:27:15Z",
-  "https://www.npbnews.com/political-news/awami-league/67401": "2026-12-24T20:27:16Z"
+  "https://www.npbnews.com/political-news/awami-league/67401": "2026-12-24T20:27:16Z",
+  "https://www.prothomalo.com/bangladesh/capital/sdauz0hfbz": "2026-12-24T20:57:59Z",
+  "https://www.prothomalo.com/bangladesh/district/hr0vgv5goc": "2026-12-24T20:57:59Z"
  },
  "candidates": {
   "509dac8bfa": {
@@ -17334,7 +17336,7 @@
     }
    ],
    "created": "2026-12-24T04:53:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17360,7 +17362,7 @@
     }
    ],
    "created": "2026-12-24T04:53:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17386,7 +17388,7 @@
     }
    ],
    "created": "2026-12-24T04:53:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17414,7 +17416,7 @@
     }
    ],
    "created": "2026-12-24T04:53:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17440,7 +17442,7 @@
     }
    ],
    "created": "2026-12-24T04:53:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17468,7 +17470,7 @@
     }
    ],
    "created": "2026-12-24T04:53:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17522,7 +17524,7 @@
     }
    ],
    "created": "2026-12-24T04:53:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17550,7 +17552,7 @@
     }
    ],
    "created": "2026-12-24T04:53:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17604,7 +17606,7 @@
     }
    ],
    "created": "2026-12-24T04:53:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22230,7 +22232,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T20:45:36Z",
+   "wave_at": "2026-12-24T20:55:49Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23040,6 +23042,58 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "ecc67d01b6": {
+   "id": "ecc67d01b6",
+   "event": "খাল পরিষ্কারের বিল",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/capital/sdauz0hfbz",
+     "title": "স্কুলের প্রধান শিক্ষকের প্রত্যয়ন ছাড়া খাল পরিষ্কারের বিল নয়: আবদুস সালাম",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-24/97qsaxq1/Abdus-salam.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-24T20:58:15Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "a05146db44": {
+   "id": "a05146db44",
+   "event": "জিম্মি মুক্তি",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/hr0vgv5goc",
+     "title": "২২ দিনেও মুক্তি পাননি ৩ জিম্মি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-24/eoyt831r/Capture.PNG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-24T20:58:15Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23194,8 +23248,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-24",
-   "req": 7,
-   "tok": 66601,
+   "req": 8,
+   "tok": 75449,
    "cool_until": "2026-12-24T19:56:18Z"
   },
   "zai-glm-flash": {
@@ -23217,7 +23271,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-24T20:27:07Z",
+ "last_scan": "2026-12-24T20:57:07Z",
  "last_global_post": "2026-12-24T07:57:24Z",
  "pending_msgs": {
   "151": {
@@ -23307,24 +23361,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "9091b4626c",
-   "what": "queued",
-   "why": "সাময়িক লাভের চেয়ে দীর্ঘমেয়াদি বিশ্বাস অর্জনই জরুরি | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "6531e19423",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): ক্রিসমাস ট্রি, তারা, ঘণ্টা: বড়দিনের প্রতীকগুলো এল কোথা থেকে"
-  },
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "ee8d42e680",
-   "what": "queued",
-   "why": "আগুন–সন্ত্রাসের বিরুদ্ধে মিছিল, এর মধ্যেই পুড়ল বাস | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-24T10:55:33Z",
    "story": "f7e680a23a",
@@ -24806,67 +24842,85 @@
    "story": "59eef234bc",
    "what": "মেইন পেজের পালা",
    "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T20:55:49Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T20:58:15Z",
+   "story": "ecc67d01b6",
+   "what": "queued",
+   "why": "খাল পরিষ্কারের বিল | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-24T20:58:15Z",
+   "story": "a05146db44",
+   "what": "queued",
+   "why": "জিম্মি মুক্তি | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T20:46:07Z",
+   "t": "2026-12-24T20:55:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:46:23Z",
+   "t": "2026-12-24T20:55:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:46:39Z",
+   "t": "2026-12-24T20:55:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:46:54Z",
+   "t": "2026-12-24T20:55:49Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T20:56:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:47:10Z",
+   "t": "2026-12-24T20:56:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:47:26Z",
+   "t": "2026-12-24T20:56:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:47:41Z",
+   "t": "2026-12-24T20:56:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:47:57Z",
+   "t": "2026-12-24T20:57:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:48:13Z",
+   "t": "2026-12-24T20:58:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:48:28Z",
+   "t": "2026-12-24T20:58:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:48:44Z",
+   "t": "2026-12-24T20:59:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:48:59Z",
+   "t": "2026-12-24T20:59:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:49:15Z",
+   "t": "2026-12-24T20:59:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:49:31Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T20:49:46Z",
+   "t": "2026-12-24T20:59:49Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24899,8 +24953,7 @@
    "homepage": true,
    "retry_at": "2026-12-24T22:21:46Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/",
-  "purbanchal": "https://purbanchal.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -25236,7 +25289,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T20:55:36Z",
+ "main_next_at": "2026-12-24T21:05:49Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
@@ -25246,103 +25299,6 @@
   "expired": 1
  },
  "events": {
-  "819cbd3cce": {
-   "tokens": [
-    "তপ",
-    "বস",
-    "মহ",
-    "লগঞ",
-    "শর",
-    "সড",
-    "সর",
-    "হয"
-   ],
-   "headline": "গোপালগঞ্জ ও শরীয়তপুরে মহাসড়ক থেকে গাছ ও বালুর বস্তা সরানো হয়েছে",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-21T20:03:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/e5c7uoaoik"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "616d1b0a63": {
-   "tokens": [
-    "আহত",
-    "ককট",
-    "কনস",
-    "নমন",
-    "বল",
-    "রণ"
-   ],
-   "headline": "ধানমন্ডিতে ককটেল বিস্ফোরণে ট্রাফিক কনস্টেবল আহত",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-21T20:03:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/5w6bce2r65"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "dfb7803d21": {
-   "tokens": [
-    "ওয",
-    "কর",
-    "দক",
-    "নশন",
-    "মক",
-    "মচ",
-    "হব"
-   ],
-   "headline": "ঢাকা দক্ষিণ সিটির কর্মকর্তা-কর্মচারীদের পেনশন দেওয়া হবে",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-21T20:03:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/4jj9xplek9"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "dac1e07cc4": {
-   "tokens": [
-    "অভ",
-    "চয",
-    "ধর",
-    "বন",
-    "মন",
-    "ষণ"
-   ],
-   "headline": "বনানী ফাঁড়ির সামনে থেকে পুলিশ পরিচয়ে মাদ্রাসাছাত্রীকে ধর্ষণের অভিযোগ",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-21T20:03:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/crime/8d2ce3gtq1"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "db036f876a": {
-   "tokens": [
-    "30",
-    "ণখন",
-    "ধস",
-    "বর",
-    "হত"
-   ],
-   "headline": "সুদানে স্বর্ণখনি ধসে নিহত ৩০",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-21T20:03:55Z",
-   "urls": [
-    "https://timestodaybd.com/details/সুদানে-স্বর্ণখনি-ধসে-নিহত-৩০"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "b10d7f4794": {
    "tokens": [
     "80",
@@ -36844,6 +36800,30 @@
    "created": "2026-12-24T19:57:29Z",
    "urls": [
     "https://timestodaybd.com/details/মহাকাশে-নতুন-মাইলফলকের-পথে-চীন-চাঁদে-দুটিসহ-থাকছে-যেসব-অভিযান"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "ecc67d01b6": {
+   "tokens": [],
+   "headline": "খাল পরিষ্কারের বিল",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-24T20:58:15Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/capital/sdauz0hfbz"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "a05146db44": {
+   "tokens": [],
+   "headline": "জিম্মি মুক্তি",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-24T20:58:15Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/hr0vgv5goc"
    ],
    "updates": [],
    "status": "seen"
