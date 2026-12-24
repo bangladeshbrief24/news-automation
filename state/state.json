@@ -3533,7 +3533,10 @@
   "https://www.npbnews.com/political-news/awami-league/67401": "2026-12-24T20:27:16Z",
   "https://www.prothomalo.com/bangladesh/capital/sdauz0hfbz": "2026-12-24T20:57:59Z",
   "https://www.prothomalo.com/bangladesh/district/hr0vgv5goc": "2026-12-24T20:57:59Z",
-  "https://timestodaybd.com/details/সিঙ্গাপুরে-স্বাস্থ্যসেবা-প্রতিষ্ঠানে-সাইবার-হামলা-১১-লাখ-মানুষের-তথ্য-ফাঁস": "2026-12-24T21:27:26Z"
+  "https://timestodaybd.com/details/সিঙ্গাপুরে-স্বাস্থ্যসেবা-প্রতিষ্ঠানে-সাইবার-হামলা-১১-লাখ-মানুষের-তথ্য-ফাঁস": "2026-12-24T21:27:26Z",
+  "https://www.dhakapost.com/country/507845": "2026-12-24T21:57:29Z",
+  "https://www.dhakapost.com/national/507847": "2026-12-24T21:57:29Z",
+  "https://www.dhakapost.com/national/507846": "2026-12-24T21:57:29Z"
  },
  "candidates": {
   "509dac8bfa": {
@@ -22106,7 +22109,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T21:46:25Z",
+   "wave_at": "2026-12-24T21:56:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22995,6 +22998,34 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "b3eacf8c2d": {
+   "id": "b3eacf8c2d",
+   "event": "রেললাইন কেটে ট্রেন লাইনচ্যুত",
+   "region": "রাজশাহী বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/country/507845",
+     "title": "২৪ ঘণ্টা পর স্বাভাবিক হলো উত্তরবঙ্গের সঙ্গে সারাদেশের রেল যোগাযোগ নাটোরের নলডাঙ্গায় রেললাইন কেটে সরিয়ে রাখার ঘটনায় ট্রেন লাইনচ্যুত হওয়ার পর প্রায় ২৪ ঘণ্টা বন্ধ থাকার পর স্বাভাবিক হয়েছে...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-24T21:57:41Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "5934fc4b47",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23149,8 +23180,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-24",
-   "req": 9,
-   "tok": 84116,
+   "req": 10,
+   "tok": 93228,
    "cool_until": "2026-12-24T19:56:18Z"
   },
   "zai-glm-flash": {
@@ -23172,7 +23203,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-24T21:27:11Z",
+ "last_scan": "2026-12-24T21:57:18Z",
  "last_global_post": "2026-12-24T07:57:24Z",
  "pending_msgs": {
   "151": {
@@ -23262,24 +23293,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "f884d1664e",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d7b36e0e91, মিল 0.42): কর্মসংস্থান ও উৎপাদন রক্ষায় এস আলম গ্রুপের ৬৬৩ ব্যাংক হিসাব অবমুক্ত, ভিন্নমত টিআইবির"
-  },
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "f884d1664e",
-   "what": "queued",
-   "why": "কর্মসংস্থান ও উৎপাদন রক্ষায় এস আলম গ্রুপের ৬৬৩ ব্যাংক হিসাব অবমুক্ত, ভিন্নমত টিআইবির | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "a25ecdf9e2",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 09f5ff8d59, মিল 0.44): দুনিয়া ও আখিরাত আলোকিত করে যেসব সম্পদ: ইসলামের দৃষ্টিতে প্রকৃত সমৃদ্ধির পরিচয়"
-  },
   {
    "t": "2026-12-24T10:55:33Z",
    "story": "a25ecdf9e2",
@@ -24761,67 +24774,85 @@
    "story": "59eef234bc",
    "what": "মেইন পেজের পালা",
    "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T21:56:30Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T21:57:41Z",
+   "story": "b3eacf8c2d",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 5934fc4b47, মিল 0.53): রেললাইন কেটে ট্রেন লাইনচ্যুত"
+  },
+  {
+   "t": "2026-12-24T21:57:41Z",
+   "story": "b3eacf8c2d",
+   "what": "queued",
+   "why": "রেললাইন কেটে ট্রেন লাইনচ্যুত | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T21:46:26Z",
+   "t": "2026-12-24T21:56:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T21:56:30Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:46:41Z",
+   "t": "2026-12-24T21:56:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:46:57Z",
+   "t": "2026-12-24T21:57:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:47:13Z",
+   "t": "2026-12-24T21:57:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:47:29Z",
+   "t": "2026-12-24T21:57:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:47:45Z",
+   "t": "2026-12-24T21:58:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:48:01Z",
+   "t": "2026-12-24T21:58:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:48:17Z",
+   "t": "2026-12-24T21:58:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:48:33Z",
+   "t": "2026-12-24T21:59:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:48:49Z",
+   "t": "2026-12-24T21:59:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:49:05Z",
+   "t": "2026-12-24T21:59:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:49:21Z",
+   "t": "2026-12-24T21:59:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:49:36Z",
+   "t": "2026-12-24T22:00:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T21:49:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T21:50:08Z",
+   "t": "2026-12-24T22:00:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25191,7 +25222,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T21:56:26Z",
+ "main_next_at": "2026-12-24T22:06:30Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
@@ -25201,140 +25232,6 @@
   "expired": 1
  },
  "events": {
-  "b10d7f4794": {
-   "tokens": [
-    "80",
-    "তর",
-    "বছ",
-    "বয়স",
-    "রপ",
-    "হত"
-   ],
-   "headline": "মিরপুরে বাসার ভেতরে ৮০ বছর বয়সী নারীকে কুপিয়ে হত্যা",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-21T21:32:54Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/psdi38lj7y"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9ed6b806ad": {
-   "tokens": [
-    "ইস",
-    "কব",
-    "জত",
-    "জনশ",
-    "রত",
-    "সঙ",
-    "সম",
-    "হত",
-    "হব"
-   ],
-   "headline": "ভারতের সঙ্গে সম্পর্ক, শেখ হাসিনা ইস্যুতে সমাধান খুঁজতে সৃজনশীল হতে হবে: হুমায়ুন কবীর",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-21T21:32:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/qvlain19ul"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "f2c1c793ea": {
-   "tokens": [
-    "আহম",
-    "ইন",
-    "এব",
-    "গণম",
-    "দরক",
-    "বড়",
-    "যম"
-   ],
-   "headline": "গণমাধ্যম খাতে বড় সংস্কার এবং ‘মিডিয়া লিটারেসি’ নিয়ে জাতীয় ক্যাম্পেইন দরকার: কামাল আহমেদ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-21T21:32:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/75igmg28bi"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "869fb6c87f": {
-   "tokens": [
-    "নদ",
-    "বড়"
-   ],
-   "headline": "ডিজিটাল লেনদেনে বড় ধাক্কা",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-21T21:32:55Z",
-   "urls": [
-    "https://www.prothomalo.com/business/economics/pkhwz0ol5b",
-    "https://timestodaybd.com/details/সরকারি-কর্মচারীদের-সন্তানদের-জন্য-বড়-সুখবর"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c9fc3b33a0": {
-   "tokens": [
-    "ইন",
-    "ইয়",
-    "উদ",
-    "এসআরব",
-    "ধর",
-    "বস"
-   ],
-   "headline": "বসুন্ধরার বাসায় ছিল সাত কোটি টাকার ইয়াবা-হেরোইন উদ্ধার: এসআরবি",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-21T21:32:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/crime/9bgkulnqrg"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6c23ece73c": {
-   "tokens": [
-    "23",
-    "উপজ",
-    "এনপ",
-    "রম",
-    "রহ",
-    "ষণ"
-   ],
-   "headline": "বাগেরহাটের ৩ উপজেলায় বিএনপির ২৩ চেয়ারম্যান প্রার্থীর নাম ঘোষণা",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-21T21:32:55Z",
-   "urls": [
-    "https://timestodaybd.com/details/বাগেরহাটের-৩-উপজেলায়-বিএনপির-২৩-চেয়ারম্যান-প্রার্থীর-নাম-ঘোষণা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "24d0ae2917": {
-   "tokens": [
-    "অব",
-    "টত",
-    "পড়",
-    "মহ",
-    "যক",
-    "সড়ক"
-   ],
-   "headline": "মহাসড়ক অবরোধের চেষ্টা, গাছ কাটতে যেয়ে চাপা পড়ে প্রাণ গেল এক ব্যক্তির",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-21T21:32:55Z",
-   "urls": [
-    "https://timestodaybd.com/details/মহাসড়ক-অবরোধের-চেষ্টা-গাছ-কাটতে-যেয়ে-চাপা-পড়ে-প্রাণ-গেল-এক-ব্যক্তির"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "0826755602": {
    "tokens": [
     "ইর",
@@ -36727,6 +36624,22 @@
    "created": "2026-12-24T20:58:15Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/district/hr0vgv5goc"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b3eacf8c2d": {
+   "tokens": [
+    "ইন",
+    "ইনচ",
+    "লল"
+   ],
+   "headline": "রেললাইন কেটে ট্রেন লাইনচ্যুত",
+   "region": "রাজশাহী বিভাগ",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-24T21:57:41Z",
+   "urls": [
+    "https://www.dhakapost.com/country/507845"
    ],
    "updates": [],
    "status": "seen"
