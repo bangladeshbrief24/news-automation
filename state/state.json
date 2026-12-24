@@ -3502,7 +3502,10 @@
   "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993076": "2026-12-24T18:26:45Z",
   "https://www.dhakapost.com/national/507833": "2026-12-24T18:26:51Z",
   "https://www.dhakapost.com/national/507835": "2026-12-24T18:26:51Z",
-  "https://www.dhakapost.com/national/507822": "2026-12-24T18:26:51Z"
+  "https://www.dhakapost.com/national/507822": "2026-12-24T18:26:51Z",
+  "https://bangla.thedailystar.net/news/bangladesh/accident-fire/news-3993081": "2026-12-24T18:56:49Z",
+  "https://timestodaybd.com/details/পারমাণবিক-সক্ষমতা-পুনরুদ্ধারের-চেষ্টা-করছে-ইরান-নেতানিয়াহু": "2026-12-24T18:56:55Z",
+  "https://timestodaybd.com/details/আ-স-ম-আবদুর-রবের-মৃত্যুতে-রাষ্ট্রপতি-ও-প্রধানমন্ত্রীর-শোক": "2026-12-24T18:56:55Z"
  },
  "candidates": {
   "509dac8bfa": {
@@ -16724,7 +16727,7 @@
     }
    ],
    "created": "2026-12-24T02:55:56Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16750,7 +16753,7 @@
     }
    ],
    "created": "2026-12-24T02:55:56Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16776,7 +16779,7 @@
     }
    ],
    "created": "2026-12-24T02:55:56Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16804,7 +16807,7 @@
     }
    ],
    "created": "2026-12-24T02:55:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16832,7 +16835,7 @@
     }
    ],
    "created": "2026-12-24T02:55:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16860,7 +16863,7 @@
     }
    ],
    "created": "2026-12-24T02:55:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16886,7 +16889,7 @@
     }
    ],
    "created": "2026-12-24T02:55:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16912,7 +16915,7 @@
     }
    ],
    "created": "2026-12-24T02:55:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16940,7 +16943,7 @@
     }
    ],
    "created": "2026-12-24T02:55:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16966,7 +16969,7 @@
     }
    ],
    "created": "2026-12-24T02:55:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16994,7 +16997,7 @@
     }
    ],
    "created": "2026-12-24T02:55:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17022,7 +17025,7 @@
     }
    ],
    "created": "2026-12-24T02:55:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22502,7 +22505,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T18:44:07Z",
+   "wave_at": "2026-12-24T18:54:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22888,6 +22891,68 @@
    "n_sources": 1,
    "event_ref": "22f2f2b02e",
    "event_link": "related"
+  },
+  "13e8f80c32": {
+   "id": "13e8f80c32",
+   "event": "ট্রাকচাপায় নিহত ১",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/accident-fire/news-3993081",
+     "title": "সড়কের পাশে দাঁড়িয়ে কথা বলছিলেন দুজন, ট্রাকচাপায় নিহত ১",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/আ-স-ম-আবদুর-রবের-মৃত্যুতে-রাষ্ট্রপতি-ও-প্রধানমন্ত্রীর-শোক",
+     "title": "আ স ম আবদুর রবের মৃত্যুতে রাষ্ট্রপতি ও প্রধানমন্ত্রীর শোক",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/45c117a7-83e7-4cf7-ab35-7a3748d72dfc-fLZrwv.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-24T18:57:01Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2
+  },
+  "82cda15986": {
+   "id": "82cda15986",
+   "event": "পারমাণবিক সক্ষমতা পুনরুদ্ধারের চেষ্টা করছে ইরান",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/পারমাণবিক-সক্ষমতা-পুনরুদ্ধারের-চেষ্টা-করছে-ইরান-নেতানিয়াহু",
+     "title": "পারমাণবিক সক্ষমতা পুনরুদ্ধারের চেষ্টা করছে ইরান: নেতানিয়াহু",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/49fefefd-ab71-45b9-8fb8-d0bdd17c1922-D1w7p0.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-24T18:57:01Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "0826755602",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23006,8 +23071,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-24",
-   "req": 36,
-   "tok": 169645,
+   "req": 37,
+   "tok": 173053,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23065,7 +23130,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-24T18:26:41Z",
+ "last_scan": "2026-12-24T18:56:44Z",
  "last_global_post": "2026-12-24T07:57:24Z",
  "pending_msgs": {
   "151": {
@@ -23155,30 +23220,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T08:56:09Z",
-   "story": "0aecb13869",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 526bfeb3e6, মিল 1.00): জাতীয় ও আন্তর্জাতিক ঘটনা"
-  },
-  {
-   "t": "2026-12-24T08:56:09Z",
-   "story": "d3b27c8e34",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 526bfeb3e6, মিল 0.75): অপরাধ, আদালত ও আন্তর্জাতিক ঘটনা"
-  },
-  {
-   "t": "2026-12-24T08:56:25Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-24T09:06:36Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-24T09:16:44Z",
    "story": "0152de74d6",
@@ -24654,67 +24695,91 @@
    "story": "59eef234bc",
    "what": "মেইন পেজের পালা",
    "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T18:54:07Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T18:57:01Z",
+   "story": "13e8f80c32",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 4e7c13e40f, মিল 0.75): ট্রাকচাপায় নিহত ১"
+  },
+  {
+   "t": "2026-12-24T18:57:01Z",
+   "story": "82cda15986",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 0826755602, মিল 0.46): পারমাণবিক সক্ষমতা পুনরুদ্ধারের চেষ্টা করছে ইরান"
+  },
+  {
+   "t": "2026-12-24T18:57:01Z",
+   "story": "82cda15986",
+   "what": "queued",
+   "why": "পারমাণবিক সক্ষমতা পুনরুদ্ধারের চেষ্টা করছে ইরান | সূত্র 1 | স্কোর 7"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T18:44:07Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T18:44:07Z",
+   "t": "2026-12-24T18:54:07Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:44:23Z",
+   "t": "2026-12-24T18:54:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:44:38Z",
+   "t": "2026-12-24T18:54:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:44:54Z",
+   "t": "2026-12-24T18:54:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:45:09Z",
+   "t": "2026-12-24T18:55:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:45:26Z",
+   "t": "2026-12-24T18:55:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:45:42Z",
+   "t": "2026-12-24T18:55:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:45:57Z",
+   "t": "2026-12-24T18:55:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:46:13Z",
+   "t": "2026-12-24T18:56:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:46:29Z",
+   "t": "2026-12-24T18:56:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:46:44Z",
+   "t": "2026-12-24T18:56:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:47:00Z",
+   "t": "2026-12-24T18:57:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:47:16Z",
+   "t": "2026-12-24T18:57:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T18:47:31Z",
+   "t": "2026-12-24T18:57:49Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T18:58:04Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25084,7 +25149,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T18:54:07Z",
+ "main_next_at": "2026-12-24T19:04:07Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
@@ -25094,82 +25159,6 @@
   "expired": 1
  },
  "events": {
-  "95c1f23f6e": {
-   "tokens": [
-    "উদ",
-    "গণ",
-    "বস",
-    "শন",
-    "সক"
-   ],
-   "headline": "জাতীয় প্রেসক্লাব প্রাঙ্গণে বিশ্ব মেডিটেশন দিবস উদ্‌যাপিত",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-21T18:37:23Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/hacj9b7p9c"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "a2a51879c9": {
-   "tokens": [
-    "আশঙ",
-    "জন",
-    "জনকভ",
-    "তৎপরত",
-    "রত",
-    "হয"
-   ],
-   "headline": "দেশে গৃহযুদ্ধ শুরুর জন্য প্রতিবেশী রাষ্ট্রের তৎপরতা আশঙ্কাজনকভাবে বেড়ে গেছে: স্পিকার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-21T18:37:23Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/news-3992201"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "8e86f42914": {
-   "tokens": [
-    "কর",
-    "দক",
-    "রণ",
-    "সই",
-    "সমঝ"
-   ],
-   "headline": "জাপানে বাংলাদেশি দক্ষ কর্মী প্রেরণে সমঝোতা সই",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-21T18:37:23Z",
-   "urls": [
-    "https://www.dhakapost.com/national/507030"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c1a8af7c81": {
-   "tokens": [
-    "18",
-    "ঘণ",
-    "চট",
-    "টগ",
-    "মন",
-    "সওয",
-    "সপ",
-    "হচ"
-   ],
-   "headline": "ঢাকায় ১৮ রুটে হচ্ছে মনোরেল, এক্সপ্রেসওয়েতে ৩ ঘণ্টায় চট্টগ্রাম",
-   "region": "ঢাকা বিভাগ",
-   "category": "অর্থনীতি",
-   "created": "2026-12-21T18:37:23Z",
-   "urls": [
-    "https://timestodaybd.com/details/ঢাকায়-১৮-রুটে-হচ্ছে-মনোরেল-এক্সপ্রেসওয়েতে-৩-ঘণ্টায়-চট্টগ্রাম"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "49b9e5ad81": {
    "tokens": [
     "অধ",
@@ -36426,7 +36415,9 @@
    "category": "দুর্ঘটনা",
    "created": "2026-12-24T17:26:46Z",
    "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/news-3993061"
+    "https://bangla.thedailystar.net/news/bangladesh/news-3993061",
+    "https://bangla.thedailystar.net/news/bangladesh/accident-fire/news-3993081",
+    "https://timestodaybd.com/details/আ-স-ম-আবদুর-রবের-মৃত্যুতে-রাষ্ট্রপতি-ও-প্রধানমন্ত্রীর-শোক"
    ],
    "updates": [],
    "status": "seen"
@@ -36757,6 +36748,26 @@
    "created": "2026-12-24T18:26:57Z",
    "urls": [
     "https://www.dhakapost.com/national/507835"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "82cda15986": {
+   "tokens": [
+    "ইর",
+    "করছ",
+    "ণব",
+    "নর",
+    "রম",
+    "ষমত",
+    "সক"
+   ],
+   "headline": "পারমাণবিক সক্ষমতা পুনরুদ্ধারের চেষ্টা করছে ইরান",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-24T18:57:01Z",
+   "urls": [
+    "https://timestodaybd.com/details/পারমাণবিক-সক্ষমতা-পুনরুদ্ধারের-চেষ্টা-করছে-ইরান-নেতানিয়াহু"
    ],
    "updates": [],
    "status": "seen"
