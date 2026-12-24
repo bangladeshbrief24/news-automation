@@ -3537,7 +3537,9 @@
   "https://www.dhakapost.com/country/507845": "2026-12-24T21:57:29Z",
   "https://www.dhakapost.com/national/507847": "2026-12-24T21:57:29Z",
   "https://www.dhakapost.com/national/507846": "2026-12-24T21:57:29Z",
-  "https://timestodaybd.com/details/সিরিয়ার-রাজধানীতে-গাড়িবোমা-বিস্ফোরণ-নিহত-৩": "2026-12-24T22:27:43Z"
+  "https://timestodaybd.com/details/সিরিয়ার-রাজধানীতে-গাড়িবোমা-বিস্ফোরণ-নিহত-৩": "2026-12-24T22:27:43Z",
+  "https://timestodaybd.com/details/ভেনেজুয়েলার-তেল-থেকে-আয়েই-পুষিয়ে-যাচ্ছে-ইরান-যুদ্ধের-খরচ-ট্রাম্প": "2026-12-24T23:27:50Z",
+  "https://timestodaybd.com/details/প্রথম-ধাপে-১০২৪-ইউপি-নির্বাচনে-৫৭-হাজার-১৪৫-মনোনয়নপত্র-জমা": "2026-12-24T23:27:50Z"
  },
  "candidates": {
   "509dac8bfa": {
@@ -21993,7 +21995,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T23:17:18Z",
+   "wave_at": "2026-12-24T23:27:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22936,6 +22938,60 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "74ad06814d": {
+   "id": "74ad06814d",
+   "event": "ইরান যুদ্ধের খরচ চলে ভেনেজুয়েলার তেল থেকে",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ভেনেজুয়েলার-তেল-থেকে-আয়েই-পুষিয়ে-যাচ্ছে-ইরান-যুদ্ধের-খরচ-ট্রাম্প",
+     "title": "ভেনেজুয়েলার তেল থেকে আয়েই পুষিয়ে যাচ্ছে ইরান যুদ্ধের খরচ: ট্রাম্প",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/0abe636f-fa76-4586-a65a-01219dba7ac9-fr1VWM.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-24T23:28:02Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "558655d439": {
+   "id": "558655d439",
+   "event": "ইউপি নির্বাচনে ৫৭ হাজার ১৪৫ মনোনয়নপত্র জমা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 9,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/প্রথম-ধাপে-১০২৪-ইউপি-নির্বাচনে-৫৭-হাজার-১৪৫-মনোনয়নপত্র-জমা",
+     "title": "প্রথম ধাপে ১০২৪ ইউপি নির্বাচনে ৫৭ হাজার ১৪৫ মনোনয়নপত্র জমা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e9fbf49a-a712-46c9-921c-218029bef426-cG3HV8.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-24T23:28:02Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "aa6d51e813",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23090,8 +23146,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-24",
-   "req": 11,
-   "tok": 101813,
+   "req": 12,
+   "tok": 110645,
    "cool_until": "2026-12-24T19:56:18Z"
   },
   "zai-glm-flash": {
@@ -23113,7 +23169,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-24T22:57:38Z",
+ "last_scan": "2026-12-24T23:27:41Z",
  "last_global_post": "2026-12-24T07:57:24Z",
  "pending_msgs": {
   "151": {
@@ -23203,30 +23259,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T11:28:19Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-24T11:38:27Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-24T11:48:35Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-24T11:58:47Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-24T12:08:56Z",
    "story": "0152de74d6",
@@ -24702,67 +24734,91 @@
    "story": "59eef234bc",
    "what": "মেইন পেজের পালা",
    "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T23:27:25Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T23:28:02Z",
+   "story": "74ad06814d",
+   "what": "queued",
+   "why": "ইরান যুদ্ধের খরচ চলে ভেনেজুয়েলার তেল থেকে | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-24T23:28:02Z",
+   "story": "558655d439",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা aa6d51e813, মিল 0.55): ইউপি নির্বাচনে ৫৭ হাজার ১৪৫ মনোনয়নপত্র জমা"
+  },
+  {
+   "t": "2026-12-24T23:28:02Z",
+   "story": "558655d439",
+   "what": "queued",
+   "why": "ইউপি নির্বাচনে ৫৭ হাজার ১৪৫ মনোনয়নপত্র জমা | সূত্র 1 | স্কোর 9"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T23:17:18Z",
+   "t": "2026-12-24T23:27:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:17:18Z",
+   "t": "2026-12-24T23:27:25Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T23:27:25Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:17:34Z",
+   "t": "2026-12-24T23:27:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:17:50Z",
+   "t": "2026-12-24T23:28:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:18:06Z",
+   "t": "2026-12-24T23:28:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:18:22Z",
+   "t": "2026-12-24T23:28:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:18:38Z",
+   "t": "2026-12-24T23:29:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:18:54Z",
+   "t": "2026-12-24T23:29:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:19:09Z",
+   "t": "2026-12-24T23:29:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:19:25Z",
+   "t": "2026-12-24T23:29:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:19:41Z",
+   "t": "2026-12-24T23:30:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:19:58Z",
+   "t": "2026-12-24T23:30:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:20:14Z",
+   "t": "2026-12-24T23:30:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:20:30Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T23:20:46Z",
+   "t": "2026-12-24T23:30:57Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25132,7 +25188,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T23:27:18Z",
+ "main_next_at": "2026-12-24T23:37:25Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
@@ -25142,65 +25198,6 @@
   "expired": 1
  },
  "events": {
-  "4b22d856bd": {
-   "tokens": [
-    "আব",
-    "আলম",
-    "মদ",
-    "মল",
-    "শহ",
-    "সচ",
-    "সন",
-    "সব"
-   ],
-   "headline": "সন্ত্রাসবিরোধী মামলায় সাবেক জ্যেষ্ঠ সচিব আবু আলম মোহাম্মদ শহীদ খান ৩ দিনের রিমান্ডে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-21T22:32:54Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/fcs2flzyx0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "a5dde60925": {
-   "tokens": [
-    "উদ",
-    "এস",
-    "কত",
-    "নয়",
-    "রওন"
-   ],
-   "headline": "শেখ হাসিনা সীমান্তে এসে ঢুকতে না পেরে নয়াদিল্লির উদ্দেশে রওনা দিয়েছেন",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-21T22:32:54Z",
-   "urls": [
-    "https://timestodaybd.com/details/শেখ-হাসিনা-সীমান্তে-এসে-ঢুকতে-না-পেরে-নয়াদিল্লির-উদ্দেশে-রওনা-দিয়েছেন"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "3ae07ad99d": {
-   "tokens": [
-    "উপচ",
-    "চঘ",
-    "পট",
-    "পড",
-    "বন",
-    "লঞ",
-    "সড"
-   ],
-   "headline": "পটুয়াখালী লঞ্চঘাটে সড়ক বন্ধ ও উপচেপড়া ভিড়",
-   "region": "খুলনা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-21T23:03:43Z",
-   "urls": [
-    "https://timestodaybd.com/details/সড়ক-বন্ধে-পটুয়াখালী-লঞ্চঘাটে-উপচেপড়া-ভিড়-লঞ্চ-বাড়ানোর-দাবি"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "f41ebf8cd2": {
    "tokens": [
     "কত",
@@ -36532,6 +36529,43 @@
    "created": "2026-12-24T22:27:54Z",
    "urls": [
     "https://timestodaybd.com/details/সিরিয়ার-রাজধানীতে-গাড়িবোমা-বিস্ফোরণ-নিহত-৩"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "74ad06814d": {
+   "tokens": [
+    "ইর",
+    "খরচ",
+    "চল"
+   ],
+   "headline": "ইরান যুদ্ধের খরচ চলে ভেনেজুয়েলার তেল থেকে",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-24T23:28:02Z",
+   "urls": [
+    "https://timestodaybd.com/details/ভেনেজুয়েলার-তেল-থেকে-আয়েই-পুষিয়ে-যাচ্ছে-ইরান-যুদ্ধের-খরচ-ট্রাম্প"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "558655d439": {
+   "tokens": [
+    "145",
+    "57",
+    "ইউপ",
+    "চন",
+    "জম",
+    "নপত",
+    "নয",
+    "মন"
+   ],
+   "headline": "ইউপি নির্বাচনে ৫৭ হাজার ১৪৫ মনোনয়নপত্র জমা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-24T23:28:02Z",
+   "urls": [
+    "https://timestodaybd.com/details/প্রথম-ধাপে-১০২৪-ইউপি-নির্বাচনে-৫৭-হাজার-১৪৫-মনোনয়নপত্র-জমা"
    ],
    "updates": [],
    "status": "seen"
