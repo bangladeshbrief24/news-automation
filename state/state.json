@@ -7149,32 +7149,6 @@
   }
  },
  "stories": {
-  "1caea49273": {
-   "id": "1caea49273",
-   "event": "আলেকজান্ডারের ‘স্বর্গোদ্যানে’ পাওয়া গেল মোজাইক",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 2,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/europe/hf9lsbwmkh",
-     "title": "আলেকজান্ডারের ‘স্বর্গোদ্যানে’ পাওয়া গেল মোজাইক",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/24axqqxv/Untitled-1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T22:12:00Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "5718c14308": {
    "id": "5718c14308",
    "event": "মোহাম্মদপুরে নিষিদ্ধ আ.লীগের দুই নেতা গ্রেফতার",
@@ -22109,7 +22083,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T22:06:41Z",
+   "wave_at": "2026-12-24T22:16:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23293,12 +23267,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "f697adf098",
-   "what": "queued",
-   "why": "জামালপুর খাদ্য নিয়ন্ত্রকের কার্যালয়ে আগুন | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-24T10:55:33Z",
    "story": "45e9a67777",
@@ -24792,67 +24760,73 @@
    "story": "59eef234bc",
    "what": "মেইন পেজের পালা",
    "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T22:16:43Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T22:06:10Z",
+   "t": "2026-12-24T22:16:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:06:26Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T22:06:41Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T22:06:42Z",
+   "t": "2026-12-24T22:16:44Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:06:57Z",
+   "t": "2026-12-24T22:16:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:07:13Z",
+   "t": "2026-12-24T22:17:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:07:29Z",
+   "t": "2026-12-24T22:17:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:07:45Z",
+   "t": "2026-12-24T22:17:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:08:01Z",
+   "t": "2026-12-24T22:18:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:08:17Z",
+   "t": "2026-12-24T22:18:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:08:32Z",
+   "t": "2026-12-24T22:18:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:08:48Z",
+   "t": "2026-12-24T22:18:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:09:04Z",
+   "t": "2026-12-24T22:19:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:09:20Z",
+   "t": "2026-12-24T22:19:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:09:36Z",
+   "t": "2026-12-24T22:19:37Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T22:19:53Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T22:20:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25222,7 +25196,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T22:16:42Z",
+ "main_next_at": "2026-12-24T22:26:44Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
