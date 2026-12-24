@@ -6925,155 +6925,6 @@
   }
  },
  "stories": {
-  "87e4dbde82": {
-   "id": "87e4dbde82",
-   "event": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/khulna/509490/",
-     "title": "ডুমুরিয়ায় জিয়াউল মোড়ল হত্যা মামলার প্রধান আসামি গ্রেপ্তার",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/11/arrest-kg-26.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T06:39:04Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "ce041735fc",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-22T15:37:37Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "main_tries": 1
-  },
-  "22697c945c": {
-   "id": "22697c945c",
-   "event": "বিভিন্ন বিষয়ে প্রথম আলোর সংবাদ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/fohpuz7cmf",
-     "title": "আগুনে পুড়েছে ভবন, পোড়েনি সত্যের শক্তি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-21/f522zyo7/Capture.PNG",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/football/news-3992276",
-     "title": "ম্যারাডোনার জীবনের শেষ ২৪ ঘণ্টা: আদালতে যা জানালেন সাক্ষীরা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T06:39:04Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "21c0f6f719",
-   "event_link": "related"
-  },
-  "34aa9e9312": {
-   "id": "34aa9e9312",
-   "event": "হালদায় মৃত গরু-কুকুর, হুমকিতে জলজ জীববৈচিত্র্য",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507109",
-     "title": "হালদায় মৃত গরু-কুকুর, হুমকিতে জলজ জীববৈচিত্র্য",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T06:39:04Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "ea4fcd7c5b": {
-   "id": "ea4fcd7c5b",
-   "event": "উত্তর-পশ্চিমে ঘন কুয়াশার শঙ্কা, সপ্তাহ শেষে কমতে পারে তাপমাত্রা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507112",
-     "title": "উত্তর-পশ্চিমে ঘন কুয়াশার শঙ্কা, সপ্তাহ শেষে কমতে পারে তাপমাত্রা সারাদেশে আংশিক মেঘলা আকাশসহ আবহাওয়া শুষ্ক থাকতে পারে, তবে শেষরাত থেকে সকাল পর্যন্ত দেশের নদী অববাহিকা ও উত্তর-পশ্চিমাঞ্চলে...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T06:39:04Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "9315068fab": {
-   "id": "9315068fab",
-   "event": "টাইমস টুডের বিভিন্ন সংবাদ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মাদক-ও-কিশোর-গ্যাং-থেকে-তরুণদের-দূরে-রাখতে-স্কাউটিংয়ের-বিকল্প-নেই-প্রধানমন্ত্রী",
-     "title": "মাদক ও কিশোর গ্যাং থেকে তরুণদের দূরে রাখতে স্কাউটিংয়ের বিকল্প নেই: প্রধানমন্ত্রী",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/9d3f136c-970c-4a3e-a054-beaf2581c4c0-k8rZCQ.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T06:39:04Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "e138ec1525": {
    "id": "e138ec1525",
    "event": "প্রশাসক যখন জানলেন, তত দিনে ৮০ চার্জিং স্টেশন স্থাপনে সম্মতি প্রধান নির্বাহীর",
@@ -23522,7 +23373,7 @@
    "event_ref": "821827e49d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T06:30:15Z",
+   "wave_at": "2026-12-24T06:40:22Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23874,12 +23725,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-24T01:28:49Z",
-   "story": "6782aba9ac",
-   "what": "মেইন পেজের পালা",
-   "why": "মহাসড়কে নিষিদ্ধ আ.লীগের অবরোধ, পুলিশের টিয়ারশেলে ছত্রভঙ্গ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-24T01:28:52Z",
    "story": "6782aba9ac",
@@ -25373,67 +25218,73 @@
    "story": "ccdf2b8ae6",
    "what": "মেইন পেজের পালা",
    "why": "ঢাকা আন্তর্জাতিক বাণিজ্য মেলার তারিখ ঘোষণা → মেইন: business | আঞ্চলিক সারি: dhaka, business"
+  },
+  {
+   "t": "2026-12-24T06:40:22Z",
+   "story": "ccdf2b8ae6",
+   "what": "মেইন পেজের পালা",
+   "why": "ঢাকা আন্তর্জাতিক বাণিজ্য মেলার তারিখ ঘোষণা → মেইন: business | আঞ্চলিক সারি: dhaka, business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T06:27:16Z",
+   "t": "2026-12-24T06:37:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:27:33Z",
+   "t": "2026-12-24T06:37:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:27:49Z",
+   "t": "2026-12-24T06:37:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:28:05Z",
+   "t": "2026-12-24T06:38:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:28:21Z",
+   "t": "2026-12-24T06:38:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:28:38Z",
+   "t": "2026-12-24T06:38:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:28:54Z",
+   "t": "2026-12-24T06:39:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:29:10Z",
+   "t": "2026-12-24T06:39:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:29:26Z",
+   "t": "2026-12-24T06:39:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:29:43Z",
+   "t": "2026-12-24T06:39:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:29:59Z",
+   "t": "2026-12-24T06:40:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:30:15Z",
+   "t": "2026-12-24T06:40:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:30:16Z",
+   "t": "2026-12-24T06:40:22Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:30:32Z",
+   "t": "2026-12-24T06:40:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T06:30:48Z",
+   "t": "2026-12-24T06:40:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25801,7 +25652,7 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে"
   ]
  },
- "main_next_at": "2026-12-24T06:40:16Z",
+ "main_next_at": "2026-12-24T06:50:22Z",
  "main_last_at": "2026-12-24T02:03:00Z",
  "regional": [],
  "regional_next_at": "2026-12-24T03:07:18Z",
