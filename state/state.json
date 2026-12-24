@@ -7150,35 +7150,6 @@
   }
  },
  "stories": {
-  "5718c14308": {
-   "id": "5718c14308",
-   "event": "মোহাম্মদপুরে নিষিদ্ধ আ.লীগের দুই নেতা গ্রেফতার",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মোহাম্মদপুরে-নিষিদ্ধ-আলীগের-দুই-নেতা-গ্রেফতার",
-     "title": "মোহাম্মদপুরে নিষিদ্ধ আ.লীগের দুই নেতা গ্রেফতার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/21e79d82-a355-4369-835a-55a5f370b87d-3hwvxx.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-22T22:42:12Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "786d661703",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
   "ec5914813c": {
    "id": "ec5914813c",
    "event": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসার সামনে বিস্ফোরণ",
@@ -22084,7 +22055,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T22:36:51Z",
+   "wave_at": "2026-12-24T22:47:06Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22411,7 +22382,7 @@
     }
    ],
    "created": "2026-12-24T18:26:57Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23294,18 +23265,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T10:57:40Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-24T11:07:58Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-24T11:18:13Z",
    "story": "0152de74d6",
@@ -24793,67 +24752,79 @@
    "story": "59eef234bc",
    "what": "মেইন পেজের পালা",
    "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T22:47:06Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T22:48:40Z",
+   "story": "30a830f7cd",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T22:36:51Z",
+   "t": "2026-12-24T22:47:06Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:37:07Z",
+   "t": "2026-12-24T22:47:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:37:22Z",
+   "t": "2026-12-24T22:47:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:37:38Z",
+   "t": "2026-12-24T22:47:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:37:54Z",
+   "t": "2026-12-24T22:48:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:38:10Z",
+   "t": "2026-12-24T22:48:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:38:25Z",
+   "t": "2026-12-24T22:48:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:38:41Z",
+   "t": "2026-12-24T22:48:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:38:57Z",
+   "t": "2026-12-24T22:49:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:39:12Z",
+   "t": "2026-12-24T22:49:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:39:28Z",
+   "t": "2026-12-24T22:49:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:39:44Z",
+   "t": "2026-12-24T22:50:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:40:00Z",
+   "t": "2026-12-24T22:50:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:40:15Z",
+   "t": "2026-12-24T22:50:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T22:40:31Z",
+   "t": "2026-12-24T22:50:47Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25223,7 +25194,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T22:46:51Z",
+ "main_next_at": "2026-12-24T22:57:06Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
