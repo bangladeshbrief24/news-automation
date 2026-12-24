@@ -22503,7 +22503,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/national/507815",
      "title": "খ্রিষ্টান সম্প্রদায়কে বড়দিনের শুভেচ্ছা জানালেন প্রধানমন্ত্রী",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/pm-tariq-20261224215952.jpg?cid=507815",
      "kind": "news"
     }
    ],
@@ -22513,7 +22513,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "a9d1aee835",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-24T17:03:08Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "d3d63dd627": {
    "id": "d3d63dd627",
@@ -22807,12 +22813,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T07:49:02Z",
-   "story": "ccdf2b8ae6",
-   "what": "পোস্ট",
-   "why": "Dhaka Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_960.html"
-  },
   {
    "t": "2026-12-24T07:54:32Z",
    "story": "deda863880",
@@ -24306,67 +24306,73 @@
    "story": "d3d63dd627",
    "what": "queued",
    "why": "হোয়াটসঅ্যাপে ফাইল ডাউনলোড করে খোয়ালেন প্রায় ৯ লাখ টাকা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-24T17:03:08Z",
+   "story": "f670461a54",
+   "what": "মেইন পেজের পালা",
+   "why": "খ্রিষ্টান সম্প্রদায়কে বড়দিনের শুভেচ্ছা জানালেন প্রধানমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T16:53:03Z",
+   "t": "2026-12-24T17:02:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T17:03:08Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T17:03:08Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:53:19Z",
+   "t": "2026-12-24T17:03:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:53:35Z",
+   "t": "2026-12-24T17:03:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:53:50Z",
+   "t": "2026-12-24T17:03:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:54:06Z",
+   "t": "2026-12-24T17:04:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:54:22Z",
+   "t": "2026-12-24T17:04:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:54:38Z",
+   "t": "2026-12-24T17:04:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:54:53Z",
+   "t": "2026-12-24T17:05:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:55:09Z",
+   "t": "2026-12-24T17:05:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:55:25Z",
+   "t": "2026-12-24T17:05:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:55:41Z",
+   "t": "2026-12-24T17:05:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:55:56Z",
+   "t": "2026-12-24T17:06:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T16:56:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T16:56:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T16:57:01Z",
+   "t": "2026-12-24T17:06:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24405,7 +24411,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-24T13:59:35Z",
+  "llm": "2026-12-24T17:03:08Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -24736,7 +24742,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T17:03:03Z",
+ "main_next_at": "2026-12-24T17:13:10Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
