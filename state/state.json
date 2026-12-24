@@ -23232,7 +23232,8 @@
    "created": "2026-12-24T06:24:18Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "dhaka"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_960.html",
    "n_sources": 1,
@@ -23289,7 +23290,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798098122/bb24/card-1798098122.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154015063085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154015063085510",
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122142319382772872"
    },
    "ig": {
     "main": "ok"
@@ -23506,7 +23508,7 @@
    "day": "2026-12-24",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-24T07:46:55Z"
+   "cool_until": "2026-12-24T07:53:47Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -23522,9 +23524,9 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-24",
-   "req": 18,
-   "tok": 77452,
-   "cool_until": "2026-12-24T07:35:42Z"
+   "req": 22,
+   "tok": 101116,
+   "cool_until": "2026-12-24T13:45:37Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-24",
@@ -23540,8 +23542,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-24",
-   "req": 12,
-   "tok": 16268,
+   "req": 13,
+   "tok": 17623,
    "cool_until": null
   },
   "cohere-command": {
@@ -23552,7 +23554,7 @@
   }
  },
  "last_scan": "2026-12-24T07:24:14Z",
- "last_global_post": "2026-12-24T07:42:28Z",
+ "last_global_post": "2026-12-24T07:49:03Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -23641,18 +23643,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T01:32:17Z",
-   "story": "ffdaf064d5",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে বানান ভুল রয়েছে ('বাংলাদেশ ব্যাংক' এর বদলে 'বাংলাদেশে ব্যাংক' লেখা হয়েছে), যা ৭-১১ শব্দের নিয়ম ও বানান শুদ্ধতার পরিপন্থী।"
-  },
-  {
-   "t": "2026-12-24T01:32:23Z",
-   "story": "ffdaf064d5",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে বানান ভুল আছে (বাংলাদেশে ব্যাংকের পরিবর্তে বাংলাদেশ ব্যাংকের হবে) এবং শিরোনামের মূল তথ্য খসড়ার তথ্যের সঙ্গে পুরোপুরি হুবহু মিলছে না।"
-  },
   {
    "t": "2026-12-24T01:32:24Z",
    "story": "ffdaf064d5",
@@ -25140,68 +25130,80 @@
    "story": "ccdf2b8ae6",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_960.html"
+  },
+  {
+   "t": "2026-12-24T07:48:51Z",
+   "story": "ccdf2b8ae6",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-24T07:49:02Z",
+   "story": "ccdf2b8ae6",
+   "what": "পোস্ট",
+   "why": "Dhaka Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_960.html"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T07:33:01Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:33:18Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:33:34Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:33:50Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:34:07Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:34:23Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:34:39Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:34:56Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:35:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:35:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T07:37:06Z",
+   "t": "2026-12-24T07:43:41Z",
    "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-24T07:38:00Z",
+   "t": "2026-12-24T07:44:29Z",
    "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-24T07:38:41Z",
+   "t": "2026-12-24T07:45:20Z",
    "m": "reviews: 'list' object has no attribute 'get'"
   },
   {
-   "t": "2026-12-24T07:39:23Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-24T07:45:37Z",
+   "m": "review-draft: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
   },
   {
-   "t": "2026-12-24T07:41:14Z",
-   "m": "reviews: 'list' object has no attribute 'get'"
+   "t": "2026-12-24T07:45:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:46:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:46:29Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:46:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:47:03Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:47:20Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:47:37Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:47:54Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:48:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:48:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T07:48:45Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25392,7 +25394,8 @@
    "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই",
    "উরুমকিতে মার্স সংক্রমণে একের মৃত্যু, তিন রোগে শনাক্ত",
    "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ",
-   "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার"
+   "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার",
+   "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ],
   "rajshahi": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -25578,24 +25581,22 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_960.html",
    "pending": [
     {
-     "page": "dhaka",
-     "kind": "regional"
-    },
-    {
      "page": "business",
      "kind": "business"
     }
    ],
-   "done": [],
+   "done": [
+    "dhaka"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-24T07:42:28Z",
-   "last_at": null,
+   "last_at": "2026-12-24T07:49:03Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-24T07:48:45Z",
+ "regional_next_at": "2026-12-24T07:56:55Z",
  "regional_stats": {
   "done": 84,
   "failed": 1,
