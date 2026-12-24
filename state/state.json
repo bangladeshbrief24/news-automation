@@ -3520,7 +3520,17 @@
   "https://bangla.thedailystar.net/news/bangladesh/news-3993086": "2026-12-24T19:57:01Z",
   "https://www.dhakapost.com/country/507840": "2026-12-24T19:57:05Z",
   "https://www.dhakapost.com/national/507839": "2026-12-24T19:57:05Z",
-  "https://timestodaybd.com/details/মহাকাশে-নতুন-মাইলফলকের-পথে-চীন-চাঁদে-দুটিসহ-থাকছে-যেসব-অভিযান": "2026-12-24T19:57:06Z"
+  "https://timestodaybd.com/details/মহাকাশে-নতুন-মাইলফলকের-পথে-চীন-চাঁদে-দুটিসহ-থাকছে-যেসব-অভিযান": "2026-12-24T19:57:06Z",
+  "https://www.prothomalo.com/bangladesh/ceb2w0brhn": "2026-12-24T20:27:09Z",
+  "https://www.prothomalo.com/bangladesh/k3ea3kpcba": "2026-12-24T20:27:09Z",
+  "https://www.prothomalo.com/bangladesh/xnb2b5bbw0": "2026-12-24T20:27:09Z",
+  "https://www.prothomalo.com/bangladesh/vys2imz52i": "2026-12-24T20:27:09Z",
+  "https://www.prothomalo.com/religion/islam/5u7vocsv0u": "2026-12-24T20:27:09Z",
+  "https://www.prothomalo.com/bangladesh/capital/yfh50twj6l": "2026-12-24T20:27:09Z",
+  "https://www.prothomalo.com/world/middle-east/lttmw6ztuh": "2026-12-24T20:27:09Z",
+  "https://timestodaybd.com/details/ইরানের-হয়ে-মোসাদের-সদর-দফতরে-গুপ্তচরবৃত্তি-দোষ-স্বীকার-‘ইসরায়েলি’-দম্পতির": "2026-12-24T20:27:15Z",
+  "https://timestodaybd.com/details/ইয়েমেনি-বাহিনীর-হামলায়-৫৪৬-ইরানপন্থী-যোদ্ধা-‘নিষ্ক্রিয়’": "2026-12-24T20:27:15Z",
+  "https://www.npbnews.com/political-news/awami-league/67401": "2026-12-24T20:27:16Z"
  },
  "candidates": {
   "509dac8bfa": {
@@ -22247,7 +22257,7 @@
    "event_ref": "72cf6f2462",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T20:15:09Z",
+   "wave_at": "2026-12-24T20:25:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23031,6 +23041,32 @@
    "n_sources": 1,
    "event_ref": "41c81b0e97",
    "event_link": "related"
+  },
+  "aac1b336e5": {
+   "id": "aac1b336e5",
+   "event": "ইউপি নির্বাচনে মনোনয়নপত্র জমা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/ceb2w0brhn",
+     "title": "১০২৪ ইউপি নির্বাচনে মোট ৫৭ হাজার ১৪৫ মনোনয়ন জমা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2021-01/795e78be-186e-44a3-bcec-f6f6dbda8f20/EC.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-24T20:27:23Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23185,8 +23221,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-24",
-   "req": 6,
-   "tok": 57177,
+   "req": 7,
+   "tok": 66601,
    "cool_until": "2026-12-24T19:56:18Z"
   },
   "zai-glm-flash": {
@@ -23208,7 +23244,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-24T19:56:57Z",
+ "last_scan": "2026-12-24T20:27:07Z",
  "last_global_post": "2026-12-24T07:57:24Z",
  "pending_msgs": {
   "151": {
@@ -23298,18 +23334,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "585ec2e885",
-   "what": "queued",
-   "why": "ঢাকা বিশ্ববিদ্যালয়ে ভালো ফল করা প্রার্থীদের বাদ দিয়ে প্রভাষক নিয়োগের অভিযোগ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-24T10:55:33Z",
-   "story": "937509956e",
-   "what": "queued",
-   "why": "দ্বিতীয় ধাপের ইউপি নির্বাচনের তফসিল ঘোষণা | সূত্র 1 | স্কোর 9"
-  },
   {
    "t": "2026-12-24T10:55:33Z",
    "story": "5c106e4593",
@@ -24797,67 +24821,79 @@
    "story": "59eef234bc",
    "what": "মেইন পেজের পালা",
    "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T20:25:16Z",
+   "story": "59eef234bc",
+   "what": "মেইন পেজের পালা",
+   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T20:27:23Z",
+   "story": "aac1b336e5",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা aa6d51e813, মিল 0.70): ইউপি নির্বাচনে মনোনয়নপত্র জমা"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T20:15:41Z",
+   "t": "2026-12-24T20:25:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:15:57Z",
+   "t": "2026-12-24T20:25:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:16:14Z",
+   "t": "2026-12-24T20:25:16Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T20:25:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:16:30Z",
+   "t": "2026-12-24T20:25:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:16:46Z",
+   "t": "2026-12-24T20:26:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:17:01Z",
+   "t": "2026-12-24T20:26:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:17:17Z",
+   "t": "2026-12-24T20:26:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:17:33Z",
+   "t": "2026-12-24T20:26:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:17:49Z",
+   "t": "2026-12-24T20:27:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:18:05Z",
+   "t": "2026-12-24T20:27:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:18:21Z",
+   "t": "2026-12-24T20:27:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:18:36Z",
+   "t": "2026-12-24T20:28:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:18:52Z",
+   "t": "2026-12-24T20:28:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T20:19:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T20:19:24Z",
+   "t": "2026-12-24T20:28:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25227,7 +25263,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T20:25:09Z",
+ "main_next_at": "2026-12-24T20:35:16Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
@@ -28892,7 +28928,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-22T19:12:02Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/22m3mg021n"
+    "https://www.prothomalo.com/bangladesh/22m3mg021n",
+    "https://www.prothomalo.com/bangladesh/xnb2b5bbw0"
    ],
    "updates": [],
    "status": "seen"
@@ -31110,7 +31147,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-23T13:49:39Z",
    "urls": [
-    "https://www.npbnews.com/bangladesh-news/maulvibazar/67178"
+    "https://www.npbnews.com/bangladesh-news/maulvibazar/67178",
+    "https://www.prothomalo.com/world/middle-east/lttmw6ztuh"
    ],
    "updates": [],
    "status": "seen"
@@ -34558,7 +34596,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-24T08:24:42Z",
    "urls": [
-    "https://www.dhakapost.com/national/507685"
+    "https://www.dhakapost.com/national/507685",
+    "https://www.prothomalo.com/bangladesh/ceb2w0brhn"
    ],
    "updates": [],
    "status": "seen"
