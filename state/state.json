@@ -22991,7 +22991,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "aa6d51e813",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-24T23:37:36Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   }
  },
  "pages": {
@@ -23259,12 +23265,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T12:08:56Z",
-   "story": "0152de74d6",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-24T12:18:58Z",
    "story": "0152de74d6",
@@ -24758,67 +24758,73 @@
    "story": "558655d439",
    "what": "queued",
    "why": "ইউপি নির্বাচনে ৫৭ হাজার ১৪৫ মনোনয়নপত্র জমা | সূত্র 1 | স্কোর 9"
+  },
+  {
+   "t": "2026-12-24T23:37:36Z",
+   "story": "558655d439",
+   "what": "মেইন পেজের পালা",
+   "why": "ইউপি নির্বাচনে ৫৭ হাজার ১৪৫ মনোনয়নপত্র জমা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T23:27:09Z",
+   "t": "2026-12-24T23:37:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:27:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-24T23:27:25Z",
+   "t": "2026-12-24T23:37:37Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:27:41Z",
+   "t": "2026-12-24T23:37:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:28:18Z",
+   "t": "2026-12-24T23:38:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:28:34Z",
+   "t": "2026-12-24T23:38:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:28:50Z",
+   "t": "2026-12-24T23:38:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:29:05Z",
+   "t": "2026-12-24T23:38:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:29:21Z",
+   "t": "2026-12-24T23:39:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:29:37Z",
+   "t": "2026-12-24T23:39:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:29:53Z",
+   "t": "2026-12-24T23:39:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:30:09Z",
+   "t": "2026-12-24T23:40:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:30:25Z",
+   "t": "2026-12-24T23:40:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:30:41Z",
+   "t": "2026-12-24T23:40:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T23:30:57Z",
+   "t": "2026-12-24T23:40:47Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-24T23:41:03Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25188,7 +25194,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T23:37:25Z",
+ "main_next_at": "2026-12-24T23:47:37Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
