@@ -21587,7 +21587,7 @@
    "event_ref": "d8d8b5dec1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-24T12:39:03Z",
+   "wave_at": "2026-12-24T12:49:06Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22669,12 +22669,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T03:26:10Z",
-   "story": "a8bd7c35fd",
-   "what": "queued",
-   "why": "বছরজুড়ে সরগরম আদালতপাড়া দ্রুত বিচারের নজির, নিরাপত্তা শঙ্কা ও জালিয়াতির ক্ষত | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-24T03:26:10Z",
    "story": "4d359ba515",
@@ -24168,67 +24162,73 @@
    "story": "0152de74d6",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-24T12:49:06Z",
+   "story": "0152de74d6",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-24T12:40:24Z",
+   "t": "2026-12-24T12:49:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:40:40Z",
+   "t": "2026-12-24T12:50:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:40:56Z",
+   "t": "2026-12-24T12:50:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:41:13Z",
+   "t": "2026-12-24T12:50:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:41:29Z",
+   "t": "2026-12-24T12:51:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:41:45Z",
+   "t": "2026-12-24T12:51:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:42:02Z",
+   "t": "2026-12-24T12:51:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:42:18Z",
+   "t": "2026-12-24T12:51:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:42:34Z",
+   "t": "2026-12-24T12:52:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:42:51Z",
+   "t": "2026-12-24T12:52:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:43:07Z",
+   "t": "2026-12-24T12:52:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:43:23Z",
+   "t": "2026-12-24T12:52:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:43:39Z",
+   "t": "2026-12-24T12:53:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:43:55Z",
+   "t": "2026-12-24T12:53:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-24T12:44:11Z",
+   "t": "2026-12-24T12:53:43Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24598,7 +24598,7 @@
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
   ]
  },
- "main_next_at": "2026-12-24T12:49:03Z",
+ "main_next_at": "2026-12-24T12:59:06Z",
  "main_last_at": "2026-12-24T07:42:28Z",
  "regional": [],
  "regional_next_at": "2026-12-24T08:03:27Z",
