@@ -3080,7 +3080,9 @@
   "https://www.prothomalo.com/world/usa/nsa7ywg7e0": "2026-12-25T20:47:20Z",
   "https://timestodaybd.com/details/স্বাধীনতার-পর-প্রথমবারের-মতো-বাংলাদেশে-রাজপথে-জিন্নাহকে-স্মরণ": "2026-12-25T20:47:31Z",
   "https://www.prothomalo.com/bangladesh/j5jj3nhrq7": "2026-12-25T21:17:20Z",
-  "https://timestodaybd.com/details/দরকার-হলে-বাড়তি-ট্যাক্স-দেব-তবু-সামরিক-সক্ষমতা-বাড়াতে-হবে-ফুয়াদ": "2026-12-25T21:17:29Z"
+  "https://timestodaybd.com/details/দরকার-হলে-বাড়তি-ট্যাক্স-দেব-তবু-সামরিক-সক্ষমতা-বাড়াতে-হবে-ফুয়াদ": "2026-12-25T21:17:29Z",
+  "https://timestodaybd.com/details/বাংলাদেশের-স্বাধীনতা-রক্ষায়-বিদেশি-হস্তক্ষেপের-বিরুদ্ধে-পাশে-থাকবে-চীন-লিউ-ইউয়িন": "2026-12-25T21:47:40Z",
+  "https://www.npbnews.com/political-news/awami-league/67536": "2026-12-25T21:47:41Z"
  },
  "candidates": {
   "c0148d7a3d": {
@@ -21939,6 +21941,60 @@
    "event_ref": "82cda15986",
    "event_link": "related",
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+  },
+  "115e731d55": {
+   "id": "115e731d55",
+   "event": "চীন বাংলাদেশের স্বাধীনতা রক্ষায় পাশে থাকবে",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/বাংলাদেশের-স্বাধীনতা-রক্ষায়-বিদেশি-হস্তক্ষেপের-বিরুদ্ধে-পাশে-থাকবে-চীন-লিউ-ইউয়িন",
+     "title": "বাংলাদেশের স্বাধীনতা রক্ষায় বিদেশি হস্তক্ষেপের বিরুদ্ধে পাশে থাকবে চীন: লিউ ইউয়িন",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/070dfa89-a4ed-46f1-897f-5633446f1098-eYJG7X.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T21:47:50Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "cae539b5dd",
+   "event_link": "related"
+  },
+  "2e148ef722": {
+   "id": "2e148ef722",
+   "event": "ইন্ডিগোর বিমানে উঠতে পারলেন না মায়া-নাদেলরা",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/political-news/awami-league/67536",
+     "title": "ডেইলি ওয়াদার প্রতিবেদন / ইন্ডিগোর বিমানে উঠতে পারলেন না মায়া-নাদেলরা",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T21:47:50Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22093,8 +22149,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-25",
-   "req": 7,
-   "tok": 66065,
+   "req": 8,
+   "tok": 75324,
    "cool_until": "2026-12-25T21:05:47Z"
   },
   "zai-glm-flash": {
@@ -22116,7 +22172,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-25T21:14:28Z",
+ "last_scan": "2026-12-25T21:44:40Z",
  "last_global_post": "2026-12-25T02:43:37Z",
  "pending_msgs": {
   "151": {
@@ -22210,24 +22266,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T09:04:21Z",
-   "story": "dcd57673e7",
-   "what": "queued",
-   "why": "পশ্চিমবঙ্গ সীমান্তে বিএসএফের অতিরিক্ত সৈন্য মোতায়েন ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা শনিবার দেশে ফিরতে পারেন—এমন খবরের মাঝে ভারতের পশ্চিমবঙ্গ প্রদেশের বাংলাদেশ লাগোয়া আন্তর্জাতিক সীমান্তে নি | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-25T09:04:21Z",
-   "story": "65d0664ce4",
-   "what": "queued",
-   "why": "মাদারীপুরে তুমুল সংঘর্ষ, টেঁটাবিদ্ধসহ আহত ১৭ | সূত্র 1 | স্কোর 9"
-  },
-  {
-   "t": "2026-12-25T09:04:21Z",
-   "story": "ea4385c1ba",
-   "what": "queued",
-   "why": "চ্যাম্পিয়নস লিগে রিয়াল-বার্সার ঐতিহাসিক ফাইনাল, অপ্টার বড় চমক | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-25T09:04:22Z",
    "story": "d9496f0391",
@@ -23709,68 +23747,86 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T21:47:50Z",
+   "story": "115e731d55",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা cae539b5dd, মিল 0.43): চীন বাংলাদেশের স্বাধীনতা রক্ষায় পাশে থাকবে"
+  },
+  {
+   "t": "2026-12-25T21:47:50Z",
+   "story": "115e731d55",
+   "what": "queued",
+   "why": "চীন বাংলাদেশের স্বাধীনতা রক্ষায় পাশে থাকবে | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-25T21:47:50Z",
+   "story": "2e148ef722",
+   "what": "queued",
+   "why": "ইন্ডিগোর বিমানে উঠতে পারলেন না মায়া-নাদেলরা | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T21:34:23Z",
+   "t": "2026-12-25T21:40:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:34:39Z",
+   "t": "2026-12-25T21:41:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:34:55Z",
+   "t": "2026-12-25T21:41:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:35:11Z",
+   "t": "2026-12-25T21:41:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:35:28Z",
+   "t": "2026-12-25T21:41:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:35:44Z",
+   "t": "2026-12-25T21:42:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:36:00Z",
+   "t": "2026-12-25T21:42:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:36:16Z",
+   "t": "2026-12-25T21:42:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:36:33Z",
+   "t": "2026-12-25T21:43:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:36:49Z",
+   "t": "2026-12-25T21:43:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:37:05Z",
+   "t": "2026-12-25T21:43:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:37:21Z",
+   "t": "2026-12-25T21:43:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:37:37Z",
+   "t": "2026-12-25T21:44:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:37:53Z",
+   "t": "2026-12-25T21:44:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T21:37:54Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-25T21:44:40Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24161,18 +24217,6 @@
   "expired": 1
  },
  "events": {
-  "bc7e9a3017": {
-   "tokens": [],
-   "headline": "সিসিটিভিতে গাড়িতে ধাক্কা",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-22T21:41:53Z",
-   "urls": [
-    "https://www.prothomalo.com/world/india/pcb3zmth5k"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "5718c14308": {
    "tokens": [
     "ফত",
@@ -35029,6 +35073,39 @@
    "created": "2026-12-25T21:17:41Z",
    "urls": [
     "https://timestodaybd.com/details/দরকার-হলে-বাড়তি-ট্যাক্স-দেব-তবু-সামরিক-সক্ষমতা-বাড়াতে-হবে-ফুয়াদ"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "115e731d55": {
+   "tokens": [
+    "কব",
+    "নত",
+    "রক"
+   ],
+   "headline": "চীন বাংলাদেশের স্বাধীনতা রক্ষায় পাশে থাকবে",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-25T21:47:50Z",
+   "urls": [
+    "https://timestodaybd.com/details/বাংলাদেশের-স্বাধীনতা-রক্ষায়-বিদেশি-হস্তক্ষেপের-বিরুদ্ধে-পাশে-থাকবে-চীন-লিউ-ইউয়িন"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "2e148ef722": {
+   "tokens": [
+    "ইন",
+    "উঠত",
+    "রল",
+    "লর"
+   ],
+   "headline": "ইন্ডিগোর বিমানে উঠতে পারলেন না মায়া-নাদেলরা",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-25T21:47:50Z",
+   "urls": [
+    "https://www.npbnews.com/political-news/awami-league/67536"
    ],
    "updates": [],
    "status": "seen"
