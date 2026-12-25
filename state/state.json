@@ -20742,7 +20742,7 @@
     }
    ],
    "created": "2026-12-24T20:58:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23739,7 +23739,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T12:44:39Z",
+   "wave_at": "2026-12-25T12:54:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24815,12 +24815,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T03:01:28Z",
-   "story": "2bbf6c8b1b",
-   "what": "queued",
-   "why": "ক্ষমতাচ্যুত শেখ হাসিনার ফেরার ঘোষণায় সহিংসতার আশঙ্কা | সূত্র 1 | স্কোর 9"
-  },
   {
    "t": "2026-12-25T03:01:28Z",
    "story": "956cb7896a",
@@ -26314,67 +26308,73 @@
    "story": "65d0664ce4",
    "what": "মেইন পেজের পালা",
    "why": "মাদারীপুরে তুমুল সংঘর্ষ, টেঁটাবিদ্ধসহ আহত ১৭ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T12:54:43Z",
+   "story": "65d0664ce4",
+   "what": "মেইন পেজের পালা",
+   "why": "মাদারীপুরে তুমুল সংঘর্ষ, টেঁটাবিদ্ধসহ আহত ১৭ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T12:47:18Z",
+   "t": "2026-12-25T12:57:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:47:34Z",
+   "t": "2026-12-25T12:57:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:47:50Z",
+   "t": "2026-12-25T12:57:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:48:06Z",
+   "t": "2026-12-25T12:58:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:48:21Z",
+   "t": "2026-12-25T12:58:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:48:37Z",
+   "t": "2026-12-25T12:58:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:48:53Z",
+   "t": "2026-12-25T12:58:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:49:09Z",
+   "t": "2026-12-25T12:59:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:49:25Z",
+   "t": "2026-12-25T12:59:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:49:41Z",
+   "t": "2026-12-25T12:59:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:49:56Z",
+   "t": "2026-12-25T13:00:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:50:12Z",
+   "t": "2026-12-25T13:00:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:50:28Z",
+   "t": "2026-12-25T13:00:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:50:44Z",
+   "t": "2026-12-25T13:00:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:51:00Z",
+   "t": "2026-12-25T13:01:05Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26756,7 +26756,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T12:54:40Z",
+ "main_next_at": "2026-12-25T13:04:44Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
