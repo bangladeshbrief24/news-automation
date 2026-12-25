@@ -23283,7 +23283,8 @@
     "khulna",
     "dhaka",
     "rajshahi",
-    "sylhet"
+    "sylhet",
+    "barisal"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_25.html",
    "n_sources": 1,
@@ -23343,7 +23344,8 @@
     "khulna": "https://www.facebook.com/122131623278692424/posts/122133619850692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122142397364772872",
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152967438737459",
-    "sylhet": "https://www.facebook.com/122135171912812234/posts/122137291682812234"
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122137291682812234",
+    "barisal": "https://www.facebook.com/122140620662736288/posts/122143225772736288"
    },
    "ig": {
     "main": "ok"
@@ -24178,7 +24180,7 @@
    "day": "2026-12-25",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-25T01:33:37Z"
+   "cool_until": "2026-12-25T01:40:11Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24212,8 +24214,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-25",
-   "req": 8,
-   "tok": 10866,
+   "req": 9,
+   "tok": 12222,
    "cool_until": null
   },
   "cohere-command": {
@@ -24224,7 +24226,7 @@
   }
  },
  "last_scan": "2026-12-25T01:30:57Z",
- "last_global_post": "2026-12-25T01:28:51Z",
+ "last_global_post": "2026-12-25T01:35:21Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24317,18 +24319,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T16:26:41Z",
-   "story": "00e4b50b14",
-   "what": "queued",
-   "why": "কেউ তৃতীয়বার বিয়ে সারলেন, কেউ দুই সন্তানের পর বিয়ে করলেন | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-24T16:26:41Z",
-   "story": "27a07edc96",
-   "what": "queued",
-   "why": "আড়াই ঘণ্টার ব্যবধানে দুই আশ্রয়শিবিরে আগুন, পুড়ল ৬৩০ বসতি | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-24T16:26:41Z",
    "story": "c582e2fbd6",
@@ -25816,6 +25806,18 @@
    "story": "1f4cf27cc5",
    "what": "বাদ",
    "why": "স্কোর কম (3): খ্রিস্টান ধর্মাবলম্বীদের সবচেয়ে বড় ধর্মীয় উৎসব শুভ বড়দিন আজ"
+  },
+  {
+   "t": "2026-12-25T01:35:12Z",
+   "story": "3bd38b134e",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-25T01:35:20Z",
+   "story": "3bd38b134e",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_25.html"
   }
  ],
  "errors": [
@@ -26143,7 +26145,8 @@
    "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই",
    "উরুমকিতে মার্স সংক্রমণে একের মৃত্যু, তিন রোগে শনাক্ত",
    "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ",
-   "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার"
+   "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার",
+   "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন"
   ],
   "chattogram": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26260,10 +26263,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_25.html",
    "pending": [
     {
-     "page": "barisal",
-     "kind": "national"
-    },
-    {
      "page": "chattogram",
      "kind": "national"
     },
@@ -26276,12 +26275,13 @@
     "khulna",
     "dhaka",
     "rajshahi",
-    "sylhet"
+    "sylhet",
+    "barisal"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-25T00:54:49Z",
-   "last_at": "2026-12-25T01:28:51Z",
+   "last_at": "2026-12-25T01:35:21Z",
    "status": "queued",
    "error": ""
   },
@@ -26305,7 +26305,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-25T01:35:03Z",
+ "regional_next_at": "2026-12-25T01:40:23Z",
  "regional_stats": {
   "done": 85,
   "failed": 1,
