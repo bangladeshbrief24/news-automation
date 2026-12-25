@@ -3074,7 +3074,9 @@
   "https://www.prothomalo.com/bangladesh/crime/pd5p6ce3va": "2026-12-25T19:44:20Z",
   "https://www.prothomalo.com/bangladesh/crime/mkrgb5vo8d": "2026-12-25T19:44:20Z",
   "https://www.prothomalo.com/bangladesh/bimaaner-ttikitt-ketteo-phirlen-naa-aa-liig-netaaraa": "2026-12-25T19:44:20Z",
-  "https://timestodaybd.com/details/ইঞ্জিনে-ত্রুটি-ঢাকার-আকাশে-প্রায়-তিন-ঘণ্টা-চক্কর-দিয়ে-নিরাপদে-নামল-বিমান": "2026-12-25T19:44:28Z"
+  "https://timestodaybd.com/details/ইঞ্জিনে-ত্রুটি-ঢাকার-আকাশে-প্রায়-তিন-ঘণ্টা-চক্কর-দিয়ে-নিরাপদে-নামল-বিমান": "2026-12-25T19:44:28Z",
+  "https://www.prothomalo.com/world/india/siqh8he0v4": "2026-12-25T20:14:45Z",
+  "https://timestodaybd.com/details/বহিষ্কারাদেশ-প্রত্যাহার-স্বপদে-ফিরলেন-যুবদল-নেতা-আবু-জাহিদ": "2026-12-25T20:14:54Z"
  },
  "candidates": {
   "c0148d7a3d": {
@@ -20806,7 +20808,7 @@
    "event_ref": "cd8bab13e1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T19:55:09Z",
+   "wave_at": "2026-12-25T20:05:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22285,6 +22287,62 @@
    "n_sources": 1,
    "event_ref": "7496475048",
    "event_link": "update"
+  },
+  "0cc3213611": {
+   "id": "0cc3213611",
+   "event": "মেঘালয়ের অবৈধ কয়লাখনিতে বিস্ফোরণ, নিহত ৫, এখনো আটকা অনেকে",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/india/siqh8he0v4",
+     "title": "পশ্চিমবঙ্গের পর এবার মেঘালয়ের অবৈধ কয়লাখনিতে বিস্ফোরণ, নিহত ৫, এখনো আটকা অনেকে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/o5ugirlw/coal-mine-reuters.avif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T20:14:59Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "0dcf494dd5",
+   "event_link": "update"
+  },
+  "1ee3abd363": {
+   "id": "1ee3abd363",
+   "event": "বহিষ্কারাদেশ প্রত্যাহার, স্বপদে ফিরলেন যুবদল নেতা আবু জাহিদ",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/বহিষ্কারাদেশ-প্রত্যাহার-স্বপদে-ফিরলেন-যুবদল-নেতা-আবু-জাহিদ",
+     "title": "বহিষ্কারাদেশ প্রত্যাহার, স্বপদে ফিরলেন যুবদল নেতা আবু জাহিদ",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/479b34b4-a904-4d95-bd5c-a36d98622181-U3LNN7.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T20:14:59Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "22f2f2b02e",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22403,8 +22461,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-25",
-   "req": 36,
-   "tok": 166411,
+   "req": 37,
+   "tok": 169753,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22462,7 +22520,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-25T19:44:17Z",
+ "last_scan": "2026-12-25T20:14:18Z",
  "last_global_post": "2026-12-25T02:43:37Z",
  "pending_msgs": {
   "151": {
@@ -22556,36 +22614,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T08:26:08Z",
-   "story": "750a5fc0b9",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনামে 'দাবি' শব্দটি ব্যবহার করা হয়েছে, যা সূত্রে নেই। সূত্রে শুধু ইরানের দাবি উল্লেখ আছে, কিন্তু শিরোনামে 'দাবি' শব্দটি ব্যবহার করা হয়েছে যা সূত্রে নেই। শিরোনামটি সূত্রের সঙ্গে মিলছে না।"
-  },
-  {
-   "t": "2026-12-25T08:26:08Z",
-   "story": "88e636e4d4",
-   "what": "মেইন পেজের পালা",
-   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-25T08:30:38Z",
-   "story": "88ea78dd15",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সংবেদনশীল: ধর্ষণ"
-  },
-  {
-   "t": "2026-12-25T08:33:05Z",
-   "story": "057f096e66",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় সূত্রের চেয়ে বেশি তথ্য আছে।"
-  },
-  {
-   "t": "2026-12-25T08:33:53Z",
-   "story": "057f096e66",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে স্থান ও ব্যক্তির নাম নেই; শিরোনামের শেষ-পদ 'অভিযোগ' নয়, বরং 'গ্রেফতার' হওয়া উচিত; খসড়ায় ভুক্তভোগীর পরিচয় প্রকাশ করা হয়েছে; খসড়ায় অতিরিক্ত জিজ্ঞাসাবাদ ও ফরেনসিক পরীক্ষার কথা বলা হয়েছে, যা সূত্রে নেই; খসড়ায় পুলিশের পদক্ষেপ নিশ্চিত করার কথা বলা হয়েছে, যা সূত্রে নেই"
-  },
   {
    "t": "2026-12-25T08:33:53Z",
    "story": "057f096e66",
@@ -24055,67 +24083,97 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T20:05:11Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T20:14:59Z",
+   "story": "0cc3213611",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা 0dcf494dd5, মিল 0.45): মেঘালয়ের অবৈধ কয়লাখনিতে বিস্ফোরণ, নিহত ৫, এখনো আটকা অনেকে"
+  },
+  {
+   "t": "2026-12-25T20:14:59Z",
+   "story": "0cc3213611",
+   "what": "queued",
+   "why": "মেঘালয়ের অবৈধ কয়লাখনিতে বিস্ফোরণ, নিহত ৫, এখনো আটকা অনেকে | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-25T20:14:59Z",
+   "story": "1ee3abd363",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 22f2f2b02e, মিল 0.58): বহিষ্কারাদেশ প্রত্যাহার, স্বপদে ফিরলেন যুবদল নেতা আবু জাহিদ"
+  },
+  {
+   "t": "2026-12-25T20:14:59Z",
+   "story": "1ee3abd363",
+   "what": "queued",
+   "why": "বহিষ্কারাদেশ প্রত্যাহার, স্বপদে ফিরলেন যুবদল নেতা আবু জাহিদ | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T20:00:24Z",
+   "t": "2026-12-25T20:10:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:00:40Z",
+   "t": "2026-12-25T20:10:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:00:56Z",
+   "t": "2026-12-25T20:10:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:01:11Z",
+   "t": "2026-12-25T20:11:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:01:27Z",
+   "t": "2026-12-25T20:11:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:01:43Z",
+   "t": "2026-12-25T20:11:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:01:58Z",
+   "t": "2026-12-25T20:12:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:02:14Z",
+   "t": "2026-12-25T20:12:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:02:30Z",
+   "t": "2026-12-25T20:12:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:02:45Z",
+   "t": "2026-12-25T20:13:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:03:01Z",
+   "t": "2026-12-25T20:13:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:03:17Z",
+   "t": "2026-12-25T20:13:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:03:32Z",
+   "t": "2026-12-25T20:13:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:03:48Z",
+   "t": "2026-12-25T20:14:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:04:04Z",
+   "t": "2026-12-25T20:14:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24148,8 +24206,7 @@
    "homepage": true,
    "retry_at": "2026-12-25T22:27:48Z"
   },
-  "purbanchal": "https://purbanchal.com/feed/",
-  "khulnagazette": "https://khulnagazette.com/feed/"
+  "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -24498,7 +24555,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T20:05:09Z",
+ "main_next_at": "2026-12-25T20:15:11Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
@@ -35318,6 +35375,47 @@
    "created": "2026-12-25T19:44:55Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/crime/mkrgb5vo8d"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "0cc3213611": {
+   "tokens": [
+    "অন",
+    "অব",
+    "আটক",
+    "এখন",
+    "কয়ল",
+    "খন",
+    "রণ",
+    "লয়",
+    "হত"
+   ],
+   "headline": "মেঘালয়ের অবৈধ কয়লাখনিতে বিস্ফোরণ, নিহত ৫, এখনো আটকা অনেকে",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-25T20:14:59Z",
+   "urls": [
+    "https://www.prothomalo.com/world/india/siqh8he0v4"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "1ee3abd363": {
+   "tokens": [
+    "আব",
+    "বদল",
+    "বপদ",
+    "বহ",
+    "রত",
+    "রল"
+   ],
+   "headline": "বহিষ্কারাদেশ প্রত্যাহার, স্বপদে ফিরলেন যুবদল নেতা আবু জাহিদ",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-25T20:14:59Z",
+   "urls": [
+    "https://timestodaybd.com/details/বহিষ্কারাদেশ-প্রত্যাহার-স্বপদে-ফিরলেন-যুবদল-নেতা-আবু-জাহিদ"
    ],
    "updates": [],
    "status": "seen"
