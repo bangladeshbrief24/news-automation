@@ -17915,7 +17915,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17943,7 +17943,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17971,7 +17971,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17997,7 +17997,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18023,7 +18023,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18049,7 +18049,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18075,7 +18075,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18101,7 +18101,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18129,7 +18129,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18155,7 +18155,7 @@
     }
    ],
    "created": "2026-12-25T07:32:16Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20262,7 +20262,7 @@
    "event_ref": "cd8bab13e1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T23:19:33Z",
+   "wave_at": "2026-12-25T23:29:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22294,12 +22294,6 @@
   {
    "t": "2026-12-25T09:35:22Z",
    "story": "c9cb3e3e5c",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d9496f0391, মিল 0.48): যুবদল নেতার মরদেহ উদ্ধার ও হজ নিবন্ধন"
-  },
-  {
-   "t": "2026-12-25T09:35:22Z",
-   "story": "c9cb3e3e5c",
    "what": "queued",
    "why": "যুবদল নেতার মরদেহ উদ্ধার ও হজ নিবন্ধন | সূত্র 2 | স্কোর 5"
   },
@@ -23790,67 +23784,73 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T23:29:38Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T23:24:59Z",
+   "t": "2026-12-25T23:35:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:25:15Z",
+   "t": "2026-12-25T23:35:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:25:31Z",
+   "t": "2026-12-25T23:36:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:25:47Z",
+   "t": "2026-12-25T23:36:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:26:04Z",
+   "t": "2026-12-25T23:36:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:26:20Z",
+   "t": "2026-12-25T23:36:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:26:36Z",
+   "t": "2026-12-25T23:37:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:26:53Z",
+   "t": "2026-12-25T23:37:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:27:09Z",
+   "t": "2026-12-25T23:37:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:27:25Z",
+   "t": "2026-12-25T23:38:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:27:41Z",
+   "t": "2026-12-25T23:38:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:27:57Z",
+   "t": "2026-12-25T23:38:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:28:14Z",
+   "t": "2026-12-25T23:38:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:28:30Z",
+   "t": "2026-12-25T23:39:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T23:28:46Z",
+   "t": "2026-12-25T23:39:21Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23888,7 +23888,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-25T20:25:33Z",
+  "llm": "2026-12-25T23:29:38Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -24232,7 +24232,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T23:29:33Z",
+ "main_next_at": "2026-12-25T23:39:38Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
