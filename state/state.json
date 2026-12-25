@@ -24441,7 +24441,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/bangladesh/509891/",
      "title": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে : স্বরাষ্ট্রমন্ত্রী",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/09/salauddin.png",
      "kind": "news"
     }
    ],
@@ -24451,7 +24451,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "22f2f2b02e",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-25T06:11:35Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "116cf29c62": {
    "id": "116cf29c62",
@@ -25097,12 +25103,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T01:08:49Z",
-   "story": "061fa17a89",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় 'দীর্ঘ ৩৮ বছর ধরে' এবং 'দুই মুরব্বির মধ্যে এই বিরোধের সূত্রপাত হয়েছিল' এই তথ্যগুলো মূল সূত্রে নেই।"
-  },
   {
    "t": "2026-12-25T01:08:52Z",
    "story": "061fa17a89",
@@ -26596,67 +26596,73 @@
    "story": "d378206f39",
    "what": "queued",
    "why": "চীনের সঙ্গে যুদ্ধবিমান চুক্তিতে সার্বভৌমত্ব রক্ষার তাৎপর্য রয়েছে: রিজভী | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-25T06:11:35Z",
+   "story": "04a5e44536",
+   "what": "মেইন পেজের পালা",
+   "why": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T06:03:13Z",
+   "t": "2026-12-25T06:13:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:03:29Z",
+   "t": "2026-12-25T06:13:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:03:44Z",
+   "t": "2026-12-25T06:13:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:04:00Z",
+   "t": "2026-12-25T06:14:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:04:15Z",
+   "t": "2026-12-25T06:14:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:04:31Z",
+   "t": "2026-12-25T06:14:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:04:47Z",
+   "t": "2026-12-25T06:14:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:05:02Z",
+   "t": "2026-12-25T06:15:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:05:18Z",
+   "t": "2026-12-25T06:15:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:05:33Z",
+   "t": "2026-12-25T06:15:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:05:49Z",
+   "t": "2026-12-25T06:16:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:06:05Z",
+   "t": "2026-12-25T06:16:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:06:21Z",
+   "t": "2026-12-25T06:16:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:06:36Z",
+   "t": "2026-12-25T06:16:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:06:52Z",
+   "t": "2026-12-25T06:17:03Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27039,7 +27045,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T06:11:24Z",
+ "main_next_at": "2026-12-25T06:21:35Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
