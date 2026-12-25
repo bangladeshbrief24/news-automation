@@ -23910,7 +23910,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T05:30:59Z",
+   "wave_at": "2026-12-25T05:41:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25029,12 +25029,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T01:02:37Z",
-   "story": "d90161c8fa",
-   "what": "মেইন পেজের পালা",
-   "why": "সিডনিতে এবিজেএর বিজয় দিবস উদ্‌যাপন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-25T01:02:46Z",
    "story": "d90161c8fa",
@@ -26528,67 +26522,73 @@
    "story": "7d705f73d5",
    "what": "মেইন পেজের পালা",
    "why": "বাংলাদেশ ব্যাংক নেবে ১৫০ এডি, আবেদনের সময় বাড়ল → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-25T05:41:01Z",
+   "story": "7d705f73d5",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশ ব্যাংক নেবে ১৫০ এডি, আবেদনের সময় বাড়ল → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T05:31:31Z",
+   "t": "2026-12-25T05:42:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:33:21Z",
+   "t": "2026-12-25T05:42:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:33:37Z",
+   "t": "2026-12-25T05:42:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:33:52Z",
+   "t": "2026-12-25T05:43:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:34:08Z",
+   "t": "2026-12-25T05:43:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:34:24Z",
+   "t": "2026-12-25T05:43:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:34:40Z",
+   "t": "2026-12-25T05:43:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:34:56Z",
+   "t": "2026-12-25T05:44:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:35:11Z",
+   "t": "2026-12-25T05:44:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:35:27Z",
+   "t": "2026-12-25T05:44:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:35:43Z",
+   "t": "2026-12-25T05:44:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:35:59Z",
+   "t": "2026-12-25T05:45:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:36:14Z",
+   "t": "2026-12-25T05:45:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:36:30Z",
+   "t": "2026-12-25T05:45:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T05:36:46Z",
+   "t": "2026-12-25T05:46:01Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26971,7 +26971,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T05:40:59Z",
+ "main_next_at": "2026-12-25T05:51:01Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
