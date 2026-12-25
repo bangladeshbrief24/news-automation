@@ -7251,166 +7251,6 @@
   }
  },
  "stories": {
-  "269ee58b52": {
-   "id": "269ee58b52",
-   "event": "শিক্ষা ব্যবস্থার সংকট",
-   "region": "খুলনা বিভাগ",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/free-thinking/509612/",
-     "title": "কমছে শিক্ষার্থী বাড়ছে প্রতিষ্ঠান, শিক্ষাব্যবস্থার সংকট ভয়াবহ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T04:46:59Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "6fc531ee06": {
-   "id": "6fc531ee06",
-   "event": "সকালের খবর",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/nreykc3soh",
-     "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T04:46:59Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d12a6f78be": {
-   "id": "d12a6f78be",
-   "event": "সাইবার নিরাপত্তা বিনিয়োগ",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/analysis/b0vwduymau",
-     "title": "সাইবার নিরাপত্তার ব্যয়কে বিনিয়োগ ভাবতে হবে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/c0npqjch/mamun.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T04:46:59Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "18188511d9",
-   "event_link": "related"
-  },
-  "a998efe77c": {
-   "id": "a998efe77c",
-   "event": "বই পড়ার হ্রাস",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/onnoalo/translation/jaxhvr547p",
-     "title": "বই পড়া কমছে, চিন্তার গভীরতাও কি হারাচ্ছে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-22/t05jlx1w/WhatsApp-Image-2026-12-23-at-1.14.31-AM-1.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T04:46:59Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "89127c3e93": {
-   "id": "89127c3e93",
-   "event": "নিউজিল্যান্ডে হোয়াইটওয়াশড বাংলাদেশ",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3992541",
-     "title": "আরেকটি বাজে হার, নিউজিল্যান্ডের কাছে হোয়াইটওয়াশড বাংলাদেশ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T04:46:59Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "01a56731c7": {
-   "id": "01a56731c7",
-   "event": "লংকাবাংলা ফাইন্যান্সে চাকরির সুযোগ",
-   "region": "ঢাকা বিভাগ",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/লংকাবাংলা-ফাইন্যান্সে-চাকরির-সুযোগ-কর্মস্থল-ঢাকা",
-     "title": "লংকাবাংলা ফাইন্যান্সে চাকরির সুযোগ, কর্মস্থল ঢাকা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a1142933-82de-405d-9570-d666681fe327-dbIGMg.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T04:46:59Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "ab4547ad0a",
-   "event_link": "related"
-  },
   "48c0d5a3f4": {
    "id": "48c0d5a3f4",
    "event": "পেরুতে ভূমিধসে ২৩ জন নিহত",
@@ -17772,7 +17612,7 @@
     }
    ],
    "created": "2026-12-24T09:55:13Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17940,7 +17780,7 @@
     }
    ],
    "created": "2026-12-24T09:55:13Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18148,7 +17988,7 @@
     }
    ],
    "created": "2026-12-24T10:25:33Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22070,7 +21910,7 @@
     }
    ],
    "created": "2026-12-24T18:26:57Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23940,7 +23780,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T04:40:30Z",
+   "wave_at": "2026-12-25T04:50:32Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25059,36 +24899,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T00:52:56Z",
-   "story": "a05146db44",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের মধ্যে নয় এবং সূত্রের সঙ্গে সম্পূর্ণ মেলে না। এছাড়া খসড়ায় এমন কিছু তথ্য ও কথা যোগ করা হয়েছে যা মূল সূত্রে ছিল না, যেমন '২২ দিন ধরে', 'সরকার ও নিরাপত্তা বাহিনীর সঙ্গে সমন্বয় চায়' এবং ম্রো সম্প্রদায়ের নিরাপত্তা ও মানবাধিকার হুমকির মুখে থাকার বিষয়"
-  },
-  {
-   "t": "2026-12-25T00:53:58Z",
-   "story": "3bd38b134e",
-   "what": "মেইন পেজের পালা",
-   "why": "মহাকাশে নতুন মাইলফলকের পথে চীন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-25T00:54:03Z",
-   "story": "3bd38b134e",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামটি ৭-১১ শব্দের মধ্যে নয় এবং এতে ক্রিয়া বা শেষ-পদ নেই (যেমন নিহত, মৃত্যু, আটটি মিশন ঘোষণা ইত্যাদি)।"
-  },
-  {
-   "t": "2026-12-25T00:54:14Z",
-   "story": "3bd38b134e",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-25T00:54:47Z",
-   "story": "3bd38b134e",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_25.html"
-  },
   {
    "t": "2026-12-25T01:01:04Z",
    "story": "ea2bdfbe4e",
@@ -26558,67 +26368,97 @@
    "story": "c74e99ec64",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-25T04:47:22Z",
+   "story": "521dfb5247",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-25T04:48:41Z",
+   "story": "39bbfbc669",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-25T04:49:44Z",
+   "story": "6764df2089",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-25T04:50:32Z",
+   "story": "7d705f73d5",
+   "what": "মেইন পেজের পালা",
+   "why": "বাংলাদেশ ব্যাংক নেবে ১৫০ এডি, আবেদনের সময় বাড়ল → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-25T04:51:04Z",
+   "story": "745df2d49d",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T02:38:59Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T02:49:07Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T02:59:20Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T03:09:25Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T03:19:25Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T03:29:35Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T03:39:42Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T03:49:42Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T03:59:55Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T04:10:02Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T04:20:16Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T04:30:27Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T04:40:30Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T04:46:17Z",
+   "t": "2026-12-25T04:51:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T04:46:33Z",
+   "t": "2026-12-25T04:52:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:52:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:52:39Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:52:54Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:53:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:53:26Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:53:41Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:53:57Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:54:13Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:54:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:54:44Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:55:00Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:55:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T04:55:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27001,7 +26841,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T04:50:30Z",
+ "main_next_at": "2026-12-25T05:00:33Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
