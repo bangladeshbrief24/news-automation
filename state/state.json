@@ -6727,50 +6727,6 @@
   }
  },
  "stories": {
-  "28dadd2649": {
-   "id": "28dadd2649",
-   "event": "বাংলাদেশের পণ্যবাহী ট্রেন চলাচল বন্ধের অনুরোধ ভারতকে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/izdm3wy1vx",
-     "title": "চালু থাকা পণ্যবাহী ট্রেন চলাচলও বন্ধ করতে ভারতকে চিঠি বাংলাদেশের",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-04-09/9rhz3ub2/Flag.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3992771",
-     "title": "ভারতকে দর্শনা রুটে পণ্যবাহী ট্রেন স্থগিত রাখতে বাংলাদেশের অনুরোধ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507554",
-     "title": "৩১ ডিসেম্বর পর্যন্ত ভারত থেকে পণ্যবাহী ট্রেন চলাচল বন্ধের অনুরোধ ভারত থেকে দর্শনা-গেদে রুটে সব পণ্যবাহী ট্রেন চলাচল সাময়িক বন্ধ রাখার অনুরোধ জানিয়েছে বাংলাদেশ রেলওয়ে। অনিবার্য পরিস্থিতির কারণে অবিলম্বে...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T16:50:13Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3,
-   "event_ref": "62741ce460",
-   "event_link": "related"
-  },
   "8365f1d638": {
    "id": "8365f1d638",
    "event": "কাতার থেকে এসেছেন প্রার্থী হতে, মনোনয়নপত্র জমা দিতে যাওয়ার সময় অপহৃত",
@@ -22589,7 +22545,7 @@
    "event_ref": "cd8bab13e1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T16:42:04Z",
+   "wave_at": "2026-12-25T16:52:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23481,12 +23437,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T06:01:55Z",
-   "story": "ec566a10b5",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা ce7158d836, মিল 0.39): ‘বর্ষসেরা স্বৈরাচার’–এর তালিকা প্রকাশ, মোদিসহ আছে আরও যাঁদের নাম"
-  },
   {
    "t": "2026-12-25T06:01:55Z",
    "story": "ec566a10b5",
@@ -24980,67 +24930,73 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T16:52:14Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T16:39:12Z",
+   "t": "2026-12-25T16:49:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:39:27Z",
+   "t": "2026-12-25T16:50:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:39:43Z",
+   "t": "2026-12-25T16:50:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:39:59Z",
+   "t": "2026-12-25T16:50:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:40:14Z",
+   "t": "2026-12-25T16:50:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:40:30Z",
+   "t": "2026-12-25T16:51:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:40:45Z",
+   "t": "2026-12-25T16:51:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:41:01Z",
+   "t": "2026-12-25T16:51:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:41:17Z",
+   "t": "2026-12-25T16:51:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:41:32Z",
+   "t": "2026-12-25T16:52:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:41:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T16:42:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T16:42:04Z",
+   "t": "2026-12-25T16:52:14Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:42:19Z",
+   "t": "2026-12-25T16:52:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:42:35Z",
+   "t": "2026-12-25T16:52:45Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T16:53:01Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T16:53:17Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25423,7 +25379,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T16:52:04Z",
+ "main_next_at": "2026-12-25T17:02:14Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
