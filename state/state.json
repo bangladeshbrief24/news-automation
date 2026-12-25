@@ -7913,198 +7913,6 @@
   }
  },
  "stories": {
-  "c61604335d": {
-   "id": "c61604335d",
-   "event": "সাইবার হামলা ও প্রধানমন্ত্রীর খুলনা সফর",
-   "region": "খুলনা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509643/",
-     "title": "সাইবার হামলায় হারানো ১০ লাখ টাকা ফিরে পেলেন শফিকুল আলম",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T07:24:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "ce041735fc",
-   "event_link": "related"
-  },
-  "b197b3eb2e": {
-   "id": "b197b3eb2e",
-   "event": "গোপালগঞ্জ হেলিপ্যাড এলাকা বালু দিয়ে ভরে বিজিবি ক্যাম্প অবরুদ্ধ",
-   "region": "খুলনা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "pratidinkhulna",
-     "name": "প্রতিদিনের খুলনা",
-     "url": "https://pratidinkhulna.com/news/13788",
-     "title": "গোপালগঞ্জ হেলিপ্যাড এলাকা বালু দিয়ে ভরে দেওয়ায় বিজিবি ক্যাম্প অবরুদ্ধ হওয়ার উপক্রম",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T07:24:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "647523719f": {
-   "id": "647523719f",
-   "event": "আফনান খলিফার ক্যাশিয়ার থেকে মিলিয়নিয়ার হওয়া, গোয়েন্দা অভিযান, এল নিনো প্রভাব, কিশোর হত্যা ও সরকারি সহায়তা বৃদ্ধি",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/b6wt0x1vcy",
-     "title": "১৮-তে কফি শপের ক্যাশিয়ার, ২৩-এ মিলিয়নিয়ার; তবু যা হারালেন আফনান খলিফা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/qq4safsy/Afnan-Khalifa-4.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T07:24:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "04755bd4b4": {
-   "id": "04755bd4b4",
-   "event": "ঢাকায় ই-রিকশার ভাড়া নিয়ন্ত্রণ, বড়দিনের গোশালা গুরুত্ব ও ইরান-যুক্তরাষ্ট্র বৈঠক",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": true,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3992601",
-     "title": "ঢাকায় ই-রিকশার ভাড়া বেঁধে দিলো সরকার, উঠলেই ২০ টাকা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T07:24:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "85a026209c": {
-   "id": "85a026209c",
-   "event": "শরীয়তপুর ঢাকা মহাসড়কের জাজিরা অংশে বালু ফেলে সড়ক অবরোধ",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/507394",
-     "title": "জাজিরায় ফের মহাসড়ক অবরোধ, এবার ফেলা হলো বালু শরীয়তপুর ঢাকা মহাসড়কের জাজিরা অংশে ফের অবরোধ সৃষ্টি করেছেন কার্যক্রম নিষিদ্ধ ঘোষিত দল আওয়ামী লীগের নেতাকর্মীরা। এবার সড়কের ওপর ট্রাকে...",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/zazira-20261223125610.jpg?cid=507394",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T07:24:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "24d0ae2917",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "draft": {
-    "headline": "শরীয়তপুর জাজিরায় বালু ফেলে মহাসড়ক অবরোধ করে",
-    "highlights": [
-     "শরীয়তপুর",
-     "অবরোধ করে"
-    ],
-    "paragraphs": [
-     "২৩ ডিসেম্বর ২০২৬ বুধবার সকাল থেকে শারীয়তপুর জাজিরা, ইউনিয়নের মাদ্রাসা গেট এলাকায়, আওয়ামী লীগ নেতাকর্মীরা ট্রাকে বালু ফেলে মহাসড়ক অবরোধ করে, ফলে যান চলাচল ব্যাহত হয়।",
-     "অবরোধকারীরা ভিডিওতে দাবি করেন, ‘জাজিরা, টেকেরহাট, গোপালগঞ্জসহ সারা দেশে আমাদের আওয়ামী লীগ ভাইদের এই তারেক জিয়ার বি.জি. সরকার যেভাবে নির্মমভাবে গুলি করে হত্যা করেছে, তার প্রতিবাদে সারা বাংলাদেশে লকডাউন। কোনো গাড়ি চলবে না।’",
-     "ভিডিওতে শোনা যায়, তারা দেশব্যাপী আওয়ামী লীগ সদস্যের হত্যার প্রতিবাদে সড়ক বন্ধের মাধ্যমে সরকারের নীতি পরিবর্তনের দাবি জানাচ্ছেন।",
-     "বালু ছিটিয়ে দেওয়ার ফলে সড়কের উপর শারীরিক বাধা সৃষ্টি হয়, যা ট্রাক, গাড়ি ও বাসসহ সব ধরণের যানবাহনের চলাচলকে অপ্রতিবন্ধক করে তুলেছে।",
-     "এর আগের দিন, ২২ ডিসেম্বর মঙ্গলবার সকাল থেকে একই ইউনিয়নের আনন্দবাজার এলাকায় গাছের গুঁড়ি ফেলা ও টায়ার জ্বালিয়ে মহাসড়ক অবরোধ করা হয়, ফলে ঢাকা ও শারীয়তপুরের মধ্যে সরাসরি যোগাযোগ বন্ধ হয়ে যায়।",
-     "মঙ্গলবারের অবরোধের পর গাড়িগুলো বিকল্প রুট হিসেবে কাজিরহাট রূপবাবুর হাট সড়ক ব্যবহার করে চলাচল করে, যদিও এই রুটটি দীর্ঘ ও ব্যস্ত ছিল।",
-     "জাজিরা থানা পুলিশের ওসি মহিউল ইসলাম জানান, অবরোধের খবর পেয়ে যৌথ বাহিনীর সদস্যদের নিয়ে ঘটনাস্থলে রওনা হয়েছেন এবং অবরোধমুক্তি নিশ্চিত করার জন্য পদক্ষেপ নিচ্ছেন।",
-     "এ পর্যন্ত কোনো আঘাতের খবর পাওয়া যায়নি; পুলিশ ও নিরাপত্তা বাহিনীর দল বালু সরিয়ে সড়ক পুনরায় চালু করার কাজ চালিয়ে যাচ্ছে।"
-    ],
-    "topic_labels": [
-     "বাংলাদেশ",
-     "রাজনীতি"
-    ],
-    "hashtags": [
-     "#শরীয়তপুর",
-     "#মহাসড়কঅবরোধ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-23T14:31:18Z",
-   "review_msg": 2409,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে তারিখ নেই; শিরোনামে কী ঘটেছে তা স্পষ্ট নয়; শিরোনামে অবরোধকারীর পরিচয় নেই; শিরোনামে অবরোধের কারণ নেই; শিরোনামে ফলাফল নেই",
-   "reminded": true
-  },
-  "0594bb289e": {
-   "id": "0594bb289e",
-   "event": "শেখ হাসিনার ডিসেম্বরে দেশে ফেরার প্রশ্ন ও জেনারেটর চালিয়ে ঘুমে মৃত্যু",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/শেখ-হাসিনা-কি-শেষ-পর্যন্ত-ডিসেম্বরে-বাংলাদেশে-ফিরতে-পারবেন",
-     "title": "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5ac00adf-497c-4816-9ce5-75923728a1d7-grLtie.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T07:24:17Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "4e53b940b9": {
    "id": "4e53b940b9",
    "event": "ডুমুরিয়ার ১২ ইউনিয়নে বিএনপির চেয়ারম্যান প্রার্থী ঘোষণা",
@@ -19763,7 +19571,7 @@
     }
    ],
    "created": "2026-12-24T15:26:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19789,7 +19597,7 @@
     }
    ],
    "created": "2026-12-24T15:26:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19853,7 +19661,7 @@
     }
    ],
    "created": "2026-12-24T15:26:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19879,7 +19687,7 @@
     }
    ],
    "created": "2026-12-24T15:26:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19907,7 +19715,7 @@
     }
    ],
    "created": "2026-12-24T15:26:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19933,7 +19741,7 @@
     }
    ],
    "created": "2026-12-24T15:26:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20026,7 +19834,7 @@
     }
    ],
    "created": "2026-12-24T15:26:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20054,7 +19862,7 @@
     }
    ],
    "created": "2026-12-24T15:26:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24593,7 +24401,7 @@
    "event_ref": "22f2f2b02e",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T07:13:40Z",
+   "wave_at": "2026-12-25T07:23:41Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25243,12 +25051,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T01:11:11Z",
-   "story": "99aa05ab37",
-   "what": "মেইন পেজের পালা",
-   "why": "চট্টগ্রামে সড়ক পার হতে গিয়ে ট্রাকচাপায় তরুণীর মৃত্যু → মেইন: any | আঞ্চলিক সারি: chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-25T01:11:16Z",
    "story": "99aa05ab37",
@@ -26742,67 +26544,73 @@
    "story": "04a5e44536",
    "what": "মেইন পেজের পালা",
    "why": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T07:23:41Z",
+   "story": "04a5e44536",
+   "what": "মেইন পেজের পালা",
+   "why": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T07:13:56Z",
+   "t": "2026-12-25T07:23:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:14:12Z",
+   "t": "2026-12-25T07:23:42Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T07:23:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:14:28Z",
+   "t": "2026-12-25T07:24:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:14:43Z",
+   "t": "2026-12-25T07:24:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:14:59Z",
+   "t": "2026-12-25T07:24:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:15:15Z",
+   "t": "2026-12-25T07:25:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:15:31Z",
+   "t": "2026-12-25T07:25:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:15:46Z",
+   "t": "2026-12-25T07:25:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:16:02Z",
+   "t": "2026-12-25T07:25:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:16:18Z",
+   "t": "2026-12-25T07:26:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:16:34Z",
+   "t": "2026-12-25T07:26:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:16:50Z",
+   "t": "2026-12-25T07:26:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:17:05Z",
+   "t": "2026-12-25T07:26:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T07:17:21Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T07:17:37Z",
+   "t": "2026-12-25T07:27:07Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27184,7 +26992,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T07:23:40Z",
+ "main_next_at": "2026-12-25T07:33:42Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
