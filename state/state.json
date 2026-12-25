@@ -3802,7 +3802,22 @@
   "https://timestodaybd.com/details/মসজিদে-মোনাজাত-নিয়ে-সংঘর্ষ-বিএনপি-নেতা-নিহত": "2026-12-25T09:34:24Z",
   "https://timestodaybd.com/details/সৌদি-প্রবাসীদের-২০২৭-সালের-হজ-নিবন্ধন-শুরু-আবেদন-যেভাবে": "2026-12-25T09:34:24Z",
   "https://timestodaybd.com/details/হাসিনার-ফেরা-নিয়ে-পশ্চিমবঙ্গ-সীমান্তে-অতিরিক্ত-বিএসএফ-মোতায়েন": "2026-12-25T09:34:24Z",
-  "https://timestodaybd.com/details/বিএনপি-নেতাকর্মীদের-হাতে-আটক-ছাত্রলীগ-যুবলীগের-দুই-নেতা": "2026-12-25T09:34:24Z"
+  "https://timestodaybd.com/details/বিএনপি-নেতাকর্মীদের-হাতে-আটক-ছাত্রলীগ-যুবলীগের-দুই-নেতা": "2026-12-25T09:34:24Z",
+  "https://khulnagazette.com/khulnanchal/509954/": "2026-12-25T10:04:26Z",
+  "https://khulnagazette.com/khulnanchal/509953/": "2026-12-25T10:04:26Z",
+  "https://khulnagazette.com/khulnanchal/509952/": "2026-12-25T10:04:26Z",
+  "https://www.prothomalo.com/bangladesh/mdyracyjrj": "2026-12-25T10:04:27Z",
+  "https://www.prothomalo.com/sports/cricket/oh0te8t1k7": "2026-12-25T10:04:27Z",
+  "https://www.prothomalo.com/sports/football/99njm6vd2z": "2026-12-25T10:04:27Z",
+  "https://bangla.thedailystar.net/environment/pollution/air-pollution/news-3993201": "2026-12-25T10:04:30Z",
+  "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993196": "2026-12-25T10:04:30Z",
+  "https://www.dhakapost.com/sports/507909": "2026-12-25T10:04:35Z",
+  "https://timestodaybd.com/details/সৌদির-রাজধানী-রিয়াদে-ড্রোন-হামলা": "2026-12-25T10:04:36Z",
+  "https://timestodaybd.com/details/যুক্তরাষ্ট্রে-মেসির-রাজত্ব-মুগ্ধ-হয়ে-যা-বললেন-সাবেক-ইংলিশ-তারকা": "2026-12-25T10:04:36Z",
+  "https://timestodaybd.com/details/মাহির-আরও-৭-দিনের-রিমান্ড-চায়-পুলিশ-শুনানি-বিকেলে": "2026-12-25T10:04:36Z",
+  "https://timestodaybd.com/details/শাহরুখের-সিনেমায়-অ্যাকশন-দৃশ্যে-আসামের-মেয়ে-নবনীতা": "2026-12-25T10:04:36Z",
+  "https://timestodaybd.com/details/ঢাবি-এলাকায়-জিন্নাহর-জন্মবার্ষিকী-পালন-আয়োজক-ও-সমালোচকদের-পাল্টাপাল্টি-যুক্তি": "2026-12-25T10:04:36Z",
+  "https://www.npbnews.com/political-news/jamaat-e-islami/67465": "2026-12-25T10:04:38Z"
  },
  "candidates": {
   "2ce6372aa8": {
@@ -23686,7 +23701,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T09:58:33Z",
+   "wave_at": "2026-12-25T10:08:47Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23991,7 +24006,8 @@
    "planned_pages": [],
    "held_at": "2026-12-25T08:04:13Z",
    "review_msg": 2627,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "047a24d086": {
    "id": "047a24d086",
@@ -24749,6 +24765,32 @@
    "n_sources": 1,
    "event_ref": "e2bf9f59bc",
    "event_link": "related"
+  },
+  "60c16d5fa2": {
+   "id": "60c16d5fa2",
+   "event": "Winsharin eksklusiivinen pelitarjonta: testasin itse",
+   "region": "খুলনা বিভাগ",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khulnanchal/509954/",
+     "title": "Winsharin eksklusiivinen pelitarjonta: testasin itse",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T10:04:41Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -24867,8 +24909,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-25",
-   "req": 17,
-   "tok": 80597,
+   "req": 18,
+   "tok": 84331,
    "cool_until": null
   },
   "groq-qwen": {
@@ -24926,7 +24968,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-25T09:34:11Z",
+ "last_scan": "2026-12-25T10:04:25Z",
  "last_global_post": "2026-12-25T02:43:37Z",
  "pending_msgs": {
   "151": {
@@ -25020,18 +25062,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T01:52:37Z",
-   "story": "7c022de6a9",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html"
-  },
-  {
-   "t": "2026-12-25T01:55:52Z",
-   "story": "edc5720a6f",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-25T01:56:04Z",
    "story": "edc5720a6f",
@@ -26519,68 +26549,80 @@
    "story": "88e636e4d4",
    "what": "মেইন পেজের পালা",
    "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T10:04:41Z",
+   "story": "60c16d5fa2",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-25T10:08:47Z",
+   "story": "88e636e4d4",
+   "what": "মেইন পেজের পালা",
+   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T09:55:02Z",
+   "t": "2026-12-25T10:05:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:55:18Z",
+   "t": "2026-12-25T10:06:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:55:34Z",
+   "t": "2026-12-25T10:06:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:55:50Z",
+   "t": "2026-12-25T10:06:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:56:07Z",
+   "t": "2026-12-25T10:06:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:56:23Z",
+   "t": "2026-12-25T10:07:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:56:39Z",
+   "t": "2026-12-25T10:07:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:56:55Z",
+   "t": "2026-12-25T10:07:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:57:12Z",
+   "t": "2026-12-25T10:07:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:57:28Z",
+   "t": "2026-12-25T10:08:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:57:45Z",
+   "t": "2026-12-25T10:08:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:58:01Z",
+   "t": "2026-12-25T10:08:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T09:58:17Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T09:58:33Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T09:58:35Z",
+   "t": "2026-12-25T10:08:48Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T10:09:04Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T10:09:21Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -26962,7 +27004,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T10:08:35Z",
+ "main_next_at": "2026-12-25T10:18:48Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
