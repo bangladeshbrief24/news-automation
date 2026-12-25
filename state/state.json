@@ -20033,7 +20033,7 @@
     }
    ],
    "created": "2026-12-24T17:26:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20059,7 +20059,7 @@
     }
    ],
    "created": "2026-12-24T17:26:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20087,7 +20087,7 @@
     }
    ],
    "created": "2026-12-24T17:26:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20115,7 +20115,7 @@
     }
    ],
    "created": "2026-12-24T17:26:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20167,7 +20167,7 @@
     }
    ],
    "created": "2026-12-24T17:26:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20195,7 +20195,7 @@
     }
    ],
    "created": "2026-12-24T17:26:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20286,7 +20286,7 @@
     }
    ],
    "created": "2026-12-24T17:26:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24004,7 +24004,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T09:17:55Z",
+   "wave_at": "2026-12-25T09:28:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25091,12 +25091,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T01:47:15Z",
-   "story": "521dfb5247",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: সংবেদনশীল নীতি: রাজনৈতিক সংঘর্ষ বা বিরোধ সংক্রান্ত খবর স্বয়ংক্রিয়ভাবে ছাপা যাবে না (sensitive=true নিয়ম অনুযায়ী)।; শিরোনামের ত্রুটি: সূত্র অনুযায়ী ঘটনাটি ইউনিয়ন পরিষদ নির্বাচনের, অথচ খসড়ার শিরোনামে 'জাতীয় নির্বাচনে' লেখা হয়েছে যা ভুল।"
-  },
   {
    "t": "2026-12-25T01:47:17Z",
    "story": "3bd38b134e",
@@ -26590,13 +26584,15 @@
    "story": "88e636e4d4",
    "what": "মেইন পেজের পালা",
    "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T09:28:07Z",
+   "story": "88e636e4d4",
+   "what": "মেইন পেজের পালা",
+   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-25T08:18:11Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-25T08:18:26Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26651,6 +26647,10 @@
   },
   {
    "t": "2026-12-25T09:17:55Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T09:28:10Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27033,7 +27033,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T09:27:55Z",
+ "main_next_at": "2026-12-25T09:38:10Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
