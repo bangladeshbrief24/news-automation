@@ -3042,7 +3042,12 @@
   "https://www.npbnews.com/sports-news/fifa-worldcup-2026": "2026-12-25T17:06:04Z",
   "https://www.npbnews.com/opinion/66703": "2026-12-25T17:06:04Z",
   "https://www.npbnews.com/opinion/66702": "2026-12-25T17:06:04Z",
-  "https://www.npbnews.com/opinion/66512": "2026-12-25T17:06:04Z"
+  "https://www.npbnews.com/opinion/66512": "2026-12-25T17:06:04Z",
+  "https://www.prothomalo.com/bangladesh/district/dtjfrohnim": "2026-12-25T17:36:06Z",
+  "https://www.prothomalo.com/opinion/column/6qin8ac66r": "2026-12-25T17:36:06Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3993341": "2026-12-25T17:36:08Z",
+  "https://timestodaybd.com/details/উড্ডয়নের-পর-ইঞ্জিনে-ত্রুটি-৪-ঘণ্টা-ধরে-ঢাকার-আকাশে-ঘুরছে-বিমান": "2026-12-25T17:36:13Z",
+  "https://timestodaybd.com/details/৬-ঘণ্টা-পর-উত্তরবঙ্গের-সাথে-সারা-দেশের-রেল-যোগাযোগ-সচল": "2026-12-25T17:36:13Z"
  },
  "candidates": {
   "c0148d7a3d": {
@@ -22181,7 +22186,7 @@
    "event_ref": "cd8bab13e1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T17:33:05Z",
+   "wave_at": "2026-12-25T17:43:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22986,6 +22991,86 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "3cb23210d6": {
+   "id": "3cb23210d6",
+   "event": "বোমা বানানোর সময় বিস্ফোরণে নিষিদ্ধ ছাত্রলীগের কর্মী নিহত",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/dtjfrohnim",
+     "title": "বোমা বানানোর সময় বিস্ফোরণে আহত নিষিদ্ধ ছাত্রলীগের কর্মী নিহত",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/p89yfchn/madaripurdh06992026122516bdafd5-5f88-4015-a8b4-aac3d92196f9.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T17:36:19Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "337c7d51e1": {
+   "id": "337c7d51e1",
+   "event": "জি২০-এর জন্য অপেক্ষা করার সময় বিশ্বের নেই",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 3,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/opinion/column/6qin8ac66r",
+     "title": "জি২০-এর জন্য অপেক্ষা করার সময় বিশ্বের নেই",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/i10hkqt4/g-20leaderreuters.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T17:36:19Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "0d65dfe5f7": {
+   "id": "0d65dfe5f7",
+   "event": "উড্ডয়নের পর ইঞ্জিনে ত্রুটি, ৪ ঘণ্টা ধরে ঢাকার আকাশে ঘুরছে বিমান",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/উড্ডয়নের-পর-ইঞ্জিনে-ত্রুটি-৪-ঘণ্টা-ধরে-ঢাকার-আকাশে-ঘুরছে-বিমান",
+     "title": "উড্ডয়নের পর ইঞ্জিনে ত্রুটি, ৪ ঘণ্টা ধরে ঢাকার আকাশে ঘুরছে বিমান",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/9b3cb910-79fa-41f9-9642-4884fc99ad03-OMoWjl.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T17:36:19Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "bd1d28bf09",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -23104,8 +23189,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-25",
-   "req": 32,
-   "tok": 150009,
+   "req": 33,
+   "tok": 153872,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23163,7 +23248,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-25T17:05:53Z",
+ "last_scan": "2026-12-25T17:36:03Z",
  "last_global_post": "2026-12-25T02:43:37Z",
  "pending_msgs": {
   "151": {
@@ -23257,36 +23342,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T06:01:55Z",
-   "story": "057f096e66",
-   "what": "needs_review",
-   "why": "পুলিশ পরিচয়ে তরুণীকে তুলে নিয়ে ধর্ষণ, লোমহর্ষক বর্ণনা দিলেন আসামি | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-25T06:01:56Z",
-   "story": "d378206f39",
-   "what": "queued",
-   "why": "চীনের সঙ্গে যুদ্ধবিমান চুক্তিতে সার্বভৌমত্ব রক্ষার তাৎপর্য রয়েছে: রিজভী | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-25T06:11:35Z",
-   "story": "04a5e44536",
-   "what": "মেইন পেজের পালা",
-   "why": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-25T06:21:44Z",
-   "story": "04a5e44536",
-   "what": "মেইন পেজের পালা",
-   "why": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-25T06:33:22Z",
-   "story": "04a5e44536",
-   "what": "মেইন পেজের পালা",
-   "why": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-25T06:43:29Z",
    "story": "04a5e44536",
@@ -24756,68 +24811,98 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T17:36:19Z",
+   "story": "3cb23210d6",
+   "what": "queued",
+   "why": "বোমা বানানোর সময় বিস্ফোরণে নিষিদ্ধ ছাত্রলীগের কর্মী নিহত | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-25T17:36:19Z",
+   "story": "337c7d51e1",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): জি২০-এর জন্য অপেক্ষা করার সময় বিশ্বের নেই"
+  },
+  {
+   "t": "2026-12-25T17:36:19Z",
+   "story": "0d65dfe5f7",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা bd1d28bf09, মিল 0.57): উড্ডয়নের পর ইঞ্জিনে ত্রুটি, ৪ ঘণ্টা ধরে ঢাকার আকাশে ঘুরছে বিমান"
+  },
+  {
+   "t": "2026-12-25T17:36:19Z",
+   "story": "0d65dfe5f7",
+   "what": "queued",
+   "why": "উড্ডয়নের পর ইঞ্জিনে ত্রুটি, ৪ ঘণ্টা ধরে ঢাকার আকাশে ঘুরছে বিমান | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-25T17:43:07Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T17:29:42Z",
+   "t": "2026-12-25T17:40:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:29:58Z",
+   "t": "2026-12-25T17:40:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:30:14Z",
+   "t": "2026-12-25T17:41:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:30:29Z",
+   "t": "2026-12-25T17:41:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:30:45Z",
+   "t": "2026-12-25T17:41:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:31:00Z",
+   "t": "2026-12-25T17:41:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:31:16Z",
+   "t": "2026-12-25T17:42:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:31:32Z",
+   "t": "2026-12-25T17:42:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:31:47Z",
+   "t": "2026-12-25T17:42:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:32:03Z",
+   "t": "2026-12-25T17:42:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:32:18Z",
+   "t": "2026-12-25T17:43:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:32:34Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T17:32:50Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T17:33:05Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T17:33:05Z",
+   "t": "2026-12-25T17:43:07Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T17:43:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T17:43:39Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T17:43:55Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25199,7 +25284,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T17:43:05Z",
+ "main_next_at": "2026-12-25T17:53:07Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
@@ -29807,7 +29892,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-24T03:26:10Z",
    "urls": [
-    "https://timestodaybd.com/details/ভারত-শ্রীলঙ্কা-ম্যাচ-ঘিরে-কঠোর-নিরাপত্তা-মোতায়েন-১০০-প্লাটুন-পুলিশ"
+    "https://timestodaybd.com/details/ভারত-শ্রীলঙ্কা-ম্যাচ-ঘিরে-কঠোর-নিরাপত্তা-মোতায়েন-১০০-প্লাটুন-পুলিশ",
+    "https://bangla.thedailystar.net/news/bangladesh/news-3993341"
    ],
    "updates": [],
    "status": "seen"
@@ -33410,7 +33496,8 @@
    "created": "2026-12-25T02:31:23Z",
    "urls": [
     "https://timestodaybd.com/details/উত্তরবঙ্গের-সাথে-সারাদেশের-রেল-যোগাযোগ-স্বাভাবিক",
-    "https://khulnagazette.com/bangladesh/509875/"
+    "https://khulnagazette.com/bangladesh/509875/",
+    "https://timestodaybd.com/details/৬-ঘণ্টা-পর-উত্তরবঙ্গের-সাথে-সারা-দেশের-রেল-যোগাযোগ-সচল"
    ],
    "updates": [],
    "status": "seen"
@@ -35805,6 +35892,44 @@
    "created": "2026-12-25T17:08:17Z",
    "urls": [
     "https://timestodaybd.com/details/রাজধানীতে-স্বর্ণের-কারখানায়-দুর্ধর্ষ-ডাকাতি-লুট-৫০০-ভরি-স্বর্ণ"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "3cb23210d6": {
+   "tokens": [
+    "কর",
+    "রণ",
+    "রল",
+    "সময়",
+    "হত"
+   ],
+   "headline": "বোমা বানানোর সময় বিস্ফোরণে নিষিদ্ধ ছাত্রলীগের কর্মী নিহত",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-25T17:36:19Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/dtjfrohnim"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "0d65dfe5f7": {
+   "tokens": [
+    "আক",
+    "ইঞ",
+    "উড",
+    "ঘণ",
+    "ডয়ন",
+    "ধর",
+    "রছ"
+   ],
+   "headline": "উড্ডয়নের পর ইঞ্জিনে ত্রুটি, ৪ ঘণ্টা ধরে ঢাকার আকাশে ঘুরছে বিমান",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-25T17:36:19Z",
+   "urls": [
+    "https://timestodaybd.com/details/উড্ডয়নের-পর-ইঞ্জিনে-ত্রুটি-৪-ঘণ্টা-ধরে-ঢাকার-আকাশে-ঘুরছে-বিমান"
    ],
    "updates": [],
    "status": "seen"
