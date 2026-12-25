@@ -7888,60 +7888,6 @@
   }
  },
  "stories": {
-  "f97f8bddaf": {
-   "id": "f97f8bddaf",
-   "event": "বিএনপি সমর্থিত প্রার্থীর ঘোষণার পর বিভক্তি ও ‘বিদ্রোহী’ প্রার্থীর দাবি",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ভোলায়-বিএনপি-সমর্থিত-প্রার্থী-ঘোষণার-পর-বিভক্তি-৯-ইউনিয়নে-‘বিদ্রোহী’-প্রার্থী",
-     "title": "ভোলায় বিএনপি সমর্থিত প্রার্থী ঘোষণার পর বিভক্তি, ৯ ইউনিয়নে ‘বিদ্রোহী’ প্রার্থী",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4be9ed75-36c5-4151-83b9-4d36331ba383-a6yhfz.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T12:19:23Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "df896ee106",
-   "event_link": "related"
-  },
-  "b2a2ede074": {
-   "id": "b2a2ede074",
-   "event": "শেখ হাসিনার দেশে ফেরার ঘোষণা ও সংশ্লিষ্ট রাজনৈতিক মন্তব্য",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/হাতকড়া-পরেই-শেখ-হাসিনাকে-দেশে-ফিরতে-হবে-গোলাম-পরওয়ার",
-     "title": "হাতকড়া পরেই শেখ হাসিনাকে দেশে ফিরতে হবে: গোলাম পরওয়ার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/85771018-158e-46aa-9911-a07c7a38e518-jamTMW.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T12:19:23Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "bb17cbe18b": {
    "id": "bb17cbe18b",
    "event": "বাংলাদেশ ব্যাংক ৯% সুদহার নির্ধারণ",
@@ -23342,7 +23288,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T12:00:42Z",
+   "wave_at": "2026-12-25T12:10:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24789,12 +24735,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T02:18:35Z",
-   "story": "f4a831c8d5",
-   "what": "মেইন পেজের পালা",
-   "why": "গ্রাহককেন্দ্রিক ব্যবসায়িক উদ্যোগ ও স্থানীয় বিনিয়োগে জোর দিতে হবে → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-25T02:23:18Z",
    "story": "7c022de6a9",
@@ -26288,67 +26228,73 @@
    "story": "80453f47bd",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা d9496f0391, মিল 1.00): আবাসিক হোটেলে যুবদল নেতার লাশ উদ্ধার"
+  },
+  {
+   "t": "2026-12-25T12:10:58Z",
+   "story": "88e636e4d4",
+   "what": "মেইন পেজের পালা",
+   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T12:06:47Z",
+   "t": "2026-12-25T12:17:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:07:03Z",
+   "t": "2026-12-25T12:17:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:07:19Z",
+   "t": "2026-12-25T12:17:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:07:36Z",
+   "t": "2026-12-25T12:17:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:07:52Z",
+   "t": "2026-12-25T12:18:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:08:08Z",
+   "t": "2026-12-25T12:18:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:08:25Z",
+   "t": "2026-12-25T12:18:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:08:41Z",
+   "t": "2026-12-25T12:19:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:08:58Z",
+   "t": "2026-12-25T12:19:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:09:19Z",
+   "t": "2026-12-25T12:19:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:09:35Z",
+   "t": "2026-12-25T12:19:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:09:51Z",
+   "t": "2026-12-25T12:20:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:10:07Z",
+   "t": "2026-12-25T12:20:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:10:24Z",
+   "t": "2026-12-25T12:20:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T12:10:40Z",
+   "t": "2026-12-25T12:20:57Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26731,7 +26677,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T12:10:46Z",
+ "main_next_at": "2026-12-25T12:21:00Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
