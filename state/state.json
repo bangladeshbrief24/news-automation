@@ -20469,7 +20469,7 @@
     }
    ],
    "created": "2026-12-24T19:27:24Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22710,7 +22710,7 @@
     }
    ],
    "created": "2026-12-25T04:31:35Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23305,7 +23305,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T11:20:11Z",
+   "wave_at": "2026-12-25T11:30:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24726,18 +24726,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T02:06:17Z",
-   "story": "b2ea186915",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে সংখ্যা নেই; শিরোনামের শেষ-পদ অনুমোদিত নয়; শিরোনাম অসম্পূর্ণ"
-  },
-  {
-   "t": "2026-12-25T02:06:57Z",
-   "story": "b2ea186915",
-   "what": "ছবি-যাচাই",
-   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
-  },
   {
    "t": "2026-12-25T02:06:57Z",
    "story": "b2ea186915",
@@ -26225,67 +26213,79 @@
    "story": "88e636e4d4",
    "what": "মেইন পেজের পালা",
    "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T11:26:15Z",
+   "story": "750a5fc0b9",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-25T11:30:27Z",
+   "story": "88e636e4d4",
+   "what": "মেইন পেজের পালা",
+   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T11:16:36Z",
+   "t": "2026-12-25T11:26:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:16:52Z",
+   "t": "2026-12-25T11:27:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:17:09Z",
+   "t": "2026-12-25T11:27:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:17:25Z",
+   "t": "2026-12-25T11:27:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:17:42Z",
+   "t": "2026-12-25T11:27:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:17:58Z",
+   "t": "2026-12-25T11:28:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:18:15Z",
+   "t": "2026-12-25T11:28:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:18:32Z",
+   "t": "2026-12-25T11:28:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:18:48Z",
+   "t": "2026-12-25T11:29:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:19:05Z",
+   "t": "2026-12-25T11:29:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:19:21Z",
+   "t": "2026-12-25T11:29:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:19:38Z",
+   "t": "2026-12-25T11:29:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:19:54Z",
+   "t": "2026-12-25T11:30:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:20:11Z",
+   "t": "2026-12-25T11:30:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:20:11Z",
+   "t": "2026-12-25T11:30:27Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26668,7 +26668,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T11:30:12Z",
+ "main_next_at": "2026-12-25T11:40:27Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
