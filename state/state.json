@@ -3552,7 +3552,9 @@
   "https://www.haal.fashion/lifestyle/well-being/5e6jv4a96i": "2026-12-25T01:31:00Z",
   "https://www.prothomalo.com/entertainment/j81fftbv19": "2026-12-25T01:31:00Z",
   "https://timestodaybd.com/details/শনিবার-মিরপুরে-চিরনিদ্রায়-শায়িত-হবেন-আ-স-ম-আবদুর-রব": "2026-12-25T01:31:09Z",
-  "https://timestodaybd.com/details/খ্রিস্টান-ধর্মাবলম্বীদের-সবচেয়ে-বড়-ধর্মীয়-উৎসব-‘শুভ-বড়দিন’-আজ": "2026-12-25T01:31:09Z"
+  "https://timestodaybd.com/details/খ্রিস্টান-ধর্মাবলম্বীদের-সবচেয়ে-বড়-ধর্মীয়-উৎসব-‘শুভ-বড়দিন’-আজ": "2026-12-25T01:31:09Z",
+  "https://www.dhakapost.com/national/507858": "2026-12-25T02:01:14Z",
+  "https://timestodaybd.com/details/‘যুদ্ধ-ও-গণহত্যার’-বিরুদ্ধে-ভোট-দেওয়ায়-মার্কিন-নাগরিকদের-ধন্যবাদ-জানাল-ইরান": "2026-12-25T02:01:15Z"
  },
  "candidates": {
   "509dac8bfa": {
@@ -21523,7 +21525,7 @@
     }
    ],
    "created": "2026-12-24T15:56:39Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "business"
@@ -23393,7 +23395,8 @@
    "created": "2026-12-24T19:27:24Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html",
    "n_sources": 1,
@@ -23442,7 +23445,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798163534/bb24/card-1798163534.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154084759085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154084759085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133622946692424"
    },
    "ig": {
     "main": "ok"
@@ -24494,6 +24498,58 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "f00bd7dce9": {
+   "id": "f00bd7dce9",
+   "event": "খ্রিষ্ট ধর্মাবলম্বীদের সর্ববৃহৎ ধর্মীয় উৎসব শুভ বড়দিন উদযাপিত হয়েছে",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 5,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/507858",
+     "title": "শুভ বড়দিন আজ খ্রিষ্ট ধর্মাবলম্বীদের সর্ববৃহৎ ধর্মীয় উৎসব ‘শুভ বড়দিন’ আজ। এ ধর্মের প্রবর্তক যিশুখ্রিষ্ট ২৫ ডিসেম্বর বেথলেহেমে জন্মগ্রহণ করেন। খ্রিষ্ট ধর্মাবলম্বীরা দিনটিকে...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T02:01:19Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "19a8bc6711": {
+   "id": "19a8bc6711",
+   "event": "যুদ্ধ ও গণহত্যার বিরুদ্ধে ভোট দেওয়ায় মার্কিন নাগরিকদের ধন্যবাদ জানিয়েছে ইরান",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/‘যুদ্ধ-ও-গণহত্যার’-বিরুদ্ধে-ভোট-দেওয়ায়-মার্কিন-নাগরিকদের-ধন্যবাদ-জানাল-ইরান",
+     "title": "‘যুদ্ধ ও গণহত্যার’ বিরুদ্ধে ভোট দেওয়ায় মার্কিন নাগরিকদের ধন্যবাদ জানাল ইরান",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/7fb382c3-b664-4507-b7bf-c42b3ce1a599-xtU0B6.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T02:01:19Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -24626,7 +24682,7 @@
    "day": "2026-12-25",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-25T02:00:48Z"
+   "cool_until": "2026-12-25T02:06:52Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24636,8 +24692,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-25",
-   "req": 99,
-   "tok": 235873,
+   "req": 100,
+   "tok": 238338,
    "cool_until": "2026-12-25T01:16:24Z"
   },
   "cloudflare-gptoss-120b": {
@@ -24660,8 +24716,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-25",
-   "req": 13,
-   "tok": 17628,
+   "req": 14,
+   "tok": 18983,
    "cool_until": null
   },
   "cohere-command": {
@@ -24671,8 +24727,8 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-25T01:30:57Z",
- "last_global_post": "2026-12-25T01:56:05Z",
+ "last_scan": "2026-12-25T02:01:02Z",
+ "last_global_post": "2026-12-25T02:02:05Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24765,30 +24821,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-24T18:26:57Z",
-   "story": "b2ea186915",
-   "what": "queued",
-   "why": "১৪ ব্যাংকে পর্যবেক্ষক বদল, মধুমতি ব্যাংকে নতুন নিয়োগ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-24T18:26:57Z",
-   "story": "48cccf95dd",
-   "what": "queued",
-   "why": "জাকের আলীর ব্যাটে ঘুরে দাঁড়িয়ে জয় সিটিজেনসের | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-24T18:26:57Z",
-   "story": "30a830f7cd",
-   "what": "needs_review",
-   "why": "উখিয়ায় যৌন নিপীড়ন ও ধর্ষণচেষ্টার অভিযোগ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-24T18:26:57Z",
-   "story": "8b419a81a1",
-   "what": "queued",
-   "why": "প্রথম ধাপে মনোনয়নপত্রের ঢল, জমা পড়েছে ৫৭ হাজার ১৪৫টি | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-24T18:26:57Z",
    "story": "b683eca1ac",
@@ -26264,6 +26296,30 @@
    "story": "edc5720a6f",
    "what": "পোস্ট",
    "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_42.html"
+  },
+  {
+   "t": "2026-12-25T02:01:19Z",
+   "story": "f00bd7dce9",
+   "what": "queued",
+   "why": "খ্রিষ্ট ধর্মাবলম্বীদের সর্ববৃহৎ ধর্মীয় উৎসব শুভ বড়দিন উদযাপিত হয়েছে | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-25T02:01:19Z",
+   "story": "19a8bc6711",
+   "what": "queued",
+   "why": "যুদ্ধ ও গণহত্যার বিরুদ্ধে ভোট দেওয়ায় মার্কিন নাগরিকদের ধন্যবাদ জানিয়েছে ইরান | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-25T02:01:52Z",
+   "story": "7c022de6a9",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-25T02:02:04Z",
+   "story": "7c022de6a9",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html"
   }
  ],
  "errors": [
@@ -26491,7 +26547,8 @@
    "লেবাননে বন্দর বিস্ফোরণের ঘটনায় চার জ্যেষ্ঠ কর্মকর্তা গ্রেপ্তার",
    "খুলনার খালিশপুরে আনিকা প্লাস্টিক কারখানায় বিশাল অগ্নিকাণ্ডে স্টক নষ্ট",
    "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার",
-   "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন"
+   "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন",
+   "রাজনৈতিক বিতর্ক ও সংবেদনশীলতার কারণে সংবাদ প্রকাশ স্থগিত"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26705,31 +26762,11 @@
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [
   {
-   "id": "j89",
-   "sid": "edc5720a6f",
-   "headline": "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_42.html",
-   "pending": [],
-   "done": [
-    "business"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-25T01:17:07Z",
-   "last_at": "2026-12-25T01:56:05Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j90",
    "sid": "7c022de6a9",
    "headline": "রাজনৈতিক বিতর্ক ও সংবেদনশীলতার কারণে সংবাদ প্রকাশ স্থগিত",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html",
    "pending": [
-    {
-     "page": "khulna",
-     "kind": "national"
-    },
     {
      "page": "dhaka",
      "kind": "national"
@@ -26755,58 +26792,24 @@
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-25T01:52:38Z",
-   "last_at": null,
+   "last_at": "2026-12-25T02:02:05Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-25T02:01:25Z",
+ "regional_next_at": "2026-12-25T02:11:24Z",
  "regional_stats": {
-  "done": 86,
+  "done": 87,
   "failed": 1,
   "expired": 1
  },
  "events": {
-  "ceae5748e9": {
-   "tokens": [
-    "আজ",
-    "নত",
-    "বর",
-    "রক"
-   ],
-   "headline": "দেশে আজ নির্ধারিত স্বর্ণের নতুন দাম প্রকাশ",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-22T01:36:35Z",
-   "urls": [
-    "https://timestodaybd.com/details/দেশে-আজ-যে-দামে-বিক্রি-হবে-স্বর্ণ-2"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "7c2e394ee5": {
-   "tokens": [
-    "অস",
-    "নত",
-    "পদক",
-    "পরম",
-    "রভ",
-    "রহণ"
-   ],
-   "headline": "পরমাণু অস্ত্রভাণ্ডার বাড়াতে কিমের নতুন পদক্ষেপ গ্রহণ",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "created": "2026-12-22T01:36:35Z",
-   "urls": [
-    "https://timestodaybd.com/details/পরমাণু-অস্ত্রভাণ্ডার-বাড়াতে-কিমের-নতুন-পদক্ষেপ"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "3f94fb80ae": {
    "tokens": [
     "উইক",
@@ -38100,6 +38103,48 @@
    ],
    "updates": [],
    "status": "seen"
+  },
+  "f00bd7dce9": {
+   "tokens": [
+    "উদয",
+    "উৎসব",
+    "ধর",
+    "বব",
+    "বলম",
+    "বড়দ",
+    "সর",
+    "হৎ",
+    "হয়"
+   ],
+   "headline": "খ্রিষ্ট ধর্মাবলম্বীদের সর্ববৃহৎ ধর্মীয় উৎসব শুভ বড়দিন উদযাপিত হয়েছে",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-25T02:01:19Z",
+   "urls": [
+    "https://www.dhakapost.com/national/507858"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "19a8bc6711": {
+   "tokens": [
+    "ইর",
+    "ওয়",
+    "কদ",
+    "গণহত",
+    "গর",
+    "ধন",
+    "যব"
+   ],
+   "headline": "যুদ্ধ ও গণহত্যার বিরুদ্ধে ভোট দেওয়ায় মার্কিন নাগরিকদের ধন্যবাদ জানিয়েছে ইরান",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "created": "2026-12-25T02:01:19Z",
+   "urls": [
+    "https://timestodaybd.com/details/‘যুদ্ধ-ও-গণহত্যার’-বিরুদ্ধে-ভোট-দেওয়ায়-মার্কিন-নাগরিকদের-ধন্যবাদ-জানাল-ইরান"
+   ],
+   "updates": [],
+   "status": "seen"
   }
  },
  "editorial": {
@@ -38485,17 +38530,6 @@
  "seq_job": 90,
  "regional_recent": [
   {
-   "id": "j74",
-   "sid": "fbb6ebea39",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-20T00:44:54Z"
-  },
-  {
    "id": "j75",
    "sid": "4ce3ecaef2",
    "status": "complete",
@@ -38671,6 +38705,16 @@
    ],
    "failed": [],
    "t": "2026-12-25T01:55:31Z"
+  },
+  {
+   "id": "j89",
+   "sid": "edc5720a6f",
+   "status": "complete",
+   "done": [
+    "business"
+   ],
+   "failed": [],
+   "t": "2026-12-25T02:01:34Z"
   }
  ]
 }
