@@ -20643,7 +20643,7 @@
     }
    ],
    "created": "2026-12-24T19:57:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20730,7 +20730,7 @@
     }
    ],
    "created": "2026-12-24T19:57:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20756,7 +20756,7 @@
     }
    ],
    "created": "2026-12-24T19:57:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20810,7 +20810,7 @@
     }
    ],
    "created": "2026-12-24T19:57:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23327,7 +23327,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T11:40:28Z",
+   "wave_at": "2026-12-25T11:50:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24748,12 +24748,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T02:11:46Z",
-   "story": "7c022de6a9",
-   "what": "পোস্ট",
-   "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html"
-  },
   {
    "t": "2026-12-25T02:17:03Z",
    "story": "7c022de6a9",
@@ -26247,67 +26241,73 @@
    "story": "88e636e4d4",
    "what": "মেইন পেজের পালা",
    "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T11:50:34Z",
+   "story": "88e636e4d4",
+   "what": "মেইন পেজের পালা",
+   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T11:46:28Z",
+   "t": "2026-12-25T11:56:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:46:44Z",
+   "t": "2026-12-25T11:56:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:47:00Z",
+   "t": "2026-12-25T11:57:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:47:17Z",
+   "t": "2026-12-25T11:57:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:47:33Z",
+   "t": "2026-12-25T11:57:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:47:49Z",
+   "t": "2026-12-25T11:57:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:48:06Z",
+   "t": "2026-12-25T11:58:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:48:22Z",
+   "t": "2026-12-25T11:58:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:48:38Z",
+   "t": "2026-12-25T11:58:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:48:55Z",
+   "t": "2026-12-25T11:59:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:49:11Z",
+   "t": "2026-12-25T11:59:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:49:27Z",
+   "t": "2026-12-25T11:59:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:49:43Z",
+   "t": "2026-12-25T11:59:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:50:00Z",
+   "t": "2026-12-25T12:00:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T11:50:16Z",
+   "t": "2026-12-25T12:00:23Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26690,7 +26690,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T11:50:28Z",
+ "main_next_at": "2026-12-25T12:00:35Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
