@@ -18789,7 +18789,7 @@
     }
    ],
    "created": "2026-12-24T09:55:13Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18841,7 +18841,7 @@
     }
    ],
    "created": "2026-12-24T09:55:13Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18867,7 +18867,7 @@
     }
    ],
    "created": "2026-12-24T09:55:13Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21525,7 +21525,8 @@
    "created": "2026-12-24T15:56:39Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "business"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_42.html",
    "n_sources": 1,
@@ -21577,7 +21578,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798161405/bb24/card-1798161405.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154082527085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154082527085510",
+    "business": "https://www.facebook.com/122150702703343368/posts/122154660759343368"
    },
    "ig": {
     "main": "ok"
@@ -23717,7 +23719,7 @@
     }
    ],
    "created": "2026-12-24T19:57:29Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -24624,7 +24626,7 @@
    "day": "2026-12-25",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-25T01:52:17Z"
+   "cool_until": "2026-12-25T02:00:48Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24658,8 +24660,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-25",
-   "req": 12,
-   "tok": 16269,
+   "req": 13,
+   "tok": 17628,
    "cool_until": null
   },
   "cohere-command": {
@@ -24670,7 +24672,7 @@
   }
  },
  "last_scan": "2026-12-25T01:30:57Z",
- "last_global_post": "2026-12-25T01:52:38Z",
+ "last_global_post": "2026-12-25T01:56:05Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24763,18 +24765,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-24T18:26:57Z",
-   "story": "5b198a7352",
-   "what": "queued",
-   "why": "হীরা-পান্নায় সাজানো ক্রিসমাস ট্রির মূল্য ১২৫ কোটি রুপি | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-24T18:26:57Z",
-   "story": "8020f9d646",
-   "what": "queued",
-   "why": "রাহিতুল ইসলামের নতুন বই ‘তুলির তোতা পাখি’ | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-24T18:26:57Z",
    "story": "b2ea186915",
@@ -26262,6 +26252,18 @@
    "story": "7c022de6a9",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html"
+  },
+  {
+   "t": "2026-12-25T01:55:52Z",
+   "story": "edc5720a6f",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-25T01:56:04Z",
+   "story": "edc5720a6f",
+   "what": "পোস্ট",
+   "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_42.html"
   }
  ],
  "errors": [
@@ -26695,50 +26697,26 @@
    "বাংলাদেশ ব্যাংকে আমদানিতে পণ্য-সেবা মূল্য পৃথক দেখার নির্দেশ",
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ",
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে",
-   "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন"
+   "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন",
+   "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
  "main_next_at": "2026-12-25T02:04:33Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [
   {
-   "id": "j88",
-   "sid": "3bd38b134e",
-   "headline": "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_25.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-25T00:54:49Z",
-   "last_at": "2026-12-25T01:47:29Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j89",
    "sid": "edc5720a6f",
    "headline": "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_42.html",
-   "pending": [
-    {
-     "page": "business",
-     "kind": "business"
-    }
+   "pending": [],
+   "done": [
+    "business"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2026-12-25T01:17:07Z",
-   "last_at": null,
+   "last_at": "2026-12-25T01:56:05Z",
    "status": "queued",
    "error": ""
   },
@@ -26786,9 +26764,9 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-25T01:55:28Z",
+ "regional_next_at": "2026-12-25T02:01:25Z",
  "regional_stats": {
-  "done": 85,
+  "done": 86,
   "failed": 1,
   "expired": 1
  },
@@ -38507,17 +38485,6 @@
  "seq_job": 90,
  "regional_recent": [
   {
-   "id": "j73",
-   "sid": "bafd6372b9",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-19T08:44:54Z"
-  },
-  {
    "id": "j74",
    "sid": "fbb6ebea39",
    "status": "complete",
@@ -38688,6 +38655,22 @@
    ],
    "failed": [],
    "t": "2026-12-24T08:03:32Z"
+  },
+  {
+   "id": "j88",
+   "sid": "3bd38b134e",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "dhaka",
+    "rajshahi",
+    "sylhet",
+    "barisal",
+    "chattogram",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-25T01:55:31Z"
   }
  ]
 }
