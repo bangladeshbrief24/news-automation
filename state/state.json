@@ -7751,50 +7751,6 @@
   }
  },
  "stories": {
-  "59a27b7fa8": {
-   "id": "59a27b7fa8",
-   "event": "জাতীয় নিরাপত্তার প্রশ্নে কোনো আপস নয় : প্রধানমন্ত্রী",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509636/",
-     "title": "জাতীয় নিরাপত্তার প্রশ্নে কোনো আপস নয় : প্রধানমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3992586",
-     "title": "জাতীয় নিরাপত্তার প্রশ্নে কোনো আপস নয়: প্রধানমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507388",
-     "title": "স্থল, সীমান্ত ও আকাশসীমার নিরাপত্তায় আপসের সুযোগ নেই : প্রধানমন্ত্রী দেশের স্বাধীনতা ও ভৌগোলিক অখণ্ডতা রক্ষায় একটি শক্তিশালী, পেশাদার ও আধুনিক সামরিক বাহিনী অপরিহার্য বলে জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T06:53:16Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3,
-   "event_ref": "a9d1aee835",
-   "event_link": "related"
-  },
   "c61604335d": {
    "id": "c61604335d",
    "event": "সাইবার হামলা ও প্রধানমন্ত্রীর খুলনা সফর",
@@ -24475,7 +24431,7 @@
    "event_ref": "22f2f2b02e",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T06:43:29Z",
+   "wave_at": "2026-12-25T06:53:31Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25125,12 +25081,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T01:10:03Z",
-   "story": "27a07edc96",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে ও প্রথম অনুচ্ছেদে 'দুটি আলাদা আশ্রয়শিবিরে' এবং 'ছয়শ ত্রিশটি বসতি'র কথা বলা হয়েছে, যা সূত্রে নেই (সূত্রে কেবল একটি শিবিরে চার শতাধিক বসতির কথা বলা হয়েছে)।; খসড়ায় এমন অনেক শব্দ ও তথ্য যোগ করা হয়েছে যা সূত্রে নেই (যেমন: 'ছাই হয়ে গেছে', 'অল্প সময়ের ব্যবধানে', 'মারাত্মক পরিস্থিতির সৃষ্"
-  },
   {
    "t": "2026-12-25T01:10:08Z",
    "story": "27a07edc96",
@@ -26624,67 +26574,73 @@
    "story": "04a5e44536",
    "what": "মেইন পেজের পালা",
    "why": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T06:53:31Z",
+   "story": "04a5e44536",
+   "what": "মেইন পেজের পালা",
+   "why": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T06:43:30Z",
+   "t": "2026-12-25T06:53:32Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:43:45Z",
+   "t": "2026-12-25T06:53:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:44:01Z",
+   "t": "2026-12-25T06:54:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:44:17Z",
+   "t": "2026-12-25T06:54:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:44:33Z",
+   "t": "2026-12-25T06:54:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:44:48Z",
+   "t": "2026-12-25T06:54:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:45:04Z",
+   "t": "2026-12-25T06:55:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:45:20Z",
+   "t": "2026-12-25T06:55:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:45:35Z",
+   "t": "2026-12-25T06:55:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:45:51Z",
+   "t": "2026-12-25T06:55:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:46:07Z",
+   "t": "2026-12-25T06:56:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:46:23Z",
+   "t": "2026-12-25T06:56:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:46:38Z",
+   "t": "2026-12-25T06:56:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:46:54Z",
+   "t": "2026-12-25T06:56:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T06:47:10Z",
+   "t": "2026-12-25T06:57:12Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27067,7 +27023,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T06:53:30Z",
+ "main_next_at": "2026-12-25T07:03:32Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
