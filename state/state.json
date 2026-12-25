@@ -20455,7 +20455,8 @@
    },
    "held_at": "2026-12-25T00:21:59Z",
    "review_msg": 2541,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম সূত্রের মূল তথ্যের সঙ্গে সঠিকভাবে মেলে না; শিরোনামে সরাসরি ‘সামরিক সক্ষমতা বৃদ্ধি’ বলা হয়েছে, যদিও সূত্রে বলা হয়েছে ‘রাতারাতি সক্ষমতা বৃদ্ধি নয়’ এবং তা প্রশিক্ষণ ও রক্ষণাবেক্ষণের ওপর নির্ভরশীল।; প্রথম অনুচ্ছেদে ‘বিমানবাহিনীর সামগ্রিক সক্ষমতা বাড়াবে বলে আশা করা হচ্ছে’ বলা হয়েছে, যা সূত্রে নেই; সূত্রে ক্ষমতা বৃদ্ধি তৎক্ষণাৎ হবে না, বরং প্রশিক্ষণ ও রক্ষণাবেক্ষণ প্রয়োজন।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম সূত্রের মূল তথ্যের সঙ্গে সঠিকভাবে মেলে না; শিরোনামে সরাসরি ‘সামরিক সক্ষমতা বৃদ্ধি’ বলা হয়েছে, যদিও সূত্রে বলা হয়েছে ‘রাতারাতি সক্ষমতা বৃদ্ধি নয়’ এবং তা প্রশিক্ষণ ও রক্ষণাবেক্ষণের ওপর নির্ভরশীল।; প্রথম অনুচ্ছেদে ‘বিমানবাহিনীর সামগ্রিক সক্ষমতা বাড়াবে বলে আশা করা হচ্ছে’ বলা হয়েছে, যা সূত্রে নেই; সূত্রে ক্ষমতা বৃদ্ধি তৎক্ষণাৎ হবে না, বরং প্রশিক্ষণ ও রক্ষণাবেক্ষণ প্রয়োজন।",
+   "reminded": true
   },
   "db4f6cfe40": {
    "id": "db4f6cfe40",
@@ -21821,7 +21822,8 @@
     "বাংলাদেশ",
     "শিরোনাম"
    ],
-   "held_at": "2026-12-25T00:17:48Z"
+   "held_at": "2026-12-25T00:17:48Z",
+   "reminded": true
   },
   "d3d63dd627": {
    "id": "d3d63dd627",
@@ -22245,7 +22247,7 @@
    "event_ref": "a00b9b1e7b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T02:07:59Z",
+   "wave_at": "2026-12-25T02:18:35Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23092,7 +23094,8 @@
     "main",
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html",
    "n_sources": 1,
@@ -23144,7 +23147,8 @@
     "main": "https://www.facebook.com/122152202895085510/posts/122154084759085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122133622946692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122142401546772872",
-    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152971614737459"
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152971614737459",
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122137299938812234"
    },
    "ig": {
     "main": "ok"
@@ -24384,7 +24388,7 @@
    "day": "2026-12-25",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-25T02:22:02Z"
+   "cool_until": "2026-12-25T02:28:18Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24402,7 +24406,7 @@
    "day": "2026-12-25",
    "req": 8,
    "tok": 32824,
-   "cool_until": null
+   "cool_until": "2026-12-25T08:18:36Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-25",
@@ -24418,8 +24422,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-25",
-   "req": 17,
-   "tok": 23059,
+   "req": 18,
+   "tok": 24414,
    "cool_until": null
   },
   "cohere-command": {
@@ -24430,7 +24434,7 @@
   }
  },
  "last_scan": "2026-12-25T02:01:02Z",
- "last_global_post": "2026-12-25T02:17:15Z",
+ "last_global_post": "2026-12-25T02:23:29Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24523,24 +24527,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-24T19:27:24Z",
-   "story": "7c022de6a9",
-   "what": "queued",
-   "why": "আল্লামা সাঈদীর মুক্তির জন্য দেওয়া হয়েছিল যে চার প্রস্তাব, জানালেন মাসুদ সাঈদী | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-24T19:34:30Z",
-   "story": "59eef234bc",
-   "what": "মেইন পেজের পালা",
-   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-24T19:44:38Z",
-   "story": "59eef234bc",
-   "what": "মেইন পেজের পালা",
-   "why": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-24T19:47:19Z",
    "story": "30a830f7cd",
@@ -26022,13 +26008,27 @@
    "story": "7c022de6a9",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html"
+  },
+  {
+   "t": "2026-12-25T02:18:35Z",
+   "story": "f4a831c8d5",
+   "what": "মেইন পেজের পালা",
+   "why": "গ্রাহককেন্দ্রিক ব্যবসায়িক উদ্যোগ ও স্থানীয় বিনিয়োগে জোর দিতে হবে → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-25T02:23:18Z",
+   "story": "7c022de6a9",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-25T02:23:28Z",
+   "story": "7c022de6a9",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-24T23:56:31Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-24T23:56:46Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26084,6 +26084,10 @@
   {
    "t": "2026-12-25T02:08:34Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-25T02:18:36Z",
+   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
   }
  ],
  "source_feeds": {
@@ -26330,7 +26334,8 @@
    "উরুমকিতে মার্স সংক্রমণে একের মৃত্যু, তিন রোগে শনাক্ত",
    "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ",
    "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার",
-   "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন"
+   "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন",
+   "রাজনৈতিক বিতর্ক ও সংবেদনশীলতার কারণে সংবাদ প্রকাশ স্থগিত"
   ],
   "barisal": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26462,7 +26467,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T02:18:35Z",
+ "main_next_at": "2026-12-25T02:28:36Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [
   {
@@ -26471,10 +26476,6 @@
    "headline": "রাজনৈতিক বিতর্ক ও সংবেদনশীলতার কারণে সংবাদ প্রকাশ স্থগিত",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_981.html",
    "pending": [
-    {
-     "page": "sylhet",
-     "kind": "national"
-    },
     {
      "page": "barisal",
      "kind": "national"
@@ -26491,17 +26492,18 @@
    "done": [
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-25T01:52:38Z",
-   "last_at": "2026-12-25T02:17:15Z",
+   "last_at": "2026-12-25T02:23:29Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-25T02:23:13Z",
+ "regional_next_at": "2026-12-25T02:30:00Z",
  "regional_stats": {
   "done": 87,
   "failed": 1,
