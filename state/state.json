@@ -7741,34 +7741,6 @@
   }
  },
  "stories": {
-  "4e53b940b9": {
-   "id": "4e53b940b9",
-   "event": "ডুমুরিয়ার ১২ ইউনিয়নে বিএনপির চেয়ারম্যান প্রার্থী ঘোষণা",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/politics/509654/",
-     "title": "ডুমুরিয়ার ১২ ইউনিয়নে বিএনপির চেয়ারম্যান প্রার্থী ঘোষণা, উন্মুক্ত দুই",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T08:18:06Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "df896ee106",
-   "event_link": "related"
-  },
   "25047de7ad": {
    "id": "25047de7ad",
    "event": "ঢাকায় ই-রিকশার ভাড়া ঠিক করল সরকার",
@@ -20138,7 +20110,7 @@
     }
    ],
    "created": "2026-12-24T16:26:40Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20166,7 +20138,7 @@
     }
    ],
    "created": "2026-12-24T16:26:40Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20192,7 +20164,7 @@
     }
    ],
    "created": "2026-12-24T16:26:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20218,7 +20190,7 @@
     }
    ],
    "created": "2026-12-24T16:26:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20246,7 +20218,7 @@
     }
    ],
    "created": "2026-12-24T16:26:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20336,7 +20308,7 @@
     }
    ],
    "created": "2026-12-24T16:26:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20364,7 +20336,7 @@
     }
    ],
    "created": "2026-12-24T16:26:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20491,7 +20463,7 @@
     }
    ],
    "created": "2026-12-24T16:26:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24139,13 +24111,43 @@
     }
    ],
    "created": "2026-12-25T04:31:35Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "e36c7271e2",
    "event_link": "related",
-   "review_reason": "সংবেদনশীল: সামরিক ঘটনা"
+   "review_reason": "সংবেদনশীল: সামরিক ঘটনা",
+   "draft": {
+    "headline": "হরমুজে দুই দিনে ১৪টি ট্যাংকারে বিস্ফোরণ দাবি ইরান",
+    "highlights": [
+     "হরমুজে",
+     "বিস্ফোরণ দাবি"
+    ],
+    "paragraphs": [
+     "ইরানের ইসলামিক রেভল্যুশনারি গার্ড কোর (আইআরজিসি) ২৪ ও ২৫ ডিসেম্বর হরমুজ জলপথে কমপক্ষে ১৪টি বিদেশি ট্যাংকারে বিস্ফোরণ ঘটার দাবি জানিয়েছে।",
+     "আইআরজিসি মতে, কৌশলগত আন্তর্জাতিক বাণিজ্যিক রুটে স্থাপিত সামুদ্রিক মাইনের আঘাতে এই বিস্ফোরণ ঘটেছে এবং মাইনগুলো হরমুজের কৌশলগত অংশে গোপনে স্থাপন করা হয়েছিল।",
+     "যুক্তরাষ্ট্রের অর্থমন্ত্রী স্কট বেসেন্ট দাবি মিথ্যা বলছেন, এবং মার্কিন প্রতিরক্ষা বাহিনীর সেন্ট্রাল কমান্ডের কর্মকর্তারা আইআরজিসির দাবিকে ভিত্তিহীন বলে মন্তব্য করেছেন।",
+     "বেসেন্টের মন্তব্যের পর মার্কিন ট্রেজারির অফিসিয়াল বিবৃতি এখনও প্রকাশিত হয়নি।",
+     "সেন্টকমের একাধিক কর্মকর্তা জানিয়েছেন, হরমুজে প্রথম ছয় মাসের মধ্যে স্থাপিত সামুদ্রিক মাইনগুলো অপসারণ করা হয়েছে এবং এরপর নতুন কোনো মাইন স্থাপন করা হয়নি; মাইন অপসারণের কাজ যুদ্ধের প্রথম ছয় মাসের মধ্যে সম্পন্ন হয়েছিল।",
+     "ফরাসি বার্তা সংস্থা এএফপি ২০০টি হরমুজে ট্যাংকার ও বাণিজ্যিক জাহাজের কেসস্টাডি পর্যালোচনা করে দেখেছে, অধিকাংশ জাহাজে মাইনের ফলে ক্ষয়ক্ষতি দেখা যায়নি, বরং ড্রোন ও জাহাজ-ধ্বংসাত্মক হামলার চিহ্ন বেশি।",
+     "বিমকোর সামুদ্রিক নিরাপত্তা বিভাগের প্রধান জ্যাকব লারসেন এএফপিকে বলেছেন, প্রচলিত মাইন জাহাজকে ডুবিয়ে দেয় বা হালকা কাঠামোগত ক্ষতি করে, যা হরমুজের জাহাজগুলোতে দেখা যায়নি। তিনি উল্লেখ করেন, বিচ্ছিন্নভাবে কিছু জাহাজে লিম্পেট বা ভাসমান মাইনের উপস্থিতি রেকর্ড হয়েছে, তবে তা বিস্তৃত মাইন হামলার প্রমাণ নয়।",
+     "হরমুজের নিরাপত্তা পরিস্থিতি আন্তর্জাতিক নজরদারিতে রয়ে গেছে এবং সংশ্লিষ্ট কর্তৃপক্ষের পর্যবেক্ষণ অব্যাহত রয়েছে।"
+    ],
+    "topic_labels": [
+     "আন্তর্জাতিক",
+     "রাজনীতি"
+    ],
+    "hashtags": [
+     "#হরমুজ",
+     "#ইরান"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "held_at": "2026-12-25T08:26:08Z",
+   "review_msg": 2629,
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে 'দাবি' শব্দটি ব্যবহার করা হয়েছে, যা সূত্রে নেই। সূত্রে শুধু ইরানের দাবি উল্লেখ আছে, কিন্তু শিরোনামে 'দাবি' শব্দটি ব্যবহার করা হয়েছে যা সূত্রে নেই। শিরোনামটি সূত্রের সঙ্গে মিলছে না।"
   },
   "38f9596d2d": {
    "id": "38f9596d2d",
@@ -24359,7 +24361,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/crime/qi7aqkypbu",
      "title": "বনানী থেকে মাদ্রাসাছাত্রীকে তুলে নিয়ে ধর্ষণের অভিযোগে এক ব্যক্তি গ্রেপ্তার",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/fzf3el7r/Untitled-4.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2Ffzf3el7r%2FUntitled-4.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -24635,7 +24637,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T08:15:27Z",
+   "wave_at": "2026-12-25T08:26:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25245,8 +25247,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-25",
-   "req": 12,
-   "tok": 59075,
+   "req": 14,
+   "tok": 67454,
    "cool_until": null
   },
   "groq-qwen": {
@@ -25275,8 +25277,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-25",
-   "req": 8,
-   "tok": 32824,
+   "req": 18,
+   "tok": 84536,
    "cool_until": "2026-12-25T08:18:36Z"
   },
   "cloudflare-llama70b": {
@@ -25287,8 +25289,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-25",
-   "req": 5,
-   "tok": 59236,
+   "req": 7,
+   "tok": 79628,
    "cool_until": null
   },
   "gemini-vision": {
@@ -25398,30 +25400,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T01:38:37Z",
-   "story": "64eee8da71",
-   "what": "মেইন পেজের পালা",
-   "why": "বরগুনায় কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে বিএনপি-পুলিশের সংঘর্ষ, বিএনপি কার্যালয়ে আগুন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-25T01:38:38Z",
-   "story": "64eee8da71",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-25T01:39:40Z",
-   "story": "60fff9d20c",
-   "what": "মেইন পেজের পালা",
-   "why": "অস্ত্র নিয়ে নিষিদ্ধ যুবলীগের ঝটিকা মিছিল, আটক ৫ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-25T01:39:43Z",
-   "story": "60fff9d20c",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবেদনশীল রাজনৈতিক বিষয় হওয়ায় স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয় (Sensitive political content)"
-  },
   {
    "t": "2026-12-25T01:39:46Z",
    "story": "60fff9d20c",
@@ -26897,41 +26875,33 @@
    "story": "88e636e4d4",
    "what": "মেইন পেজের পালা",
    "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T08:25:00Z",
+   "story": "750a5fc0b9",
+   "what": "সম্পাদক আপত্তি",
+   "why": "খসড়ায় সূত্রে নেই এমন তথ্য রয়েছে: 'ইরান অঞ্চলের বাণিজ্যিক নেভিগেশনের জন্য গুরুতর হুমকি হিসেবে উপস্থাপন করেছে' এবং 'আন্তর্জাতিক সমুদ্র সংস্থা ও বাণিজ্যিক শিপিং কোম্পানিগুলো পরিস্থিতি পর্যবেক্ষণ ও অতিরিক্ত সতর্কতা গ্রহণের পরিকল্পনা করেছে'। এই তথ্যগুলো সূত্রে উল্লেখ নেই।"
+  },
+  {
+   "t": "2026-12-25T08:26:08Z",
+   "story": "750a5fc0b9",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনামে 'দাবি' শব্দটি ব্যবহার করা হয়েছে, যা সূত্রে নেই। সূত্রে শুধু ইরানের দাবি উল্লেখ আছে, কিন্তু শিরোনামে 'দাবি' শব্দটি ব্যবহার করা হয়েছে যা সূত্রে নেই। শিরোনামটি সূত্রের সঙ্গে মিলছে না।"
+  },
+  {
+   "t": "2026-12-25T08:26:08Z",
+   "story": "750a5fc0b9",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "কড়া সম্পাদকের আপত্তি: শিরোনামে 'দাবি' শব্দটি ব্যবহার করা হয়েছে, যা সূত্রে নেই। সূত্রে শুধু ইরানের দাবি উল্লেখ আছে, কিন্তু শিরোনামে 'দাবি' শব্দটি ব্যবহার করা হয়েছে যা সূত্রে নেই। শিরোনামটি সূত্রের সঙ্গে মিলছে না।"
+  },
+  {
+   "t": "2026-12-25T08:26:08Z",
+   "story": "88e636e4d4",
+   "what": "মেইন পেজের পালা",
+   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-25T08:14:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:14:24Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:14:40Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:14:55Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:15:11Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:15:27Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:15:28Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:15:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-25T08:16:00Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26959,6 +26929,38 @@
   {
    "t": "2026-12-25T08:17:35Z",
    "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T08:18:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T08:18:26Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T08:19:18Z",
+   "m": "reviews: 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2026-12-25T08:20:17Z",
+   "m": "reviews: 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2026-12-25T08:21:37Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-25T08:23:22Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-25T08:27:16Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-25T08:28:19Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
  "source_feeds": {
@@ -27340,7 +27342,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T08:25:28Z",
+ "main_next_at": "2026-12-25T08:37:16Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
