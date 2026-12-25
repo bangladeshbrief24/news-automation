@@ -3082,7 +3082,9 @@
   "https://www.prothomalo.com/bangladesh/j5jj3nhrq7": "2026-12-25T21:17:20Z",
   "https://timestodaybd.com/details/দরকার-হলে-বাড়তি-ট্যাক্স-দেব-তবু-সামরিক-সক্ষমতা-বাড়াতে-হবে-ফুয়াদ": "2026-12-25T21:17:29Z",
   "https://timestodaybd.com/details/বাংলাদেশের-স্বাধীনতা-রক্ষায়-বিদেশি-হস্তক্ষেপের-বিরুদ্ধে-পাশে-থাকবে-চীন-লিউ-ইউয়িন": "2026-12-25T21:47:40Z",
-  "https://www.npbnews.com/political-news/awami-league/67536": "2026-12-25T21:47:41Z"
+  "https://www.npbnews.com/political-news/awami-league/67536": "2026-12-25T21:47:41Z",
+  "https://www.prothomalo.com/bangladesh/excptxy1b2": "2026-12-25T22:17:38Z",
+  "https://timestodaybd.com/details/পথশিশুদের-কম্বল-বিতরণের-ভিডিও-দেখে-শনাক্ত-৩-বছর-পর-একমাত্র-ছেলেকে-ফিরে-পেলেন-মা": "2026-12-25T22:17:45Z"
  },
  "candidates": {
   "c0148d7a3d": {
@@ -20325,7 +20327,7 @@
    "event_ref": "cd8bab13e1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T22:08:31Z",
+   "wave_at": "2026-12-25T22:18:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21995,6 +21997,40 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "33770951f5": {
+   "id": "33770951f5",
+   "event": "সরকারের কঠোর অবস্থান ও পথশিশুদের কম্বল বিতরণ",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/excptxy1b2",
+     "title": "কঠোর অবস্থানে সরকার, সীমান্তে বাড়তি নজরদারি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/c77mgukz/Capture.PNG",
+     "kind": "news"
+    },
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/পথশিশুদের-কম্বল-বিতরণের-ভিডিও-দেখে-শনাক্ত-৩-বছর-পর-একমাত্র-ছেলেকে-ফিরে-পেলেন-মা",
+     "title": "পথশিশুদের কম্বল বিতরণের ভিডিও দেখে শনাক্ত, ৩ বছর পর একমাত্র ছেলেকে ফিরে পেলেন মা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/101e6d3f-4310-458d-8956-b5b74d3bdaef-CkF7qJ.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T22:17:55Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2
   }
  },
  "pages": {
@@ -22149,8 +22185,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-25",
-   "req": 8,
-   "tok": 75324,
+   "req": 9,
+   "tok": 84429,
    "cool_until": "2026-12-25T21:05:47Z"
   },
   "zai-glm-flash": {
@@ -22172,7 +22208,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-25T21:44:40Z",
+ "last_scan": "2026-12-25T22:14:46Z",
  "last_global_post": "2026-12-25T02:43:37Z",
  "pending_msgs": {
   "151": {
@@ -22266,18 +22302,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T09:04:22Z",
-   "story": "b84b771121",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা b9cc582759, মিল 0.53): হাসিনাকে নিয়ে ভারতকে যে সিদ্ধান্ত নিতে বললেন মার্কিন কূটনীতিক"
-  },
-  {
-   "t": "2026-12-25T09:04:22Z",
-   "story": "b84b771121",
-   "what": "queued",
-   "why": "হাসিনাকে নিয়ে ভারতকে যে সিদ্ধান্ত নিতে বললেন মার্কিন কূটনীতিক | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-25T09:04:22Z",
    "story": "10ed9fd75e",
@@ -23765,67 +23789,79 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T22:17:55Z",
+   "story": "33770951f5",
+   "what": "queued",
+   "why": "সরকারের কঠোর অবস্থান ও পথশিশুদের কম্বল বিতরণ | সূত্র 2 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-25T22:18:43Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T22:05:00Z",
+   "t": "2026-12-25T22:12:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:05:16Z",
+   "t": "2026-12-25T22:12:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:05:32Z",
+   "t": "2026-12-25T22:12:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:05:49Z",
+   "t": "2026-12-25T22:12:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:06:05Z",
+   "t": "2026-12-25T22:13:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:06:21Z",
+   "t": "2026-12-25T22:13:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:06:37Z",
+   "t": "2026-12-25T22:13:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:06:53Z",
+   "t": "2026-12-25T22:13:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:07:10Z",
+   "t": "2026-12-25T22:14:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:07:26Z",
+   "t": "2026-12-25T22:14:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:07:42Z",
+   "t": "2026-12-25T22:14:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:07:58Z",
+   "t": "2026-12-25T22:18:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:08:14Z",
+   "t": "2026-12-25T22:18:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:08:31Z",
+   "t": "2026-12-25T22:18:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T22:08:31Z",
+   "t": "2026-12-25T22:18:44Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24207,7 +24243,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T22:18:31Z",
+ "main_next_at": "2026-12-25T22:28:44Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
@@ -35106,6 +35142,27 @@
    "created": "2026-12-25T21:47:50Z",
    "urls": [
     "https://www.npbnews.com/political-news/awami-league/67536"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "33770951f5": {
+   "tokens": [
+    "অবস",
+    "কঠ",
+    "কম",
+    "তরণ",
+    "পথশ",
+    "বল",
+    "সরক"
+   ],
+   "headline": "সরকারের কঠোর অবস্থান ও পথশিশুদের কম্বল বিতরণ",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-25T22:17:55Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/excptxy1b2",
+    "https://timestodaybd.com/details/পথশিশুদের-কম্বল-বিতরণের-ভিডিও-দেখে-শনাক্ত-৩-বছর-পর-একমাত্র-ছেলেকে-ফিরে-পেলেন-মা"
    ],
    "updates": [],
    "status": "seen"
