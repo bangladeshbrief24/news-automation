@@ -23427,7 +23427,7 @@
    "event_ref": "cd8bab13e1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T16:21:37Z",
+   "wave_at": "2026-12-25T16:31:49Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24319,12 +24319,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T06:01:55Z",
-   "story": "89372fa9fe",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা b06dbe3888, মিল 0.42): শেরপুর সীমান্তে ৬ বাংলাদেশি আটক"
-  },
   {
    "t": "2026-12-25T06:01:55Z",
    "story": "89372fa9fe",
@@ -25818,67 +25812,73 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T16:31:49Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T16:19:47Z",
+   "t": "2026-12-25T16:29:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:20:03Z",
+   "t": "2026-12-25T16:30:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:20:19Z",
+   "t": "2026-12-25T16:30:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:20:34Z",
+   "t": "2026-12-25T16:30:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:20:50Z",
+   "t": "2026-12-25T16:31:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:21:06Z",
+   "t": "2026-12-25T16:31:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:21:21Z",
+   "t": "2026-12-25T16:31:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:21:37Z",
+   "t": "2026-12-25T16:31:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:21:37Z",
+   "t": "2026-12-25T16:31:49Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:21:53Z",
+   "t": "2026-12-25T16:32:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:22:08Z",
+   "t": "2026-12-25T16:32:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:22:24Z",
+   "t": "2026-12-25T16:32:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:22:39Z",
+   "t": "2026-12-25T16:32:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:22:55Z",
+   "t": "2026-12-25T16:33:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T16:23:11Z",
+   "t": "2026-12-25T16:33:23Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26261,7 +26261,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T16:31:37Z",
+ "main_next_at": "2026-12-25T16:41:49Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
