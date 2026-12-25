@@ -3069,7 +3069,12 @@
   "https://timestodaybd.com/details/অপরিচিতদের-‎১৫-মিনিটের-মধ্যে-বেনাপোল-ছাড়ার-নির্দেশ-ছাত্রদলের": "2026-12-25T19:14:29Z",
   "https://timestodaybd.com/details/হবিগঞ্জে-আলীগ-নেতাকে-ছিনিয়ে-নেওয়ার-চেষ্টা-ওসিসহ-৫-পুলিশ-সদস্য-আহত": "2026-12-25T19:14:29Z",
   "https://www.npbnews.com/bangladesh-news/jessore/67529": "2026-12-25T19:14:30Z",
-  "https://www.npbnews.com/sports-news/cricket/67201": "2026-12-25T19:14:30Z"
+  "https://www.npbnews.com/sports-news/cricket/67201": "2026-12-25T19:14:30Z",
+  "https://www.prothomalo.com/world/pakistan/zpeujgv6w9": "2026-12-25T19:44:20Z",
+  "https://www.prothomalo.com/bangladesh/crime/pd5p6ce3va": "2026-12-25T19:44:20Z",
+  "https://www.prothomalo.com/bangladesh/crime/mkrgb5vo8d": "2026-12-25T19:44:20Z",
+  "https://www.prothomalo.com/bangladesh/bimaaner-ttikitt-ketteo-phirlen-naa-aa-liig-netaaraa": "2026-12-25T19:44:20Z",
+  "https://timestodaybd.com/details/ইঞ্জিনে-ত্রুটি-ঢাকার-আকাশে-প্রায়-তিন-ঘণ্টা-চক্কর-দিয়ে-নিরাপদে-নামল-বিমান": "2026-12-25T19:44:28Z"
  },
  "candidates": {
   "c0148d7a3d": {
@@ -20863,7 +20868,7 @@
    "event_ref": "cd8bab13e1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T19:24:50Z",
+   "wave_at": "2026-12-25T19:44:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22236,6 +22241,112 @@
    "n_sources": 1,
    "event_ref": "420ef8833a",
    "event_link": "related"
+  },
+  "e810cbed68": {
+   "id": "e810cbed68",
+   "event": "তাঁতীবাজারে দোকানে ডাকাতি, ‘৫০০ ভরি সোনা’ লুট",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/pd5p6ce3va",
+     "title": "তাঁতীবাজারে দিনদুপুরে দোকানে ডাকাতি, ‘৫০০ ভরি সোনা’ লুট",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-03-23/k9s5y637/720e0420_01e3_4fea_865b_55ca7aa70335.jfif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T19:44:55Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "2d549f61c6": {
+   "id": "2d549f61c6",
+   "event": "ইঞ্জিনে ত্রুটি, ঢাকার আকাশে প্রায় তিন ঘণ্টা চক্কর দিয়ে নিরাপদে নামল বিমান",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ইঞ্জিনে-ত্রুটি-ঢাকার-আকাশে-প্রায়-তিন-ঘণ্টা-চক্কর-দিয়ে-নিরাপদে-নামল-বিমান",
+     "title": "ইঞ্জিনে ত্রুটি, ঢাকার আকাশে প্রায় তিন ঘণ্টা চক্কর দিয়ে নিরাপদে নামল বিমান",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/3603b8f5-c80d-4682-aa56-8e8660db80d3-U2leII.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T19:44:55Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "18632b48b1": {
+   "id": "18632b48b1",
+   "event": "আল-জাজিরার কার্যালয় বন্ধ করল পাকিস্তান",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/pakistan/zpeujgv6w9",
+     "title": "আল-জাজিরার কার্যালয় বন্ধ করল পাকিস্তান",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/kjuz74l3/al-jajira.avif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T19:44:55Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "5ad87a2253": {
+   "id": "5ad87a2253",
+   "event": "রাজধানীতে ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ আ.লীগ সংশ্লিষ্ট ৬০ জনসহ গ্রেপ্তার ৫৩৩, কেরানীগঞ্জে উদ্ধার আইইডি-ককটেল",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/mkrgb5vo8d",
+     "title": "রাজধানীতে ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ আ.লীগ সংশ্লিষ্ট ৬০ জনসহ গ্রেপ্তার ৫৩৩, কেরানীগঞ্জে উদ্ধার আইইডি-ককটেল",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/ua3fqnu0/dmp-1.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-25T19:44:55Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "7496475048",
+   "event_link": "update"
   }
  },
  "pages": {
@@ -22354,8 +22465,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-25",
-   "req": 35,
-   "tok": 162223,
+   "req": 36,
+   "tok": 166411,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22413,7 +22524,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-25T19:14:16Z",
+ "last_scan": "2026-12-25T19:44:17Z",
  "last_global_post": "2026-12-25T02:43:37Z",
  "pending_msgs": {
   "151": {
@@ -22507,48 +22618,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T08:02:18Z",
-   "story": "f5ec4c9b1b",
-   "what": "queued",
-   "why": "এক বছরে ১৩৪৩ রান ঈশানের, বিশ্ব রেকর্ড অপেক্ষা করছে ১৪৫ রান দূরে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-25T08:02:18Z",
-   "story": "16a076f0d6",
-   "what": "queued",
-   "why": "সান্তা ক্লজ যেভাবে এলো, তার পোশাক কি সবসময় লাল-সাদাই ছিল? | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-25T08:04:11Z",
-   "story": "115571d7af",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে স্বেচ্ছাসেবক লীগ ও ছাত্রলীগ-যুবলীগের নেতাদের বিরুদ্ধে নিরাপত্তা ব্যবস্থা ও আটক → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-25T08:04:13Z",
-   "story": "115571d7af",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-25T08:05:17Z",
-   "story": "88e636e4d4",
-   "what": "মেইন পেজের পালা",
-   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-25T08:15:27Z",
-   "story": "88e636e4d4",
-   "what": "মেইন পেজের পালা",
-   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-25T08:25:00Z",
-   "story": "750a5fc0b9",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় সূত্রে নেই এমন তথ্য রয়েছে: 'ইরান অঞ্চলের বাণিজ্যিক নেভিগেশনের জন্য গুরুতর হুমকি হিসেবে উপস্থাপন করেছে' এবং 'আন্তর্জাতিক সমুদ্র সংস্থা ও বাণিজ্যিক শিপিং কোম্পানিগুলো পরিস্থিতি পর্যবেক্ষণ ও অতিরিক্ত সতর্কতা গ্রহণের পরিকল্পনা করেছে'। এই তথ্যগুলো সূত্রে উল্লেখ নেই।"
-  },
   {
    "t": "2026-12-25T08:26:08Z",
    "story": "750a5fc0b9",
@@ -24006,68 +24075,110 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T19:34:54Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T19:44:55Z",
+   "story": "e810cbed68",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 56af1b1151, মিল 0.67): তাঁতীবাজারে দোকানে ডাকাতি, ‘৫০০ ভরি সোনা’ লুট"
+  },
+  {
+   "t": "2026-12-25T19:44:55Z",
+   "story": "2d549f61c6",
+   "what": "queued",
+   "why": "ইঞ্জিনে ত্রুটি, ঢাকার আকাশে প্রায় তিন ঘণ্টা চক্কর দিয়ে নিরাপদে নামল বিমান | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-25T19:44:55Z",
+   "story": "18632b48b1",
+   "what": "queued",
+   "why": "আল-জাজিরার কার্যালয় বন্ধ করল পাকিস্তান | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-25T19:44:55Z",
+   "story": "5ad87a2253",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা 7496475048, মিল 0.41): রাজধানীতে ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ আ.লীগ সংশ্লিষ্ট ৬০ জনসহ গ্রেপ্তার ৫৩৩, কেরানীগঞ্জে উদ্ধার আইইডি-ককটেল"
+  },
+  {
+   "t": "2026-12-25T19:44:55Z",
+   "story": "5ad87a2253",
+   "what": "queued",
+   "why": "রাজধানীতে ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ আ.লীগ সংশ্লিষ্ট ৬০ জনসহ গ্রেপ্তার ৫৩৩, কেরানীগঞ্জে উদ্ধার আইইডি-ককটেল | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-25T19:44:55Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T19:30:41Z",
+   "t": "2026-12-25T19:40:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:30:57Z",
+   "t": "2026-12-25T19:41:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:31:12Z",
+   "t": "2026-12-25T19:41:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:31:28Z",
+   "t": "2026-12-25T19:41:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:31:44Z",
+   "t": "2026-12-25T19:41:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:31:59Z",
+   "t": "2026-12-25T19:42:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:32:15Z",
+   "t": "2026-12-25T19:42:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:32:31Z",
+   "t": "2026-12-25T19:42:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:32:46Z",
+   "t": "2026-12-25T19:42:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:33:02Z",
+   "t": "2026-12-25T19:43:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:33:17Z",
+   "t": "2026-12-25T19:43:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:33:33Z",
+   "t": "2026-12-25T19:43:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:33:49Z",
+   "t": "2026-12-25T19:44:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:34:05Z",
+   "t": "2026-12-25T19:44:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T19:34:20Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-25T19:44:55Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24093,7 +24204,7 @@
   },
   "npbnews": {
    "homepage": true,
-   "retry_at": "2026-12-25T19:27:17Z"
+   "retry_at": "2026-12-26T19:44:49Z"
   },
   "rumorscanner": {
    "homepage": true,
@@ -24449,7 +24560,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T19:34:50Z",
+ "main_next_at": "2026-12-25T19:54:55Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
@@ -24459,28 +24570,6 @@
   "expired": 1
  },
  "events": {
-  "f0cb8a3409": {
-   "tokens": [
-    "আহত",
-    "ককট",
-    "গঞ",
-    "রণ"
-   ],
-   "headline": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত ১",
-   "region": "ঢাকা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-22T19:41:21Z",
-   "urls": [
-    "https://timestodaybd.com/details/মোহাম্মদপুরে-ককটেল-বিস্ফোরণ-আহত-এক",
-    "https://www.npbnews.com/religion-news/islam/67042",
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3992666",
-    "https://timestodaybd.com/details/বাসায়-ককটেল-তৈরির-সময়-বিস্ফোরণ-আহত-যুবকের-মৃত্যু",
-    "https://timestodaybd.com/details/গুলিস্তানে-ককটেল-বিস্ফোরণ-আহত-ব্যবসায়ী",
-    "https://bangla.thedailystar.net/news/bangladesh/news-3993041"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "eda1cfabfa": {
    "tokens": [
     "আওয়"
@@ -33948,7 +34037,8 @@
    "created": "2026-12-25T09:35:22Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/district/z25zdqj0fv",
-    "https://timestodaybd.com/details/বিএনপি-নেতাকর্মীদের-হাতে-আটক-ছাত্রলীগ-যুবলীগের-দুই-নেতা"
+    "https://timestodaybd.com/details/বিএনপি-নেতাকর্মীদের-হাতে-আটক-ছাত্রলীগ-যুবলীগের-দুই-নেতা",
+    "https://www.prothomalo.com/bangladesh/bimaaner-ttikitt-ketteo-phirlen-naa-aa-liig-netaaraa"
    ],
    "updates": [],
    "status": "seen"
@@ -35010,7 +35100,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-25T17:08:17Z",
    "urls": [
-    "https://timestodaybd.com/details/রাজধানীতে-স্বর্ণের-কারখানায়-দুর্ধর্ষ-ডাকাতি-লুট-৫০০-ভরি-স্বর্ণ"
+    "https://timestodaybd.com/details/রাজধানীতে-স্বর্ণের-কারখানায়-দুর্ধর্ষ-ডাকাতি-লুট-৫০০-ভরি-স্বর্ণ",
+    "https://www.prothomalo.com/bangladesh/crime/pd5p6ce3va"
    ],
    "updates": [],
    "status": "seen"
@@ -35227,6 +35318,68 @@
    "created": "2026-12-25T19:14:36Z",
    "urls": [
     "https://www.npbnews.com/sports-news/cricket/67201"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "2d549f61c6": {
+   "tokens": [
+    "আক",
+    "ইঞ",
+    "কর",
+    "ঘণ",
+    "চক",
+    "পদ",
+    "মল"
+   ],
+   "headline": "ইঞ্জিনে ত্রুটি, ঢাকার আকাশে প্রায় তিন ঘণ্টা চক্কর দিয়ে নিরাপদে নামল বিমান",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-25T19:44:55Z",
+   "urls": [
+    "https://timestodaybd.com/details/ইঞ্জিনে-ত্রুটি-ঢাকার-আকাশে-প্রায়-তিন-ঘণ্টা-চক্কর-দিয়ে-নিরাপদে-নামল-বিমান"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "18632b48b1": {
+   "tokens": [
+    "আল",
+    "করল",
+    "বন",
+    "লয়"
+   ],
+   "headline": "আল-জাজিরার কার্যালয় বন্ধ করল পাকিস্তান",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-25T19:44:55Z",
+   "urls": [
+    "https://www.prothomalo.com/world/pakistan/zpeujgv6w9"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "5ad87a2253": {
+   "tokens": [
+    "24",
+    "533",
+    "60",
+    "আইইড",
+    "উদ",
+    "ককট",
+    "গঞ",
+    "ঘণ",
+    "জধ",
+    "জনসহ",
+    "যক",
+    "রম"
+   ],
+   "headline": "রাজধানীতে ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ আ.লীগ সংশ্লিষ্ট ৬০ জনসহ গ্রেপ্তার ৫৩৩, কেরানীগঞ্জে উদ্ধার আইইডি-ককটেল",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-25T19:44:55Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/crime/mkrgb5vo8d"
    ],
    "updates": [],
    "status": "seen"
