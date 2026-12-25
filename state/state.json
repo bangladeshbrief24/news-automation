@@ -17471,7 +17471,7 @@
     }
    ],
    "created": "2026-12-25T02:01:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17497,7 +17497,7 @@
     }
    ],
    "created": "2026-12-25T02:01:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21484,7 +21484,7 @@
    "event_ref": "cd8bab13e1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T17:53:07Z",
+   "wave_at": "2026-12-25T18:03:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22373,100 +22373,100 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "posted": {
-    "total": 3,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
-    "any": 2
+    "business": 0,
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
-    "national": 2,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 2
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
+    "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:18:13Z"
@@ -22640,12 +22640,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T06:53:31Z",
-   "story": "04a5e44536",
-   "what": "মেইন পেজের পালা",
-   "why": "হাজারো মানুষ হত্যা করে পালানোদের জনগণ প্রতিহত করবে → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-25T07:03:39Z",
    "story": "04a5e44536",
@@ -24139,67 +24133,73 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T18:03:14Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T17:50:46Z",
+   "t": "2026-12-25T18:00:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:51:02Z",
+   "t": "2026-12-25T18:01:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:51:17Z",
+   "t": "2026-12-25T18:01:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:51:33Z",
+   "t": "2026-12-25T18:01:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:51:49Z",
+   "t": "2026-12-25T18:01:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:52:05Z",
+   "t": "2026-12-25T18:02:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:52:20Z",
+   "t": "2026-12-25T18:02:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:52:36Z",
+   "t": "2026-12-25T18:02:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:52:52Z",
+   "t": "2026-12-25T18:02:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:53:07Z",
+   "t": "2026-12-25T18:03:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:53:08Z",
+   "t": "2026-12-25T18:03:14Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:53:23Z",
+   "t": "2026-12-25T18:03:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:53:39Z",
+   "t": "2026-12-25T18:03:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:53:55Z",
+   "t": "2026-12-25T18:04:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T17:54:10Z",
+   "t": "2026-12-25T18:04:17Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24582,7 +24582,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T18:03:08Z",
+ "main_next_at": "2026-12-25T18:13:14Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
