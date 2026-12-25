@@ -23275,7 +23275,8 @@
     "main",
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_25.html",
    "n_sources": 1,
@@ -23334,7 +23335,8 @@
     "main": "https://www.facebook.com/122152202895085510/posts/122154080805085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122133619850692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122142397364772872",
-    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152967438737459"
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122152967438737459",
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122137291682812234"
    },
    "ig": {
     "main": "ok"
@@ -24009,7 +24011,7 @@
    "day": "2026-12-25",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-25T01:27:22Z"
+   "cool_until": "2026-12-25T01:33:37Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24043,8 +24045,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-25",
-   "req": 7,
-   "tok": 9510,
+   "req": 8,
+   "tok": 10866,
    "cool_until": null
   },
   "cohere-command": {
@@ -24055,7 +24057,7 @@
   }
  },
  "last_scan": "2026-12-25T01:00:48Z",
- "last_global_post": "2026-12-25T01:22:36Z",
+ "last_global_post": "2026-12-25T01:28:51Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24148,18 +24150,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-24T15:56:39Z",
-   "story": "15fa45d737",
-   "what": "queued",
-   "why": "আনন্দবাজারের প্রতিবেদন / এখন শুনছি আমাদের যেতে দেবে না, ‘গোপন আস্তানা’য় বসে কামালের দাবি | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-24T16:02:38Z",
-   "story": "476f55f299",
-   "what": "মেইন পেজের পালা",
-   "why": "চীনের জে-১০সিই কিনছে বাংলাদেশ: কী আছে এই যুদ্ধবিমানে, কেন এত আলোচনা? → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-24T16:12:43Z",
    "story": "476f55f299",
@@ -25647,6 +25637,18 @@
    "story": "3bd38b134e",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_25.html"
+  },
+  {
+   "t": "2026-12-25T01:28:38Z",
+   "story": "3bd38b134e",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-25T01:28:50Z",
+   "story": "3bd38b134e",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_25.html"
   }
  ],
  "errors": [
@@ -25951,7 +25953,8 @@
    "খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই",
    "উরুমকিতে মার্স সংক্রমণে একের মৃত্যু, তিন রোগে শনাক্ত",
    "ময়মনসিংহে বিমানমন্ত্রী উসকে দিয়ে অশান্তি সৃষ্টি অভিযোগ",
-   "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার"
+   "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার",
+   "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন"
   ],
   "barisal": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26090,10 +26093,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_25.html",
    "pending": [
     {
-     "page": "sylhet",
-     "kind": "national"
-    },
-    {
      "page": "barisal",
      "kind": "national"
     },
@@ -26109,12 +26108,13 @@
    "done": [
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-25T00:54:49Z",
-   "last_at": "2026-12-25T01:22:36Z",
+   "last_at": "2026-12-25T01:28:51Z",
    "status": "queued",
    "error": ""
   },
@@ -26138,7 +26138,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-25T01:28:30Z",
+ "regional_next_at": "2026-12-25T01:35:03Z",
  "regional_stats": {
   "done": 85,
   "failed": 1,
