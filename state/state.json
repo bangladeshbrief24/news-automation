@@ -20112,7 +20112,7 @@
     }
    ],
    "created": "2026-12-24T16:56:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20138,7 +20138,7 @@
     }
    ],
    "created": "2026-12-24T16:56:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20301,7 +20301,7 @@
     }
    ],
    "created": "2026-12-24T16:56:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24324,7 +24324,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T08:47:25Z",
+   "wave_at": "2026-12-25T08:57:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25087,12 +25087,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T01:41:12Z",
-   "story": "e46780d0af",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে ও সংবাদে নিহত শব্দটি ব্যবহার করা হয়েছে যা সূত্রে নেই, সূত্রে মারা গেছেন বা মৃত্যুর কথা বলা হয়েছে; খসড়ার শেষাংশে মানবাধিকারকর্মী নূর খান লিটনের নাম ও মতামত যুক্ত করা হয়েছে যা প্রদত্ত প্রথম আলো সূত্রে নেই"
-  },
   {
    "t": "2026-12-25T01:41:12Z",
    "story": "e46780d0af",
@@ -26586,13 +26580,15 @@
    "story": "88e636e4d4",
    "what": "মেইন পেজের পালা",
    "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T08:57:34Z",
+   "story": "88e636e4d4",
+   "what": "মেইন পেজের পালা",
+   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-25T08:17:03Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-25T08:17:19Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26647,6 +26643,10 @@
   },
   {
    "t": "2026-12-25T08:47:26Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T08:57:34Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27029,7 +27029,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T08:57:26Z",
+ "main_next_at": "2026-12-25T09:07:34Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
