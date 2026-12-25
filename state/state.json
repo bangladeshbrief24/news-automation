@@ -7494,250 +7494,6 @@
   }
  },
  "stories": {
-  "bb17cbe18b": {
-   "id": "bb17cbe18b",
-   "event": "বাংলাদেশ ব্যাংক ৯% সুদহার নির্ধারণ",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/economic/509705/",
-     "title": "নীতি সুদহার কমিয়ে ৯ শতাংশ নির্ধারণ করল বাংলাদেশ ব্যাংক",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/ch3lrf23xs",
-     "title": "নীতি সুদহার ৯ শতাংশে নামিয়ে আনল বাংলাদেশ ব্যাংক, ব্যবসা–বাণিজ্যে প্রভাব কী",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-09/vm0lq2lt/BDBank.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T13:49:39Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "bf96174bc2": {
-   "id": "bf96174bc2",
-   "event": "প্রধানমন্ত্রী ধর্ম‑বর্ণ নির্বিশেষে ‘বাংলাদেশি’ পরিচয়ে ঐক্যবদ্ধ থাকার আহ্বান",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509700/",
-     "title": "ধর্ম-বর্ণ নির্বিশেষে ‘বাংলাদেশি’ পরিচয়ে সবাইকে ঐক্যবদ্ধ থাকার আহ্বান প্রধানমন্ত্রীর",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T13:49:39Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "a9d1aee835",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-24T01:33:26Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-24T01:33:27Z",
-   "review_msg": 2455,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "06448e30bb": {
-   "id": "06448e30bb",
-   "event": "গাজায় ১ নভেম্বরের পর ইসরাইলি হামলায় নিহত ৩১ শিশু",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/international/509688/",
-     "title": "গাজায় ১ নভেম্বরের পর ইসরাইলি হামলায় নিহত ৩১ শিশু: ইউনিসেফ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T13:49:39Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "ce041735fc",
-   "event_link": "related"
-  },
-  "e50f14bf75": {
-   "id": "e50f14bf75",
-   "event": "বাগেরহাটের মৎস্য শিল্পে পাঁচ দিনে শতকোটি টাকা ক্ষতি",
-   "region": "খুলনা বিভাগ",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "purbanchal",
-     "name": "দৈনিক পূর্বাঞ্চল",
-     "url": "https://purbanchal.com/%e0%a6%b2%e0%a6%95%e0%a6%a1%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%aa%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%b8%e0%a7%8d%e0%a6%a4-%e0%a6%ac%e0%a6%be%e0%a6%97%e0%a7%87%e0%a6%b0%e0%a6%b9/",
-     "title": "লকডাউনে বিপর্যস্ত বাগেরহাটের মৎস্য শিল্প, পাঁচ দিনে ক্ষতি শতকোটি টাকা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T13:49:39Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-24T01:09:28Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "বাগেরহাটে মৎস্য শিল্পে লকডাউনে পাঁচ দিনে শতকোটি ক্ষতি",
-    "highlights": [
-     "বাগেরহাটে",
-     "শতকোটি ক্ষতি"
-    ],
-    "paragraphs": [
-     "লকডাউন কর্মসূচিকে কেন্দ্র করে পরিবহন ও বাজারজাতকরণে বিঘ্ন ঘটায় মারাত্মক বিপর্যয়ের মুখে পড়েছে বাগেরহাটের মৎস্য শিল্প। ঘের থেকে মাছ আহরণ ও আড়তে বিক্রি করা সম্ভব হলেও দেশের বিভিন্ন স্থানে সরবরাহ করতে গিয়ে নানা বাধার মুখে পড়ছেন চাষি ও ব্যবসায়ীরা। জেলা মৎস্য বিভাগ জানিয়েছে, এই পরিবহন সংকটের কারণে গত পাঁচ দিনে জেলার মৎস্য খাতে শতকোটি টাকার বেশি আর্থিক ক্ষতি হয়েছে।",
-     "একই সঙ্গে পরিবহন সংকটের নেতিবাচক প্রভাব পড়েছে চিংড়ি ও সবজিসহ বিভিন্ন কৃষিপণ্যের দামের ওপর। গত মঙ্গলবার জেলার অন্যতম বৃহৎ মাছের বাজার ফকিরহাটের ফলতিতা মৎস্য আড়তে গিয়ে দেখা যায়, স্বাভাবিক সময়ের তুলনায় মাছের বেচাকেনা উল্লেখযোগ্য হারে কমে গেছে।",
-     "ফলতিতা বাজারের আড়তদার গোবিন্দ বালার তথ্য অনুযায়ী, স্বাভাবিক সময়ে এ বাজারে প্রতিদিন ২৫ থেকে ৩০ কোটি টাকার মাছ কেনাবেচা হয়। তবে বর্তমান পরিস্থিতিতে তা কমে প্রায় ২০ কোটি টাকায় নেমে এসেছে। শুধু ফলতিতা নয়, একই চিত্র বিরাজ করছে জেলার রামপালের ফয়লাহাট, মোংলার দিগরাজ ও বারাকপুরসহ বিভিন্ন মৎস্য বাজারে।",
-     "চাষি ও ব্যবসায়ীরা জানিয়েছেন, গোপালগঞ্জ হয়ে পণ্যবাহী যান চলাচলে বিঘ্ন ঘটায় বর্তমানে মাছ পরিবহনে তাদের বিকল্প পথ ব্যবহার করতে হচ্ছে। এর ফলে পরিবহন খরচ কয়েক গুণ বেড়ে গেছে। সময়মতো মাছ বাজারজাত করতে না পারায় বাজারে গলদা ও বাগদা চিংড়ির কেজিতে ১৫০ থেকে ২০০ টাকা পর্যন্ত দাম কমেছে।",
-     "একই সঙ্গে বিভিন্ন প্রজাতির সাদা মাছের মণপ্রতি দাম ৪ থেকে ৫ হাজার টাকা পর্যন্ত হ্রাস পেয়েছে। ফলতিতা বাজারে মাছ বিক্রি করতে আসা চাষি মল্লিক হুমায়ুন গণমাধ্যমে বলেন, মাছের খাবারের দাম বাড়লেও গত পাঁচ দিনে তারা চিংড়ির কেজিতে ১৫০ থেকে ২০০ টাকা কম পেয়েছেন।",
-     "তিনি আরও জানান, তীব্র শীতে ঘেরে মাছ ধরে রাখা অত্যন্ত কঠিন হয়ে পড়েছে, যার ফলে তারা বাধ্য হয়ে লোকসানে মাছ বিক্রি করছেন। ফলতিতা বাজারের আড়ত ব্যবস্থাপক মো. শামীম হোসেন জানিয়েছেন, পরিবহন সংকটের কারণে পাইকারি ব্যবসায়ীদের যশোর হয়ে আরিচা দিয়ে প্রায় ৪০০ থেকে ৫০০ কিলোমিটার ঘুরে গন্তব্যে যেতে হচ্ছে।",
-     "এতে একদিকে যেমন পরিবহন ব্যয় বহুগুণ বেড়ে গেছে, অন্যদিকে মাছের দাম কমে যাওয়ায় চাষি ও ব্যবসায়ী উভয়েই মারাত্মক ক্ষতির মুখে পড়েছেন। আড়তদার গোবিন্দ বালা উল্লেখ করেন, মাছের ব্যবসা কমে যাওয়ায় চাষি ও ব্যবসায়ীদের পাশাপাশি বরফকল এবং পরিবহন খাতের শ্রমিকেরাও আর্থিক ক্ষতির শিকার হচ্ছেন।",
-     "রামপালের ফয়লাহাট বাজারের চিংড়ি ব্যবসায়ী জামাল ফরাজি জানান, তিনি গত দুই দিনে চাষিদের কাছ থেকে ২০ মণ গলদা ও বাগদা চিংড়ি কিনেছেন। এগুলো ঢাকায় পাঠানোর কথা থাকলেও পরিবহন সংকটের কারণে গত তিন দিন ধরে বাজারে ট্রাক আটকে রয়েছে। দীর্ঘ সময় ধরে বরফ দিয়ে মাছ সংরক্ষণ করতে হওয়ায় মাছের গুণগত মানও ক্রমান্বয়ে কমে যাচ্ছে।",
-     "সার্বিক বিষয়ে জেলা মৎস্য কর্মকর্তা মো. জাহিদুল হাসান জানিয়েছেন, বাগেরহাটে প্রতিদিন শতকোটি টাকার বেশি মাছের বাণিজ্য হয়ে থাকে। লকডাউনের প্রভাবে গত পাঁচ দিনে মৎস্য খাতে শতকোটি টাকার বেশি ক্ষতি হয়েছে এবং এর উৎপাদন ও সরবরাহের ওপর নেতিবাচক প্রভাব পড়েছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#বাগেরহাট",
-     "#মৎস্যশিল্প"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-24T01:09:41Z",
-   "review_msg": 2439,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামে হাইলাইটের নিয়ম মানা হয়নি এবং সূত্রে না থাকা তথ্য যেমন 'মারাত্মক বিপর্যয়ের মুখে' বা 'উল্লেখযোগ্য হারে' ইত্যাদি অতিরিক্ত শব্দ ব্যবহার করা হয়েছে।",
-   "reminded": true
-  },
-  "a47454eca5": {
-   "id": "a47454eca5",
-   "event": "নেতানিয়াহু ইসরায়েলে নাশকতার চেষ্টা করছেন, বললেন ট্রাম্প",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/middle-east/zd64wewrj0",
-     "title": "নেতানিয়াহু ইসরায়েলে নাশকতার চেষ্টা করছেন, বললেন ট্রাম্প",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-23/mnqr0o4c/Trump-Netanyahu.avif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T13:49:39Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "a9f9e5e56e": {
-   "id": "a9f9e5e56e",
-   "event": "আ.লীগ কর্মীদের আটক ছাড়ায় কে, শিগগির বিস্তারিত জানাচ্ছেন যুবদল নেতা নয়ন",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/bnp/67179",
-     "title": "আটক আ.লীগ কর্মীদের ছাড়ায় কে, শিগগির বিস্তারিত জানাচ্ছি: যুবদল নেতা নয়ন",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T13:49:39Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "f06da2c263": {
-   "id": "f06da2c263",
-   "event": "ভারত কোন কিছু চাপিয়ে দিলে আমরা সেটা মেনে নেবো না: জামায়াত আমির",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/bangladesh-news/maulvibazar/67178",
-     "title": "ভারত কোন কিছু চাপিয়ে দিলে আমরা সেটা মেনে নেবো না: জামায়াত আমির",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T13:49:39Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "779c843ee8",
-   "event_link": "related"
-  },
   "b2ed44744b": {
    "id": "b2ed44744b",
    "event": "বিদেশে বসে সাজ্জাদের পরিকল্পনা, দেশে ‘কিলিং মিশন’ বাস্তবায়ন করেন রায়হান",
@@ -23584,7 +23340,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T13:39:42Z",
+   "wave_at": "2026-12-25T13:49:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25226,12 +24982,6 @@
  "decisions": [
   {
    "t": "2026-12-25T04:01:29Z",
-   "story": "326b3372f5",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): জয় হোক শান্তি ও মানবতার"
-  },
-  {
-   "t": "2026-12-25T04:01:29Z",
    "story": "a0a0c4ffed",
    "what": "queued",
    "why": "রিজওয়ানের বিশ্বরেকর্ড ভেঙে টি-টোয়েন্টিতে ইতিহাস গড়লেন ইশান | সূত্র 1 | স্কোর 4"
@@ -26723,67 +26473,73 @@
    "story": "65d0664ce4",
    "what": "মেইন পেজের পালা",
    "why": "মাদারীপুরে তুমুল সংঘর্ষ, টেঁটাবিদ্ধসহ আহত ১৭ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T13:49:54Z",
+   "story": "65d0664ce4",
+   "what": "মেইন পেজের পালা",
+   "why": "মাদারীপুরে তুমুল সংঘর্ষ, টেঁটাবিদ্ধসহ আহত ১৭ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T13:33:39Z",
+   "t": "2026-12-25T13:48:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:33:55Z",
+   "t": "2026-12-25T13:48:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:34:10Z",
+   "t": "2026-12-25T13:48:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:34:26Z",
+   "t": "2026-12-25T13:49:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:34:42Z",
+   "t": "2026-12-25T13:49:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:34:57Z",
+   "t": "2026-12-25T13:49:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:35:13Z",
+   "t": "2026-12-25T13:49:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:39:43Z",
+   "t": "2026-12-25T13:49:55Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:39:59Z",
+   "t": "2026-12-25T13:50:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:40:14Z",
+   "t": "2026-12-25T13:50:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:40:30Z",
+   "t": "2026-12-25T13:50:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:40:46Z",
+   "t": "2026-12-25T13:50:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:41:01Z",
+   "t": "2026-12-25T13:51:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:41:17Z",
+   "t": "2026-12-25T13:51:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:41:32Z",
+   "t": "2026-12-25T13:51:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27165,7 +26921,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T13:49:43Z",
+ "main_next_at": "2026-12-25T13:59:55Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
