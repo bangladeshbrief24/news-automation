@@ -20457,7 +20457,7 @@
     }
    ],
    "created": "2026-12-24T21:57:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23340,7 +23340,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T13:49:54Z",
+   "wave_at": "2026-12-25T14:00:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24982,12 +24982,6 @@
  "decisions": [
   {
    "t": "2026-12-25T04:01:29Z",
-   "story": "a0a0c4ffed",
-   "what": "queued",
-   "why": "রিজওয়ানের বিশ্বরেকর্ড ভেঙে টি-টোয়েন্টিতে ইতিহাস গড়লেন ইশান | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-25T04:01:29Z",
    "story": "65ddcc35b0",
    "what": "বাদ",
    "why": "স্কোর কম (3): ৪ জাহাজকে পণ্যের ভাসমান গুদাম বানানোর অভিযোগে জরিমানা"
@@ -26479,67 +26473,73 @@
    "story": "65d0664ce4",
    "what": "মেইন পেজের পালা",
    "why": "মাদারীপুরে তুমুল সংঘর্ষ, টেঁটাবিদ্ধসহ আহত ১৭ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T14:00:05Z",
+   "story": "65d0664ce4",
+   "what": "মেইন পেজের পালা",
+   "why": "মাদারীপুরে তুমুল সংঘর্ষ, টেঁটাবিদ্ধসহ আহত ১৭ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T13:48:20Z",
+   "t": "2026-12-25T13:58:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:48:36Z",
+   "t": "2026-12-25T13:58:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:48:51Z",
+   "t": "2026-12-25T13:59:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:49:07Z",
+   "t": "2026-12-25T13:59:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:49:23Z",
+   "t": "2026-12-25T13:59:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:49:38Z",
+   "t": "2026-12-25T13:59:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:49:54Z",
+   "t": "2026-12-25T14:00:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:49:55Z",
+   "t": "2026-12-25T14:00:06Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:50:10Z",
+   "t": "2026-12-25T14:00:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:50:26Z",
+   "t": "2026-12-25T14:00:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:50:41Z",
+   "t": "2026-12-25T14:00:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:50:57Z",
+   "t": "2026-12-25T14:01:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:51:13Z",
+   "t": "2026-12-25T14:01:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:51:28Z",
+   "t": "2026-12-25T14:01:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T13:51:44Z",
+   "t": "2026-12-25T14:01:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26921,7 +26921,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T13:59:55Z",
+ "main_next_at": "2026-12-25T14:10:06Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
