@@ -6790,68 +6790,6 @@
   }
  },
  "stories": {
-  "2619985041": {
-   "id": "2619985041",
-   "event": "উত্তরা ক্লাবের সামনে ২টি ককটেল বিস্ফোরণ ও ৬টি অবিস্ফোরিত ককটেল উদ্ধার",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507593",
-     "title": "উত্তরা ক্লাবের সামনে ২টি ককটেল বিস্ফোরণ, ৬ টি অবিস্ফোরিত ককটেল উদ্ধার",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/blast-20261224023858.jpg?cid=507593",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-23T20:54:51Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-24T00:36:48Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "উত্তরা ক্লাবের সামনে ককটেল বিস্ফোরণ, ছয়টি অবিস্ফোরিত উদ্ধার",
-    "highlights": [
-     "উত্তরা",
-     "উদ্ধার"
-    ],
-    "paragraphs": [
-     "ঢাকা বিভাগের উত্তরা এলাকায় উত্তরা ক্লাবের সামনে রাত ১০ টার দিকে দুটি ককটেল বিস্ফোরণ ঘটেছে, কোনো আহতের খবর পাওয়া যায়নি।",
-     "বিস্ফোরণের পর পুলিশ ঘটনাস্থল থেকে অতিরিক্ত ছয়টি অবিস্ফোরিত ককটেল উদ্ধার করেছে।",
-     "বিমানবন্দর থানার ডিউটি অফিসার উপ-পরিদর্শক (এসআই) খাইরুল বাশার ঘটনাটি নিশ্চিত করে জানান, কোনো প্রাণহানি ঘটেনি।",
-     "খাইরুল বাশার জানান, উদ্ধার করা ককটেলগুলো নিষ্ক্রিয় করতে বোম্ব ডিসপোজাল টিমকে অবহিত করা হয়েছে।",
-     "বোম্ব ডিসপোজাল টিমের কাজের জন্য নিরাপত্তা বাহিনীর দলকে ঘটনাস্থলে পাঠানো হয়েছে।",
-     "পুলিশ বর্তমানে ঘটনাস্থল ও আশেপাশের ক্যামেরা রেকর্ড পরীক্ষা করে সম্ভাব্য দায়ী চিহ্নিত করার কাজ চালিয়ে যাচ্ছে।",
-     "অধিক তথ্য না পাওয়া পর্যন্ত নিরাপত্তা ব্যবস্থা জোরদার করা এবং জনসাধারণকে সতর্ক করা হবে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#উত্তরা",
-     "#ককটেলবিস্ফোরণ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-24T00:38:54Z",
-   "review_msg": 2427,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় নিরাপত্তা বাহিনীর দলকে ঘটনাস্থলে পাঠানো, ক্যামেরা রেকর্ড পরীক্ষা, নিরাপত্তা ব্যবস্থা জোরদার ইত্যাদি তথ্য সূত্রে নেই; শিরোনাম সূত্রের সঙ্গে সামঞ্জস্যপূর্ণ হলেও হাইলাইটের অংশ যথাযথভাবে চিহ্নিত করা হয়নি",
-   "reminded": true
-  },
   "9b89404f2b": {
    "id": "9b89404f2b",
    "event": "ঢাকা বিশ্ববিদ্যালয়ের সাত শিক্ষকের বিরুদ্ধে চার্জ গঠন এবং সাবেক উপাচার্য মাকসুদ কামালকে হাজিরের নির্দেশ",
@@ -20688,7 +20626,7 @@
    "event_ref": "cd8bab13e1",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-25T20:47:35Z",
+   "wave_at": "2026-12-25T20:57:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22522,12 +22460,6 @@
  "decisions": [
   {
    "t": "2026-12-25T09:04:21Z",
-   "story": "707af1878c",
-   "what": "queued",
-   "why": "বিমানবন্দরের ঘটনা ও ব্যাংককযাত্রা নিয়ে মুখ খুললেন নুসরাত ফারিয়া | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-25T09:04:21Z",
    "story": "9d419f0b59",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 22f2f2b02e, মিল 0.56): যুক্তরাষ্ট্রে জেলে বসেই ভারতীয়র প্রতারণা, বাদ যাননি ৯৩ বছর বয়সী নারীও"
@@ -24019,67 +23951,73 @@
    "story": "9964664a55",
    "what": "মেইন পেজের পালা",
    "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T20:57:39Z",
+   "story": "9964664a55",
+   "what": "মেইন পেজের পালা",
+   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T20:50:46Z",
+   "t": "2026-12-25T21:01:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:51:02Z",
+   "t": "2026-12-25T21:01:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:51:17Z",
+   "t": "2026-12-25T21:02:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:51:33Z",
+   "t": "2026-12-25T21:02:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:51:49Z",
+   "t": "2026-12-25T21:02:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:52:04Z",
+   "t": "2026-12-25T21:02:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:52:20Z",
+   "t": "2026-12-25T21:03:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:52:36Z",
+   "t": "2026-12-25T21:03:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:52:52Z",
+   "t": "2026-12-25T21:03:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:53:07Z",
+   "t": "2026-12-25T21:03:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:53:23Z",
+   "t": "2026-12-25T21:04:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:53:39Z",
+   "t": "2026-12-25T21:04:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:53:54Z",
+   "t": "2026-12-25T21:04:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:54:10Z",
+   "t": "2026-12-25T21:04:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T20:54:26Z",
+   "t": "2026-12-25T21:05:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24461,7 +24399,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T20:57:35Z",
+ "main_next_at": "2026-12-25T21:07:39Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
