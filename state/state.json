@@ -24635,7 +24635,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-25T08:05:17Z",
+   "wave_at": "2026-12-25T08:15:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25398,12 +25398,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-25T01:37:35Z",
-   "story": "db4f6cfe40",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের সীমার মধ্যে নেই (শিরোনামে শব্দসংখ্যা ৬)।; খসড়ার চতুর্থ ও পঞ্চম অনুচ্ছেদে এমন কিছু তথ্য (যেমন: আতঙ্ক ছড়িয়ে পড়া, প্রাণহানির খবর না থাকা, আলামত সংগ্রহ, আইনগত পদক্ষেপ) যুক্ত করা হয়েছে যা মূল সূত্রে ছিল না।"
-  },
   {
    "t": "2026-12-25T01:38:37Z",
    "story": "64eee8da71",
@@ -26897,67 +26891,73 @@
    "story": "88e636e4d4",
    "what": "মেইন পেজের পালা",
    "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-25T08:15:27Z",
+   "story": "88e636e4d4",
+   "what": "মেইন পেজের পালা",
+   "why": "লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-25T08:04:45Z",
+   "t": "2026-12-25T08:14:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:05:01Z",
+   "t": "2026-12-25T08:14:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:05:17Z",
+   "t": "2026-12-25T08:14:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:05:19Z",
+   "t": "2026-12-25T08:14:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T08:15:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T08:15:27Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-25T08:15:28Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:05:34Z",
+   "t": "2026-12-25T08:15:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:05:50Z",
+   "t": "2026-12-25T08:16:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:06:06Z",
+   "t": "2026-12-25T08:16:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:06:22Z",
+   "t": "2026-12-25T08:16:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:06:38Z",
+   "t": "2026-12-25T08:16:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:06:54Z",
+   "t": "2026-12-25T08:17:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:07:10Z",
+   "t": "2026-12-25T08:17:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-25T08:07:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:07:41Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:07:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-25T08:08:13Z",
+   "t": "2026-12-25T08:17:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26996,7 +26996,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-25T05:10:54Z",
+  "llm": "2026-12-25T08:15:28Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -27340,7 +27340,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-25T08:15:19Z",
+ "main_next_at": "2026-12-25T08:25:28Z",
  "main_last_at": "2026-12-25T01:52:38Z",
  "regional": [],
  "regional_next_at": "2026-12-25T02:52:14Z",
