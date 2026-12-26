@@ -20636,7 +20636,7 @@
    "event_ref": "78077be869",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T02:24:17Z",
+   "wave_at": "2026-12-26T02:34:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23138,7 +23138,7 @@
     }
    ],
    "created": "2026-12-26T00:49:59Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -23994,12 +23994,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-25T22:28:45Z",
-   "story": "9964664a55",
-   "what": "মেইন পেজের পালা",
-   "why": "নড়িয়ায় কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-25T22:38:53Z",
    "story": "9964664a55",
@@ -25493,13 +25487,15 @@
    "story": "2978056299",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_322.html"
+  },
+  {
+   "t": "2026-12-26T02:34:27Z",
+   "story": "85da05238b",
+   "what": "মেইন পেজের পালা",
+   "why": "কার্যক্রম নিষিদ্ধ যুবলীগের নেতাকে ছিনিয়ে নিতে হামলা, ওসির মাথায় পাঁচ সেলাই → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-25T23:56:55Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-25T23:57:11Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25555,6 +25551,10 @@
   {
    "t": "2026-12-26T02:24:17Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T02:34:27Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25591,7 +25591,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-25T23:29:38Z",
+  "llm": "2026-12-26T02:34:27Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -25945,35 +25945,12 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T02:34:17Z",
+ "main_next_at": "2026-12-26T02:44:28Z",
  "main_last_at": "2026-12-26T01:36:55Z",
- "regional": [
-  {
-   "id": "j92",
-   "sid": "2978056299",
-   "headline": "দেশে প্রথম ইমোশনাল ডোনারের মাধ্যমে কিডনি প্রতিস্থাপন সম্পন্ন",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_322.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-26T01:36:55Z",
-   "last_at": "2026-12-26T02:33:22Z",
-   "status": "queued",
-   "error": ""
-  }
- ],
+ "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
  "regional_stats": {
-  "done": 89,
+  "done": 90,
   "failed": 1,
   "expired": 1
  },
@@ -37258,22 +37235,6 @@
  "seq_job": 92,
  "regional_recent": [
   {
-   "id": "j77",
-   "sid": "d66073638d",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-20T02:42:55Z"
-  },
-  {
    "id": "j78",
    "sid": "d15f6f90a5",
    "status": "complete",
@@ -37453,6 +37414,22 @@
    ],
    "failed": [],
    "t": "2026-12-26T01:49:12Z"
+  },
+  {
+   "id": "j92",
+   "sid": "2978056299",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "dhaka",
+    "rajshahi",
+    "sylhet",
+    "barisal",
+    "chattogram",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-26T02:40:59Z"
   }
  ]
 }
