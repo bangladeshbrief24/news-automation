@@ -18376,7 +18376,8 @@
     "rajshahi",
     "sylhet",
     "barisal",
-    "chattogram"
+    "chattogram",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_26.html",
    "n_sources": 1,
@@ -18429,7 +18430,7 @@
     "বাংলাদেশ",
     "শিরোনাম"
    ],
-   "photo_check": "checked",
+   "photo_check": "unchecked",
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798245229/bb24/card-1798245229.jpg",
    "fb_links": {
@@ -18439,7 +18440,8 @@
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153077094737459",
     "sylhet": "https://www.facebook.com/122135171912812234/posts/122137405226812234",
     "barisal": "https://www.facebook.com/122140620662736288/posts/122143344554736288",
-    "chattogram": "https://www.facebook.com/122140608776789099/posts/122143359686789099"
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122143359686789099",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122140139216883930"
    },
    "ig": {
     "main": "ok"
@@ -23494,7 +23496,7 @@
    "day": "2026-12-26",
    "req": 8,
    "tok": 10837,
-   "cool_until": null
+   "cool_until": "2026-12-26T01:42:46Z"
   },
   "cohere-command": {
    "day": "2026-12-25",
@@ -23504,7 +23506,7 @@
   }
  },
  "last_scan": "2026-12-26T01:17:21Z",
- "last_global_post": "2026-12-26T01:36:55Z",
+ "last_global_post": "2026-12-26T01:38:01Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -23597,18 +23599,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-25T16:06:02Z",
-   "story": "dd539be878",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা bd1d28bf09, মিল 0.58): টালিউডের জনপ্রিয় তারকা দেবের জন্মদিনে নতুন সিনেমা"
-  },
-  {
-   "t": "2026-12-25T16:06:02Z",
-   "story": "dd539be878",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): টালিউডের জনপ্রিয় তারকা দেবের জন্মদিনে নতুন সিনেমা"
-  },
   {
    "t": "2026-12-25T16:06:02Z",
    "story": "2ef78f6f6a",
@@ -25096,6 +25086,18 @@
    "story": "2978056299",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_322.html"
+  },
+  {
+   "t": "2026-12-26T01:37:46Z",
+   "story": "65d0664ce4",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (unchecked)"
+  },
+  {
+   "t": "2026-12-26T01:38:00Z",
+   "story": "65d0664ce4",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_26.html"
   }
  ],
  "errors": [
@@ -25464,7 +25466,6 @@
    "মাদারীপুরে জমি বিরোধে তুমুল সংঘর্ষ, ১৭ আহত"
   ],
   "bangladeshbrief": [
-   "নয়াদিল্লিতে ভারত কেএনএফ অভিযোগ প্রত্যাখ্যান, বান্দরবানে হামলা ঘটেছে",
    "মোহাম্মদপুরে সাবেক এমপি আজিজুল ইসলামের বিস্ফোরক মামলায় পাঁচ দিনের রিমান্ড",
    "দিল্লি গঙ্গা চুক্তি নবায়ন চিঠির জবাব দিল",
    "কেপটাউনে আন্তর্জাতিক ম্যাচে বাংলাদেশের পুঁজি ২৭১ রান",
@@ -25523,7 +25524,8 @@
    "যুক্তরাষ্ট্রে র‍্যাংকিং জালিয়াতিতে বিশ্ববিদ্যালয়কে ৩০৬ কোটি টাকা ক্ষতিপূরণ নির্দেশ",
    "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার",
    "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন",
-   "রাজনৈতিক বিতর্ক ও সংবেদনশীলতার কারণে সংবাদ প্রকাশ স্থগিত"
+   "রাজনৈতিক বিতর্ক ও সংবেদনশীলতার কারণে সংবাদ প্রকাশ স্থগিত",
+   "মাদারীপুরে জমি বিরোধে তুমুল সংঘর্ষ, ১৭ আহত"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -25551,24 +25553,20 @@
    "sid": "65d0664ce4",
    "headline": "মাদারীপুরে জমি বিরোধে তুমুল সংঘর্ষ, ১৭ আহত",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_26.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
     "khulna",
     "dhaka",
     "rajshahi",
     "sylhet",
     "barisal",
-    "chattogram"
+    "chattogram",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-26T00:34:16Z",
-   "last_at": "2026-12-26T01:27:41Z",
+   "last_at": "2026-12-26T01:38:01Z",
    "status": "queued",
    "error": ""
   },
@@ -25616,7 +25614,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-26T01:37:38Z",
+ "regional_next_at": "2026-12-26T01:47:58Z",
  "regional_stats": {
   "done": 88,
   "failed": 1,
