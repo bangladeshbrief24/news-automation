@@ -18388,7 +18388,7 @@
     }
    ],
    "created": "2026-12-25T18:06:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18414,7 +18414,7 @@
     }
    ],
    "created": "2026-12-25T18:06:29Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23114,7 +23114,7 @@
    "event_ref": "41ecdd220b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T09:53:33Z",
+   "wave_at": "2026-12-26T10:03:46Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23654,12 +23654,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T02:11:06Z",
-   "story": "0d65dfe5f7",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের মধ্যে নয় এবং সূত্রের তথ্যের সঙ্গে যাত্রীর সংখ্যা (১৫৪ জনের স্থলে ১৬৪ জন) মিল নেই। খসড়ায় এমন কিছু অতিরিক্ত বাক্য ও তথ্য যোগ করা হয়েছে যা মূল সূত্রে ছিল না।"
-  },
   {
    "t": "2026-12-26T02:11:10Z",
    "story": "0d65dfe5f7",
@@ -25153,67 +25147,73 @@
    "story": "3a6f84c52b",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T10:03:46Z",
+   "story": "3a6f84c52b",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T09:56:03Z",
+   "t": "2026-12-26T10:06:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:56:19Z",
+   "t": "2026-12-26T10:06:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:56:36Z",
+   "t": "2026-12-26T10:06:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:56:52Z",
+   "t": "2026-12-26T10:07:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:57:08Z",
+   "t": "2026-12-26T10:07:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:57:25Z",
+   "t": "2026-12-26T10:07:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:57:41Z",
+   "t": "2026-12-26T10:07:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:57:57Z",
+   "t": "2026-12-26T10:08:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:58:14Z",
+   "t": "2026-12-26T10:08:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:58:30Z",
+   "t": "2026-12-26T10:08:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:58:46Z",
+   "t": "2026-12-26T10:09:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:59:03Z",
+   "t": "2026-12-26T10:09:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:59:19Z",
+   "t": "2026-12-26T10:09:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:59:36Z",
+   "t": "2026-12-26T10:09:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T09:59:52Z",
+   "t": "2026-12-26T10:10:05Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25606,7 +25606,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T10:03:34Z",
+ "main_next_at": "2026-12-26T10:13:47Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
