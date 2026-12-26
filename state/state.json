@@ -3678,7 +3678,8 @@
   "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993651": "2026-12-26T20:22:23Z",
   "https://timestodaybd.com/details/আওয়ামী-লীগের-রাজনৈতিক-অস্তিত্ব-চিরতরে-শেষ-হাসনাত-আবদুল্লাহ": "2026-12-26T20:22:31Z",
   "https://timestodaybd.com/details/বেনাপোল-যাওয়ার-পথে-ইউপি-চেয়ারম্যানসহ-আটক-২": "2026-12-26T20:22:31Z",
-  "https://timestodaybd.com/details/বিয়ের-রাতেই-নিষিদ্ধ-ছাত্রলীগ-নেতা-গ্রেফতার": "2026-12-26T20:52:55Z"
+  "https://timestodaybd.com/details/বিয়ের-রাতেই-নিষিদ্ধ-ছাত্রলীগ-নেতা-গ্রেফতার": "2026-12-26T20:52:55Z",
+  "https://www.prothomalo.com/bangladesh/district/cvsbkzuu7n": "2026-12-26T21:52:48Z"
  },
  "candidates": {
   "addd6da80a": {
@@ -7170,34 +7171,6 @@
   }
  },
  "stories": {
-  "b3eacf8c2d": {
-   "id": "b3eacf8c2d",
-   "event": "রেললাইন কেটে ট্রেন লাইনচ্যুত",
-   "region": "রাজশাহী বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/507845",
-     "title": "২৪ ঘণ্টা পর স্বাভাবিক হলো উত্তরবঙ্গের সঙ্গে সারাদেশের রেল যোগাযোগ নাটোরের নলডাঙ্গায় রেললাইন কেটে সরিয়ে রাখার ঘটনায় ট্রেন লাইনচ্যুত হওয়ার পর প্রায় ২৪ ঘণ্টা বন্ধ থাকার পর স্বাভাবিক হয়েছে...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T21:57:41Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "5934fc4b47",
-   "event_link": "related"
-  },
   "e36c7271e2": {
    "id": "e36c7271e2",
    "event": "সিরিয়ার রাজধানীতে গাড়িবোমা বিস্ফোরণ",
@@ -17284,7 +17257,7 @@
     }
    ],
    "created": "2026-12-26T05:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -17318,7 +17291,7 @@
     }
    ],
    "created": "2026-12-26T05:49:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21117,7 +21090,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-26T21:39:59Z",
+   "wave_at": "2026-12-26T21:50:31Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21280,6 +21253,34 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "b347bfcc05": {
+   "id": "b347bfcc05",
+   "event": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি",
+   "region": "চট্টগ্রাম বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/cvsbkzuu7n",
+     "title": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/o13aagb3/Ctg-AL.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T21:53:04Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "5b89995c59",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21398,8 +21399,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-26",
-   "req": 40,
-   "tok": 181503,
+   "req": 41,
+   "tok": 184779,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21437,7 +21438,7 @@
    "day": "2026-12-26",
    "req": 8,
    "tok": 88133,
-   "cool_until": "2026-12-26T21:50:59Z"
+   "cool_until": "2026-12-27T03:53:03Z"
   },
   "zai-glm-flash": {
    "day": "2026-12-26",
@@ -21458,7 +21459,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-26T21:22:34Z",
+ "last_scan": "2026-12-26T21:52:36Z",
  "last_global_post": "2026-12-26T02:33:22Z",
  "pending_msgs": {
   "151": {
@@ -21552,24 +21553,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T08:19:53Z",
-   "story": "4576d3e000",
-   "what": "queued",
-   "why": "এলিভেটেড এক্সপ্রেসওয়ের টোল বাড়তে পারে ২৫ শতাংশ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-26T08:19:53Z",
-   "story": "f7078e4748",
-   "what": "queued",
-   "why": "পথচারীদের কথা ভেবে তৈরি পাঁচ গম্বুজ মসজিদ, নামাজ শুরু ৩১ ডিসেম্বর | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-26T08:19:53Z",
-   "story": "50e5102717",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 462d5a2b89, মিল 0.39): ফিরবেন না শেখ হাসিনা, নতুন ঘোষণার অপেক্ষায় থাকুন"
-  },
   {
    "t": "2026-12-26T08:19:53Z",
    "story": "50e5102717",
@@ -23051,67 +23034,85 @@
    "story": "10c00248f7",
    "what": "মেইন পেজের পালা",
    "why": "ভাঙ্গায় গুলিতে যুবক নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T21:50:31Z",
+   "story": "10c00248f7",
+   "what": "মেইন পেজের পালা",
+   "why": "ভাঙ্গায় গুলিতে যুবক নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T21:53:04Z",
+   "story": "b347bfcc05",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 5b89995c59, মিল 0.46): হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি"
+  },
+  {
+   "t": "2026-12-26T21:53:04Z",
+   "story": "b347bfcc05",
+   "what": "queued",
+   "why": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T21:40:41Z",
+   "t": "2026-12-26T21:51:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:41:23Z",
+   "t": "2026-12-26T21:52:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:41:50Z",
+   "t": "2026-12-26T21:52:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:42:18Z",
+   "t": "2026-12-26T21:53:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:42:58Z",
+   "t": "2026-12-26T21:54:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:43:23Z",
+   "t": "2026-12-26T21:54:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:44:08Z",
+   "t": "2026-12-26T21:55:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:44:49Z",
+   "t": "2026-12-26T21:55:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:45:17Z",
+   "t": "2026-12-26T21:56:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:45:59Z",
+   "t": "2026-12-26T21:56:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:46:33Z",
+   "t": "2026-12-26T21:57:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:47:10Z",
+   "t": "2026-12-26T21:58:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:47:51Z",
+   "t": "2026-12-26T21:58:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:48:32Z",
+   "t": "2026-12-26T21:58:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T21:49:10Z",
+   "t": "2026-12-26T21:59:41Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23504,7 +23505,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T21:50:09Z",
+ "main_next_at": "2026-12-26T22:00:46Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
@@ -23514,146 +23515,6 @@
   "expired": 1
  },
  "events": {
-  "2619985041": {
-   "tokens": [
-    "2ট",
-    "6ট",
-    "অব",
-    "উত",
-    "উদ",
-    "ককট",
-    "তর",
-    "মন",
-    "রণ"
-   ],
-   "headline": "উত্তরা ক্লাবের সামনে ২টি ককটেল বিস্ফোরণ ও ৬টি অবিস্ফোরিত ককটেল উদ্ধার",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-23T20:54:51Z",
-   "urls": [
-    "https://www.dhakapost.com/national/507593"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9b89404f2b": {
-   "tokens": [
-    "উপ",
-    "এব",
-    "কস",
-    "গঠন",
-    "বব",
-    "লক",
-    "লয",
-    "ষক"
-   ],
-   "headline": "ঢাকা বিশ্ববিদ্যালয়ের সাত শিক্ষকের বিরুদ্ধে চার্জ গঠন এবং সাবেক উপাচার্য মাকসুদ কামালকে হাজিরের নির্দেশ",
-   "region": "ঢাকা বিভাগ",
-   "category": "শিক্ষা",
-   "created": "2026-12-23T21:25:06Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/85iof4t86u"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9150e6b73e": {
-   "tokens": [
-    "35",
-    "কর",
-    "বছ",
-    "শত"
-   ],
-   "headline": "এক বছরে বিদেশে কর্মী পাঠানোর সংখ্যা ৩৫ শতাংশ হ্রাস",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-23T21:25:06Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/nxiq7ponke"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "0de53f9e9d": {
-   "tokens": [
-    "আবদ",
-    "কর",
-    "যব",
-    "রদ",
-    "রমন",
-    "রশ"
-   ],
-   "headline": "আবদুল করিম সাহিত্যবিশারদের শ্রমনিষ্ঠার প্রশংসা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-23T21:25:06Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/k2mfga5esp"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6c39075d06": {
-   "tokens": [
-    "ইয",
-    "এব",
-    "কশ",
-    "জন",
-    "টআপ",
-    "শহ",
-    "হচ"
-   ],
-   "headline": "জাপানের নাগোইয়া শহর স্টার্টআপ কেন্দ্র হিসেবে বিকশিত হচ্ছে এবং বাংলাদেশের জন্য সুযোগ",
-   "region": "আন্তর্জাতিক",
-   "category": "প্রযুক্তি",
-   "created": "2026-12-23T21:25:06Z",
-   "urls": [
-    "https://www.prothomalo.com/world/vj1smbeyj0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "cc18b1741a": {
-   "tokens": [
-    "20",
-    "অভ",
-    "অর",
-    "আগ",
-    "ওয",
-    "ঘটন",
-    "তথ",
-    "থদ"
-   ],
-   "headline": "বাসে আগুন লাগানোর ঘটনায় ৮ থেকে ২০ হাজার টাকা দেওয়ার অভিযোগে পুলিশ অর্থদাতাদের তথ্য পেয়েছে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-23T21:25:06Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/crime/agofh1lnar",
-    "https://www.prothomalo.com/video/bangladesh/valb64pawl",
-    "https://www.prothomalo.com/video/bangladesh/pi9nbsmdrd"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ed155fa54b": {
-   "tokens": [
-    "ওসম",
-    "ঘন",
-    "চন",
-    "দন",
-    "বন"
-   ],
-   "headline": "শামীম ওসমানের ঘনিষ্ঠ বন্ধু চন্দন শীল গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-23T21:25:06Z",
-   "urls": [
-    "https://www.dhakapost.com/country/507596"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "78077be869": {
    "tokens": [
     "আটক",
@@ -33661,6 +33522,26 @@
    "created": "2026-12-26T20:53:01Z",
    "urls": [
     "https://timestodaybd.com/details/বিয়ের-রাতেই-নিষিদ্ধ-ছাত্রলীগ-নেতা-গ্রেফতার"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b347bfcc05": {
+   "tokens": [
+    "ককট",
+    "ঘর",
+    "টহ",
+    "রণ",
+    "রদল",
+    "রল",
+    "সঙ"
+   ],
+   "headline": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি",
+   "region": "চট্টগ্রাম বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-26T21:53:04Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/cvsbkzuu7n"
    ],
    "updates": [],
    "status": "seen"
