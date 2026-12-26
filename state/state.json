@@ -3505,7 +3505,22 @@
   "https://timestodaybd.com/details/বেনাপোলে-২-দিন-আমদানি-রফতানি-বন্ধ": "2026-12-26T12:50:13Z",
   "https://timestodaybd.com/details/কঙ্গোতে-ইবোলা-সংক্রমণে-মৃত্যু-৭-হাজার-ছাড়াল": "2026-12-26T12:50:13Z",
   "https://timestodaybd.com/details/ডেঙ্গুতে-মৃত্যুহীন-দিন-দেখল-দেশ-হাসপাতালে-ভর্তি-১৯১": "2026-12-26T12:50:13Z",
-  "https://www.npbnews.com/political-news/67652": "2026-12-26T12:50:14Z"
+  "https://www.npbnews.com/political-news/67652": "2026-12-26T12:50:14Z",
+  "https://khulnagazette.com/khela/510148/": "2026-12-26T13:20:05Z",
+  "https://nagorik.prothomalo.com/durporobash/bjs4f0gdc6": "2026-12-26T13:20:07Z",
+  "https://www.prothomalo.com/world/europe/8j60vkcyvs": "2026-12-26T13:20:07Z",
+  "https://www.kishoralo.com/feature/8clfehi2k8": "2026-12-26T13:20:07Z",
+  "https://www.prothomalo.com/lifestyle/fashion/j3ryylkm9k": "2026-12-26T13:20:07Z",
+  "https://www.prothomalo.com/bangladesh/district/khaaakzma3": "2026-12-26T13:20:07Z",
+  "https://www.prothomalo.com/world/india/2dtyssdc2x": "2026-12-26T13:20:07Z",
+  "https://www.prothomalo.com/opinion/column/cv1oh9nybo": "2026-12-26T13:20:07Z",
+  "https://www.prothomalo.com/video/bangladesh/i3yzfgspwh": "2026-12-26T13:20:07Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3993566": "2026-12-26T13:20:10Z",
+  "https://bangla.thedailystar.net/sports/cricket/news-3993561": "2026-12-26T13:20:10Z",
+  "https://www.dhakapost.com/national/508195": "2026-12-26T13:20:15Z",
+  "https://timestodaybd.com/details/এক্সপ্রেসওয়ের-গোলচত্বর-দখলে-নিল-কার্যক্রম-নিষিদ্ধ-আলীগ": "2026-12-26T13:20:15Z",
+  "https://timestodaybd.com/details/ফ্যাসিস্ট-শক্তির-পুনরুত্থান-জনগণ-মেনে-নেবে-না-বিদ্যুৎ-প্রতিমন্ত্রী": "2026-12-26T13:20:15Z",
+  "https://timestodaybd.com/details/বাংলাদেশের-বিরুদ্ধে-ভারতের-অলিখিত-যুদ্ধ-এটা": "2026-12-26T13:20:15Z"
  },
  "candidates": {
   "4cf703d8e0": {
@@ -22891,11 +22906,349 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-26T13:06:00Z",
+   "wave_at": "2026-12-26T13:16:06Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
    "planned_pages": []
+  },
+  "53e6418513": {
+   "id": "53e6418513",
+   "event": "D-Three shows in Khulna",
+   "region": "খুলনা বিভাগ",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 7,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khela/510148/",
+     "title": "ডি-থ্রিতে ঝলক দেখাচ্ছেন তরুণরা",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "d37a7db6c7": {
+   "id": "d37a7db6c7",
+   "event": "Benapole security tightened, train halted",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/khaaakzma3",
+     "title": "বেনাপোলে নিরাপত্তা জোরদার, ট্রেন চলাচল বন্ধ, সড়ক পথে পণ্য পরিবহনে ভোগান্তি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/775ucjs9/khulnadh063020261226khulna-bgb-6-1.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "0ecfcbe341": {
+   "id": "0ecfcbe341",
+   "event": "Expressway roundabout occupied, activity banned",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/এক্সপ্রেসওয়ের-গোলচত্বর-দখলে-নিল-কার্যক্রম-নিষিদ্ধ-আলীগ",
+     "title": "এক্সপ্রেসওয়ের গোলচত্বর দখলে নিল কার্যক্রম নিষিদ্ধ আ.লীগ",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5d419616-2347-4849-b3d4-2b8c8ae90391-Wo5aXo.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "e6064cac3d": {
+   "id": "e6064cac3d",
+   "event": "Shahjalal airport visitor entry closed; Imran's incarceration silence broken",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3993566",
+     "title": "শাহজালাল বিমানবন্দরে দর্শনার্থী প্রবেশ বন্ধ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "36ba7ea336": {
+   "id": "36ba7ea336",
+   "event": "Bangladesh Railway cancels multiple trains till Jan 1",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/508195",
+     "title": "নিরাপত্তা ইস্যু : ১ জানুয়ারি পর্যন্ত বাতিল একাধিক ট্রেন ট্রেন চলাচল ও যাত্রীদের নিরাপত্তার স্বার্থে আগামী ১ জানুয়ারি পর্যন্ত একাধিক ট্রেনের চলাচল বাতিল করেছে বাংলাদেশ রেলওয়ে। নতুন সিদ্ধান্ত...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "1cfbeb8cf2": {
+   "id": "1cfbeb8cf2",
+   "event": "West Highland Diary: Three generations of hospitality, mineral history and ancient forest story",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://nagorik.prothomalo.com/durporobash/bjs4f0gdc6",
+     "title": "পশ্চিম হাইল্যান্ডসের ডায়েরি: তিন প্রজন্মের আতিথেয়তা, খনিজ ইতিহাস আর প্রাচীন অরণ্যের গল্প: চতুর্থ পর্ব",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/d8xdmmsx/1.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "38916fba04": {
+   "id": "38916fba04",
+   "event": "US F-35 fighter jets purchased by Turkey, Russia losing market position",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/europe/8j60vkcyvs",
+     "title": "মার্কিন এফ–৩৫ যুদ্ধবিমান কিনছে তুরস্ক, রাশিয়া কি অস্ত্রের বাজারে অবস্থান হারাচ্ছে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/2fymwhj7/Erdogan-and-Putin.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "f106a0d4cf": {
+   "id": "f106a0d4cf",
+   "event": "Why no other animal walks like humans",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.kishoralo.com/feature/8clfehi2k8",
+     "title": "মানুষের মতো অন্য কোনো প্রাণী কেন হাঁটতে পারে না",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/abpvzpko/sa092518008.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:21Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "1054bc8ac9": {
+   "id": "1054bc8ac9",
+   "event": "Madhumita's preppy look in sweater, mini skirt and glasses",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/lifestyle/fashion/j3ryylkm9k",
+     "title": "সোয়েটার, মিনি স্কার্ট আর চশমায় মধুমিতার প্রিপি সাজ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "fb26cf5d96": {
+   "id": "fb26cf5d96",
+   "event": "Chandigarh municipality: Adami Party's Vardabhi constituency worries increased",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/world/india/2dtyssdc2x",
+     "title": "চণ্ডীগড় পৌরসভায় আম আদমি পার্টির ভরাডুবি বিধানসভায় দুশ্চিন্তা বাড়াল",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "9955b04798": {
+   "id": "9955b04798",
+   "event": "Why we cannot increase export basket",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/opinion/column/cv1oh9nybo",
+     "title": "কেন আমরা রপ্তানির ঝুড়ি বড় করতে পারছি না",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-05/bd2294b1-ed31-4894-8db8-4ca367084bfa/Chattogram_DH0397_20220207_port__13_.JPG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "c6c7ecbbdc": {
+   "id": "c6c7ecbbdc",
+   "event": "Shahjalal's return to country not seen",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/video/bangladesh/i3yzfgspwh",
+     "title": "শেখ হাসিনার দেশে ফেরার বাস্তবতা দেখা যাচ্ছে না",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/hpudu59w/hasina.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "b6712e43cb": {
+   "id": "b6712e43cb",
+   "event": "Fascist power resurgence, people will not accept",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ফ্যাসিস্ট-শক্তির-পুনরুত্থান-জনগণ-মেনে-নেবে-না-বিদ্যুৎ-প্রতিমন্ত্রী",
+     "title": "ফ্যাসিস্ট শক্তির পুনরুত্থান জনগণ মেনে নেবে না: বিদ্যুৎ প্রতিমন্ত্রী",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/435257b8-54ff-4ec7-84be-cf3417a72a97-MBwq34.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T13:20:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23010,12 +23363,12 @@
    "day": "2026-12-26",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-26T13:16:39Z"
+   "cool_until": "2026-12-27T01:16:41Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-26",
-   "req": 23,
-   "tok": 109279,
+   "req": 24,
+   "tok": 114147,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23073,7 +23426,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-26T12:50:05Z",
+ "last_scan": "2026-12-26T13:20:05Z",
  "last_global_post": "2026-12-26T02:33:22Z",
  "pending_msgs": {
   "151": {
@@ -23167,90 +23520,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T02:27:37Z",
-   "story": "2978056299",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_322.html"
-  },
-  {
-   "t": "2026-12-26T02:33:11Z",
-   "story": "2978056299",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: ঠিক (checked)"
-  },
-  {
-   "t": "2026-12-26T02:33:21Z",
-   "story": "2978056299",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_322.html"
-  },
-  {
-   "t": "2026-12-26T02:34:27Z",
-   "story": "85da05238b",
-   "what": "মেইন পেজের পালা",
-   "why": "কার্যক্রম নিষিদ্ধ যুবলীগের নেতাকে ছিনিয়ে নিতে হামলা, ওসির মাথায় পাঁচ সেলাই → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2026-12-26T02:44:39Z",
-   "story": "85da05238b",
-   "what": "মেইন পেজের পালা",
-   "why": "কার্যক্রম নিষিদ্ধ যুবলীগের নেতাকে ছিনিয়ে নিতে হামলা, ওসির মাথায় পাঁচ সেলাই → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2026-12-26T02:50:05Z",
-   "story": "6963085138",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা ccdf2b8ae6, মিল 0.67): শেখ হাসিনার দেশে ফেরার বিতর্ক"
-  },
-  {
-   "t": "2026-12-26T02:50:05Z",
-   "story": "9a9ca8f880",
-   "what": "queued",
-   "why": "শীতের চেয়েও বড় কষ্ট পেটের ক্ষুধার | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-26T02:50:05Z",
-   "story": "e1fe31d39a",
-   "what": "queued",
-   "why": "প্রভাবশালীদের বিরুদ্ধে অনুসন্ধান ও মামলা | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-26T02:50:05Z",
-   "story": "d336fbaed7",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 3c2505054d, মিল 0.39): চিকিৎসাসেবা নিশ্চিত করতে স্বাস্থ্যব্যবস্থা গড়ে তোলার আহ্বান"
-  },
-  {
-   "t": "2026-12-26T02:50:05Z",
-   "story": "d336fbaed7",
-   "what": "queued",
-   "why": "চিকিৎসাসেবা নিশ্চিত করতে স্বাস্থ্যব্যবস্থা গড়ে তোলার আহ্বান | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-26T02:50:05Z",
-   "story": "6a8e58bbc6",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 06ac478634, মিল 0.75): ঢাকা শহর দূষিত শহরের তালিকায় তৃতীয়"
-  },
-  {
-   "t": "2026-12-26T02:50:05Z",
-   "story": "265aaaf3fe",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা e136b7d5af, মিল 0.48): দুপুরে সংসদের দক্ষিণ প্লাজায় আ স ম রবের জানাজা"
-  },
-  {
-   "t": "2026-12-26T02:50:05Z",
-   "story": "265aaaf3fe",
-   "what": "queued",
-   "why": "দুপুরে সংসদের দক্ষিণ প্লাজায় আ স ম রবের জানাজা | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-26T02:50:05Z",
-   "story": "3096971d2d",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 269ee58b52, মিল 0.75): মেসির ব্যবসার সাম্রাজ্য"
-  },
   {
    "t": "2026-12-26T02:50:05Z",
    "story": "207a73b715",
@@ -24666,67 +24935,151 @@
    "story": "1106946e16",
    "what": "মেইন পেজের পালা",
    "why": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T13:16:06Z",
+   "story": "1106946e16",
+   "what": "মেইন পেজের পালা",
+   "why": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T13:20:20Z",
+   "story": "53e6418513",
+   "what": "queued",
+   "why": "D-Three shows in Khulna | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-26T13:20:20Z",
+   "story": "d37a7db6c7",
+   "what": "queued",
+   "why": "Benapole security tightened, train halted | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-26T13:20:20Z",
+   "story": "0ecfcbe341",
+   "what": "queued",
+   "why": "Expressway roundabout occupied, activity banned | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-26T13:20:20Z",
+   "story": "e6064cac3d",
+   "what": "queued",
+   "why": "Shahjalal airport visitor entry closed; Imran's incarceration silence broken | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-26T13:20:21Z",
+   "story": "36ba7ea336",
+   "what": "queued",
+   "why": "Bangladesh Railway cancels multiple trains till Jan 1 | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-26T13:20:21Z",
+   "story": "1cfbeb8cf2",
+   "what": "queued",
+   "why": "West Highland Diary: Three generations of hospitality, mineral history and ancient forest story | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-26T13:20:21Z",
+   "story": "38916fba04",
+   "what": "queued",
+   "why": "US F-35 fighter jets purchased by Turkey, Russia losing market position | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-26T13:20:21Z",
+   "story": "f106a0d4cf",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): Why no other animal walks like humans"
+  },
+  {
+   "t": "2026-12-26T13:20:21Z",
+   "story": "1054bc8ac9",
+   "what": "queued",
+   "why": "Madhumita's preppy look in sweater, mini skirt and glasses | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-26T13:20:21Z",
+   "story": "fb26cf5d96",
+   "what": "queued",
+   "why": "Chandigarh municipality: Adami Party's Vardabhi constituency worries increased | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-26T13:20:21Z",
+   "story": "9955b04798",
+   "what": "queued",
+   "why": "Why we cannot increase export basket | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-26T13:20:21Z",
+   "story": "c6c7ecbbdc",
+   "what": "queued",
+   "why": "Shahjalal's return to country not seen | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-26T13:20:21Z",
+   "story": "b6712e43cb",
+   "what": "queued",
+   "why": "Fascist power resurgence, people will not accept | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T13:09:19Z",
+   "t": "2026-12-26T13:19:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:09:35Z",
+   "t": "2026-12-26T13:19:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:09:52Z",
+   "t": "2026-12-26T13:19:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:10:10Z",
+   "t": "2026-12-26T13:20:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:10:27Z",
+   "t": "2026-12-26T13:20:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:10:43Z",
+   "t": "2026-12-26T13:20:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:11:00Z",
+   "t": "2026-12-26T13:21:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:11:16Z",
+   "t": "2026-12-26T13:21:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:11:33Z",
+   "t": "2026-12-26T13:21:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:11:49Z",
+   "t": "2026-12-26T13:21:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:12:06Z",
+   "t": "2026-12-26T13:22:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:12:22Z",
+   "t": "2026-12-26T13:22:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:12:39Z",
+   "t": "2026-12-26T13:22:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:12:56Z",
+   "t": "2026-12-26T13:23:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T13:13:13Z",
+   "t": "2026-12-26T13:23:22Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25119,7 +25472,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T13:16:01Z",
+ "main_next_at": "2026-12-26T13:26:07Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
@@ -30437,7 +30790,8 @@
     "https://www.dhakapost.com/national/508067",
     "https://www.kishoralo.com/kobita/iubt2zneg0",
     "https://www.prothomalo.com/world/india/hm0hm6lfm7",
-    "https://bangla.thedailystar.net/author/%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A6%AE-%E0%A6%AD%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%8D%E0%A6%AF"
+    "https://bangla.thedailystar.net/author/%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A6%AE-%E0%A6%AD%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%8D%E0%A6%AF",
+    "https://timestodaybd.com/details/বাংলাদেশের-বিরুদ্ধে-ভারতের-অলিখিত-যুদ্ধ-এটা"
    ],
    "updates": [],
    "status": "seen"
@@ -35571,6 +35925,252 @@
    "created": "2026-12-26T12:50:19Z",
    "urls": [
     "https://khulnagazette.com/international/510142/"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "53e6418513": {
+   "tokens": [
+    "in",
+    "khulna",
+    "shows",
+    "three"
+   ],
+   "headline": "D-Three shows in Khulna",
+   "region": "খুলনা বিভাগ",
+   "category": "বিনোদন",
+   "created": "2026-12-26T13:20:20Z",
+   "urls": [
+    "https://khulnagazette.com/khela/510148/"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d37a7db6c7": {
+   "tokens": [
+    "benapole",
+    "halted",
+    "security",
+    "tightened",
+    "train"
+   ],
+   "headline": "Benapole security tightened, train halted",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-26T13:20:20Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/khaaakzma3"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "0ecfcbe341": {
+   "tokens": [
+    "activity",
+    "banned",
+    "expressway",
+    "occupied",
+    "roundabout"
+   ],
+   "headline": "Expressway roundabout occupied, activity banned",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-26T13:20:20Z",
+   "urls": [
+    "https://timestodaybd.com/details/এক্সপ্রেসওয়ের-গোলচত্বর-দখলে-নিল-কার্যক্রম-নিষিদ্ধ-আলীগ"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "e6064cac3d": {
+   "tokens": [
+    "airport",
+    "broken",
+    "closed",
+    "entry",
+    "imran",
+    "incarceration",
+    "shahjalal",
+    "silence",
+    "visitor"
+   ],
+   "headline": "Shahjalal airport visitor entry closed; Imran's incarceration silence broken",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-26T13:20:20Z",
+   "urls": [
+    "https://bangla.thedailystar.net/news/bangladesh/news-3993566"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "36ba7ea336": {
+   "tokens": [
+    "bangladesh",
+    "cancels",
+    "jan",
+    "multiple",
+    "railway",
+    "till",
+    "trains"
+   ],
+   "headline": "Bangladesh Railway cancels multiple trains till Jan 1",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-26T13:20:21Z",
+   "urls": [
+    "https://www.dhakapost.com/national/508195"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "1cfbeb8cf2": {
+   "tokens": [
+    "ancient",
+    "and",
+    "diary",
+    "forest",
+    "generations",
+    "highland",
+    "history",
+    "hospitality",
+    "mineral",
+    "of",
+    "story",
+    "three",
+    "west"
+   ],
+   "headline": "West Highland Diary: Three generations of hospitality, mineral history and ancient forest story",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2026-12-26T13:20:21Z",
+   "urls": [
+    "https://nagorik.prothomalo.com/durporobash/bjs4f0gdc6"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "38916fba04": {
+   "tokens": [
+    "35",
+    "by",
+    "fighter",
+    "jets",
+    "losing",
+    "market",
+    "position",
+    "purchased",
+    "russia",
+    "turkey",
+    "us"
+   ],
+   "headline": "US F-35 fighter jets purchased by Turkey, Russia losing market position",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-26T13:20:21Z",
+   "urls": [
+    "https://www.prothomalo.com/world/europe/8j60vkcyvs"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "1054bc8ac9": {
+   "tokens": [
+    "and",
+    "glasses",
+    "in",
+    "look",
+    "madhumita",
+    "mini",
+    "preppy",
+    "skirt",
+    "sweater"
+   ],
+   "headline": "Madhumita's preppy look in sweater, mini skirt and glasses",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-26T13:20:21Z",
+   "urls": [
+    "https://www.prothomalo.com/lifestyle/fashion/j3ryylkm9k"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "fb26cf5d96": {
+   "tokens": [
+    "adami",
+    "chandigarh",
+    "constituency",
+    "increased",
+    "municipality",
+    "party",
+    "vardabhi",
+    "worries"
+   ],
+   "headline": "Chandigarh municipality: Adami Party's Vardabhi constituency worries increased",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-26T13:20:21Z",
+   "urls": [
+    "https://www.prothomalo.com/world/india/2dtyssdc2x"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "9955b04798": {
+   "tokens": [
+    "basket",
+    "cannot",
+    "export",
+    "increase",
+    "we",
+    "why"
+   ],
+   "headline": "Why we cannot increase export basket",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-26T13:20:21Z",
+   "urls": [
+    "https://www.prothomalo.com/opinion/column/cv1oh9nybo"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c6c7ecbbdc": {
+   "tokens": [
+    "country",
+    "not",
+    "return",
+    "seen",
+    "shahjalal",
+    "to"
+   ],
+   "headline": "Shahjalal's return to country not seen",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-26T13:20:21Z",
+   "urls": [
+    "https://www.prothomalo.com/video/bangladesh/i3yzfgspwh"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b6712e43cb": {
+   "tokens": [
+    "accept",
+    "fascist",
+    "not",
+    "people",
+    "power",
+    "resurgence",
+    "will"
+   ],
+   "headline": "Fascist power resurgence, people will not accept",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-26T13:20:21Z",
+   "urls": [
+    "https://timestodaybd.com/details/ফ্যাসিস্ট-শক্তির-পুনরুত্থান-জনগণ-মেনে-নেবে-না-বিদ্যুৎ-প্রতিমন্ত্রী"
    ],
    "updates": [],
    "status": "seen"
