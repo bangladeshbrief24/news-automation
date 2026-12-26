@@ -3557,7 +3557,20 @@
   "https://timestodaybd.com/details/হাসিনা-ও-আ-লীগ-নেতাদের-চলাচল-নিয়ন্ত্রণে-ভারতের-নতুন-আদেশ-জারি": "2026-12-26T14:20:23Z",
   "https://timestodaybd.com/details/গ্যাস-গ্রাহকদের-বড়-সুখবর-দিল-তিতাস": "2026-12-26T14:20:23Z",
   "https://timestodaybd.com/details/রবিবার-ঢাকার-যেসব-এলাকায়-৯-ঘণ্টা-বিদ্যুৎ-থাকবে-না": "2026-12-26T14:20:23Z",
-  "https://timestodaybd.com/details/ইয়েমেনে-স্কুলে-ইরানপন্থীদের-হামলায়-হতাহত-৬৭": "2026-12-26T14:20:23Z"
+  "https://timestodaybd.com/details/ইয়েমেনে-স্কুলে-ইরানপন্থীদের-হামলায়-হতাহত-৬৭": "2026-12-26T14:20:23Z",
+  "https://khulnagazette.com/bangladesh/510168/": "2026-12-26T14:50:17Z",
+  "https://www.prothomalo.com/bangladesh/01ykja2f2q": "2026-12-26T14:50:18Z",
+  "https://www.prothomalo.com/bangladesh/crime/x49sfeo9g8": "2026-12-26T14:50:18Z",
+  "https://www.prothomalo.com/bangladesh/district/z1bje0cty4": "2026-12-26T14:50:18Z",
+  "https://www.prothomalo.com/bangladesh/capital/dmllnsdkom": "2026-12-26T14:50:18Z",
+  "https://www.prothomalo.com/sports/cricket/cv627hoslt": "2026-12-26T14:50:18Z",
+  "https://www.prothomalo.com/entertainment/tv/8hm9mv9gmj": "2026-12-26T14:50:18Z",
+  "https://www.prothomalo.com/bangladesh/district/uxnyoq4p68": "2026-12-26T14:50:18Z",
+  "https://timestodaybd.com/details/দক্ষিণ-সুদানে-সামরিক-হেলিকপ্টার-বিধ্বস্ত-নিহত-১৫": "2026-12-26T14:50:26Z",
+  "https://timestodaybd.com/details/নিষিদ্ধ-আওয়ামী-সন্ত্রাসীদের-সর্বোচ্চ-শক্তি-দিয়ে-মোকাবিলার-ঘোষণা-ছাত্রদল-সভাপতির": "2026-12-26T14:50:26Z",
+  "https://timestodaybd.com/details/হাসিনাসহ-আলীগের-শীর্ষ-নেতাদের-ধরতে-বেনাপোলে-যাচ্ছে-তদন্ত-সংস্থার-১২-সদস্যের-প্রতিনিধিদল": "2026-12-26T14:50:26Z",
+  "https://timestodaybd.com/details/হালাল-পথে-পরিশ্রম-করুন-রিজিকের-মালিক-আল্লাহ-আজহারী": "2026-12-26T14:50:26Z",
+  "https://www.npbnews.com/political-news/ncp/67676": "2026-12-26T14:50:27Z"
  },
  "candidates": {
   "addd6da80a": {
@@ -21899,7 +21912,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-26T14:37:20Z",
+   "wave_at": "2026-12-26T14:47:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22654,6 +22667,248 @@
    "n_sources": 2,
    "event_ref": "ff79f2f5dc",
    "event_link": "related"
+  },
+  "9ffabbbc9f": {
+   "id": "9ffabbbc9f",
+   "event": "পশ্চিমাঞ্চলের ট্রেন বাতিল",
+   "region": "খুলনা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/bangladesh/510168/",
+     "title": "পশ্চিমাঞ্চলের ১৮ ট্রেনের যাত্রা বাতিল, পরিবর্তিত রুটে চলবে মোংলা কমিউটার",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T14:50:48Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "b45313b9e8": {
+   "id": "b45313b9e8",
+   "event": "ভাঙ্গা রেললাইন ও জুলাই হত্যা",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/01ykja2f2q",
+     "title": "রেললাইন কাটার দৃশ্য দাবি করে মেরামত করার পুরোনো ভিডিও প্রচার",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/6voho640/Factcheck-%E0%A7%A7.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T14:50:48Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "5934fc4b47",
+   "event_link": "related",
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+  },
+  "4e93498eb3": {
+   "id": "4e93498eb3",
+   "event": "পিস্তল ঠেকিয়ে সোনা লুট",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/x49sfeo9g8",
+     "title": "পিস্তল ঠেকিয়ে ১০৫ ভরি সোনা লুট, ফেরত দিয়ে ডাকাত বললেন রাস্তায় কুড়িয়ে পেয়েছেন",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/3tp4yr4n/zahirul-islam.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T14:50:48Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "81064f97f1",
+   "event_link": "related"
+  },
+  "dd3ffdc7b1": {
+   "id": "dd3ffdc7b1",
+   "event": "পিএসএল ও সৌদি প্রো লিগ",
+   "region": "আন্তর্জাতিক",
+   "category": "খেলাধুলা",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/sports/cricket/cv627hoslt",
+     "title": "পিএসএলকে সৌদি প্রো লিগের সঙ্গে তুলনা করলেন দিল্লির মালিক",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/m7jbbaf6/HHaF9GLa8AA6cQ4.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T14:50:48Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "c95406c76b": {
+   "id": "c95406c76b",
+   "event": "অভিনেতা আবদুল কাদের",
+   "region": "ঢাকা বিভাগ",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/entertainment/tv/8hm9mv9gmj",
+     "title": "অর্থনীতির শিক্ষক থেকে পর্দার ‘বদি’, আবদুল কাদেরের অন্য জীবন",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/axtvqdl3/Abdul-Kader-Vintage-Portrait-Collage.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T14:50:48Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "217766daf6": {
+   "id": "217766daf6",
+   "event": "মীমের বিয়ে",
+   "region": "ঢাকা বিভাগ",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/uxnyoq4p68",
+     "title": "যে সেফ হোম ছিল মীমের ঠিকানা সেখানেই হলো ধুমধাম করে বিয়ে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/qkmr29vm/rajshahidh109220261226img2026122613230701.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T14:50:48Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "2bf281c860": {
+   "id": "2bf281c860",
+   "event": "দক্ষিণ সুদানে হেলিকপ্টার বিধ্বস্ত",
+   "region": "আন্তর্জাতিক",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/দক্ষিণ-সুদানে-সামরিক-হেলিকপ্টার-বিধ্বস্ত-নিহত-১৫",
+     "title": "দক্ষিণ সুদানে সামরিক হেলিকপ্টার বিধ্বস্ত, নিহত ১৫",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/495d5767-7d66-485e-8652-33e8f703828b-gwD9RX.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T14:50:48Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "e7aede5f00": {
+   "id": "e7aede5f00",
+   "event": "ছাত্রদল, আ.লীগ নেতাদের বক্তব্য",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/নিষিদ্ধ-আওয়ামী-সন্ত্রাসীদের-সর্বোচ্চ-শক্তি-দিয়ে-মোকাবিলার-ঘোষণা-ছাত্রদল-সভাপতির",
+     "title": "নিষিদ্ধ আওয়ামী সন্ত্রাসীদের সর্বোচ্চ শক্তি দিয়ে মোকাবিলার ঘোষণা ছাত্রদল সভাপতির",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e41fc128-461a-4611-98cd-e769e4f19a0f-84XIGZ.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T14:50:48Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "02155a58ba",
+   "event_link": "related",
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+  },
+  "293497b6d7": {
+   "id": "293497b6d7",
+   "event": "নাহিদের প্রশ্ন",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/political-news/ncp/67676",
+     "title": "গোপালগঞ্জ-ফরিদপুর-শরীয়তপুরের এমপিরা কোথায়, প্রশ্ন নাহিদের",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T14:50:48Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22808,8 +23063,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-26",
-   "req": 6,
-   "tok": 65597,
+   "req": 7,
+   "tok": 76401,
    "cool_until": "2026-12-26T14:49:05Z"
   },
   "zai-glm-flash": {
@@ -22831,7 +23086,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-26T14:20:15Z",
+ "last_scan": "2026-12-26T14:50:16Z",
  "last_global_post": "2026-12-26T02:33:22Z",
  "pending_msgs": {
   "151": {
@@ -22925,84 +23180,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T03:35:20Z",
-   "story": "36891920f4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-26T03:45:47Z",
-   "story": "36891920f4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-26T03:54:08Z",
-   "story": "208fb8061a",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-26T03:55:43Z",
-   "story": "dd622cef5a",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-26T03:56:00Z",
-   "story": "36891920f4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-26T03:59:57Z",
-   "story": "8ce15c976b",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-26T04:04:09Z",
-   "story": "35120b10dd",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-26T04:06:14Z",
-   "story": "36891920f4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-26T04:08:22Z",
-   "story": "115e731d55",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-26T04:10:29Z",
-   "story": "93ad2d70f9",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-26T04:11:32Z",
-   "story": "b60af83b9a",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-26T04:12:36Z",
-   "story": "1ee3abd363",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-26T04:13:55Z",
-   "story": "eda9a05f6a",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-26T04:15:13Z",
    "story": "0a87238e56",
@@ -24424,67 +24601,145 @@
    "story": "1106946e16",
    "what": "মেইন পেজের পালা",
    "why": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T14:47:30Z",
+   "story": "1106946e16",
+   "what": "মেইন পেজের পালা",
+   "why": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "9ffabbbc9f",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 909ccfcb14, মিল 0.70): পশ্চিমাঞ্চলের ট্রেন বাতিল"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "b45313b9e8",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 5934fc4b47, মিল 0.53): ভাঙ্গা রেললাইন ও জুলাই হত্যা"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "b45313b9e8",
+   "what": "needs_review",
+   "why": "ভাঙ্গা রেললাইন ও জুলাই হত্যা | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "4e93498eb3",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 81064f97f1, মিল 0.60): পিস্তল ঠেকিয়ে সোনা লুট"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "4e93498eb3",
+   "what": "queued",
+   "why": "পিস্তল ঠেকিয়ে সোনা লুট | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "dd3ffdc7b1",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা c8c26aed70, মিল 0.75): পিএসএল ও সৌদি প্রো লিগ"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "c95406c76b",
+   "what": "queued",
+   "why": "অভিনেতা আবদুল কাদের | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "217766daf6",
+   "what": "queued",
+   "why": "মীমের বিয়ে | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "2bf281c860",
+   "what": "queued",
+   "why": "দক্ষিণ সুদানে হেলিকপ্টার বিধ্বস্ত | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "e7aede5f00",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 02155a58ba, মিল 0.38): ছাত্রদল, আ.লীগ নেতাদের বক্তব্য"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "e7aede5f00",
+   "what": "needs_review",
+   "why": "ছাত্রদল, আ.লীগ নেতাদের বক্তব্য | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-26T14:50:48Z",
+   "story": "293497b6d7",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 0df6e4123d, মিল 0.67): নাহিদের প্রশ্ন"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T14:39:02Z",
+   "t": "2026-12-26T14:49:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:39:24Z",
+   "t": "2026-12-26T14:49:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:39:42Z",
+   "t": "2026-12-26T14:50:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:40:23Z",
+   "t": "2026-12-26T14:51:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:40:44Z",
+   "t": "2026-12-26T14:51:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:41:01Z",
+   "t": "2026-12-26T14:51:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:41:18Z",
+   "t": "2026-12-26T14:52:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:41:35Z",
+   "t": "2026-12-26T14:52:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:41:51Z",
+   "t": "2026-12-26T14:52:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:42:08Z",
+   "t": "2026-12-26T14:52:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:42:25Z",
+   "t": "2026-12-26T14:53:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:42:41Z",
+   "t": "2026-12-26T14:53:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:42:57Z",
+   "t": "2026-12-26T14:53:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:43:14Z",
+   "t": "2026-12-26T14:54:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:43:31Z",
+   "t": "2026-12-26T14:54:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24523,7 +24778,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-26T11:45:14Z",
+  "llm": "2026-12-26T14:47:30Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -24877,7 +25132,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T14:47:21Z",
+ "main_next_at": "2026-12-26T14:57:31Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
@@ -24887,193 +25142,6 @@
   "expired": 1
  },
  "events": {
-  "045980ec4e": {
-   "tokens": [
-    "উঠ",
-    "উৎসব",
-    "এল"
-   ],
-   "headline": "ঢাকায় কোরীয় সাহিত্য উৎসবে উঠে এল দুই দেশের সাহিত্য–সংস্কৃতির নানা দিক",
-   "region": "ঢাকা বিভাগ",
-   "category": "বিনোদন",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/36ahrw8f7x"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "65310c2f90": {
-   "tokens": [
-    "অবস",
-    "কর",
-    "নর",
-    "বহ",
-    "মস",
-    "লগঞ"
-   ],
-   "headline": "গোপালগঞ্জে পরীক্ষাকেন্দ্র পুনর্বহালের দাবিতে শিক্ষার্থীদের অবস্থান কর্মসূচি",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/nusgq765zf"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "4b32bda7ec": {
-   "tokens": [
-    "টবল",
-    "নয়",
-    "বছ",
-    "রত",
-    "সফল",
-    "সবচ"
-   ],
-   "headline": "ভারত নয়, টি–টুয়েন্টিতে এ বছর সবচেয়ে সফল ফুটবলের এক দেশ",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://www.prothomalo.com/sports/cricket/22xvsjn90w"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "b6e26aeb4a": {
-   "tokens": [
-    "21",
-    "ইয়",
-    "উপস",
-    "একই",
-    "কর",
-    "জনক",
-    "দরব",
-    "ভর",
-    "সপ",
-    "হল"
-   ],
-   "headline": "বান্দরবানে হামের উপসর্গে দুই ভাইয়ের মৃত্যু, একই পাড়ার ২১ জনকে ভর্তি করা হলো হাসপাতালে",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/cj5vfjdwj4"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "700b0dce04": {
-   "tokens": [
-    "ইব",
-    "পণ",
-    "মল",
-    "ষত",
-    "ষয"
-   ],
-   "headline": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণের নির্দেশ কেন্দ্রীয় ব্যাংকের",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://bangla.thedailystar.net/economy/bank/news-3992721",
-    "https://www.prothomalo.com/business/jx4rgau75o",
-    "https://www.prothomalo.com/video/business/bbuvk1n5v6"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ffdaf064d5": {
-   "tokens": [
-    "কম",
-    "করল",
-    "দহ",
-    "শত"
-   ],
-   "headline": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশে ব্যাংক",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://bangla.thedailystar.net/economy/news-3992726"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "d2a461c510": {
-   "tokens": [
-    "অপ",
-    "তকড়",
-    "পরওয়",
-    "মত",
-    "রত",
-    "হব"
-   ],
-   "headline": "শেখ হাসিনাকে অপরাধীর মতো হাতকড়া পরেই ফিরতে হবে: পরওয়ার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/politics/news-3992731"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "21f0c68823": {
-   "tokens": [
-    "আইনমন",
-    "কব",
-    "জম",
-    "রচ",
-    "হব"
-   ],
-   "headline": "শুধু শেখ হাসিনাকে ফাঁসিতে ঝুলালেই ফ্যাসিজমের কবর রচিত হবে না : আইনমন্ত্রী",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://www.dhakapost.com/national/507522"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "7b6758a285": {
-   "tokens": [
-    "আব",
-    "মব",
-    "সন",
-    "সবসময",
-    "হয"
-   ],
-   "headline": "চোরের কামব্যাক হয় না, চোর সবসময় চোর: হাসনাত আব্দুল্লাহ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://timestodaybd.com/details/চোরের-কামব্যাক-হয়-না-চোর-সবসময়-চোর-হাসনাত-আব্দুল্লাহ"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ff79f2f5dc": {
-   "tokens": [
-    "একজন",
-    "এনপ",
-    "কঠ",
-    "বহ",
-    "যবস"
-   ],
-   "headline": "বিএনপির দুই নেতার বিরুদ্ধে কঠোর ব্যবস্থা, একজন বহিষ্কার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-23T14:49:58Z",
-   "urls": [
-    "https://www.npbnews.com/political-news/bnp/67187"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "8ebcc020db": {
    "tokens": [
     "টক",
@@ -25844,7 +25912,8 @@
    "category": "অর্থনীতি",
    "created": "2026-12-23T17:50:15Z",
    "urls": [
-    "https://www.prothomalo.com/sports/cricket/cjvu70du6m"
+    "https://www.prothomalo.com/sports/cricket/cjvu70du6m",
+    "https://www.prothomalo.com/sports/cricket/cv627hoslt"
    ],
    "updates": [],
    "status": "seen"
@@ -28113,7 +28182,8 @@
    "category": "দুর্ঘটনা",
    "created": "2026-12-24T07:54:32Z",
    "urls": [
-    "https://www.dhakapost.com/national/507683"
+    "https://www.dhakapost.com/national/507683",
+    "https://khulnagazette.com/bangladesh/510168/"
    ],
    "updates": [],
    "status": "seen"
@@ -33187,7 +33257,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-25T16:06:02Z",
    "urls": [
-    "https://timestodaybd.com/details/রাষ্ট্র-পরিচালনায়-ছাত্রশিবিরের-বিকল্প-নেই-নুরুল-ইসলাম-সাদ্দাম"
+    "https://timestodaybd.com/details/রাষ্ট্র-পরিচালনায়-ছাত্রশিবিরের-বিকল্প-নেই-নুরুল-ইসলাম-সাদ্দাম",
+    "https://www.npbnews.com/political-news/ncp/67676"
    ],
    "updates": [],
    "status": "seen"
@@ -35703,6 +35774,95 @@
    "created": "2026-12-26T13:50:30Z",
    "urls": [
     "https://timestodaybd.com/details/বাগদাদে-মার্কিন-দূতাবাস-ঘিরে-উত্তেজনা-নিরাপত্তা-জোরদার-করল-ইরাক"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b45313b9e8": {
+   "tokens": [
+    "ইন",
+    "লল",
+    "হত"
+   ],
+   "headline": "ভাঙ্গা রেললাইন ও জুলাই হত্যা",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-26T14:50:48Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/01ykja2f2q"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "4e93498eb3": {
+   "tokens": [
+    "তল"
+   ],
+   "headline": "পিস্তল ঠেকিয়ে সোনা লুট",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-26T14:50:48Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/crime/x49sfeo9g8"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c95406c76b": {
+   "tokens": [
+    "অভ",
+    "আবদ"
+   ],
+   "headline": "অভিনেতা আবদুল কাদের",
+   "region": "ঢাকা বিভাগ",
+   "category": "বিনোদন",
+   "created": "2026-12-26T14:50:48Z",
+   "urls": [
+    "https://www.prothomalo.com/entertainment/tv/8hm9mv9gmj"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "217766daf6": {
+   "tokens": [],
+   "headline": "মীমের বিয়ে",
+   "region": "ঢাকা বিভাগ",
+   "category": "বিনোদন",
+   "created": "2026-12-26T14:50:48Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/uxnyoq4p68"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "2bf281c860": {
+   "tokens": [
+    "কপ",
+    "দক",
+    "বস"
+   ],
+   "headline": "দক্ষিণ সুদানে হেলিকপ্টার বিধ্বস্ত",
+   "region": "আন্তর্জাতিক",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-26T14:50:48Z",
+   "urls": [
+    "https://timestodaybd.com/details/দক্ষিণ-সুদানে-সামরিক-হেলিকপ্টার-বিধ্বস্ত-নিহত-১৫"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "e7aede5f00": {
+   "tokens": [
+    "তব",
+    "বক",
+    "রদল"
+   ],
+   "headline": "ছাত্রদল, আ.লীগ নেতাদের বক্তব্য",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-26T14:50:48Z",
+   "urls": [
+    "https://timestodaybd.com/details/নিষিদ্ধ-আওয়ামী-সন্ত্রাসীদের-সর্বোচ্চ-শক্তি-দিয়ে-মোকাবিলার-ঘোষণা-ছাত্রদল-সভাপতির"
    ],
    "updates": [],
    "status": "seen"
