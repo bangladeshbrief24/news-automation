@@ -16698,7 +16698,7 @@
     }
    ],
    "created": "2026-12-26T04:18:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16724,7 +16724,7 @@
     }
    ],
    "created": "2026-12-26T04:18:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16944,7 +16944,7 @@
     }
    ],
    "created": "2026-12-26T04:18:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16972,7 +16972,7 @@
     }
    ],
    "created": "2026-12-26T04:18:15Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21108,7 +21108,7 @@
    "event_ref": "fa5f56a0fa",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T20:04:26Z",
+   "wave_at": "2026-12-26T20:15:03Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21519,12 +21519,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T07:28:25Z",
-   "story": "65ff1b07dd",
-   "what": "মেইন পেজের পালা",
-   "why": "৩১ ক্রীড়াবিদ ও সংগঠককে ‘জাতীয় ক্রীড়া পুরস্কার’ প্রদান প্রধানমন্ত্রীর → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-26T07:38:33Z",
    "story": "65ff1b07dd",
@@ -23018,67 +23012,73 @@
    "story": "54784cb44d",
    "what": "মেইন পেজের পালা",
    "why": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T20:15:03Z",
+   "story": "54784cb44d",
+   "what": "মেইন পেজের পালা",
+   "why": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T20:02:25Z",
+   "t": "2026-12-26T20:11:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:02:41Z",
+   "t": "2026-12-26T20:11:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:02:57Z",
+   "t": "2026-12-26T20:12:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:03:27Z",
+   "t": "2026-12-26T20:13:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:03:53Z",
+   "t": "2026-12-26T20:13:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:04:26Z",
+   "t": "2026-12-26T20:14:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:04:33Z",
+   "t": "2026-12-26T20:15:03Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T20:15:21Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:05:01Z",
+   "t": "2026-12-26T20:15:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:05:29Z",
+   "t": "2026-12-26T20:16:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:05:56Z",
+   "t": "2026-12-26T20:16:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:06:18Z",
+   "t": "2026-12-26T20:17:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:06:48Z",
+   "t": "2026-12-26T20:17:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:07:11Z",
+   "t": "2026-12-26T20:17:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:07:39Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T20:08:18Z",
+   "t": "2026-12-26T20:18:22Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23471,7 +23471,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T20:14:33Z",
+ "main_next_at": "2026-12-26T20:25:21Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
