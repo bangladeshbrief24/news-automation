@@ -6754,42 +6754,6 @@
   }
  },
  "stories": {
-  "ac48d5a8b2": {
-   "id": "ac48d5a8b2",
-   "event": "আসামি আবদুর রবের মৃত্যু",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/politics/507801",
-     "title": "আ স ম আবদুর রব আর নেই দেশের প্রথম মানচিত্রখচিত জাতীয় পতাকার উত্তোলক, মুক্তিযুদ্ধের অন্যতম সংগঠক এবং জাতীয় সমাজতান্ত্রিক দলের (জেএসডি) সভাপতি আ স ম আবদুর রব...",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/স্বাধীন-বাংলার-প্রথম-পতাকা-উত্তোলক-আ-স-ম-আব্দুর-রব-আর-নেই",
-     "title": "স্বাধীন বাংলার প্রথম পতাকা উত্তোলক আ স ম আব্দুর রব আর নেই",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e66ee29a-037b-4de6-afb1-aa010ffbdde7-8bg3yu.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T14:57:20Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "b64aaa0703",
-   "event_link": "related"
-  },
   "bf8b4a957d": {
    "id": "bf8b4a957d",
    "event": "Turnkey Casino Solutions: Costs, Launch Steps, and Operation",
@@ -21912,7 +21876,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-26T14:47:30Z",
+   "wave_at": "2026-12-26T14:57:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23180,12 +23144,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T04:15:13Z",
-   "story": "0a87238e56",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-26T04:16:16Z",
    "story": "36891920f4",
@@ -24679,67 +24637,73 @@
    "story": "293497b6d7",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা 0df6e4123d, মিল 0.67): নাহিদের প্রশ্ন"
+  },
+  {
+   "t": "2026-12-26T14:57:43Z",
+   "story": "1106946e16",
+   "what": "মেইন পেজের পালা",
+   "why": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T14:49:43Z",
+   "t": "2026-12-26T15:00:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:49:59Z",
+   "t": "2026-12-26T15:00:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:50:16Z",
+   "t": "2026-12-26T15:01:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:51:05Z",
+   "t": "2026-12-26T15:01:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:51:23Z",
+   "t": "2026-12-26T15:01:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:51:50Z",
+   "t": "2026-12-26T15:01:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:52:07Z",
+   "t": "2026-12-26T15:02:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:52:23Z",
+   "t": "2026-12-26T15:02:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:52:40Z",
+   "t": "2026-12-26T15:02:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:52:56Z",
+   "t": "2026-12-26T15:03:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:53:13Z",
+   "t": "2026-12-26T15:03:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:53:30Z",
+   "t": "2026-12-26T15:03:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:53:47Z",
+   "t": "2026-12-26T15:03:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:54:03Z",
+   "t": "2026-12-26T15:04:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T14:54:20Z",
+   "t": "2026-12-26T15:04:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25132,7 +25096,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T14:57:31Z",
+ "main_next_at": "2026-12-26T15:07:47Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
