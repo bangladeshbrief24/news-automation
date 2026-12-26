@@ -3657,7 +3657,9 @@
   "https://www.prothomalo.com/bangladesh/district/objjenla8j": "2026-12-26T18:21:23Z",
   "https://www.prothomalo.com/world/south-america/y493x799d3": "2026-12-26T18:21:23Z",
   "https://bangla.thedailystar.net/news/bangladesh/news-3993641": "2026-12-26T18:21:25Z",
-  "https://bangla.thedailystar.net/sports/cricket/news-3993636": "2026-12-26T18:21:25Z"
+  "https://bangla.thedailystar.net/sports/cricket/news-3993636": "2026-12-26T18:21:25Z",
+  "https://www.prothomalo.com/sports/cricket/ndk8wsck0o": "2026-12-26T18:51:43Z",
+  "https://www.prothomalo.com/world/middle-east/otz9uqds0r": "2026-12-26T18:51:43Z"
  },
  "candidates": {
   "addd6da80a": {
@@ -7124,6 +7126,28 @@
    "kind": "news",
    "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/835e4b90-21dc-475f-b824-313d675ce82a-mwQLgn.webp",
    "added": "2026-12-26T17:21:09Z"
+  },
+  "36c91eafbc": {
+   "id": "36c91eafbc",
+   "url": "https://www.prothomalo.com/sports/cricket/ndk8wsck0o",
+   "title": "শেষ পাঁচ মাস না খেলেও ওয়ানডেতে বছরের সর্বোচ্চ উইকেটশিকারী নাহিদ রানা",
+   "source": "prothomalo",
+   "source_name": "প্রথম আলো",
+   "hint_region": null,
+   "kind": "news",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-06-09/zti08wua/WhatsApp-Image-2026-06-09-at-4.53.38-PM-2.jpeg",
+   "added": "2026-12-26T18:51:43Z"
+  },
+  "2864942b5f": {
+   "id": "2864942b5f",
+   "url": "https://www.prothomalo.com/world/middle-east/otz9uqds0r",
+   "title": "কুয়েতের মার্কিন ঘাঁটিতে ইরাকের সশস্ত্র গোষ্ঠীর হামলা",
+   "source": "prothomalo",
+   "source_name": "প্রথম আলো",
+   "hint_region": null,
+   "kind": "news",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/ulscj419/Kataib-Hezbollah.jpg",
+   "added": "2026-12-26T18:51:43Z"
   }
  },
  "stories": {
@@ -16765,7 +16789,7 @@
     }
    ],
    "created": "2026-12-26T02:50:05Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16791,7 +16815,7 @@
     }
    ],
    "created": "2026-12-26T02:50:05Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16823,7 +16847,7 @@
     }
    ],
    "created": "2026-12-26T02:50:05Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16877,7 +16901,7 @@
     }
    ],
    "created": "2026-12-26T02:50:05Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16957,7 +16981,7 @@
     }
    ],
    "created": "2026-12-26T02:50:05Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19219,7 +19243,7 @@
    "event_ref": "41ecdd220b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T18:42:04Z",
+   "wave_at": "2026-12-26T18:53:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21759,15 +21783,16 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-26",
-   "req": 35,
-   "tok": 162471,
+   "req": 36,
+   "tok": 167136,
    "cool_until": null
   },
   "groq-qwen": {
    "day": "2026-12-26",
    "req": 6,
    "tok": 36302,
-   "cool_until": null
+   "cool_until": null,
+   "tpm_limit": 800
   },
   "groq-vision": {
    "day": "2026-12-26",
@@ -21801,8 +21826,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-26",
-   "req": 15,
-   "tok": 175094,
+   "req": 16,
+   "tok": 185493,
    "cool_until": null
   },
   "gemini-vision": {
@@ -21818,7 +21843,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-26T18:21:20Z",
+ "last_scan": "2026-12-26T18:51:35Z",
  "last_global_post": "2026-12-26T02:33:22Z",
  "pending_msgs": {
   "151": {
@@ -21912,12 +21937,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T06:27:39Z",
-   "story": "65ff1b07dd",
-   "what": "মেইন পেজের পালা",
-   "why": "৩১ ক্রীড়াবিদ ও সংগঠককে ‘জাতীয় ক্রীড়া পুরস্কার’ প্রদান প্রধানমন্ত্রীর → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-26T06:37:51Z",
    "story": "65ff1b07dd",
@@ -23411,67 +23430,73 @@
    "story": "3a6f84c52b",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T18:53:11Z",
+   "story": "3a6f84c52b",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T18:42:54Z",
+   "t": "2026-12-26T18:50:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:43:11Z",
+   "t": "2026-12-26T18:50:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:43:28Z",
+   "t": "2026-12-26T18:51:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:43:45Z",
+   "t": "2026-12-26T18:53:12Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T18:53:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:44:02Z",
+   "t": "2026-12-26T18:53:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:44:19Z",
+   "t": "2026-12-26T18:54:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:44:36Z",
+   "t": "2026-12-26T18:54:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:44:52Z",
+   "t": "2026-12-26T18:54:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:45:09Z",
+   "t": "2026-12-26T18:54:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:45:25Z",
+   "t": "2026-12-26T18:55:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:45:43Z",
+   "t": "2026-12-26T18:55:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:46:01Z",
+   "t": "2026-12-26T18:55:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:46:17Z",
+   "t": "2026-12-26T18:56:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:46:34Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T18:46:51Z",
+   "t": "2026-12-26T18:56:17Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23864,7 +23889,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T18:52:04Z",
+ "main_next_at": "2026-12-26T19:03:12Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
