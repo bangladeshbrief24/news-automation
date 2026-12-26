@@ -18004,7 +18004,7 @@
     }
    ],
    "created": "2026-12-25T13:39:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18104,7 +18104,7 @@
     }
    ],
    "created": "2026-12-25T13:39:42Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18133,7 +18133,7 @@
     }
    ],
    "created": "2026-12-25T13:39:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18159,7 +18159,7 @@
     }
    ],
    "created": "2026-12-25T13:39:42Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18188,7 +18188,7 @@
     }
    ],
    "created": "2026-12-25T13:39:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22723,7 +22723,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-26T05:36:56Z",
+   "wave_at": "2026-12-26T05:46:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23927,12 +23927,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T01:19:57Z",
-   "story": "adf90627a0",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম ভুল; সূত্রের বাক্য হুবহু কপি করা হয়েছে"
-  },
   {
    "t": "2026-12-26T01:27:30Z",
    "story": "65d0664ce4",
@@ -25426,57 +25420,15 @@
    "story": "36891920f4",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T05:46:58Z",
+   "story": "36891920f4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-26T05:33:29Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:33:45Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:34:01Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:34:17Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:34:33Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:34:49Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:35:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:35:20Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:35:36Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:35:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:36:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:36:23Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-26T05:36:39Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25487,6 +25439,54 @@
   },
   {
    "t": "2026-12-26T05:36:56Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:37:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:37:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:37:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:38:02Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:38:17Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:38:33Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:38:49Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:39:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:39:21Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:39:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:39:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:46:58Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25879,7 +25879,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T05:46:57Z",
+ "main_next_at": "2026-12-26T05:56:58Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
