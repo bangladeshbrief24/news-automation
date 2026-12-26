@@ -17005,7 +17005,7 @@
     }
    ],
    "created": "2026-12-26T04:48:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17031,7 +17031,7 @@
     }
    ],
    "created": "2026-12-26T04:48:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17165,7 +17165,7 @@
     }
    ],
    "created": "2026-12-26T04:48:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17217,7 +17217,7 @@
     }
    ],
    "created": "2026-12-26T04:48:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17245,7 +17245,7 @@
     }
    ],
    "created": "2026-12-26T04:48:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17299,7 +17299,7 @@
     }
    ],
    "created": "2026-12-26T04:48:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17327,7 +17327,7 @@
     }
    ],
    "created": "2026-12-26T04:48:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21087,7 +21087,7 @@
    "event_ref": "fa5f56a0fa",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T20:36:02Z",
+   "wave_at": "2026-12-26T20:46:15Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21630,12 +21630,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T07:50:02Z",
-   "story": "65ff1b07dd",
-   "what": "মেইন পেজের পালা",
-   "why": "৩১ ক্রীড়াবিদ ও সংগঠককে ‘জাতীয় ক্রীড়া পুরস্কার’ প্রদান প্রধানমন্ত্রীর → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-26T08:00:13Z",
    "story": "65ff1b07dd",
@@ -23129,67 +23123,73 @@
    "story": "54784cb44d",
    "what": "মেইন পেজের পালা",
    "why": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T20:46:15Z",
+   "story": "54784cb44d",
+   "what": "মেইন পেজের পালা",
+   "why": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T20:31:11Z",
+   "t": "2026-12-26T20:42:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:31:39Z",
+   "t": "2026-12-26T20:42:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:32:03Z",
+   "t": "2026-12-26T20:43:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:32:32Z",
+   "t": "2026-12-26T20:43:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:33:01Z",
+   "t": "2026-12-26T20:44:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:33:28Z",
+   "t": "2026-12-26T20:44:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:33:58Z",
+   "t": "2026-12-26T20:45:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:34:26Z",
+   "t": "2026-12-26T20:45:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:34:55Z",
+   "t": "2026-12-26T20:46:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:35:27Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T20:36:02Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T20:36:11Z",
+   "t": "2026-12-26T20:46:26Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:36:46Z",
+   "t": "2026-12-26T20:46:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:37:19Z",
+   "t": "2026-12-26T20:47:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T20:37:49Z",
+   "t": "2026-12-26T20:47:56Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T20:48:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T20:48:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23582,7 +23582,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T20:46:11Z",
+ "main_next_at": "2026-12-26T20:56:26Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
