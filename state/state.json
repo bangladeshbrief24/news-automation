@@ -22723,7 +22723,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-26T05:16:44Z",
+   "wave_at": "2026-12-26T05:36:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23927,18 +23927,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T01:18:32Z",
-   "story": "65d0664ce4",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_26.html"
-  },
-  {
-   "t": "2026-12-26T01:19:21Z",
-   "story": "adf90627a0",
-   "what": "মেইন পেজের পালা",
-   "why": "পেট্রাপোল দিয়ে হাসিনার দেশে ফেরা নিয়ে যা বলল বিএসএফ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-26T01:19:57Z",
    "story": "adf90627a0",
@@ -25426,68 +25414,80 @@
    "story": "687e399b7b",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-26T05:26:53Z",
+   "story": "36891920f4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T05:36:56Z",
+   "story": "36891920f4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T05:22:30Z",
+   "t": "2026-12-26T05:33:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:22:45Z",
+   "t": "2026-12-26T05:33:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:23:01Z",
+   "t": "2026-12-26T05:34:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:23:17Z",
+   "t": "2026-12-26T05:34:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:23:32Z",
+   "t": "2026-12-26T05:34:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:23:48Z",
+   "t": "2026-12-26T05:34:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:24:03Z",
+   "t": "2026-12-26T05:35:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:24:19Z",
+   "t": "2026-12-26T05:35:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:24:35Z",
+   "t": "2026-12-26T05:35:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:24:50Z",
+   "t": "2026-12-26T05:35:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:25:06Z",
+   "t": "2026-12-26T05:36:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:25:22Z",
+   "t": "2026-12-26T05:36:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:25:37Z",
+   "t": "2026-12-26T05:36:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:25:53Z",
+   "t": "2026-12-26T05:36:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:26:09Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-26T05:36:56Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25525,7 +25525,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-26T02:34:27Z",
+  "llm": "2026-12-26T05:36:56Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z"
  },
@@ -25879,7 +25879,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T05:26:44Z",
+ "main_next_at": "2026-12-26T05:46:57Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
