@@ -17477,7 +17477,7 @@
     }
    ],
    "created": "2026-12-26T07:50:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17503,7 +17503,7 @@
     }
    ],
    "created": "2026-12-26T07:50:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17529,7 +17529,7 @@
     }
    ],
    "created": "2026-12-26T07:50:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17571,7 +17571,7 @@
     }
    ],
    "created": "2026-12-26T07:50:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 3
@@ -17597,7 +17597,7 @@
     }
    ],
    "created": "2026-12-26T07:50:02Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18317,7 +18317,7 @@
    "event_ref": "41ecdd220b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T23:35:28Z",
+   "wave_at": "2026-12-26T23:45:41Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21406,12 +21406,6 @@
  "decisions": [
   {
    "t": "2026-12-26T08:49:06Z",
-   "story": "78945b0f7b",
-   "what": "queued",
-   "why": "দেনমোহর কি শুধু তালাকের টাকা? যে প্রশ্ন আমরা এড়িয়ে যাই | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-26T08:49:06Z",
    "story": "d0c143d15c",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা b2ce42fd35, মিল 0.42): ঝুঁকিপূর্ণ দেশে সাড়ে ৪ হাজারের বেশি বাংলাদেশিকে চাকরির ছাড়পত্র"
@@ -22903,67 +22897,73 @@
    "story": "3a6f84c52b",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T23:45:41Z",
+   "story": "3a6f84c52b",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T23:37:02Z",
+   "t": "2026-12-26T23:47:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:37:18Z",
+   "t": "2026-12-26T23:47:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:37:33Z",
+   "t": "2026-12-26T23:47:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:37:49Z",
+   "t": "2026-12-26T23:48:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:38:05Z",
+   "t": "2026-12-26T23:48:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:38:20Z",
+   "t": "2026-12-26T23:48:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:38:36Z",
+   "t": "2026-12-26T23:48:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:38:51Z",
+   "t": "2026-12-26T23:49:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:39:07Z",
+   "t": "2026-12-26T23:49:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:39:23Z",
+   "t": "2026-12-26T23:49:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:39:38Z",
+   "t": "2026-12-26T23:49:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:39:54Z",
+   "t": "2026-12-26T23:50:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:40:09Z",
+   "t": "2026-12-26T23:50:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:40:25Z",
+   "t": "2026-12-26T23:50:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:40:40Z",
+   "t": "2026-12-26T23:50:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23355,7 +23355,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T23:45:29Z",
+ "main_next_at": "2026-12-26T23:55:41Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
