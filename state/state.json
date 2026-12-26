@@ -18533,7 +18533,8 @@
    "created": "2026-12-25T09:04:21Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_26.html",
    "n_sources": 1,
@@ -18590,7 +18591,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798245229/bb24/card-1798245229.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154178257085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154178257085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133705218692424"
    },
    "ig": {
     "main": "ok"
@@ -22485,7 +22487,7 @@
    "day": "2026-12-26",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-26T00:38:41Z"
+   "cool_until": "2026-12-26T00:48:06Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22519,8 +22521,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-26",
-   "req": 1,
-   "tok": 1357,
+   "req": 2,
+   "tok": 2714,
    "cool_until": null
   },
   "cohere-command": {
@@ -22531,7 +22533,7 @@
   }
  },
  "last_scan": "2026-12-26T00:17:04Z",
- "last_global_post": "2026-12-26T00:34:16Z",
+ "last_global_post": "2026-12-26T00:43:22Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22624,18 +22626,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-25T12:35:21Z",
-   "story": "b9d0bede01",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 944bb352eb, মিল 0.48): মসজিদে হামলা ও চুরির ঘটনা"
-  },
-  {
-   "t": "2026-12-25T12:35:21Z",
-   "story": "b9d0bede01",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-25T12:35:21Z",
    "story": "2e38941a7d",
@@ -24123,6 +24113,18 @@
    "story": "65d0664ce4",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_26.html"
+  },
+  {
+   "t": "2026-12-26T00:43:07Z",
+   "story": "65d0664ce4",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-26T00:43:21Z",
+   "story": "65d0664ce4",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_26.html"
   }
  ],
  "errors": [
@@ -24291,7 +24293,6 @@
    "মাদারীপুরে জমি বিরোধে তুমুল সংঘর্ষ, ১৭ আহত"
   ],
   "khulna": [
-   "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
    "বান্দরবান হাতিছড়া সীমান্তে কেএনএফ-কেএনএ হামলায় এক সেনা নিহত",
    "খুলনায় ইউটিউব নাটক 'দূরের মানুষ' ২৩ ঘণ্টায় ২৬ লাখ ভিউ",
    "ডুমুরিয়ায় ৬ বছর বয়সী ফাতেমা খাতুনের নিখোঁজে নিহতের দেহ উদ্ধার",
@@ -24350,7 +24351,8 @@
    "খুলনার খালিশপুরে আনিকা প্লাস্টিক কারখানায় বিশাল অগ্নিকাণ্ডে স্টক নষ্ট",
    "নারায়ণগঞ্জে হত্যা মামলার আসামি আওয়ামী লীগ নেতা চন্দন শীল গ্রেপ্তার",
    "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন",
-   "রাজনৈতিক বিতর্ক ও সংবেদনশীলতার কারণে সংবাদ প্রকাশ স্থগিত"
+   "রাজনৈতিক বিতর্ক ও সংবেদনশীলতার কারণে সংবাদ প্রকাশ স্থগিত",
+   "মাদারীপুরে জমি বিরোধে তুমুল সংঘর্ষ, ১৭ আহত"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -24575,10 +24577,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_26.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "national"
-    },
-    {
      "page": "dhaka",
      "kind": "national"
     },
@@ -24603,16 +24601,18 @@
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-26T00:34:16Z",
-   "last_at": null,
+   "last_at": "2026-12-26T00:43:22Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-26T00:43:01Z",
+ "regional_next_at": "2026-12-26T00:49:42Z",
  "regional_stats": {
   "done": 88,
   "failed": 1,
