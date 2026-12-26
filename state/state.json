@@ -7330,34 +7330,6 @@
   }
  },
  "stories": {
-  "1684de7350": {
-   "id": "1684de7350",
-   "event": "প্রতিবন্ধী বাবা-মায়ের ছেলে যোগ দিচ্ছেন পুলিশ বাহিনীতে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/89ytudjl45",
-     "title": "প্রতিবন্ধী বাবা-মায়ের ছেলে যোগ দিচ্ছেন পুলিশ বাহিনীতে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-24/2vga1afk/police-job.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T11:25:39Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e4ee30a25e",
-   "event_link": "related"
-  },
   "ceb415a8bd": {
    "id": "ceb415a8bd",
    "event": "পাকিস্তানে আত্মঘাতী বোমায় ২৭ জন নিহত",
@@ -22536,7 +22508,7 @@
     }
    ],
    "created": "2026-12-26T08:19:53Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23025,7 +22997,7 @@
    "event_ref": "41ecdd220b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T11:14:54Z",
+   "wave_at": "2026-12-26T11:25:06Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23565,18 +23537,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T02:13:25Z",
-   "story": "85da05238b",
-   "what": "মেইন পেজের পালা",
-   "why": "কার্যক্রম নিষিদ্ধ যুবলীগের নেতাকে ছিনিয়ে নিতে হামলা, ওসির মাথায় পাঁচ সেলাই → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2026-12-26T02:14:09Z",
-   "story": "85da05238b",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে 'হামলায়' শব্দটি ব্যবহার করা হয়েছে, যা সূত্রে উল্লেখ নেই। সূত্রে বলা হয়েছে 'লোকজন পুলিশের কাছ থেকে ওই দুজনকে ছিনিয়ে নেওয়ার চেষ্টা করলে পুলিশ তাতে বাধা দেয়' এবং 'এক ব্যক্তি টর্চ লাইট দিয়ে ওসির মাথায় আঘাত করলে'। এটি একটি সংঘর্ষ বা সংঘাতমূলক ঘটনা, কিন্তু সূত্রে 'হামলা' শব্দটি ব্যবহার করা"
-  },
   {
    "t": "2026-12-26T02:18:16Z",
    "story": "8628ba1e35",
@@ -25064,67 +25024,79 @@
    "story": "f1a1c4a0e6",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-26T11:22:03Z",
+   "story": "50e5102717",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-26T11:25:06Z",
+   "story": "3a6f84c52b",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T11:15:44Z",
+   "t": "2026-12-26T11:28:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:16:00Z",
+   "t": "2026-12-26T11:28:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:16:17Z",
+   "t": "2026-12-26T11:28:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:16:34Z",
+   "t": "2026-12-26T11:29:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:16:50Z",
+   "t": "2026-12-26T11:29:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:17:09Z",
+   "t": "2026-12-26T11:29:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:17:26Z",
+   "t": "2026-12-26T11:30:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:17:42Z",
+   "t": "2026-12-26T11:30:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:17:59Z",
+   "t": "2026-12-26T11:30:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:18:16Z",
+   "t": "2026-12-26T11:30:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:18:32Z",
+   "t": "2026-12-26T11:31:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:18:48Z",
+   "t": "2026-12-26T11:31:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:19:05Z",
+   "t": "2026-12-26T11:31:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:19:24Z",
+   "t": "2026-12-26T11:32:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T11:19:40Z",
+   "t": "2026-12-26T11:32:17Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25517,7 +25489,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T11:24:55Z",
+ "main_next_at": "2026-12-26T11:35:07Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
