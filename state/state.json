@@ -21876,7 +21876,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-26T14:57:43Z",
+   "wave_at": "2026-12-26T15:07:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23144,12 +23144,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T04:16:16Z",
-   "story": "36891920f4",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-26T04:17:05Z",
    "story": "97e706d29f",
@@ -24643,67 +24637,73 @@
    "story": "1106946e16",
    "what": "মেইন পেজের পালা",
    "why": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T15:07:48Z",
+   "story": "1106946e16",
+   "what": "মেইন পেজের পালা",
+   "why": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T15:00:34Z",
+   "t": "2026-12-26T15:10:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:00:51Z",
+   "t": "2026-12-26T15:10:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:01:07Z",
+   "t": "2026-12-26T15:11:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:01:24Z",
+   "t": "2026-12-26T15:11:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:01:41Z",
+   "t": "2026-12-26T15:11:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:01:57Z",
+   "t": "2026-12-26T15:12:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:02:14Z",
+   "t": "2026-12-26T15:12:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:02:31Z",
+   "t": "2026-12-26T15:12:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:02:48Z",
+   "t": "2026-12-26T15:12:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:03:04Z",
+   "t": "2026-12-26T15:13:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:03:21Z",
+   "t": "2026-12-26T15:13:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:03:37Z",
+   "t": "2026-12-26T15:13:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:03:54Z",
+   "t": "2026-12-26T15:14:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:04:10Z",
+   "t": "2026-12-26T15:14:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T15:04:28Z",
+   "t": "2026-12-26T15:14:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25096,7 +25096,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T15:07:47Z",
+ "main_next_at": "2026-12-26T15:17:49Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
