@@ -7127,361 +7127,6 @@
   }
  },
  "stories": {
-  "2a949e418d": {
-   "id": "2a949e418d",
-   "event": "তারেক রহমানের স্বদেশ প্রত্যাবর্তন",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/509850/",
-     "title": "তারেক রহমানের ঐতিহাসিক স্বদেশ প্রত্যাবর্তন দিবস আজ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/opinion/column/lugfcpo6c4",
-     "title": "তারেক রহমানের প্রত্যাবর্তনের এক বছর: প্রত্যাশা, প্রাপ্তি ও আগামীর বাংলাদেশ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-12-25/u7g7l2cg/Tarek-Rahman-02.jpg.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T18:26:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "22f2f2b02e",
-   "event_link": "related"
-  },
-  "745df2d49d": {
-   "id": "745df2d49d",
-   "event": "ইসরাইলের সরকারবিরোধী বিক্ষোভে ইরান উসকানি",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/international/509847/",
-     "title": "ইসরাইলের সরকারবিরোধী বিক্ষোভে উসকানি দিচ্ছে ইরান",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/israel-protest-de1118-480x270-1.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T18:26:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "bb1653288f",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-25T01:50:43Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "ইসরাইলে সরকারবিরোধী বিক্ষোভে সহিংসতা উসকে দিচ্ছে ইরান",
-    "highlights": [
-     "ইসরাইলে",
-     "সহিংসতা উসকে দিচ্ছে"
-    ],
-    "paragraphs": [
-     "ইসরাইলে চলমান সরকারবিরোধী বিক্ষোভের মধ্যে গোপনে সহিংসতা উসকে দেওয়ার চেষ্টা চালাচ্ছে ইরান বলে জানিয়েছে দেশটির অভ্যন্তরীণ নিরাপত্তা সংস্থা শিন বেত।",
-     "ইসরাইলি সমাজে উত্তেজনা ও অস্থিরতা ছড়ানোর সুনির্দিষ্ট তৎপরতা চালাচ্ছে তেহরান বলে শিন বেতের পক্ষ থেকে জানানো হয়েছে।",
-     "অনলাইন মাধ্যম ব্যবহার করে বিভিন্ন উসকানিমূলক প্রচারণার মাধ্যমে এই কার্যক্রম পরিচালনা করা হচ্ছে বলে সংস্থাটি উল্লেখ করেছে।",
-     "ইসরাইলি সমাজে বিভেদ সৃষ্টি এবং মেরুকরণের মাত্রা বাড়িয়ে দেওয়ার উদ্দেশ্যে এই সাইবার ও প্রচারণামূলক কার্যক্রম চালানো হচ্ছে বলে দাবি করা হয়েছে।",
-     "দেশটির অভ্যন্তরীণ নিরাপত্তা সংস্থা শিন বেত একটি আনুষ্ঠানিক বিবৃতির মাধ্যমে ইরানের এই গোপন হস্তক্ষেপের বিষয়টি প্রকাশ্যে এনেছে।",
-     "তবে তেহরানের পক্ষ থেকে এই অভিযোগের বিষয়ে তাৎক্ষণিকভাবে কোনো প্রতিক্রিয়া বা বক্তব্য পাওয়া যায়নি বলে সংশ্লিষ্ট সূত্রে জানা গেছে।",
-     "বর্তমান পরিস্থিতি নিবিড়ভাবে পর্যবেক্ষণ করছে ইসরাইলি নিরাপত্তা বাহিনী এবং সাইবার নজরদারিও জোরদার করা হয়েছে।"
-    ],
-    "topic_labels": [
-     "আন্তর্জাতিক"
-    ],
-    "hashtags": [
-     "#বাংলাদেশব্রিফ২৪"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-25T01:50:54Z",
-   "review_msg": 2578,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়া শিরোনামটি ৭-১১ শব্দের নিয়মে নেই এবং এর শেষে কোনো ক্রিয়া বা নির্দিষ্ট ফলাফল নেই; খসড়ার ষষ্ঠ অনুচ্ছেদে সূত্রে না থাকা তথ্য ('তাৎক্ষণিকভাবে কোনো প্রতিক্রিয়া বা বক্তব্য পাওয়া যায়নি বলে সংশ্লিষ্ট সূত্রে জানা গেছে') যুক্ত করা হয়েছে; খসড়ার সপ্তম অনুচ্ছেদে সূত্রে না থাকা তথ্য ('বর্তমান পরিস্থিতি নিবিড়ভাবে পর্যবেক্ষণ করছে ইসরাইলি নিরাপত্তা বাহিনী এবং সাইবার নজরদারিও জোরদার করা হয়েছে') যুক্ত করা হয়েছে",
-   "reminded": true
-  },
-  "5b198a7352": {
-   "id": "5b198a7352",
-   "event": "হীরা-পান্নায় সাজানো ক্রিসমাস ট্রির মূল্য ১২৫ কোটি রুপি",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/international/lu79olf3bi",
-     "title": "হীরা-পান্নায় সাজানো ক্রিসমাস ট্রির মূল্য ১২৫ কোটি রুপি!",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-24/spzkm3jw/Chirstmas-Tree-of-125-Crore.00025513.Still001.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T18:26:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "51a6cbe49b",
-   "event_link": "related"
-  },
-  "8020f9d646": {
-   "id": "8020f9d646",
-   "event": "রাহিতুল ইসলামের নতুন বই ‘তুলির তোতা পাখি’",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/9w8gmfcqxf",
-     "title": "শিশুদের জন্য রাহিতুল ইসলামের নতুন বই ‘তুলির তোতা পাখি’",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-24/j3cnyxb0/Tulir-Tota-pakhi-1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T18:26:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b2ea186915": {
-   "id": "b2ea186915",
-   "event": "১৪ ব্যাংকে পর্যবেক্ষক বদল, মধুমতি ব্যাংকে নতুন নিয়োগ",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/bank/v8fflja1op",
-     "title": "দেশের ১৪ ব্যাংকে পর্যবেক্ষক বদল, মধুমতি ব্যাংকে নতুন নিয়োগ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-21%2Fs4xwchsn%2F27e7a7b8-8799-4aa1-a17d-6869a043681c.jfif?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T18:26:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-25T02:05:59Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "বাংলাদেশে ১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক পরিবর্তন ও নতুন নিয়োগ বৃদ্ধি",
-    "highlights": [
-     "বাংলাদেশে",
-     "নিয়োগ বৃদ্ধি"
-    ],
-    "paragraphs": [
-     "বাংলাদেশ ব্যাংক কেন্দ্রীয় ব্যাংক গত বুধবার দেশের ১৫টি বাণিজ্যিক ব্যাংকে পর্যবেক্ষক পরিবর্তন ও নতুন নিয়োগের সিদ্ধান্ত জানায়, তদারকি শক্তিশালী করার লক্ষ্যে।",
-     "বিনিয়োগ ও আর্থিক শৃঙ্খলা রক্ষার জন্য কেন্দ্রীয় ব্যাংকের সংশ্লিষ্ট বিভাগ এই পদক্ষেপটি নিশ্চিত করেছে এবং তা ব্যাংকিং খাতের স্বচ্ছতা বৃদ্ধি করবে বলে আশা করা হচ্ছে।",
-     "পূর্বে দায়িত্বে থাকা চৌদ্দটি ব্যাংকে নতুন পর্যবেক্ষক নিযুক্ত করা হয়েছে; এদের মধ্যে সরকারি খাতের বেসিক ব্যাংক, অগ্রণী ব্যাংক, জনতা ব্যাংক, রূপালী ব্যাংক এবং বাংলাদেশ কৃষি ব্যাংক অন্তর্ভুক্ত।",
-     "বেসরকারি বাণিজ্যিক ব্যাংকগুলোর তালিকায় এবি ব্যাংক, ওয়ান ব্যাংক, আল-আরাফাহ্ ইসলামী ব্যাংক, প্রিমিয়ার ব্যাংক, ন্যাশনাল ব্যাংক, আইএফআইসি ব্যাংক, মার্কেন্টাইল ব্যাংক, স্ট্যান্ডার্ড ব্যাংক ও আইসিবি ইসলামিক ব্যাংক রয়েছে।",
-     "এছাড়া মধুমতি ব্যাংকে প্রথমবারের মতো নতুন পর্যবেক্ষক নিযুক্ত করা হয়েছে, যা ঐ ব্যাংকের তদারকি ব্যবস্থাকে শক্তিশালী করবে।",
-     "কেন্দ্রীয় ব্যাংক সংশ্লিষ্ট ব্যাংকগুলোর পরিচালনা পর্ষদের চেয়ারম্যানদের কাছে গতকাল বুধবার আনুষ্ঠানিক চিঠি প্রেরণ করে এই পরিবর্তন ও নতুন নিয়োগের তথ্য জানায়।",
-     "নতুন পর্যবেক্ষক ও পরিবর্তনগুলো আগামী রোববার থেকে কার্যকর হবে, ফলে তদারকি প্রক্রিয়া ত্বরান্বিত হবে বলে প্রত্যাশা করা হচ্ছে।",
-     "এই তথ্য বাংলাদেশ ব্যাংকের সংশ্লিষ্ট বিভাগের সূত্রে নিশ্চিত করা হয়েছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#বাংলাদেশব্যাংক",
-     "#বাণিজ্যিকব্যাংক"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "labels": [
-    "সর্বশেষ",
-    "আজকের খবর",
-    "জাতীয়",
-    "বাংলাদেশ"
-   ]
-  },
-  "48cccf95dd": {
-   "id": "48cccf95dd",
-   "event": "জাকের আলীর ব্যাটে ঘুরে দাঁড়িয়ে জয় সিটিজেনসের",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3993071",
-     "title": "জাকের আলীর ব্যাটে ঘুরে দাঁড়িয়ে জয় সিটিজেনসের",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T18:26:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "30a830f7cd": {
-   "id": "30a830f7cd",
-   "event": "উখিয়ায় যৌন নিপীড়ন ও ধর্ষণচেষ্টার অভিযোগ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "ধর্ষণ/যৌন নিপীড়ন",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993076",
-     "title": "উখিয়ায় যৌন নিপীড়ন ও ধর্ষণচেষ্টার অভিযোগ: ২ পুলিশ সদস্য প্রত্যাহার",
-     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/images/2023/08/14/kksbaajaar.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T18:26:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: ধর্ষণ/যৌন নিপীড়ন",
-   "draft": {
-    "headline": "উখিয়ায় দুই পুলিশ সদস্যের বিরুদ্ধে যৌন নিপীড়ন অভিযোগে লাইনস থেকে প্রত্যাহার",
-    "highlights": [
-     "উখিয়ায়",
-     "লাইনস থেকে প্রত্যাহার"
-    ],
-    "paragraphs": [
-     "উখিয়া উপজেলার জালিয়াপালং ইউনিয়নের একটি বাড়িতে ২০ ডিসেম্বর রাত দুইটায় দুইজন পুলিশ সদস্যের বিরুদ্ধে যৌন নিপীড়ন ও ধর্ষণচেষ্টার অভিযোগে লাইনস থেকে প্রত্যাহার করা হয়েছে।",
-     "ভুক্তভোগী পরিবার জানায়, এএসআই তসলিম আলম ও কনস্টেবল রাসেল চৌধুরী ওই রাতে বাড়িতে এসে দাবি করেন যে সেখানে সন্ত্রাসবিরোধী আইনের মামলার এক তরুণ আসামি রয়েছে এবং পরিবারের সদস্যদের একটি কক্ষে আটকে রাখেন।",
-     "অভিযুক্তদের মধ্যে সহকারী উপপরিদর্শক (এএসআই) তসলিম আলম এবং কনস্টেবল রাসেল চৌধুরী অন্তর্ভুক্ত, যাদের বিরুদ্ধে এক নারীকে অন্য কক্ষে নিয়ে যৌন নিপীড়ন ও ধর্ষণের চেষ্টা করার অভিযোগ করা হয়েছে।",
-     "পুলিশ সুপারইনস্পেক্টর দেবদূত মজুমদার দ্য ডেইলি স্টারকে বিষয়টি নিশ্চিত করে জানান, অভিযোগের পরপরই উক্ত দুই সদস্যকে লাইনস থেকে সরিয়ে নেওয়া হয়েছে এবং তিন সদস্যের একটি তদন্ত কমিটি গঠন করা হয়েছে।",
-     "কমিটিতে জেলা পুলিশ প্রধান, একটি আইনি পরামর্শক এবং একটি মানবাধিকার কর্মী অন্তর্ভুক্ত, যারা প্রমাণ সংগ্রহ, সাক্ষী বিবৃতি এবং অডিও রেকর্ডিং বিশ্লেষণ করবে।",
-     "ভুক্তভোগী পরিবার মোবাইল ফোনে হুমকি জানিয়ে আবারও গভীর রাতে বাড়িতে আসতে পারেন বলে সতর্কতা দিয়েছে; দ্য ডেইলি স্টার এই অভিযোগের সঙ্গে তিনটি অডিও রেকর্ডিং পেয়েছে।",
-     "মজুমদার উল্লেখ করেন, এখন পর্যন্ত ভুক্তভোগী পরিবার কোনো আনুষ্ঠানিক মামলা দায়ের করেনি; তবে পুলিশ বিভাগীয়ভাবে বিষয়টি খতিয়ে দেখছে।",
-     "তদন্ত কমিটি প্রমাণ বিশ্লেষণের ভিত্তিতে পুনর্বিন্যাস, শাস্তি বা আইনি পদক্ষেপসহ যথাযথ শাস্তিমূলক ব্যবস্থা সুপারিশ করবে বলে জানানো হয়েছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#উখিয়া",
-     "#পুলিশ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-24T19:48:27Z",
-   "review_msg": 2531,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় সূত্রে নেই এমন তথ্য রয়েছে: তদন্ত কমিটির সদস্যদের পদবী ও বিবরণ (জেলা পুলিশ প্রধান, আইনি পরামর্শক, মানবাধিকার কর্মী) যোগ করা হয়েছে; সূত্রে শুধু তিন সদস্যের কমিটি গঠনের কথা বলা হয়েছে, তাদের পদবী বা পরিচয় উল্লেখ নেই।",
-   "reminded": true
-  },
-  "8b419a81a1": {
-   "id": "8b419a81a1",
-   "event": "প্রথম ধাপে মনোনয়নপত্রের ঢল, জমা পড়েছে ৫৭ হাজার ১৪৫টি",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507833",
-     "title": "প্রথম ধাপে মনোনয়নপত্রের ঢল, জমা পড়েছে ৫৭ হাজার ১৪৫টি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T18:26:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b683eca1ac": {
-   "id": "b683eca1ac",
-   "event": "বিটিভিকে দেশের এক নম্বর টেলিভিশন চ্যানেল হিসেবে প্রতিষ্ঠিত করতে হবে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507835",
-     "title": "তথ্য প্রতিমন্ত্রী বিটিভিকে দেশের এক নম্বর টেলিভিশন চ্যানেলে পরিণত করতে হবে তথ্য ও সম্প্রচার প্রতিমন্ত্রী ইয়াসের খান চৌধুরী বলেছেন, বাংলাদেশ টেলিভিশনকে (বিটিভি) দেশের এক নম্বর টেলিভিশন চ্যানেল হিসেবে প্রতিষ্ঠিত করতে...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T18:26:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "22f2f2b02e",
-   "event_link": "related"
-  },
   "13e8f80c32": {
    "id": "13e8f80c32",
    "event": "ট্রাকচাপায় নিহত ১",
@@ -19574,7 +19219,7 @@
    "event_ref": "41ecdd220b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T18:21:52Z",
+   "wave_at": "2026-12-26T18:31:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22268,12 +21913,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-26T06:07:13Z",
-   "story": "65ff1b07dd",
-   "what": "মেইন পেজের পালা",
-   "why": "৩১ ক্রীড়াবিদ ও সংগঠককে ‘জাতীয় ক্রীড়া পুরস্কার’ প্রদান প্রধানমন্ত্রীর → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
    "t": "2026-12-26T06:17:28Z",
    "story": "65ff1b07dd",
    "what": "মেইন পেজের পালা",
@@ -23766,67 +23405,73 @@
    "story": "3a6f84c52b",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T18:31:55Z",
+   "story": "3a6f84c52b",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T18:22:42Z",
+   "t": "2026-12-26T18:32:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:22:59Z",
+   "t": "2026-12-26T18:33:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:23:17Z",
+   "t": "2026-12-26T18:33:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:23:34Z",
+   "t": "2026-12-26T18:33:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:23:50Z",
+   "t": "2026-12-26T18:33:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:24:07Z",
+   "t": "2026-12-26T18:34:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:24:23Z",
+   "t": "2026-12-26T18:34:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:24:40Z",
+   "t": "2026-12-26T18:34:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:24:57Z",
+   "t": "2026-12-26T18:35:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:25:13Z",
+   "t": "2026-12-26T18:35:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:25:29Z",
+   "t": "2026-12-26T18:35:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:25:47Z",
+   "t": "2026-12-26T18:35:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:26:03Z",
+   "t": "2026-12-26T18:36:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:26:20Z",
+   "t": "2026-12-26T18:36:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T18:26:37Z",
+   "t": "2026-12-26T18:36:43Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24219,7 +23864,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T18:31:52Z",
+ "main_next_at": "2026-12-26T18:41:56Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
