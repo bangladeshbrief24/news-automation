@@ -18369,7 +18369,7 @@
     }
    ],
    "created": "2026-12-25T14:35:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23397,7 +23397,7 @@
    "event_ref": "f670461a54",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T06:27:39Z",
+   "wave_at": "2026-12-26T06:37:51Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23734,12 +23734,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T01:32:08Z",
-   "story": "690493dd21",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে সূত্র বহির্ভূত শব্দ ব্যবহৃত হয়েছে; খসড়ার চতুর্থ অনুচ্ছেদে শপথবাক্য পাঠ করানোর বিষয়ে আল্লামা মামুনুল হকের পরিচয়ের পূর্ণ বিবরণ সূত্রে যেভাবে ছিল তা ঠিকমতো মেলেনি"
-  },
   {
    "t": "2026-12-26T01:32:09Z",
    "story": "690493dd21",
@@ -25233,67 +25227,73 @@
    "story": "65ff1b07dd",
    "what": "মেইন পেজের পালা",
    "why": "৩১ ক্রীড়াবিদ ও সংগঠককে ‘জাতীয় ক্রীড়া পুরস্কার’ প্রদান প্রধানমন্ত্রীর → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T06:37:51Z",
+   "story": "65ff1b07dd",
+   "what": "মেইন পেজের পালা",
+   "why": "৩১ ক্রীড়াবিদ ও সংগঠককে ‘জাতীয় ক্রীড়া পুরস্কার’ প্রদান প্রধানমন্ত্রীর → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T06:24:04Z",
+   "t": "2026-12-26T06:34:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:24:21Z",
+   "t": "2026-12-26T06:34:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:24:37Z",
+   "t": "2026-12-26T06:34:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:24:53Z",
+   "t": "2026-12-26T06:35:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:25:10Z",
+   "t": "2026-12-26T06:35:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:25:26Z",
+   "t": "2026-12-26T06:35:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:25:43Z",
+   "t": "2026-12-26T06:35:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:25:59Z",
+   "t": "2026-12-26T06:36:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:26:15Z",
+   "t": "2026-12-26T06:36:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:26:32Z",
+   "t": "2026-12-26T06:36:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:26:48Z",
+   "t": "2026-12-26T06:37:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:27:04Z",
+   "t": "2026-12-26T06:37:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:27:21Z",
+   "t": "2026-12-26T06:37:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:27:39Z",
+   "t": "2026-12-26T06:37:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T06:27:41Z",
+   "t": "2026-12-26T06:37:53Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25686,7 +25686,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T06:37:41Z",
+ "main_next_at": "2026-12-26T06:47:53Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
