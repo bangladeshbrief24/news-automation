@@ -6896,58 +6896,6 @@
   }
  },
  "stories": {
-  "69d03b3d6d": {
-   "id": "69d03b3d6d",
-   "event": "ঢাকাসহ দেশের বিভিন্ন স্থানে ভূমিকম্প অনুভূত",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/environment/4fq9hbwpfk",
-     "title": "ঢাকাসহ দেশের বিভিন্ন স্থানে ভূমিকম্প অনুভূত",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-06-22/k8cl5an5/prothomalo_bangla2024_02302a2e2c_6198_41df_8b23_7a2e2c481c86prothomalobangla2020080699b4b88c994e6cbb.avif",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/environment/climate-change/natural-disasters/news-3992866",
-     "title": "রাজধানীতে ভূমিকম্প অনুভূত, মাত্রা ৫ দশমিক ১",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507654",
-     "title": "রাজধানীসহ কয়েকটি জেলায় ভূমিকম্প রাজধানীসহ দেশের কয়েকটি জেলায় ভূমিকম্প অনুভূত হয়েছে। বৃহস্পতিবার (২৪ ডিসেম্বর) বেলা ১১টা ২৩ মিনিটে এ ভূমিকম্প অনুভূত হয়...",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/রাজধানীতে-ভূমিকম্প",
-     "title": "রাজধানীসহ দেশের বিভিন্ন অঞ্চলে ভূমিকম্প অনুভূত",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4c6bd8da-f686-47e2-bb19-1fb629beb050-tbbOlw.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T05:59:46Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 4,
-   "event_ref": "657f8035e9",
-   "event_link": "related"
-  },
   "0c463f9d70": {
    "id": "0c463f9d70",
    "event": "‘আমার ছেলেটাকে টুকরা টুকরা করে ফেলল, তাদের একটুও বুক কাঁপল না’",
@@ -23714,7 +23662,7 @@
    "event_ref": "f670461a54",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T05:57:04Z",
+   "wave_at": "2026-12-26T06:07:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24051,12 +23999,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T01:30:55Z",
-   "story": "adf90627a0",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: সংবাদটি সংবেদনশীল ক্যাটাগরিতে (রাজনীতি ও নিরাপত্তা সংক্রান্ত দাবি) পড়ার কারণে স্বয়ংক্রিয়ভাবে প্রকাশের উপযোগী নয়।"
-  },
   {
    "t": "2026-12-26T01:31:57Z",
    "story": "690493dd21",
@@ -25550,67 +25492,73 @@
    "story": "65ff1b07dd",
    "what": "মেইন পেজের পালা",
    "why": "৩১ ক্রীড়াবিদ ও সংগঠককে ‘জাতীয় ক্রীড়া পুরস্কার’ প্রদান প্রধানমন্ত্রীর → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T06:07:13Z",
+   "story": "65ff1b07dd",
+   "what": "মেইন পেজের পালা",
+   "why": "৩১ ক্রীড়াবিদ ও সংগঠককে ‘জাতীয় ক্রীড়া পুরস্কার’ প্রদান প্রধানমন্ত্রীর → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T05:53:48Z",
+   "t": "2026-12-26T06:03:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:54:04Z",
+   "t": "2026-12-26T06:04:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:54:20Z",
+   "t": "2026-12-26T06:04:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:54:37Z",
+   "t": "2026-12-26T06:04:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:54:53Z",
+   "t": "2026-12-26T06:05:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:55:09Z",
+   "t": "2026-12-26T06:05:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:55:26Z",
+   "t": "2026-12-26T06:05:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:55:43Z",
+   "t": "2026-12-26T06:05:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:55:59Z",
+   "t": "2026-12-26T06:06:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:56:15Z",
+   "t": "2026-12-26T06:06:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:56:32Z",
+   "t": "2026-12-26T06:06:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:56:48Z",
+   "t": "2026-12-26T06:06:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:57:04Z",
+   "t": "2026-12-26T06:07:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:57:05Z",
+   "t": "2026-12-26T06:07:15Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:57:22Z",
+   "t": "2026-12-26T06:07:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26003,7 +25951,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T06:07:05Z",
+ "main_next_at": "2026-12-26T06:17:15Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
