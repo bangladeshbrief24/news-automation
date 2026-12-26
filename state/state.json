@@ -17343,7 +17343,7 @@
     }
    ],
    "created": "2026-12-26T07:19:57Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 3,
@@ -17508,7 +17508,7 @@
     }
    ],
    "created": "2026-12-26T07:19:57Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17537,7 +17537,7 @@
     }
    ],
    "created": "2026-12-26T07:19:57Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17564,7 +17564,7 @@
     }
    ],
    "created": "2026-12-26T07:19:57Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18430,7 +18430,7 @@
    "event_ref": "41ecdd220b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T23:04:43Z",
+   "wave_at": "2026-12-26T23:15:15Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21519,12 +21519,6 @@
  "decisions": [
   {
    "t": "2026-12-26T08:49:06Z",
-   "story": "157a5a8434",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): এখানে কান পাতলেই শোনা যায় ইতিহাস"
-  },
-  {
-   "t": "2026-12-26T08:49:06Z",
    "story": "8f3b28bed9",
    "what": "বাদ",
    "why": "স্কোর কম (3): ৫৮ দেশে শীর্ষে, ২ কোটি ২১ লাখ ভিউ"
@@ -23016,67 +23010,73 @@
    "story": "3a6f84c52b",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T23:15:15Z",
+   "story": "3a6f84c52b",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T23:01:38Z",
+   "t": "2026-12-26T23:12:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:02:19Z",
+   "t": "2026-12-26T23:13:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:02:45Z",
+   "t": "2026-12-26T23:14:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:03:17Z",
+   "t": "2026-12-26T23:14:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:03:44Z",
+   "t": "2026-12-26T23:15:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:04:13Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T23:04:43Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T23:04:44Z",
+   "t": "2026-12-26T23:15:16Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:05:15Z",
+   "t": "2026-12-26T23:15:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:05:55Z",
+   "t": "2026-12-26T23:16:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:06:34Z",
+   "t": "2026-12-26T23:17:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:07:18Z",
+   "t": "2026-12-26T23:17:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:07:59Z",
+   "t": "2026-12-26T23:18:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:08:40Z",
+   "t": "2026-12-26T23:18:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T23:09:22Z",
+   "t": "2026-12-26T23:19:15Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T23:19:54Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T23:20:25Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23469,7 +23469,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T23:14:44Z",
+ "main_next_at": "2026-12-26T23:25:16Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
