@@ -6860,402 +6860,6 @@
   }
  },
  "stories": {
-  "dfd2167779": {
-   "id": "dfd2167779",
-   "event": "দৌলতদিয়া ঘাটে ট্রাক উদ্ধার",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/accident-fire/news-3992901",
-     "title": "দৌলতদিয়ায় ব্যারিকেড ভেঙে পন্টুনে ঝুলছিল ট্রাক, ১০ ঘণ্টা পর উদ্ধার",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/১০-ঘণ্টা-পর-উদ্ধার-হলো-দৌলতদিয়া-ঘাটের-পন্টুনে-ঝুলে-থাকা-ট্রাক",
-     "title": "১০ ঘণ্টা পর উদ্ধার হলো দৌলতদিয়া ঘাটের পন্টুনে ঝুলে থাকা ট্রাক",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/1bb380e6-8c1d-4bc9-9d40-b1dc765b9eb8-m2PEjF.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "df0086ea84",
-   "event_link": "related"
-  },
-  "1a7cd6e899": {
-   "id": "1a7cd6e899",
-   "event": "রূপপুরের বিদ্যুৎ গ্রিডে যুক্ত",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": true,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/djqsh3m4hc",
-     "title": "গ্রিডে আবার পারমাণবিক বিদ্যুৎ সরবরাহ শুরু করেছে রূপপুর, পাওয়া যাবে কত মেগাওয়াট",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-17/y080s0zq/Capture.PNG",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/তৃতীয়-দফায়-জাতীয়-গ্রিডে-যুক্ত-রূপপুরের-বিদ্যুৎ",
-     "title": "তৃতীয় দফায় জাতীয় গ্রিডে যুক্ত হলো রূপপুরের বিদ্যুৎ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/45e02762-792c-470e-98ac-e6738226b7a2-FkkFh5.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "ec653d4f45",
-   "event_link": "related"
-  },
-  "d616a43a18": {
-   "id": "d616a43a18",
-   "event": "নকশা ও আস্থার ভিত্তি ওয়েস্টার্ন ব্রিজ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/industry/3paox0axst",
-     "title": "নকশা ও আস্থার ভিত্তি ওয়েস্টার্ন ব্রিজ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-24/gvqmh7za/Capture.PNG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "7b19d9c520": {
-   "id": "7b19d9c520",
-   "event": "চ্যাটবট বয়স্কদের নতুন সঙ্গী",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/technology/e2yhgti06b",
-     "title": "চ‍্যাটবট বয়স্কদের নতুন সঙ্গী",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-24/hwiqbdrc/Tech.PNG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d6b593e466": {
-   "id": "d6b593e466",
-   "event": "জোটের বড় শরিক চলে গেলেও এ যাত্রায় ক্ষমতায় টিকে গেলেন আনোয়ার ইব্রাহিম",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/asia/pfomav52vr",
-     "title": "জোটের বড় শরিক চলে গেলেও এ যাত্রায় ক্ষমতায় টিকে গেলেন আনোয়ার ইব্রাহিম",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fi6ldhdk6%2FAnwar-Ibrahim.jpg?rect=0%2C3%2C900%2C473&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-24T08:46:23Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": []
-  },
-  "641b410a11": {
-   "id": "641b410a11",
-   "event": "বগুড়া বিশ্ববিদ্যালয়ে শিক্ষক ও কর্মকর্তা–কর্মচারী পদে চাকরি, পদ ৩৮",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/chakri/employment/vwql8ty56y",
-     "title": "বগুড়া বিশ্ববিদ্যালয়ে শিক্ষক ও কর্মকর্তা–কর্মচারী পদে চাকরি, পদ ৩৮",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-24/kw6t0drt/Screenshot-2026-12-24-135755.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "89294b8333": {
-   "id": "89294b8333",
-   "event": "বড়দিন ঘিরে ঢাকার কোন গির্জায় কী আয়োজন",
-   "region": "ঢাকা বিভাগ",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/lifestyle/travel/rp41qkfpkd",
-     "title": "বড়দিন ঘিরে ঢাকার কোন গির্জায় কী আয়োজন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-24/akixe1ee/20251224-SH0030043803.JPG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "3281d187a0",
-   "event_link": "related"
-  },
-  "09f5ff8d59": {
-   "id": "09f5ff8d59",
-   "event": "২০২৬ সালে আলোচনায় ছিল যেসব তারকার প্রেম, বিয়ে ও বিচ্ছেদ",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/lifestyle/relation/1v2wwwy1nt",
-     "title": "২০২৬ সালে আলোচনায় ছিল যেসব তারকার প্রেম, বিয়ে ও বিচ্ছেদ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "85e5544607",
-   "event_link": "related"
-  },
-  "95387be705": {
-   "id": "95387be705",
-   "event": "মদ্যবিস্ফোরণ মতিঝিলে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/crime/m3gwy9i3s1",
-     "title": "মতিঝিলে বাংলাদেশ ব্যাংকের সামনে ককটেল বিস্ফোরণ, আটক ৩",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-04/r0lwdf4h/cocktail.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "e18255f4de": {
-   "id": "e18255f4de",
-   "event": "এক ঝলক (২৪ ডিসেম্বর ২০২৬)",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/photo/glimpse/lehw63lieg",
-     "title": "এক ঝলক (২৪ ডিসেম্বর ২০২৬)",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d2d5368b65",
-   "event_link": "related"
-  },
-  "f50fc3afe4": {
-   "id": "f50fc3afe4",
-   "event": "নিউ ইয়র্ক কসমসের কার্যক্রম বন্ধ, আবারও ক্লাবহীন শমিত",
-   "region": "আন্তর্জাতিক",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/football/news-3992896",
-     "title": "নিউ ইয়র্ক কসমসের কার্যক্রম বন্ধ, আবারও ক্লাবহীন শমিত",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "aa6d51e813": {
-   "id": "aa6d51e813",
-   "event": "দ্বিতীয় ধাপে ১০৭৬ ইউপিতে ভোট ৪ ফেব্রুয়ারি, মনোনয়ন জমা ৬ জানুয়ারি দ্বিতীয় ধাপের ১ হাজার ৭৬টি ইউনিয়ন পরিষদ (ইউপি) নির্বাচনের মনোনয়নপত্র দাখিলের শেষ সময় আগামী ৬ জানুয়ারি। বৃহস্পতিবার (২৪ ডিসেম্ব",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507685",
-     "title": "দ্বিতীয় ধাপে ১০৭৬ ইউপিতে ভোট ৪ ফেব্রুয়ারি, মনোনয়ন জমা ৬ জানুয়ারি দ্বিতীয় ধাপের ১ হাজার ৭৬টি ইউনিয়ন পরিষদ (ইউপি) নির্বাচনের মনোনয়নপত্র দাখিলের শেষ সময় আগামী ৬ জানুয়ারি। বৃহস্পতিবার (২৪ ডিসেম্বর...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "8e48ad96b8": {
-   "id": "8e48ad96b8",
-   "event": "৩ পথেই আঘাত হানতে সক্ষম চীনের জে-১০সিই যুদ্ধবিমান",
-   "region": "আন্তর্জাতিক",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/৩-পথেই-আঘাত-হানতে-সক্ষম-চীনের-জে-১০সিই-যুদ্ধবিমান-বলা-হয়-‘ভিগোরাস-ড্রাগন’",
-     "title": "৩ পথেই আঘাত হানতে সক্ষম চীনের জে-১০সিই যুদ্ধবিমান",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/2758b1fa-9055-4de8-b100-a7612e65447b-wIkSWX.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "7e1e6f90e4": {
-   "id": "7e1e6f90e4",
-   "event": "ভূমিকম্পের সময় যে দোয়া পড়তে বলেছেন মহানবী (সা.)",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ভূমিকম্পের-সময়-যে-দোয়া-পড়তে-বলেছেন-মহানবী-(সা)",
-     "title": "ভূমিকম্পের সময় যে দোয়া পড়তে বলেছেন মহানবী (সা.)",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/1e94a80f-10e9-4437-9f3c-1b31313fc52a-I0h076.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-24T08:24:42Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "0152de74d6": {
    "id": "0152de74d6",
    "event": "খুলনা বিভাগে বিভিন্ন ঘটনা",
@@ -23573,13 +23177,53 @@
     }
    ],
    "created": "2026-12-26T08:19:53Z",
-   "status": "needs_review",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "event_ref": "462d5a2b89",
    "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
+   "draft": {
+    "headline": "নয়াদিল্লিতে শেখ হাসিনার ফিরে না আসার মন্তব্য, নতুন ঘোষণার ইঙ্গিত",
+    "highlights": [
+     "নয়াদিল্লিতে",
+     "নতুন ঘোষণার ইঙ্গিত"
+    ],
+    "paragraphs": [
+     "নয়াদিল্লিতে বাংলাদেশ হাইকমিশনের প্রেস মিনিস্টার সাইদুর রহমান ২৬ ডিসেম্বর তার ভেরিফায়েড ফেসবুক পেজে পোস্টে জানান, ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা দেশে ফিরে আসবেন না এবং শিগগিরই নতুন কোনো ঘোষণা আসতে পারে।",
+     "তিনি উল্লেখ করেন, যদিও গণমাধ্যমে শেখ হাসিনার ফিরে আসার ব্যাপারে আলোচনা ও উত্তেজনা বাড়ছে, বাস্তব পরিস্থিতি ভিন্ন। তার মতে, তার কোনো ঘোষণার সত্ত্বেও ভারতে অবস্থানরত আওয়ামী লীগের পলাতক নেতারা দেশে ফিরবেন না।",
+     "এছাড়া তিনি জোর দিয়ে বলছেন, যশোর সীমান্তে এমনকি কোনো নেতা-নির্বাচিত ব্যক্তি প্রবেশের সুযোগও নেই। তাই শিগগিরই কোনো পলাতক নেতা দেশের সীমান্ত পার করে ফিরে আসবে না, এটাই তার মন্তব্য।",
+     "সাইদুর রহমান সতর্ক করেন, ভবিষ্যতে এমন পরিস্থিতি তৈরি হতে পারে যেখানে শেখ হাসিনা দেশে ফিরে আসতে চান, কিন্তু সরকার তাকে অনুমতি না দেয়। এধরনের পরিস্থিতি সামনে আনা হতে পারে, তিনি উল্লেখ করেন।",
+     "তিনি আরও জানান, ৫ আগস্টের পর থেকে শেখ হাসিনার রাজনৈতিক অধ্যায় সমাপ্ত হয়েছে। এই দৃষ্টিকোণ থেকে তিনি তার ভবিষ্যৎ রাজনৈতিক কর্মকাণ্ডকে শেষ বলে বিবেচনা করছেন।",
+     "সাইদুর রহমান অভিযোগ করেন, শেখ হাসিনা ও অন্যান্য পলাতক নেতারা নিরাপদ বিদেশি অবস্থান থেকে দেশের ভিতরে থাকা নেতা-কর্মীদের আবেগকে কাজে লাগিয়ে তাদের ও পরিবারের ভবিষ্যৎ অনিশ্চিত করে দিচ্ছেন। এই ধরনের কাজ দেশের রাজনৈতিক পরিবেশকে অস্থির করে তুলছে।",
+     "বাংলাদেশ-ভারত সম্পর্কের বিষয়ে তিনি বলেন, দুই দেশের বন্ধুত্ব ১৯৭১ সালের মুক্তিযুদ্ধ, দীর্ঘদিনের পারস্পরিক বন্ধুত্ব, ভূ-রাজনৈতিক বাস্তবতা ও পারস্পরিক জাতীয় স্বার্থের ওপর ভিত্তি করে গড়ে উঠেছে। এই সম্পর্ক কোনো ব্যক্তি বা নির্দিষ্ট রাজনৈতিক দলের ওপর নির্ভরশীল নয়।",
+     "শেষে তিনি উল্লেখ করেন, সাম্প্রতিক ঘটনাপ্রবাহের আলোকে শিগগিরই আরেকটি ঘোষণা আসতে পারে, তবে কোনো রাজনৈতিক ঘোষণাই আদালতের রায়, রাষ্ট্রীয় আইন কিংবা কূটনৈতিক প্রক্রিয়া এড়িয়ে যেতে পারবে না। তিনি শেখ হাসিনার পরবর্তী ঘোষণার জন্য অপেক্ষা করবেন।"
+    ],
+    "topic_labels": [
+     "জাতীয়",
+     "আন্তর্জাতিক",
+     "রাজনীতি"
+    ],
+    "hashtags": [
+     "#BangladeshHighCommission",
+     "#SheikhHasina"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "labels": [
+    "সর্বশেষ",
+    "আজকের খবর",
+    "জাতীয়",
+    "আন্তর্জাতিক",
+    "রাজনীতি",
+    "বাংলাদেশ",
+    "শিরোনাম"
+   ],
+   "held_at": "2026-12-26T08:21:28Z",
+   "review_msg": 2756,
+   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
   },
   "968a3c5915": {
    "id": "968a3c5915",
@@ -23597,7 +23241,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/country/508108",
      "title": "কুষ্টিয়ায় বাস-পাখিভ্যানের সংঘর্ষ, শিশুসহ নিহত ৪ কুষ্টিয়ার খোকসায় বাস ও পাখিভ্যানের সংঘর্ষে দুই শিশুসহ চারজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও ১০ জন। শনিবার...",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/kushtiya-08-20261226135609.jpg?cid=508108",
      "kind": "news"
     }
    ],
@@ -23607,7 +23251,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "7462c983d8",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-26T08:21:28Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   }
  },
  "pages": {
@@ -23756,14 +23406,14 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-26",
-   "req": 15,
-   "tok": 73097,
-   "cool_until": "2026-12-26T08:13:28Z"
+   "req": 19,
+   "tok": 90410,
+   "cool_until": "2026-12-26T14:22:26Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-26",
-   "req": 5,
-   "tok": 55187,
+   "req": 6,
+   "tok": 65597,
    "cool_until": "2026-12-26T08:13:28Z"
   },
   "zai-glm-flash": {
@@ -23879,18 +23529,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T01:55:18Z",
-   "story": "1a6e9e0955",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ ও সংবেদনশীল ঘটনার সঙ্গে সম্পর্কিত হওয়ায় সম্পাদকীয় নীতিমালায় স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true)।"
-  },
-  {
-   "t": "2026-12-26T01:55:50Z",
-   "story": "2978056299",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: ঠিক (checked)"
-  },
   {
    "t": "2026-12-26T01:56:04Z",
    "story": "2978056299",
@@ -25378,68 +25016,80 @@
    "story": "968a3c5915",
    "what": "queued",
    "why": "কুষ্টিয়ায় বাস-পাখিভ্যানের সংঘর্ষ, শিশুসহ নিহত ৪ | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-26T08:21:28Z",
+   "story": "50e5102717",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+  },
+  {
+   "t": "2026-12-26T08:21:28Z",
+   "story": "968a3c5915",
+   "what": "মেইন পেজের পালা",
+   "why": "কুষ্টিয়ায় বাস-পাখিভ্যানের সংঘর্ষ, শিশুসহ নিহত ৪ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T08:10:21Z",
+   "t": "2026-12-26T08:26:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:10:23Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T08:10:39Z",
+   "t": "2026-12-26T08:26:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:10:55Z",
+   "t": "2026-12-26T08:26:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:11:11Z",
+   "t": "2026-12-26T08:27:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:11:28Z",
+   "t": "2026-12-26T08:27:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:11:44Z",
+   "t": "2026-12-26T08:27:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:12:00Z",
+   "t": "2026-12-26T08:27:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:12:16Z",
+   "t": "2026-12-26T08:28:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:12:33Z",
+   "t": "2026-12-26T08:28:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:12:49Z",
+   "t": "2026-12-26T08:28:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:13:06Z",
+   "t": "2026-12-26T08:29:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:13:22Z",
+   "t": "2026-12-26T08:29:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:16:09Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-26T08:29:34Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T08:18:48Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-26T08:29:51Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T08:30:07Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25831,7 +25481,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T08:20:23Z",
+ "main_next_at": "2026-12-26T08:32:09Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
