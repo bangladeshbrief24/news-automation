@@ -3679,7 +3679,8 @@
   "https://timestodaybd.com/details/আওয়ামী-লীগের-রাজনৈতিক-অস্তিত্ব-চিরতরে-শেষ-হাসনাত-আবদুল্লাহ": "2026-12-26T20:22:31Z",
   "https://timestodaybd.com/details/বেনাপোল-যাওয়ার-পথে-ইউপি-চেয়ারম্যানসহ-আটক-২": "2026-12-26T20:22:31Z",
   "https://timestodaybd.com/details/বিয়ের-রাতেই-নিষিদ্ধ-ছাত্রলীগ-নেতা-গ্রেফতার": "2026-12-26T20:52:55Z",
-  "https://www.prothomalo.com/bangladesh/district/cvsbkzuu7n": "2026-12-26T21:52:48Z"
+  "https://www.prothomalo.com/bangladesh/district/cvsbkzuu7n": "2026-12-26T21:52:48Z",
+  "https://www.prothomalo.com/religion/islam/erdxxfhdcc": "2026-12-26T22:53:03Z"
  },
  "candidates": {
   "addd6da80a": {
@@ -18429,7 +18430,7 @@
    "event_ref": "41ecdd220b",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-26T22:44:06Z",
+   "wave_at": "2026-12-26T22:54:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21218,6 +21219,32 @@
    "n_sources": 1,
    "event_ref": "5b89995c59",
    "event_link": "related"
+  },
+  "0211b5bd93": {
+   "id": "0211b5bd93",
+   "event": "শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস",
+   "region": "জাতীয়",
+   "category": "স্বাস্থ্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/religion/islam/erdxxfhdcc",
+     "title": "শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/kb87mvxl/pexels-zaktech90-20449343.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-26T22:53:24Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21336,8 +21363,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-26",
-   "req": 41,
-   "tok": 184779,
+   "req": 42,
+   "tok": 188027,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21396,7 +21423,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-26T22:22:48Z",
+ "last_scan": "2026-12-26T22:52:53Z",
  "last_global_post": "2026-12-26T02:33:22Z",
  "pending_msgs": {
   "151": {
@@ -21490,18 +21517,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T08:49:06Z",
-   "story": "8d50900a05",
-   "what": "queued",
-   "why": "বড়দিনের শুভেচ্ছাবার্তায় অবৈধ অভিবাসীদের ‘বিকৃত মস্তিষ্ক’ বললেন ট্রাম্প | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-26T08:49:06Z",
-   "story": "c3141ebe7d",
-   "what": "queued",
-   "why": "সরকার শিক্ষকদের স্বার্থ রক্ষায় পাশে থাকবে : রিজভী | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-26T08:49:06Z",
    "story": "ec753255ce",
@@ -22989,67 +23004,79 @@
    "story": "3a6f84c52b",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T22:53:24Z",
+   "story": "0211b5bd93",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস"
+  },
+  {
+   "t": "2026-12-26T22:54:25Z",
+   "story": "3a6f84c52b",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T22:43:14Z",
+   "t": "2026-12-26T22:52:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:43:37Z",
+   "t": "2026-12-26T22:52:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:44:06Z",
+   "t": "2026-12-26T22:53:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:44:07Z",
+   "t": "2026-12-26T22:54:25Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T22:54:26Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:44:35Z",
+   "t": "2026-12-26T22:55:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:45:05Z",
+   "t": "2026-12-26T22:55:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:45:30Z",
+   "t": "2026-12-26T22:56:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:46:10Z",
+   "t": "2026-12-26T22:57:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:46:39Z",
+   "t": "2026-12-26T22:57:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:47:19Z",
+   "t": "2026-12-26T22:58:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:48:00Z",
+   "t": "2026-12-26T22:58:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:48:23Z",
+   "t": "2026-12-26T22:59:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:48:56Z",
+   "t": "2026-12-26T22:59:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T22:49:29Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T22:50:02Z",
+   "t": "2026-12-26T23:00:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23080,7 +23107,7 @@
   },
   "rumorscanner": {
    "homepage": true,
-   "retry_at": "2026-12-26T22:47:36Z"
+   "retry_at": "2026-12-27T22:53:22Z"
   },
   "purbanchal": "https://purbanchal.com/feed/",
   "khulnagazette": "https://khulnagazette.com/feed/"
@@ -23442,7 +23469,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T22:54:07Z",
+ "main_next_at": "2026-12-26T23:04:26Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
