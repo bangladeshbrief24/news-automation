@@ -17726,7 +17726,7 @@
     }
    ],
    "created": "2026-12-25T13:08:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17752,7 +17752,7 @@
     }
    ],
    "created": "2026-12-25T13:08:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17816,7 +17816,7 @@
     }
    ],
    "created": "2026-12-25T13:08:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17842,7 +17842,7 @@
     }
    ],
    "created": "2026-12-25T13:08:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17870,7 +17870,7 @@
     }
    ],
    "created": "2026-12-25T13:08:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17896,7 +17896,7 @@
     }
    ],
    "created": "2026-12-25T13:08:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17987,7 +17987,7 @@
     }
    ],
    "created": "2026-12-25T13:08:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18013,7 +18013,7 @@
     }
    ],
    "created": "2026-12-25T13:08:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19960,7 +19960,7 @@
     }
    ],
    "created": "2026-12-25T17:08:17Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20176,7 +20176,7 @@
     }
    ],
    "created": "2026-12-25T17:36:19Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20278,7 +20278,7 @@
     }
    ],
    "created": "2026-12-25T18:06:29Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20722,7 +20722,7 @@
     }
    ],
    "created": "2026-12-25T19:14:36Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20930,7 +20930,7 @@
     }
    ],
    "created": "2026-12-25T19:44:55Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22921,7 +22921,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-26T05:06:42Z",
+   "wave_at": "2026-12-26T05:16:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24091,42 +24091,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T01:18:18Z",
-   "story": "2138cdd3d8",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d57d3113cb, মিল 0.60): অমিতাভ‑জিতেন্দ্রের উদ্ধার ও চিত্রনাট্য পরিবর্তন"
-  },
-  {
-   "t": "2026-12-26T01:18:18Z",
-   "story": "2138cdd3d8",
-   "what": "বাদ",
-   "why": "স্কোর কম (2): অমিতাভ‑জিতেন্দ্রের উদ্ধার ও চিত্রনাট্য পরিবর্তন"
-  },
-  {
-   "t": "2026-12-26T01:18:18Z",
-   "story": "9301618468",
-   "what": "বাদ",
-   "why": "স্কোর কম (2): বাসাভাড়া বৃদ্ধির গোপন উপকারিতা"
-  },
-  {
-   "t": "2026-12-26T01:18:18Z",
-   "story": "c13bd22660",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 01a56731c7, মিল 0.62): একই স্থানে দুই দফা রেললাইন উপড়ে কার্যক্রম নিষিদ্ধ করা"
-  },
-  {
-   "t": "2026-12-26T01:18:18Z",
-   "story": "9ac92b7f04",
-   "what": "মেইন পেজের পালা",
-   "why": "কিউবায় সামরিক অভিযান বিষয়ে কয়েক সপ্তাহের মধ্যে সিদ্ধান্ত ট্রাম্পের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-26T01:18:18Z",
-   "story": "9ac92b7f04",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-26T01:18:21Z",
    "story": "65d0664ce4",
@@ -25590,67 +25554,103 @@
    "story": "36891920f4",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-26T05:07:46Z",
+   "story": "5ad87a2253",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-26T05:09:05Z",
+   "story": "f5116b8cb0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-26T05:10:08Z",
+   "story": "00e89cff5d",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-26T05:11:12Z",
+   "story": "0d65dfe5f7",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-26T05:12:32Z",
+   "story": "b79bcdb1d2",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-26T05:16:44Z",
+   "story": "36891920f4",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনার ফেরা নিয়ে রাজনৈতিক কৌশল → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-26T03:14:55Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T03:25:05Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T03:35:20Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T03:45:47Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T03:56:00Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T04:06:15Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T04:16:16Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T04:26:20Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T04:36:20Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T04:46:28Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T04:56:42Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-26T05:06:26Z",
+   "t": "2026-12-26T05:13:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:06:42Z",
+   "t": "2026-12-26T05:14:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:06:42Z",
+   "t": "2026-12-26T05:14:22Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:14:37Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:14:53Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:15:09Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:15:24Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:15:40Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:15:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:16:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:16:27Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:16:44Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:16:44Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-26T05:06:58Z",
+   "t": "2026-12-26T05:16:59Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-26T05:17:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26043,7 +26043,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-26T05:16:42Z",
+ "main_next_at": "2026-12-26T05:26:44Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
