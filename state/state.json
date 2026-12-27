@@ -20623,7 +20623,7 @@
    "event_ref": "524c9770ed",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-27T00:56:28Z",
+   "wave_at": "2026-12-27T01:06:35Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21835,8 +21835,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-27",
-   "req": 22,
-   "tok": 50807,
+   "req": 23,
+   "tok": 52932,
    "cool_until": null
   },
   "cloudflare-gptoss-120b": {
@@ -21964,12 +21964,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-26T13:36:22Z",
-   "story": "1106946e16",
-   "what": "মেইন পেজের পালা",
-   "why": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-26T13:46:36Z",
    "story": "1106946e16",
@@ -23463,13 +23457,15 @@
    "story": "10c00248f7",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T01:06:35Z",
+   "story": "9b20fe3733",
+   "what": "মেইন পেজের পালা",
+   "why": "আ.লীগের সহিংসতার বিরুদ্ধে ছাত্রশিবিরকে রাজপথে থাকার নির্দেশ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-26T23:56:33Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-26T23:56:49Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23524,6 +23520,10 @@
   },
   {
    "t": "2026-12-27T00:56:30Z",
+   "m": "AI: write: empty draft"
+  },
+  {
+   "t": "2026-12-27T01:06:37Z",
    "m": "AI: write: empty draft"
   }
  ],
@@ -23916,7 +23916,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T01:06:30Z",
+ "main_next_at": "2026-12-27T01:16:37Z",
  "main_last_at": "2026-12-26T01:36:55Z",
  "regional": [],
  "regional_next_at": "2026-12-26T02:40:57Z",
