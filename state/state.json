@@ -6989,32 +6989,6 @@
   }
  },
  "stories": {
-  "9945e01f3a": {
-   "id": "9945e01f3a",
-   "event": "ইবনে আউফ কোটিপতি হয়েছিলেন",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 2,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মদিনায়-শূন্য-হাতে-ব্যবসা-শুরু-করে-যেভাবে-কোটিপতি-হয়েছিলেন-ইবনে-আউফ",
-     "title": "মদিনায় শূন্য হাতে ব্যবসা শুরু করে যেভাবে কোটিপতি হয়েছিলেন ইবনে আউফ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/d64ed86a-cd01-41e4-8091-7e312f0dc33a-hUhUsA.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T23:48:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "1cf01d11de": {
    "id": "1cf01d11de",
    "event": "মসজিদের সঙ্গে সুসম্পর্ক গড়ার উপায়",
@@ -18267,7 +18241,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T23:42:01Z",
+   "wave_at": "2026-12-27T23:52:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20982,12 +20956,6 @@
  "decisions": [
   {
    "t": "2026-12-27T10:28:29Z",
-   "story": "bacb504fbb",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-27T10:28:29Z",
    "story": "8616d1cebd",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 22f2f2b02e, মিল 0.60): প্রত্যর্পণ চু‌ক্তির বা‌ইরে হা‌সিনার দেশে আসার সুযোগ নেই"
@@ -22479,67 +22447,73 @@
    "story": "37e013580c",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T23:52:05Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T23:42:33Z",
+   "t": "2026-12-27T23:52:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:42:49Z",
+   "t": "2026-12-27T23:52:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:43:04Z",
+   "t": "2026-12-27T23:53:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:43:20Z",
+   "t": "2026-12-27T23:53:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:43:36Z",
+   "t": "2026-12-27T23:53:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:43:52Z",
+   "t": "2026-12-27T23:53:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:44:08Z",
+   "t": "2026-12-27T23:54:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:44:24Z",
+   "t": "2026-12-27T23:54:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:44:40Z",
+   "t": "2026-12-27T23:54:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:44:56Z",
+   "t": "2026-12-27T23:55:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:45:11Z",
+   "t": "2026-12-27T23:55:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:45:27Z",
+   "t": "2026-12-27T23:55:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:45:43Z",
+   "t": "2026-12-27T23:55:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:45:59Z",
+   "t": "2026-12-27T23:56:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:46:15Z",
+   "t": "2026-12-27T23:56:20Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22932,7 +22906,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T23:52:01Z",
+ "main_next_at": "2026-12-28T00:02:06Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
