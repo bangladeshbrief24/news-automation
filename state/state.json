@@ -17492,7 +17492,7 @@
     }
    ],
    "created": "2026-12-26T13:20:21Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18522,7 +18522,7 @@
     }
    ],
    "created": "2026-12-26T14:50:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20657,7 +20657,7 @@
     }
    ],
    "created": "2026-12-26T20:22:36Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20722,7 +20722,7 @@
     }
    ],
    "created": "2026-12-26T20:22:36Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20811,7 +20811,7 @@
     }
    ],
    "created": "2026-12-26T20:53:01Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21060,7 +21060,7 @@
     }
    ],
    "created": "2026-12-27T00:25:19Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22448,7 +22448,7 @@
    "event_ref": "fa5f56a0fa",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-27T04:34:23Z",
+   "wave_at": "2026-12-27T04:44:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23022,48 +23022,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T00:31:00Z",
-   "story": "b347bfcc05",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে সংবাদ শেষ‑পদ (যেমন ঘটেছে, হয়েছে) অনুপস্থিত; শিরোনাম নিয়ম অনুসারে নয়"
-  },
-  {
-   "t": "2026-12-27T00:33:06Z",
-   "story": "b347bfcc05",
-   "what": "ছবি-যাচাই",
-   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
-  },
-  {
-   "t": "2026-12-27T00:33:06Z",
-   "story": "b347bfcc05",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: প্রথম আলো: অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com"
-  },
-  {
-   "t": "2026-12-27T00:34:08Z",
-   "story": "500cf7d0d6",
-   "what": "মেইন পেজের পালা",
-   "why": "দুজনকে হত্যা → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-27T00:35:14Z",
-   "story": "500cf7d0d6",
-   "what": "ছবি-যাচাই",
-   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
-  },
-  {
-   "t": "2026-12-27T00:35:14Z",
-   "story": "500cf7d0d6",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: প্রথম আলো: অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com"
-  },
-  {
-   "t": "2026-12-27T00:36:19Z",
-   "story": "e3f4ad0fba",
-   "what": "মেইন পেজের পালা",
-   "why": "কাফনের কাপড় ও চিঠি পাঠিয়ে ছাত্রশক্তি নেত্রীকে হত্যার হুমকি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-27T00:37:23Z",
    "story": "e3f4ad0fba",
@@ -24521,13 +24479,51 @@
    "story": "53de1b4413",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T04:44:24Z",
+   "story": "4be2c97d34",
+   "what": "মেইন পেজের পালা",
+   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T04:47:01Z",
+   "story": "2bf281c860",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T04:48:05Z",
+   "story": "36ba7ea336",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T04:49:09Z",
+   "story": "f3d58c965b",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T04:50:12Z",
+   "story": "3a5dfb21e2",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T04:51:32Z",
+   "story": "ff4584020d",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T04:52:36Z",
+   "story": "6cf927a6ee",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-27T01:36:20Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
-  },
   {
    "t": "2026-12-27T02:22:38Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
@@ -24582,6 +24578,10 @@
   },
   {
    "t": "2026-12-27T04:34:23Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-27T04:44:24Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24974,7 +24974,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T04:44:23Z",
+ "main_next_at": "2026-12-27T04:54:24Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
