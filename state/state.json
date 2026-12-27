@@ -18320,7 +18320,7 @@
     }
    ],
    "created": "2026-12-26T17:51:18Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21230,7 +21230,7 @@
    "event_ref": "fa5f56a0fa",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-27T09:39:48Z",
+   "wave_at": "2026-12-27T09:49:52Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22766,12 +22766,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-27T01:52:33Z",
-   "story": "6cf927a6ee",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংঘর্ষ বা রাজনৈতিক দলের নেতাকর্মী আটকের মতো সংবেদনশীল রাজনৈতিক খবর স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true)। এছাড়া শিরোনামটি ৭-১১ শব্দের কাঠামোর বাইরে এবং সূত্রে থাকা অন্যান্য ঘটনার (চট্টগ্রাম, টাঙ্গাইল, ঝিনাইদহ) তথ্য খসড়ায় যুক্ত থাকলেও শিরোনামে প্রতিফলিত হয়নি।"
-  },
-  {
    "t": "2026-12-27T01:52:36Z",
    "story": "6cf927a6ee",
    "what": "সম্পাদক আপত্তি",
@@ -24264,67 +24258,73 @@
    "story": "4be2c97d34",
    "what": "মেইন পেজের পালা",
    "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T09:49:52Z",
+   "story": "4be2c97d34",
+   "what": "মেইন পেজের পালা",
+   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T09:42:47Z",
+   "t": "2026-12-27T09:52:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:43:03Z",
+   "t": "2026-12-27T09:53:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:43:19Z",
+   "t": "2026-12-27T09:53:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:43:36Z",
+   "t": "2026-12-27T09:53:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:43:52Z",
+   "t": "2026-12-27T09:53:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:44:08Z",
+   "t": "2026-12-27T09:54:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:44:24Z",
+   "t": "2026-12-27T09:54:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:44:41Z",
+   "t": "2026-12-27T09:54:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:44:57Z",
+   "t": "2026-12-27T09:55:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:45:13Z",
+   "t": "2026-12-27T09:55:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:45:29Z",
+   "t": "2026-12-27T09:55:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:45:46Z",
+   "t": "2026-12-27T09:55:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:46:02Z",
+   "t": "2026-12-27T09:56:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:46:18Z",
+   "t": "2026-12-27T09:56:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T09:46:34Z",
+   "t": "2026-12-27T09:56:40Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24717,7 +24717,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T09:49:48Z",
+ "main_next_at": "2026-12-27T09:59:52Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
