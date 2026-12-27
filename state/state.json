@@ -20110,7 +20110,8 @@
    },
    "held_at": "2026-12-27T01:34:31Z",
    "review_msg": 2790,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: সূত্রের সঙ্গে মেলে না"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: সূত্রের সঙ্গে মেলে না",
+   "reminded": true
   },
   "bd2e066e4e": {
    "id": "bd2e066e4e",
@@ -21017,7 +21018,7 @@
     }
    ],
    "created": "2026-12-26T19:22:06Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22549,7 +22550,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/business/6kwd5buy9f",
      "title": "দক্ষিণাঞ্চলে আওয়ামী লীগের নাশকতা–সহিংসতায় ক্ষতিগ্রস্ত হচ্ছে ব্যবসা–বাণিজ্য",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/ilmbxx6m/Capture.PNG",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-26%2Filmbxx6m%2FCapture.PNG?rect=0%2C117%2C1149%2C603&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -22557,7 +22558,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-27T03:33:38Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "62f73bd714": {
    "id": "62f73bd714",
@@ -23045,18 +23052,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-26T22:01:15Z",
-   "story": "10c00248f7",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-26T22:02:31Z",
-   "story": "3a6f84c52b",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা থেকে সব রুটে বাস চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-26T22:13:07Z",
    "story": "3a6f84c52b",
@@ -24544,13 +24539,21 @@
    "story": "53e6418513",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T03:33:38Z",
+   "story": "6f6e1394b4",
+   "what": "মেইন পেজের পালা",
+   "why": "দক্ষিণাঞ্চলে আওয়ামী লীগের নাশকতা–সহিংসতায় ব্যবসা–বাণিজ্য ক্ষতিগ্রস্ত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T03:40:41Z",
+   "story": "e3f4ad0fba",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-26T23:59:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-26T23:59:25Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24605,6 +24608,10 @@
   },
   {
    "t": "2026-12-27T03:23:24Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-27T03:33:39Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24997,7 +25004,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T03:33:24Z",
+ "main_next_at": "2026-12-27T03:43:39Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
