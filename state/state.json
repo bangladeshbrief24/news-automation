@@ -3267,7 +3267,15 @@
   "https://bangla.thedailystar.net/news/bangladesh/news-3993921": "2026-12-27T17:29:33Z",
   "https://timestodaybd.com/details/যশোরে-এমপির-ভাই-গুলিবিদ্ধ": "2026-12-27T17:29:39Z",
   "https://timestodaybd.com/details/সাড়ে-তিন-বছরের-ছেলের-মাথায়-আর-হাত-বুলানো-হবে-না-এসআই-বাবলা-দাসের": "2026-12-27T17:29:39Z",
-  "https://timestodaybd.com/details/এনসিপির-নতুন-কর্মসূচি-ঘোষণা-2": "2026-12-27T17:29:39Z"
+  "https://timestodaybd.com/details/এনসিপির-নতুন-কর্মসূচি-ঘোষণা-2": "2026-12-27T17:29:39Z",
+  "https://www.prothomalo.com/business/5svrr2lz66": "2026-12-27T17:59:35Z",
+  "https://www.prothomalo.com/bangladesh/lzpsaslaad": "2026-12-27T17:59:35Z",
+  "https://www.prothomalo.com/business/industry/uouy61wuht": "2026-12-27T17:59:35Z",
+  "https://nagorik.prothomalo.com/durporobash/08zpvqyh4q": "2026-12-27T17:59:35Z",
+  "https://bangla.thedailystar.net/sports/cricket/news-3993941": "2026-12-27T17:59:37Z",
+  "https://timestodaybd.com/details/ভারতের-চাপিয়ে-দেওয়া-জাতীয়-সংগীত-পরিবর্তনে-সোচ্চার-হওয়া-ঈমানি-দাবি": "2026-12-27T17:59:44Z",
+  "https://timestodaybd.com/details/রাজধানী-ঘিরে-ছদ্মবেশে-আলীগের-নতুন-পরিকল্পনা-ফাঁস": "2026-12-27T17:59:44Z",
+  "https://timestodaybd.com/details/যশোরে-কার্যক্রম-নিষিদ্ধ-আলীগের-বিরুদ্ধে-আইনশৃঙ্খলা-বাহিনীর-অভিযান-শুরু": "2026-12-27T17:59:44Z"
  },
  "candidates": {
   "d9fe8e8692": {
@@ -19438,7 +19446,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T17:47:10Z",
+   "wave_at": "2026-12-27T17:57:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21180,6 +21188,196 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "9603ba346e": {
+   "id": "9603ba346e",
+   "event": "আমদানি-রপ্তানিতে নতুন নিবন্ধনব্যবস্থা আসছে",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/business/5svrr2lz66",
+     "title": "আমদানি-রপ্তানিতে নতুন নিবন্ধনব্যবস্থা আসছে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-10/64a712e6-77a1-4e43-b4a9-7e92799bc5e1/8b31e8f5_7007_4d30_a954_676a99bf79f0__1_.jfif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T17:59:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "551ef901da",
+   "event_link": "related"
+  },
+  "d45a204980": {
+   "id": "d45a204980",
+   "event": "চলচ্চিত্র নির্মাতা মোরশেদুল ইসলামকে গ্রেপ্তারের নিন্দা জানাল বাংলাদেশ শর্ট ফিল্ম ফোরাম",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/lzpsaslaad",
+     "title": "চলচ্চিত্র নির্মাতা মোরশেদুল ইসলামকে গ্রেপ্তারের নিন্দা জানাল বাংলাদেশ শর্ট ফিল্ম ফোরাম",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/prppfqxj/00-3.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T17:59:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "da8dcfbe79",
+   "event_link": "related"
+  },
+  "010d7170ea": {
+   "id": "010d7170ea",
+   "event": "ফ্ল্যাট কেনায় সাধ ও সাধ্যের হিসাব মেলাচ্ছেন ক্রেতা–বিক্রেতারা",
+   "region": "জাতীয়",
+   "category": "আঞ্চলিক",
+   "business": false,
+   "score": 5,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/business/industry/uouy61wuht",
+     "title": "ফ্ল্যাট কেনায় সাধ ও সাধ্যের হিসাব মেলাচ্ছেন ক্রেতা–বিক্রেতারা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/1vt1ohx7/WhatsApp-Image-2026-12-27-at-10.38.31-PM.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T17:59:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "bdb5053292": {
+   "id": "bdb5053292",
+   "event": "বিষাদ ও বরফঢাকা আর্মস্টারডাম",
+   "region": "আন্তর্জাতিক",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://nagorik.prothomalo.com/durporobash/08zpvqyh4q",
+     "title": "বিষাদ ও বরফঢাকা আর্মস্টারডাম",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/twdp95b5/1.Windmill-village.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T17:59:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "d855719e1d": {
+   "id": "d855719e1d",
+   "event": "পাঁচশো রানের ম্যাচে লড়াই করে হারল শ্রীলঙ্কা",
+   "region": "আন্তর্জাতিক",
+   "category": "খেলাধুলা",
+   "business": false,
+   "score": 5,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/sports/cricket/news-3993941",
+     "title": "পাঁচশো রানের ম্যাচে লড়াই করে হারল শ্রীলঙ্কা",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T17:59:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "43a7d8cc84": {
+   "id": "43a7d8cc84",
+   "event": "ভারতের চাপিয়ে দেওয়া জাতীয় সংগীত পরিবর্তনে সোচ্চার হওয়া ঈমানি দাবি",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ভারতের-চাপিয়ে-দেওয়া-জাতীয়-সংগীত-পরিবর্তনে-সোচ্চার-হওয়া-ঈমানি-দাবি",
+     "title": "ভারতের চাপিয়ে দেওয়া জাতীয় সংগীত পরিবর্তনে সোচ্চার হওয়া ঈমানি দাবি",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/c5089691-8314-4281-8adf-dbb8ed302ebf-Nka7gY.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T17:59:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "9ceb918653",
+   "event_link": "related"
+  },
+  "b24178ef3f": {
+   "id": "b24178ef3f",
+   "event": "রাজধানী ঘিরে ছদ্মবেশে আ.লীগের নতুন পরিকল্পনা ফাঁস ও যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের বিরুদ্ধে আইনশৃঙ্খলা বাহিনীর অভিযান শুরু",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/রাজধানী-ঘিরে-ছদ্মবেশে-আলীগের-নতুন-পরিকল্পনা-ফাঁস",
+     "title": "রাজধানী ঘিরে ছদ্মবেশে আ.লীগের নতুন পরিকল্পনা ফাঁস",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/ecc0f7dd-bd8a-46de-be0f-4626dd18ed37-emaIea.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T17:59:51Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "643b3284d4",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21298,8 +21496,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-27",
-   "req": 34,
-   "tok": 158566,
+   "req": 35,
+   "tok": 163015,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21358,7 +21556,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-27T17:29:27Z",
+ "last_scan": "2026-12-27T17:59:33Z",
  "last_global_post": "2026-12-27T02:11:00Z",
  "pending_msgs": {
   "151": {
@@ -21452,78 +21650,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T04:56:49Z",
-   "story": "3306f7c861",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-27T04:57:53Z",
-   "story": "2f043fc154",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-27T04:59:12Z",
-   "story": "65b2bff02f",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-27T05:00:19Z",
-   "story": "f7d0a4ed80",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-27T05:01:25Z",
-   "story": "cac0232634",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-27T05:04:42Z",
-   "story": "4be2c97d34",
-   "what": "মেইন পেজের পালা",
-   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-27T05:14:46Z",
-   "story": "4be2c97d34",
-   "what": "মেইন পেজের পালা",
-   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-27T05:18:16Z",
-   "story": "b3018b07cc",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-27T05:19:23Z",
-   "story": "9108a46a4d",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-27T05:21:00Z",
-   "story": "38916fba04",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-27T05:24:50Z",
-   "story": "4be2c97d34",
-   "what": "মেইন পেজের পালা",
-   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-27T05:34:50Z",
-   "story": "4be2c97d34",
-   "what": "মেইন পেজের পালা",
-   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-27T05:44:56Z",
    "story": "4be2c97d34",
@@ -22951,67 +23077,139 @@
    "story": "37e013580c",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T17:57:19Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "9603ba346e",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 551ef901da, মিল 0.40): আমদানি-রপ্তানিতে নতুন নিবন্ধনব্যবস্থা আসছে"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "9603ba346e",
+   "what": "queued",
+   "why": "আমদানি-রপ্তানিতে নতুন নিবন্ধনব্যবস্থা আসছে | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "d45a204980",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা da8dcfbe79, মিল 0.39): চলচ্চিত্র নির্মাতা মোরশেদুল ইসলামকে গ্রেপ্তারের নিন্দা জানাল বাংলাদেশ শর্ট ফিল্ম ফোরাম"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "d45a204980",
+   "what": "queued",
+   "why": "চলচ্চিত্র নির্মাতা মোরশেদুল ইসলামকে গ্রেপ্তারের নিন্দা জানাল বাংলাদেশ শর্ট ফিল্ম ফোরাম | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "010d7170ea",
+   "what": "queued",
+   "why": "ফ্ল্যাট কেনায় সাধ ও সাধ্যের হিসাব মেলাচ্ছেন ক্রেতা–বিক্রেতারা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "bdb5053292",
+   "what": "queued",
+   "why": "বিষাদ ও বরফঢাকা আর্মস্টারডাম | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "d855719e1d",
+   "what": "queued",
+   "why": "পাঁচশো রানের ম্যাচে লড়াই করে হারল শ্রীলঙ্কা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "43a7d8cc84",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 9ceb918653, মিল 0.40): ভারতের চাপিয়ে দেওয়া জাতীয় সংগীত পরিবর্তনে সোচ্চার হওয়া ঈমানি দাবি"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "43a7d8cc84",
+   "what": "queued",
+   "why": "ভারতের চাপিয়ে দেওয়া জাতীয় সংগীত পরিবর্তনে সোচ্চার হওয়া ঈমানি দাবি | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "b24178ef3f",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 643b3284d4, মিল 0.41): রাজধানী ঘিরে ছদ্মবেশে আ.লীগের নতুন পরিকল্পনা ফাঁস ও যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের বিরুদ্ধে আইনশৃঙ্খলা বাহিনীর অভিযান শুরু"
+  },
+  {
+   "t": "2026-12-27T17:59:51Z",
+   "story": "b24178ef3f",
+   "what": "queued",
+   "why": "রাজধানী ঘিরে ছদ্মবেশে আ.লীগের নতুন পরিকল্পনা ফাঁস ও যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের বিরুদ্ধে আইনশৃঙ্খলা বাহিনীর অভিযান শুরু | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T17:49:22Z",
+   "t": "2026-12-27T17:59:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:49:38Z",
+   "t": "2026-12-27T17:59:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:49:55Z",
+   "t": "2026-12-27T18:00:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:50:11Z",
+   "t": "2026-12-27T18:00:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:50:28Z",
+   "t": "2026-12-27T18:00:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:50:44Z",
+   "t": "2026-12-27T18:00:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:51:00Z",
+   "t": "2026-12-27T18:01:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:51:17Z",
+   "t": "2026-12-27T18:01:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:51:33Z",
+   "t": "2026-12-27T18:01:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:51:49Z",
+   "t": "2026-12-27T18:02:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:52:05Z",
+   "t": "2026-12-27T18:02:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:52:22Z",
+   "t": "2026-12-27T18:02:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:52:38Z",
+   "t": "2026-12-27T18:02:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:52:55Z",
+   "t": "2026-12-27T18:03:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:53:11Z",
+   "t": "2026-12-27T18:03:26Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23404,7 +23602,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T17:57:11Z",
+ "main_next_at": "2026-12-27T18:07:20Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
@@ -23414,153 +23612,6 @@
   "expired": 1
  },
  "events": {
-  "d90161c8fa": {
-   "tokens": [
-    "উদ",
-    "এব",
-    "জয়",
-    "ডন",
-    "পন",
-    "বস"
-   ],
-   "headline": "সিডনিতে এবিজেএর বিজয় দিবস উদ্‌যাপন",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-24T17:57:03Z",
-   "urls": [
-    "https://nagorik.prothomalo.com/durporobash/e23p6rz7d8"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "f4a831c8d5": {
-   "tokens": [
-    "উদ",
-    "যবস",
-    "হকক",
-    "হব"
-   ],
-   "headline": "গ্রাহককেন্দ্রিক ব্যবসায়িক উদ্যোগ ও স্থানীয় বিনিয়োগে জোর দিতে হবে",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-24T17:57:03Z",
-   "urls": [
-    "https://www.prothomalo.com/business/economics/vn3s4ozuf0"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "59eef234bc": {
-   "tokens": [
-    "আদ",
-    "কদ",
-    "গব",
-    "বর",
-    "মত",
-    "যবস",
-    "রমন",
-    "লত"
-   ],
-   "headline": "সাংবাদিকদের বিরুদ্ধে ব্যবস্থা নিতে লাগবে আদালতের পূর্বানুমতি: স্বরাষ্ট্রমন্ত্রী",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-24T17:57:03Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/8alhtgnhuc"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "0134e69ed0": {
-   "tokens": [
-    "আয়ক",
-    "জট",
-    "জম",
-    "লত",
-    "সময়"
-   ],
-   "headline": "সার্ভার জটিলতায় আয়কর রিটার্ন জমায় ভোগান্তি, সময় বাড়ানোর দাবি",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-24T17:57:03Z",
-   "urls": [
-    "https://www.prothomalo.com/business/economics/envd8pdv06"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9b9afa2ba2": {
-   "tokens": [
-    "38",
-    "উদ",
-    "গর",
-    "পণ",
-    "পন"
-   ],
-   "headline": "৩৮ ক্যাটাগরিতে পণ্যের বিস্তার ও স্বীকৃতি উদ্‌যাপন লিলির",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-24T17:57:03Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/70fl7ofhjc"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "462d5a2b89": {
-   "tokens": [
-    "নত",
-    "রব",
-    "লয়",
-    "শন",
-    "সচ"
-   ],
-   "headline": "সচিবালয়ে প্রবেশ পাস নিয়ে নতুন নির্দেশনা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-24T17:57:03Z",
-   "urls": [
-    "https://timestodaybd.com/details/সচিবালয়ে-প্রবেশ-পাস-নিয়ে-নতুন-নির্দেশনা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "06342b5704": {
-   "tokens": [
-    "ইস",
-    "এনআইড",
-    "তর",
-    "ধন",
-    "নত"
-   ],
-   "headline": "এনআইডি সংশোধন ও ভোটার স্থানান্তরে ইসির নতুন সিদ্ধান্ত",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-24T17:57:03Z",
-   "urls": [
-    "https://timestodaybd.com/details/এনআইডি-সংশোধন-ও-ভোটার-স্থানান্তরে-ইসির-নতুন-সিদ্ধান্ত"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "20a94f0db6": {
-   "tokens": [
-    "অফ",
-    "আবহ",
-    "ওয়",
-    "যপ",
-    "রব"
-   ],
-   "headline": "শীত ও শৈত্যপ্রবাহ নিয়ে যা জানাল আবহাওয়া অফিস",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-24T17:57:03Z",
-   "urls": [
-    "https://timestodaybd.com/details/শীত-ও-শৈত্যপ্রবাহ-নিয়ে-যা-জানাল-আবহাওয়া-অফিস"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "745df2d49d": {
    "tokens": [
     "ইর",
@@ -32021,6 +32072,134 @@
    "created": "2026-12-27T17:29:49Z",
    "urls": [
     "https://timestodaybd.com/details/সাড়ে-তিন-বছরের-ছেলের-মাথায়-আর-হাত-বুলানো-হবে-না-এসআই-বাবলা-দাসের"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "9603ba346e": {
+   "tokens": [
+    "আমদ",
+    "আসছ",
+    "ধনব",
+    "নত",
+    "বন",
+    "যবস",
+    "রপ"
+   ],
+   "headline": "আমদানি-রপ্তানিতে নতুন নিবন্ধনব্যবস্থা আসছে",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-27T17:59:51Z",
+   "urls": [
+    "https://www.prothomalo.com/business/5svrr2lz66"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d45a204980": {
+   "tokens": [
+    "ইসল",
+    "চলচ",
+    "মক",
+    "রশ",
+    "শর"
+   ],
+   "headline": "চলচ্চিত্র নির্মাতা মোরশেদুল ইসলামকে গ্রেপ্তারের নিন্দা জানাল বাংলাদেশ শর্ট ফিল্ম ফোরাম",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-27T17:59:51Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/lzpsaslaad"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "010d7170ea": {
+   "tokens": [],
+   "headline": "ফ্ল্যাট কেনায় সাধ ও সাধ্যের হিসাব মেলাচ্ছেন ক্রেতা–বিক্রেতারা",
+   "region": "জাতীয়",
+   "category": "আঞ্চলিক",
+   "created": "2026-12-27T17:59:51Z",
+   "urls": [
+    "https://www.prothomalo.com/business/industry/uouy61wuht"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "bdb5053292": {
+   "tokens": [
+    "বরফঢ",
+    "মস",
+    "রড"
+   ],
+   "headline": "বিষাদ ও বরফঢাকা আর্মস্টারডাম",
+   "region": "আন্তর্জাতিক",
+   "category": "অন্যান্য",
+   "created": "2026-12-27T17:59:51Z",
+   "urls": [
+    "https://nagorik.prothomalo.com/durporobash/08zpvqyh4q"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d855719e1d": {
+   "tokens": [
+    "কর",
+    "চশ",
+    "রল",
+    "লঙ",
+    "লড"
+   ],
+   "headline": "পাঁচশো রানের ম্যাচে লড়াই করে হারল শ্রীলঙ্কা",
+   "region": "আন্তর্জাতিক",
+   "category": "খেলাধুলা",
+   "created": "2026-12-27T17:59:51Z",
+   "urls": [
+    "https://bangla.thedailystar.net/sports/cricket/news-3993941"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "43a7d8cc84": {
+   "tokens": [
+    "ঈম",
+    "ওয়",
+    "তন",
+    "বর",
+    "রত",
+    "হওয়"
+   ],
+   "headline": "ভারতের চাপিয়ে দেওয়া জাতীয় সংগীত পরিবর্তনে সোচ্চার হওয়া ঈমানি দাবি",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-27T17:59:51Z",
+   "urls": [
+    "https://timestodaybd.com/details/ভারতের-চাপিয়ে-দেওয়া-জাতীয়-সংগীত-পরিবর্তনে-সোচ্চার-হওয়া-ঈমানি-দাবি"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b24178ef3f": {
+   "tokens": [
+    "অভ",
+    "আইনশ",
+    "কল",
+    "খল",
+    "ছদ",
+    "জধ",
+    "নত",
+    "পন",
+    "মব",
+    "যক",
+    "যশ",
+    "রম"
+   ],
+   "headline": "রাজধানী ঘিরে ছদ্মবেশে আ.লীগের নতুন পরিকল্পনা ফাঁস ও যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের বিরুদ্ধে আইনশৃঙ্খলা বাহিনীর অভিযান শুরু",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-27T17:59:51Z",
+   "urls": [
+    "https://timestodaybd.com/details/রাজধানী-ঘিরে-ছদ্মবেশে-আলীগের-নতুন-পরিকল্পনা-ফাঁস"
    ],
    "updates": [],
    "status": "seen"
