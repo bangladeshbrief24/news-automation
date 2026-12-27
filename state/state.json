@@ -6872,474 +6872,6 @@
   }
  },
  "stories": {
-  "beb4318f68": {
-   "id": "beb4318f68",
-   "event": "মিসক্যারেজে তিনবারে প্রপার ট্রিটমেন্ট না হওয়া",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/entertainment/510010/",
-     "title": "৬ মাসে তিনবার মিসক্যারেজ হয়েছে, প্রপার ট্রিটমেন্ট হচ্ছে না",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-26T01:58:46Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-26T01:58:59Z",
-   "review_msg": 2694,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "cb94aab8b4": {
-   "id": "cb94aab8b4",
-   "event": "২০২৭ সালে আসছে ‘প্রাইম মিনিস্টার্স গোল্ডকাপ’",
-   "region": "খুলনা বিভাগ",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khela/510007/",
-     "title": "২০২৭ সালে আসছে ‘প্রাইম মিনিস্টার্স গোল্ডকাপ’: আমিনুল হক",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "0dcf494dd5": {
-   "id": "0dcf494dd5",
-   "event": "ভারতে খনিতে বিস্ফোরণে অন্তত ৮ জন নিহত",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/international/510004/",
-     "title": "ভারতে ফের খনিতে বিস্ফোরণ, নিহত অন্তত ৮",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/21.11.26-2026-12-25T094038.703.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "22f2f2b02e",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-26T01:53:55Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "ভারতের মেঘালয়ে অবৈধ খনিতে বিস্ফোরণে অন্তত আটজনের মৃত্যু",
-    "highlights": [
-     "মেঘালয়ে",
-     "আটজনের মৃত্যু"
-    ],
-    "paragraphs": [
-     "ভারতের মেঘালয়ের পূর্ব জৈয়ন্তিয়া হিলস জেলায় একটি অবৈধ খনিতে বিস্ফোরণের ঘটনায় অন্তত আটজন নিহত হয়েছেন এবং অসংখ্য মানুষ আটকা পড়েছেন।",
-     "গত শুক্রবার এই দুর্ঘটনাটি ঘটেছে বলে টাইমস অব ইন্ডিয়াকে নিশ্চিত করেছেন উপকমিশনার মণিষ কুমার।",
-     "তিনি জানান যে তাদের একটি দল ঘটনাস্থল পরিদর্শন করে ফিরে এসেছে এবং হতাহতের প্রকৃত সংখ্যা সম্পর্কে তারা এখনো নিশ্চিত নন।",
-     "খনিতে আটকে পড়া ও হতাহত ব্যক্তিদের প্রায় সবাই আসামের বাসিন্দা বলে জানা গেছে এবং আসামের মুখ্যমন্ত্রীর দপ্তর থেকে বিষয়টি দেখা হচ্ছে।",
-     "আসামের মুখ্যমন্ত্রীর দপ্তর সামাজিক যোগাযোগ মাধ্যম এক্সে বার্তা দিয়ে জানিয়েছে যে মুখ্যমন্ত্রী পুরো ঘটনাটি সম্পর্কে অবগত আছেন।",
-     "মুখ্যমন্ত্রীর দপ্তর থেকে আরও জানানো হয় যে বিস্ফোরণের পর খনিতে আটকা পড়া ব্যক্তিদের নিরাপদে বের করতে উদ্ধার অভিযানের প্রস্তুতি চলছে।"
-    ],
-    "topic_labels": [
-     "আন্তর্জাতিক"
-    ],
-    "hashtags": [
-     "#বাংলাদেশব্রিফ২৪",
-     "#আন্তর্জাতিকসংবাদ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-26T01:54:09Z",
-   "review_msg": 2689,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ১০ শব্দের কিন্তু ব্যাকরণগত গঠন বা সংযোগ একটু পাল্টানো দরকার এবং খসড়ার মূল পাঠে কয়েকটি জায়গায় সূত্রবহির্ভূত বা অসম্পূর্ণ বাক্য গঠন রয়েছে।",
-   "reminded": true
-  },
-  "4fbb2d36b1": {
-   "id": "4fbb2d36b1",
-   "event": "একসঙ্গে খাওয়াতেই লুকিয়ে ভালো থাকার রহস্য",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.bondhushava.com/monobondu/wxfojijycg",
-     "title": "একসঙ্গে খাওয়াতেই লুকিয়ে ভালো থাকার রহস্য, বলছে গবেষণা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2022-11/a08e7f55-9e33-44ba-9c1e-040ce1ee28d5/IMG_4666.JPG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "dd539be878": {
-   "id": "dd539be878",
-   "event": "টালিউডের জনপ্রিয় তারকা দেবের জন্মদিনে নতুন সিনেমা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/entertainment/2x1h2kutga",
-     "title": "টালিউডের জনপ্রিয় তারকা দেবের জন্মদিন উপলক্ষে এলো নতুন সিনেমা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/cextmj0n/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "bd1d28bf09",
-   "event_link": "related"
-  },
-  "2ef78f6f6a": {
-   "id": "2ef78f6f6a",
-   "event": "সিএসইর কমোডিটি এক্সচেঞ্জে লেনদেন হবে তিন পণ্য",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/market/16frsn7txp",
-     "title": "সিএসইর কমোডিটি এক্সচেঞ্জে লেনদেন হবে তিন পণ্য",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2022-11/c70dcc8c-0f75-4bd8-8eb0-e7813f165d8f/Untited_2.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "4377c7f604": {
-   "id": "4377c7f604",
-   "event": "বিমানবন্দর ঘিরে বাড়তি সতর্কতা, ভারত থেকে আসা ফ্লাইটে বিশেষ নজর",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/mxklf9ufs5",
-     "title": "বিমানবন্দর ঘিরে বাড়তি সতর্কতা, ভারত থেকে আসা ফ্লাইটে বিশেষ নজর‍ ও অন্যান্য সংবাদ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/fo031llu/AUDIO-NEWS-THUMB-UP.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "22f2f2b02e",
-   "event_link": "related"
-  },
-  "c1388194b0": {
-   "id": "c1388194b0",
-   "event": "বন্ধু বিপ্লবের পোস্টে আমিনুলের গোল",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/football/jlh1xoepu6",
-     "title": "বন্ধু বিপ্লবের পোস্টে আমিনুলের গোল",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/z62wc8yz/9350438652425423104866809577210165881974683n.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "588e52ca2c",
-   "event_link": "related"
-  },
-  "85da05238b": {
-   "id": "85da05238b",
-   "event": "কার্যক্রম নিষিদ্ধ যুবলীগের নেতাকে ছিনিয়ে নিতে হামলা, ওসির মাথায় পাঁচ সেলাই",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/yo4hc2mar5",
-     "title": "কার্যক্রম নিষিদ্ধ যুবলীগের নেতাকে ছিনিয়ে নিতে হামলা, ওসির মাথায় পাঁচ সেলাই",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2Fldi49v4p%2Fhabigonjdh053520261225img-20261225-wa0000.jpg?rect=0%2C68%2C322%2C169&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "78077be869",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-26T02:44:39Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": []
-  },
-  "1c76f46389": {
-   "id": "1c76f46389",
-   "event": "রাজশাহীতে বই দিয়ে বই নেওয়ার উৎসব",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3993316",
-     "title": "রাজশাহীতে বই দিয়ে বই নেওয়ার উৎসব",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "1a6e9e0955": {
-   "id": "1a6e9e0955",
-   "event": "শরীয়তপুরে মোটরসাইকেলে ককটেল নিক্ষেপে যুবদল নেতার বাবার মৃত্যু",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/508001",
-     "title": "শরীয়তপুরে মোটরসাইকেলে এসে ককটেল নিক্ষেপ, প্রাণ গেল যুবদল নেতার বাবার শরীয়তপুরের নড়িয়ায় ককটেল বিস্ফোরণে বাবুল মজুমদার (৫০) নামে এক ব্যক্তি নিহত হয়েছেন। তিনি স্থানীয় যুবদল নেতার বাবা। পরিবারের অভিযোগ...",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/police-tahal-20261225213131.jpg?cid=508001",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-26T01:55:11Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "নির্দেশ অনুযায়ী এই সংবাদটি প্রকাশ করা সম্ভব নয়",
-    "highlights": [
-     "শরীয়তপুরে",
-     "ককটেল নিক্ষেপে মৃত্যু"
-    ],
-    "paragraphs": [
-     "শরীয়তপুরের নড়িয়া উপজেলায় ককটেল বিস্ফোরণের ঘটনায় বাবুল মজুমদার নামের এক ব্যক্তি নিহত হয়েছেন। ঢাকা পোস্টের তথ্যানুযায়ী, শুক্রবার বিকেলে উপজেলার চাকধ বাজার এলাকায় এই ঘটনা ঘটে। নিহত বাবুল মজুমদার স্থানীয় যুবদল নেতার বাবা।",
-     "নিহত বাবুল মজুমদার উপজেলার ভূমখাড়া ইউনিয়নের চাকধ গ্রামের বাসিন্দা। তিনি ওই ইউনিয়নের ২ নম্বর ওয়ার্ড যুবদলের সাধারণ সম্পাদক বিল্লাল মজুমদারের বাবা।",
-     "পুলিশ ও স্থানীয় সূত্রে জানা যায়, শুক্রবার বিকেলে চাকধ বাজার এলাকায় অবস্থান করছিলেন বাবুল মজুমদার। এ সময় মোটরসাইকেলে করে আসা তিন যুবক বাজার এলাকায় একাধিক ককটেল বিস্ফোরণ ঘটান।",
-     "একটি ককটেলের আঘাতে গুরুতর আহত হয়ে সড়কে পড়ে যান বাবুল মজুমদার। পরে স্থানীয় লোকজন তাকে উদ্ধার করে নড়িয়া উপজেলা স্বাস্থ্য কমপ্লেক্সে নিয়ে গেলে কর্তব্যরত চিকিৎসক তাকে মৃত ঘোষণা করেন।",
-     "এ ঘটনার পর এলাকায় বিক্ষোভ মিছিল করেন বিএনপির নেতাকর্মী ও সমর্থকেরা। পরিস্থিতি নিয়ন্ত্রণে রাখতে এলাকায় অতিরিক্ত পুলিশ মোতায়েন করা হয়েছে বলে পুলিশ ও স্থানীয় সূত্রে জানা যায়।",
-     "নিহত বাবুল মজুমদারের ছেলে বিল্লাল মজুমদার দাবি করেছেন, আওয়ামী লীগের লোকজন বোমা মেরে তার বাবাকে হত্যা করেছেন। তিনি এ ঘটনার সুষ্ঠু তদন্ত ও সঠিক বিচার দাবি করেছেন।",
-     "এর আগে শুক্রবার জুমার নামাজ শেষে দেশীয় অস্ত্র নিয়ে ভোজেশ্বর বাজারে বিক্ষোভ মিছিল বের করেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের নেতাকর্মীরা। মিছিল চলাকালে তারা একের পর এক ককটেল বিস্ফোরণ ঘটান।",
-     "খবর পেয়ে তাদের প্রতিহত করতে পাল্টা মিছিল বের করেন বিএনপির নেতাকর্মীরা। একপর্যায়ে দুই পক্ষের মধ্যে ধাওয়া-পাল্টা ধাওয়ার ঘটনা ঘটে এবং ভোজেশ্বর বাজার এলাকায় প্রায় অর্ধশত ককটেল বিস্ফোরণের ঘটনা ঘটে।",
-     "আওয়ামী লীগের নেতাকর্মীরা ঘটনাস্থল ছেড়ে চলে গেলে বিক্ষুব্ধ জনতা নড়িয়া উপজেলা পরিষদের চেয়ারম্যান ও জেলা আওয়ামী লীগের যুগ্ম সাধারণ সম্পাদক ইসমাইল হকের কার্যালয়ে আগুন ধরিয়ে দেন। এ ছাড়া আওয়ামী লীগ নেতা আলম বয়াতির একটি দোকানে অগ্নিসংযোগের ঘটনা ঘটে।",
-     "নড়িয়া উপজেলা বিএনপির সাধারণ সম্পাদক ফরিদ আহম্মেদ রয়েল মাঝি জানান, কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের প্রতিহত করতে সকাল থেকেই বিএনপির নেতাকর্মীরা বিভিন্ন স্থানে অবস্থান করছিলেন। দুপুরে ভোজেশ্বর বাজারে আওয়ামী লীগের নেতাকর্মীরা বিক্ষোভ মিছিল বের করলে বিএনপির নেতাকর্মীদের সঙ্গে ধাওয়া-পাল্টা ধাওয়ার ঘটনা ঘটে।",
-     "তিনি আরও জানান, বিকেলে তারা নড়িয়া বাজারে বিএনপির কার্যালয়ে অবস্থান করছিলেন এবং সে সময় চাকধ বাজারে আওয়ামী লীগের নেতাকর্মীদের ককটেল বিস্ফোরণের খবর পান। তবে কারা ককটেল বিস্ফোরণ ঘটিয়েছে, তা এখনো নিশ্চিত হতে পারেনি পুলিশ।"
-    ],
-    "topic_labels": [
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#শরীয়তপুর",
-     "#যুবদল"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-26T01:55:18Z",
-   "review_msg": 2690,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ ও সংবেদনশীল ঘটনার সঙ্গে সম্পর্কিত হওয়ায় সম্পাদকীয় নীতিমালায় স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true)।",
-   "reminded": true
-  },
-  "5cb12dd98c": {
-   "id": "5cb12dd98c",
-   "event": "বড়দিনে সেন্ট মেরি’স ক্যাথিড্রাল চার্চ পরিদর্শন করলেন আইজিপি",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507968",
-     "title": "বড়দিনে সেন্ট মেরি’স ক্যাথিড্রাল চার্চ পরিদর্শন করলেন আইজিপি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "154f3c3bac",
-   "event_link": "related"
-  },
-  "c4f39f6d4f": {
-   "id": "c4f39f6d4f",
-   "event": "শীতেও পর্যটকশূন্য সুন্দরবনের করমজল",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/শীতেও-পর্যটকশূন্য-সুন্দরবনের-করমজল",
-     "title": "শীতেও পর্যটকশূন্য সুন্দরবনের করমজল",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/c18f3c5a-a1ca-4558-8231-368eb41b1f1f-m83GWO.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "0df6e4123d": {
-   "id": "0df6e4123d",
-   "event": "রাষ্ট্র পরিচালনায় ছাত্রশিবিরের বিকল্প নেই",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/রাষ্ট্র-পরিচালনায়-ছাত্রশিবিরের-বিকল্প-নেই-নুরুল-ইসলাম-সাদ্দাম",
-     "title": "রাষ্ট্র পরিচালনায় ছাত্রশিবিরের বিকল্প নেই: নুরুল ইসলাম সাদ্দাম",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/90146a0e-c15d-4be7-bf9c-e666d8dbd991-yW9hBy.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T16:06:02Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "3b2e5aef47",
-   "event_link": "related"
-  },
   "a3fd06ad6c": {
    "id": "a3fd06ad6c",
    "event": "রংপুরে বইপ্রেমীদের মিলনমেলা, এক দিনে ৯ হাজার বই বিনিময়",
@@ -20550,7 +20082,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T15:55:26Z",
+   "wave_at": "2026-12-27T16:05:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22014,12 +21546,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T04:26:11Z",
-   "story": "376d1dc1b0",
-   "what": "queued",
-   "why": "২০২৭ সালে কর্মক্ষেত্রে এগিয়ে থাকতে যে ৯ দক্ষতা কাজে আসবে | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-27T04:26:11Z",
    "story": "30b11c5594",
@@ -23513,67 +23039,73 @@
    "story": "adf019daed",
    "what": "queued",
    "why": "বাগেরহাটে প্রবেশের চেষ্টাকালে স্থানীয়দের ধাওয়া, গোপালগঞ্জের দিকে পালাল আ.লীগ | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-27T16:05:39Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T15:57:21Z",
+   "t": "2026-12-27T16:08:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T15:57:38Z",
+   "t": "2026-12-27T16:08:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T15:57:54Z",
+   "t": "2026-12-27T16:08:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T15:58:10Z",
+   "t": "2026-12-27T16:09:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T15:58:27Z",
+   "t": "2026-12-27T16:09:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T15:58:43Z",
+   "t": "2026-12-27T16:09:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T15:58:59Z",
+   "t": "2026-12-27T16:10:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T15:59:16Z",
+   "t": "2026-12-27T16:10:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T15:59:48Z",
+   "t": "2026-12-27T16:10:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:00:05Z",
+   "t": "2026-12-27T16:10:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:00:22Z",
+   "t": "2026-12-27T16:11:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:00:38Z",
+   "t": "2026-12-27T16:11:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:00:54Z",
+   "t": "2026-12-27T16:11:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:01:11Z",
+   "t": "2026-12-27T16:11:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:01:27Z",
+   "t": "2026-12-27T16:12:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23966,7 +23498,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T16:05:27Z",
+ "main_next_at": "2026-12-27T16:15:40Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
