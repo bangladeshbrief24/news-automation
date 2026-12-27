@@ -19471,7 +19471,7 @@
     }
    ],
    "created": "2026-12-26T16:51:12Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22436,7 +22436,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/world/middle-east/8kw97b269h",
      "title": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/rzquj5fn/Beirut%E2%80%93Attack.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-27%2Frzquj5fn%2FBeirut%E2%80%93Attack.jpg?rect=0%2C19%2C1024%2C538&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -22446,7 +22446,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "fa5f56a0fa",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-27T04:34:23Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "f9a4b7039d": {
    "id": "f9a4b7039d",
@@ -23016,18 +23022,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T00:28:54Z",
-   "story": "53e6418513",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনামটি শেষ‑পদে ক্রিয়া‑রূপ (যেমন “নিহত”, “মৃত্যু”, “গ্রেপ্তার” ইত্যাদি) ব্যবহার করেনি; বর্তমান শিরোনাম ‘৬৯ রান’ ক্রিয়া‑রূপ নয়, যা শিরোনাম‑নীতিমালার লঙ্ঘন।"
-  },
-  {
-   "t": "2026-12-27T00:29:56Z",
-   "story": "b347bfcc05",
-   "what": "মেইন পেজের পালা",
-   "why": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি → মেইন: any | আঞ্চলিক সারি: chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-27T00:31:00Z",
    "story": "b347bfcc05",
@@ -24515,13 +24509,21 @@
    "story": "e25abacbcb",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T04:34:23Z",
+   "story": "4be2c97d34",
+   "what": "মেইন পেজের পালা",
+   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T04:34:39Z",
+   "story": "53de1b4413",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-27T01:19:06Z",
-   "m": "AI: write: empty draft"
-  },
   {
    "t": "2026-12-27T01:36:20Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
@@ -24576,6 +24578,10 @@
   },
   {
    "t": "2026-12-27T04:24:21Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-27T04:34:23Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24968,7 +24974,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T04:34:21Z",
+ "main_next_at": "2026-12-27T04:44:23Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
