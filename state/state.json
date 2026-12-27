@@ -20920,7 +20920,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T14:32:57Z",
+   "wave_at": "2026-12-27T14:44:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21647,12 +21647,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T03:26:02Z",
-   "story": "c457026d21",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): সম্ভাবনাকে টেকসই করতে হবে"
-  },
   {
    "t": "2026-12-27T03:26:02Z",
    "story": "6f6e1394b4",
@@ -23146,68 +23140,74 @@
    "story": "37e013580c",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T14:44:27Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T14:31:36Z",
+   "t": "2026-12-27T14:48:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:31:53Z",
+   "t": "2026-12-27T14:48:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:32:09Z",
+   "t": "2026-12-27T14:49:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:32:25Z",
+   "t": "2026-12-27T14:49:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:32:41Z",
+   "t": "2026-12-27T14:49:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:32:57Z",
+   "t": "2026-12-27T14:49:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:34:26Z",
-   "m": "AI: groq-qwen: request too large for its per-minute limit"
+   "t": "2026-12-27T14:50:08Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:35:18Z",
-   "m": "reviews: 'list' object has no attribute 'get'"
+   "t": "2026-12-27T14:50:25Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:36:09Z",
-   "m": "review-draft: groq-qwen: request too large for its per-minute limit"
+   "t": "2026-12-27T14:50:41Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:37:04Z",
-   "m": "review-draft: groq-qwen: request too large for its per-minute limit"
+   "t": "2026-12-27T14:50:58Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:37:53Z",
-   "m": "review-draft: groq-qwen: request too large for its per-minute limit"
+   "t": "2026-12-27T14:51:14Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:38:44Z",
-   "m": "reviews: 'list' object has no attribute 'get'"
+   "t": "2026-12-27T14:51:30Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:39:44Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-27T14:51:46Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:40:23Z",
-   "m": "reviews: 'list' object has no attribute 'get'"
+   "t": "2026-12-27T14:52:02Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T14:42:13Z",
-   "m": "review-draft: groq-qwen: request too large for its per-minute limit"
+   "t": "2026-12-27T14:52:18Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23599,7 +23599,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T14:44:26Z",
+ "main_next_at": "2026-12-27T14:54:28Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
