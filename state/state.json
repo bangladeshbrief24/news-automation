@@ -20992,7 +20992,7 @@
    "event_ref": "f4e18ae113",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-27T13:32:08Z",
+   "wave_at": "2026-12-27T13:42:15Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21770,12 +21770,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T02:55:56Z",
-   "story": "af0ffa041e",
-   "what": "queued",
-   "why": "রেড ব্রাইড থেকে গাউন গ্ল্যাম: লালে লাল ১৬ তারকার পার্সোনাল রেড কার্পেট লুক | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-27T02:55:56Z",
    "story": "892da70176",
@@ -23269,67 +23263,73 @@
    "story": "886fb3ee75",
    "what": "মেইন পেজের পালা",
    "why": "পদ্মা সেতু হয়ে ৩১ ডিসেম্বর পর্যন্ত ট্রেন চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T13:42:15Z",
+   "story": "886fb3ee75",
+   "what": "মেইন পেজের পালা",
+   "why": "পদ্মা সেতু হয়ে ৩১ ডিসেম্বর পর্যন্ত ট্রেন চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T13:37:05Z",
+   "t": "2026-12-27T13:47:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:37:21Z",
+   "t": "2026-12-27T13:47:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:37:38Z",
+   "t": "2026-12-27T13:47:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:37:54Z",
+   "t": "2026-12-27T13:48:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:38:10Z",
+   "t": "2026-12-27T13:48:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:38:26Z",
+   "t": "2026-12-27T13:48:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:38:43Z",
+   "t": "2026-12-27T13:48:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:38:59Z",
+   "t": "2026-12-27T13:49:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:39:15Z",
+   "t": "2026-12-27T13:49:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:39:31Z",
+   "t": "2026-12-27T13:49:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:39:48Z",
+   "t": "2026-12-27T13:49:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:40:04Z",
+   "t": "2026-12-27T13:50:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:40:20Z",
+   "t": "2026-12-27T13:50:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:40:36Z",
+   "t": "2026-12-27T13:50:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T13:40:52Z",
+   "t": "2026-12-27T13:51:00Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23722,7 +23722,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T13:42:09Z",
+ "main_next_at": "2026-12-27T13:52:17Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
