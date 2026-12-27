@@ -3306,7 +3306,13 @@
   "https://www.prothomalo.com/politics/n05los23fh": "2026-12-27T20:30:12Z",
   "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993966": "2026-12-27T20:30:14Z",
   "https://www.dhakapost.com/national/508540": "2026-12-27T20:30:21Z",
-  "https://www.dhakapost.com/country/508539": "2026-12-27T20:30:21Z"
+  "https://www.dhakapost.com/country/508539": "2026-12-27T20:30:21Z",
+  "https://www.prothomalo.com/bangladesh/capital/ql7y59ke95": "2026-12-27T21:00:16Z",
+  "https://www.prothomalo.com/bangladesh/ze92z2i4yc": "2026-12-27T21:00:16Z",
+  "https://www.prothomalo.com/bangladesh/faifv2nnx4": "2026-12-27T21:00:16Z",
+  "https://www.dhakapost.com/national/508541": "2026-12-27T21:00:23Z",
+  "https://timestodaybd.com/details/রণক্ষেত্র-যশোর-গুলিবিদ্ধ-১৭": "2026-12-27T21:00:25Z",
+  "https://timestodaybd.com/details/কর্ণফুলী-টানেলে-পিকআপ-উল্টে-দুই-শ্রমিক-নিহত": "2026-12-27T21:00:25Z"
  },
  "candidates": {
   "d9fe8e8692": {
@@ -16831,7 +16837,7 @@
     }
    ],
    "created": "2026-12-27T04:56:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16859,7 +16865,7 @@
     }
    ],
    "created": "2026-12-27T04:56:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16911,7 +16917,7 @@
     }
    ],
    "created": "2026-12-27T04:56:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16939,7 +16945,7 @@
     }
    ],
    "created": "2026-12-27T04:56:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16993,7 +16999,7 @@
     }
    ],
    "created": "2026-12-27T04:56:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17019,7 +17025,7 @@
     }
    ],
    "created": "2026-12-27T04:56:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17047,7 +17053,7 @@
     }
    ],
    "created": "2026-12-27T04:56:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17075,7 +17081,7 @@
     }
    ],
    "created": "2026-12-27T04:56:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17101,7 +17107,7 @@
     }
    ],
    "created": "2026-12-27T04:56:17Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18529,7 +18535,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T20:49:09Z",
+   "wave_at": "2026-12-27T20:59:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20866,6 +20872,110 @@
    "n_sources": 1,
    "event_ref": "8b6e5f4fc0",
    "event_link": "related"
+  },
+  "8de5c95b1b": {
+   "id": "8de5c95b1b",
+   "event": "দুজনকে ধরে পুলিশে দিল ছাত্রদল",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/capital/ql7y59ke95",
+     "title": "ঢাবিতে নাশকতার পরিকল্পনার অভিযোগে দুজনকে ধরে পুলিশে দিল ছাত্রদল",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/v0gs18ox/DU.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T21:00:30Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "1e29be382e": {
+   "id": "1e29be382e",
+   "event": "৬৪ জেলার দায়িত্বপ্রাপ্ত মন্ত্রীদের এলাকায় যাওয়ার নির্দেশনা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/ze92z2i4yc",
+     "title": "৬৪ জেলার দায়িত্বপ্রাপ্ত মন্ত্রীদের এলাকায় যাওয়ার নির্দেশনা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/2l263o46/%E0%A7%A7%E0%A7%A7%E0%A7%A7.avif",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T21:00:30Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "60bbded807": {
+   "id": "60bbded807",
+   "event": "মধ্যরাতে ডিএমপির জরুরি বৈঠক",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/508541",
+     "title": "মধ্যরাতে ডিএমপির জরুরি বৈঠক, মাঠে নামছেন শীর্ষ কর্মকর্তারা রাজধানীর নিরাপত্তা পরিস্থিতি নিয়ন্ত্রণে মধ্যরাতে জরুরি বৈঠক করেছে ঢাকা মহানগর পুলিশ (ডিএমপি)। বৈঠকে ৩১ ডিসেম্বর পর্যন্ত ডিএমপির শীর্ষ কর্মকর্তাদের...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T21:00:30Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "3f43cbe2b3": {
+   "id": "3f43cbe2b3",
+   "event": "রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/রণক্ষেত্র-যশোর-গুলিবিদ্ধ-১৭",
+     "title": "রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/76e3fdc2-ebad-4236-ba09-06f1e713044a-qqxN9T.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T21:00:30Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -20984,8 +21094,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-27",
-   "req": 40,
-   "tok": 182837,
+   "req": 41,
+   "tok": 186635,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21044,7 +21154,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-27T20:30:10Z",
+ "last_scan": "2026-12-27T21:00:14Z",
  "last_global_post": "2026-12-27T02:11:00Z",
  "pending_msgs": {
   "151": {
@@ -21138,36 +21248,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T07:56:47Z",
-   "story": "e7f88fee4d",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা e154f33aac, মিল 0.42): বাংলাদেশকে আল-খালিদ ও হায়দার ট্যাংক দিতে চায় পাকিস্তান"
-  },
-  {
-   "t": "2026-12-27T07:56:47Z",
-   "story": "e7f88fee4d",
-   "what": "queued",
-   "why": "বাংলাদেশকে আল-খালিদ ও হায়দার ট্যাংক দিতে চায় পাকিস্তান | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-27T07:56:47Z",
-   "story": "1ef0e49b10",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা fc571bad5b, মিল 0.75): শেখ হাসিনার ফেরার ডাকে সাড়া দিচ্ছেন না নেতাকর্মীরা"
-  },
-  {
-   "t": "2026-12-27T07:56:47Z",
-   "story": "aa2ccc7d19",
-   "what": "queued",
-   "why": "সেলসের বিভিন্ন পদে দেশজুড়ে হাজারের বেশি কর্মী নিয়োগ দিচ্ছে রিমার্ক | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-27T07:56:47Z",
-   "story": "5fa50476e5",
-   "what": "queued",
-   "why": "মায়ামির মঞ্চ মাতালেন শাবনূর-জায়েদ খান | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-27T08:06:19Z",
    "story": "4be2c97d34",
@@ -22637,67 +22717,97 @@
    "story": "37e013580c",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T20:59:10Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T21:00:30Z",
+   "story": "8de5c95b1b",
+   "what": "queued",
+   "why": "দুজনকে ধরে পুলিশে দিল ছাত্রদল | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-27T21:00:30Z",
+   "story": "1e29be382e",
+   "what": "queued",
+   "why": "৬৪ জেলার দায়িত্বপ্রাপ্ত মন্ত্রীদের এলাকায় যাওয়ার নির্দেশনা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-27T21:00:30Z",
+   "story": "60bbded807",
+   "what": "queued",
+   "why": "মধ্যরাতে ডিএমপির জরুরি বৈঠক | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-27T21:00:30Z",
+   "story": "3f43cbe2b3",
+   "what": "queued",
+   "why": "রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭ | সূত্র 1 | স্কোর 7"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T20:51:32Z",
+   "t": "2026-12-27T21:00:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:51:48Z",
+   "t": "2026-12-27T21:01:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:52:03Z",
+   "t": "2026-12-27T21:01:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:52:19Z",
+   "t": "2026-12-27T21:01:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:52:35Z",
+   "t": "2026-12-27T21:01:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:52:50Z",
+   "t": "2026-12-27T21:02:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:53:06Z",
+   "t": "2026-12-27T21:02:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:53:22Z",
+   "t": "2026-12-27T21:02:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:53:38Z",
+   "t": "2026-12-27T21:02:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:53:53Z",
+   "t": "2026-12-27T21:03:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:54:09Z",
+   "t": "2026-12-27T21:03:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:54:25Z",
+   "t": "2026-12-27T21:03:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:54:41Z",
+   "t": "2026-12-27T21:03:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:54:56Z",
+   "t": "2026-12-27T21:04:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T20:55:12Z",
+   "t": "2026-12-27T21:04:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23090,7 +23200,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T20:59:10Z",
+ "main_next_at": "2026-12-27T21:09:11Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
@@ -23100,30 +23210,6 @@
   "expired": 1
  },
  "events": {
-  "ecc67d01b6": {
-   "tokens": [],
-   "headline": "খাল পরিষ্কারের বিল",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-24T20:58:15Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/sdauz0hfbz"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "a05146db44": {
-   "tokens": [],
-   "headline": "জিম্মি মুক্তি",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-24T20:58:15Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/hr0vgv5goc"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "b3eacf8c2d": {
    "tokens": [
     "ইন",
@@ -30625,7 +30711,8 @@
    "created": "2026-12-27T14:59:11Z",
    "urls": [
     "https://www.dhakapost.com/law-courts/508495",
-    "https://timestodaybd.com/details/আদালত-বিচারকদের-নিরাপত্তা-চেয়ে-স্বরাষ্ট্র-মন্ত্রণালয়ে-প্রধান-বিচারপতির-চিঠি"
+    "https://timestodaybd.com/details/আদালত-বিচারকদের-নিরাপত্তা-চেয়ে-স্বরাষ্ট্র-মন্ত্রণালয়ে-প্রধান-বিচারপতির-চিঠি",
+    "https://www.prothomalo.com/bangladesh/faifv2nnx4"
    ],
    "updates": [],
    "status": "seen"
@@ -31078,7 +31165,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-27T17:29:49Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/lys9stgxm9"
+    "https://www.prothomalo.com/bangladesh/district/lys9stgxm9",
+    "https://timestodaybd.com/details/কর্ণফুলী-টানেলে-পিকআপ-উল্টে-দুই-শ্রমিক-নিহত"
    ],
    "updates": [],
    "status": "seen"
@@ -31570,6 +31658,75 @@
    "created": "2026-12-27T20:30:28Z",
    "urls": [
     "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993966"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "8de5c95b1b": {
+   "tokens": [
+    "জনক",
+    "ধর",
+    "রদল"
+   ],
+   "headline": "দুজনকে ধরে পুলিশে দিল ছাত্রদল",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-27T21:00:30Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/capital/ql7y59ke95"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "1e29be382e": {
+   "tokens": [
+    "64",
+    "এল",
+    "ওয়",
+    "বপ",
+    "মন",
+    "শন"
+   ],
+   "headline": "৬৪ জেলার দায়িত্বপ্রাপ্ত মন্ত্রীদের এলাকায় যাওয়ার নির্দেশনা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-27T21:00:30Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/ze92z2i4yc"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "60bbded807": {
+   "tokens": [
+    "এমপ",
+    "জর",
+    "ঠক",
+    "মধ",
+    "যর"
+   ],
+   "headline": "মধ্যরাতে ডিএমপির জরুরি বৈঠক",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-27T21:00:30Z",
+   "urls": [
+    "https://www.dhakapost.com/national/508541"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "3f43cbe2b3": {
+   "tokens": [
+    "17",
+    "যশ",
+    "রণক"
+   ],
+   "headline": "রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-27T21:00:30Z",
+   "urls": [
+    "https://timestodaybd.com/details/রণক্ষেত্র-যশোর-গুলিবিদ্ধ-১৭"
    ],
    "updates": [],
    "status": "seen"
