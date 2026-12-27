@@ -21575,7 +21575,7 @@
    "event_ref": "fa5f56a0fa",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-27T08:26:27Z",
+   "wave_at": "2026-12-27T08:36:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23113,12 +23113,6 @@
   {
    "t": "2026-12-27T01:50:11Z",
    "story": "3a5dfb21e2",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি রাজনৈতিক সংঘর্ষ ও নিষিদ্ধ সংগঠনের কার্যক্রম সংক্রান্ত হওয়ায় নীতিমালার ৮ নম্বর ধারা অনুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true)।"
-  },
-  {
-   "t": "2026-12-27T01:50:11Z",
-   "story": "3a5dfb21e2",
    "what": "অনুমতির জন্য আটকানো",
    "why": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ ও নিষিদ্ধ সংগঠনের কার্যক্রম সংক্রান্ত হওয়ায় নীতিমালার ৮ নম্বর ধারা অনুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true)।"
   },
@@ -24609,67 +24603,73 @@
    "story": "4be2c97d34",
    "what": "মেইন পেজের পালা",
    "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T08:36:34Z",
+   "story": "4be2c97d34",
+   "what": "মেইন পেজের পালা",
+   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T08:32:09Z",
+   "t": "2026-12-27T08:42:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:32:25Z",
+   "t": "2026-12-27T08:42:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:32:42Z",
+   "t": "2026-12-27T08:42:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:32:58Z",
-   "m": "review-draft: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
-  },
-  {
-   "t": "2026-12-27T08:33:14Z",
+   "t": "2026-12-27T08:43:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:33:31Z",
+   "t": "2026-12-27T08:43:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:33:47Z",
+   "t": "2026-12-27T08:43:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:34:04Z",
+   "t": "2026-12-27T08:43:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:34:20Z",
+   "t": "2026-12-27T08:44:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:34:37Z",
+   "t": "2026-12-27T08:44:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:34:53Z",
+   "t": "2026-12-27T08:44:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:35:10Z",
+   "t": "2026-12-27T08:45:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:35:26Z",
+   "t": "2026-12-27T08:45:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:35:43Z",
+   "t": "2026-12-27T08:45:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T08:35:59Z",
+   "t": "2026-12-27T08:45:51Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-27T08:46:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25062,7 +25062,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T08:36:28Z",
+ "main_next_at": "2026-12-27T08:46:34Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
