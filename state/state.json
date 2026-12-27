@@ -18911,7 +18911,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T02:22:01Z",
+   "wave_at": "2026-12-27T02:32:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21578,7 +21578,8 @@
    },
    "held_at": "2026-12-27T00:40:31Z",
    "review_msg": 2776,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে হুবহু নেই এমন উদ্ধৃতি: বাংলাদেশ আওয়ামী লীগ"
+   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে হুবহু নেই এমন উদ্ধৃতি: বাংলাদেশ আওয়ামী লীগ",
+   "reminded": true
   },
   "10c00248f7": {
    "id": "10c00248f7",
@@ -22652,7 +22653,7 @@
    "day": "2026-12-27",
    "req": 11,
    "tok": 49169,
-   "cool_until": null
+   "cool_until": "2026-12-27T08:32:46Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-27",
@@ -22773,12 +22774,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-26T18:21:35Z",
-   "story": "3306f7c861",
-   "what": "queued",
-   "why": "উঠানে মা–সন্তানের লাশ ও হাসপাতালে ভর্তি | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-26T18:21:35Z",
    "story": "bb46aafde1",
@@ -24272,13 +24267,15 @@
    "story": "b6712e43cb",
    "what": "মেইন পেজের পালা",
    "why": "Fascist power resurgence, people will not accept → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T02:32:45Z",
+   "story": "b6712e43cb",
+   "what": "মেইন পেজের পালা",
+   "why": "Fascist power resurgence, people will not accept → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-26T23:57:36Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-26T23:57:51Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24334,6 +24331,10 @@
   {
    "t": "2026-12-27T02:22:38Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2026-12-27T02:32:46Z",
+   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
   }
  ],
  "source_feeds": {
@@ -24725,7 +24726,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T02:32:38Z",
+ "main_next_at": "2026-12-27T02:42:46Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
