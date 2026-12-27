@@ -6767,234 +6767,6 @@
   }
  },
  "stories": {
-  "c8eae8769a": {
-   "id": "c8eae8769a",
-   "event": "বিমানের ফ্লাইটের জরুরি অবতরণ",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510025/",
-     "title": "তিন ঘণ্টা আকাশে চক্কর দিয়ে ঢাকায় বিমানের ফ্লাইটের জরুরি অবতরণ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/aviation/508026",
-     "title": "তিন ঘণ্টা আকাশে চক্কর দিয়ে ঢাকায় বিমানের ফ্লাইটের জরুরি অবতরণ ইঞ্জিনে ত্রুটি দেখা দেওয়ায় চট্টগ্রাম থেকে শারজাহগামী বিমান বাংলাদেশ এয়ারলাইন্সের একটি ফ্লাইট ঢাকায় জরুরি অবতরণ করেছে। প্রায় তিন ঘণ্টা...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T18:06:29Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "00e89cff5d": {
-   "id": "00e89cff5d",
-   "event": "রূপপুরে বিদ্যুৎ উৎপাদন",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510022/",
-     "title": "রূপপুরে ২৬ ঘণ্টায় পরীক্ষামূলক সরবরাহে সাড়ে ৯ কোটি টাকার বিদ্যুৎ উৎপাদন",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T18:06:29Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "4448fe2972",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-26T02:09:57Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-26T02:09:59Z",
-   "review_msg": 2705,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "9c2628ed76": {
-   "id": "9c2628ed76",
-   "event": "লালমনিরহাটে ভারতীয় ড্রোন জব্দ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510019/",
-     "title": "লালমনিরহাট সীমান্তে ভারতীয় ড্রোন জব্দ করল বিজিবি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T18:06:29Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "ea87cf842f": {
-   "id": "ea87cf842f",
-   "event": "স্বরাষ্ট্রমন্ত্রী নৈরাজ্য দমন",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510013/",
-     "title": "নৈরাজ্য সৃষ্টি করতে চাইলে কঠোর হাতে দমন : স্বরাষ্ট্রমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T18:06:29Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "86ed6b6812": {
-   "id": "86ed6b6812",
-   "event": "কারিগরি শিক্ষার গুরুত্ব",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/u39672ub33",
-     "title": "দক্ষ জনশক্তি গড়তে কারিগরি শিক্ষার বিকল্প নেই: অর্থ উপদেষ্টা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/2wzpk4ws/rajbari.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T18:06:29Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "7f8adb739f": {
-   "id": "7f8adb739f",
-   "event": "অলিম্পিক বাছাইয়ের ৮ দল নিশ্চিত",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/cricket/fi0okppz01",
-     "title": "নিশ্চিত হলো অলিম্পিক বাছাইয়ের ৮ দল, বাংলাদেশসহ আরও যারা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-13/ejsfev28/IMG_7423.JPG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T18:06:29Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "83f1f849dc": {
-   "id": "83f1f849dc",
-   "event": "নাগরিক সংহতি পরিষদ প্ল্যাটফর্ম",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/nerd5nnlef",
-     "title": "‘নাগরিক সংহতি পরিষদ’ নামের নতুন প্ল্যাটফর্মের আত্মপ্রকাশ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/ck5lx5fv/CSC.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T18:06:29Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "dfd2eda97b": {
-   "id": "dfd2eda97b",
-   "event": "বেনাপোল বন্দরের হোটেল বন্ধ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বেনাপোল-বন্দরের-সব-আবাসিক-হোটেল-বন্ধের-নির্দেশ",
-     "title": "বেনাপোল বন্দরের সব আবাসিক হোটেল বন্ধের নির্দেশ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/7add020c-2ee1-4247-9f4f-0955f13e0c0e-NKbvAf.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T18:06:29Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "498d0bb3cc": {
    "id": "498d0bb3cc",
    "event": "বিমানের ইঞ্জিনে কম্পন/ত্রুটি, ৪ ঘণ্টা ধরে ঢাকার আকাশে ঘুরে নামল",
@@ -19446,7 +19218,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T17:57:19Z",
+   "wave_at": "2026-12-27T18:07:22Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21382,18 +21154,18 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21404,7 +21176,7 @@
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21415,7 +21187,7 @@
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21426,7 +21198,7 @@
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21437,7 +21209,7 @@
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21448,7 +21220,7 @@
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21459,18 +21231,18 @@
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -21650,12 +21422,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T05:44:56Z",
-   "story": "4be2c97d34",
-   "what": "মেইন পেজের পালা",
-   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-27T05:55:09Z",
    "story": "4be2c97d34",
@@ -23149,67 +22915,73 @@
    "story": "b24178ef3f",
    "what": "queued",
    "why": "রাজধানী ঘিরে ছদ্মবেশে আ.লীগের নতুন পরিকল্পনা ফাঁস ও যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের বিরুদ্ধে আইনশৃঙ্খলা বাহিনীর অভিযান শুরু | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-27T18:07:22Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T17:59:17Z",
+   "t": "2026-12-27T18:09:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T17:59:33Z",
+   "t": "2026-12-27T18:10:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:00:08Z",
+   "t": "2026-12-27T18:10:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:00:27Z",
+   "t": "2026-12-27T18:10:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:00:43Z",
+   "t": "2026-12-27T18:10:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:00:59Z",
+   "t": "2026-12-27T18:11:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:01:16Z",
+   "t": "2026-12-27T18:11:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:01:32Z",
+   "t": "2026-12-27T18:11:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:01:48Z",
+   "t": "2026-12-27T18:12:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:02:05Z",
+   "t": "2026-12-27T18:12:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:02:21Z",
+   "t": "2026-12-27T18:12:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:02:37Z",
+   "t": "2026-12-27T18:12:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:02:54Z",
+   "t": "2026-12-27T18:13:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:03:10Z",
+   "t": "2026-12-27T18:13:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T18:03:26Z",
+   "t": "2026-12-27T18:13:41Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23602,7 +23374,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T18:07:20Z",
+ "main_next_at": "2026-12-27T18:17:23Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
