@@ -16955,7 +16955,7 @@
     }
    ],
    "created": "2026-12-26T08:19:53Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17594,7 +17594,7 @@
     }
    ],
    "created": "2026-12-26T09:19:22Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19148,7 +19148,7 @@
     }
    ],
    "created": "2026-12-26T14:50:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22330,7 +22330,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/country/508285",
      "title": "বরগুনায় সংঘর্ষের ঘটনায় সাবেক এমপিসহ ১১৭ জনের বিরুদ্ধে মামলা বরগুনায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে বিএনপি ও পুলিশের সংঘর্ষের ঘটনায় সাবেক সংসদ সদস্যসহ ১১৭ জনের নাম উল্লেখ করে...",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/barguna-20261227081522.jpg?cid=508285",
      "kind": "news"
     }
    ],
@@ -22338,7 +22338,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-27T03:03:01Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "34cea60291": {
    "id": "34cea60291",
@@ -22772,30 +22778,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-26T19:22:06Z",
-   "story": "005822edd8",
-   "what": "queued",
-   "why": "সুবিচারের জন্যই শেখ হাসিনাকে ফিরিয়ে আনতে হবে: জামায়াত নেতা জুবায়ের | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-26T19:22:06Z",
-   "story": "e3f4ad0fba",
-   "what": "queued",
-   "why": "কাফনের কাপড় ও চিঠি পাঠিয়ে ছাত্রশক্তি নেত্রীকে হত্যার হুমকি | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-26T19:23:34Z",
-   "story": "54784cb44d",
-   "what": "মেইন পেজের পালা",
-   "why": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-26T19:33:44Z",
-   "story": "54784cb44d",
-   "what": "মেইন পেজের পালা",
-   "why": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-26T19:43:46Z",
    "story": "54784cb44d",
@@ -24271,13 +24253,33 @@
    "story": "2dd5b5a587",
    "what": "queued",
    "why": "দেশজুড়ে বাড়বে শীত, পাঁচ দিন ঘন কুয়াশার সতর্কতা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-27T03:03:01Z",
+   "story": "170b368ba4",
+   "what": "মেইন পেজের পালা",
+   "why": "বরগুনায় সংঘর্ষের ঘটনায় সাবেক এমপিসহ ১১৭ জনের বিরুদ্ধে মামলা → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T03:03:48Z",
+   "story": "ec9feadf74",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T03:07:13Z",
+   "story": "b45313b9e8",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-27T03:11:25Z",
+   "story": "3a6f84c52b",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-26T23:58:22Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-26T23:58:38Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24332,6 +24334,10 @@
   },
   {
    "t": "2026-12-27T02:52:51Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-27T03:03:01Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24724,7 +24730,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T03:02:51Z",
+ "main_next_at": "2026-12-27T03:13:01Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
