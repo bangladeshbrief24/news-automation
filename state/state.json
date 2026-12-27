@@ -3330,7 +3330,9 @@
   "https://timestodaybd.com/details/ঢাকা-রংপুর-মহাসড়কে-নাশকতার-শঙ্কা-আলীগের-সাথে-প্রশাসনের-সমঝোতার-অভিযোগ": "2026-12-27T22:30:42Z",
   "https://timestodaybd.com/details/চবির-রেলক্রসিংয়ে-গোলাগুলি-যুবলীগের-২-কর্মী-নিহত": "2026-12-27T22:30:42Z",
   "https://www.prothomalo.com/religion/islam/jwqvbuat4r": "2026-12-27T23:00:41Z",
-  "https://timestodaybd.com/details/আরও-শক্তিশালী-পারমাণবিক-কর্মসূচির-ঘোষণা-ইরানের": "2026-12-27T23:00:49Z"
+  "https://timestodaybd.com/details/আরও-শক্তিশালী-পারমাণবিক-কর্মসূচির-ঘোষণা-ইরানের": "2026-12-27T23:00:49Z",
+  "https://timestodaybd.com/details/টাঙ্গাইলে-মহাসড়কের-পাশে-দাঁড়িয়ে-থাকা-বাসে-আগুন": "2026-12-27T23:30:51Z",
+  "https://timestodaybd.com/details/বেনাপোলে-যুবলীগের-চার-নেতাকে-গণধোলাই-দিয়ে-পুলিশে-সোপর্দ": "2026-12-27T23:30:51Z"
  },
  "candidates": {
   "d9fe8e8692": {
@@ -6962,6 +6964,28 @@
    "kind": "news",
    "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/fd6b0a86-58f1-4f8f-9f9a-0a7d0195e70b-4vYz4R.webp",
    "added": "2026-12-27T23:00:49Z"
+  },
+  "5395a974d1": {
+   "id": "5395a974d1",
+   "url": "https://timestodaybd.com/details/টাঙ্গাইলে-মহাসড়কের-পাশে-দাঁড়িয়ে-থাকা-বাসে-আগুন",
+   "title": "টাঙ্গাইলে মহাসড়কের পাশে দাঁড়িয়ে থাকা বাসে আগুন",
+   "source": "timestoday",
+   "source_name": "টাইমস টুডে",
+   "hint_region": null,
+   "kind": "news",
+   "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/658dee7c-032b-4c95-9447-8a4e43d9117c-mGOIAb.webp",
+   "added": "2026-12-27T23:30:51Z"
+  },
+  "6907bdb55b": {
+   "id": "6907bdb55b",
+   "url": "https://timestodaybd.com/details/বেনাপোলে-যুবলীগের-চার-নেতাকে-গণধোলাই-দিয়ে-পুলিশে-সোপর্দ",
+   "title": "বেনাপোলে যুবলীগের চার নেতাকে গণধোলাই দিয়ে পুলিশে সোপর্দ",
+   "source": "timestoday",
+   "source_name": "টাইমস টুডে",
+   "hint_region": null,
+   "kind": "news",
+   "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5df1baa4-59ab-48a5-98a0-a5a77235f327-yN78xR.webp",
+   "added": "2026-12-27T23:30:51Z"
   }
  },
  "stories": {
@@ -18243,7 +18267,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T23:20:41Z",
+   "wave_at": "2026-12-27T23:31:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20845,8 +20869,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-27",
-   "req": 15,
-   "tok": 170349,
+   "req": 16,
+   "tok": 180813,
    "cool_until": "2026-12-27T14:38:09Z"
   },
   "gemini-vision": {
@@ -20862,7 +20886,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-27T23:00:39Z",
+ "last_scan": "2026-12-27T23:30:40Z",
  "last_global_post": "2026-12-27T02:11:00Z",
  "pending_msgs": {
   "151": {
@@ -20956,12 +20980,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T10:28:29Z",
-   "story": "4b7161fb1b",
-   "what": "needs_review",
-   "why": "খুলনায় হাতবোমা বিস্ফোরণ, নড়াইলে বালু ও গাছ ফেলে ঢাকা–বেনাপোল মহাসড়ক অবরোধ | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-27T10:28:29Z",
    "story": "bacb504fbb",
@@ -22455,67 +22473,73 @@
    "story": "37e013580c",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T23:31:56Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T23:22:47Z",
+   "t": "2026-12-27T23:31:57Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-27T23:32:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:23:03Z",
+   "t": "2026-12-27T23:32:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:23:19Z",
+   "t": "2026-12-27T23:32:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:23:34Z",
+   "t": "2026-12-27T23:33:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:23:50Z",
+   "t": "2026-12-27T23:33:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:24:06Z",
+   "t": "2026-12-27T23:33:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:24:21Z",
+   "t": "2026-12-27T23:33:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:24:37Z",
+   "t": "2026-12-27T23:34:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:24:53Z",
+   "t": "2026-12-27T23:34:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:25:09Z",
+   "t": "2026-12-27T23:34:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:25:24Z",
+   "t": "2026-12-27T23:34:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:25:40Z",
+   "t": "2026-12-27T23:35:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:25:56Z",
+   "t": "2026-12-27T23:35:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T23:26:11Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-27T23:26:27Z",
+   "t": "2026-12-27T23:35:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22908,7 +22932,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T23:30:42Z",
+ "main_next_at": "2026-12-27T23:41:57Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
