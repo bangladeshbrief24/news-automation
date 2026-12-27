@@ -6522,429 +6522,6 @@
   }
  },
  "stories": {
-  "b9d0bede01": {
-   "id": "b9d0bede01",
-   "event": "মসজিদে হামলা ও চুরির ঘটনা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "ধর্মীয় ও সাম্প্রদায়িক সংঘর্ষ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/mzercmna25",
-     "title": "গোপালগঞ্জে মসজিদের ইমামকে জামায়াত–শিবির আখ্যা দিয়ে কুপিয়ে মোটরসাইকেল–মুঠোফোন ছিনতাই",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/pmgahpgi/gopalgonj.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507960",
-     "title": "ওয়াহাবি-সুন্নি দ্বন্দ্বের জেরে হামলা মসজিদ অশান্তির জায়গা নয় : সালাউদ্দিন নানুপুরী চট্টগ্রামের ফটিকছড়িতে চার বছর ধরে বন্ধ থাকা মেহের আলী জামে মসজিদে জুমার নামাজ চালু করতে গিয়ে সংঘর্ষ ও বিএনপি...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "944bb352eb",
-   "event_link": "related"
-  },
-  "2e38941a7d": {
-   "id": "2e38941a7d",
-   "event": "চট্টগ্রামে হোটেলে যুবদল নেতার হত্যাকাণ্ড",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "সামাজিক হিংসা",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/507956",
-     "title": "চট্টগ্রামে আবাসিক হোটেলে যুবদল নেতাকে ছুরিকাঘাতে হত্যা",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/ctg-crime-20261225181239.jpg?cid=507956",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "99aa05ab37",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: সামাজিক হিংসা",
-   "draft": {
-    "headline": "চট্টগ্রামে হোটেলে যুবদল নেতা বাবলু মিয়াজীর ছুরিকাঘাতে মৃত্যু",
-    "highlights": [
-     "চট্টগ্রামে",
-     "ছুরিকাঘাতে মৃত্যু"
-    ],
-    "paragraphs": [
-     "চট্টগ্রাম বিভাগের মিরসরাইয়ের বারইয়ারহাট পৌরসভার আল্লাহর দান মার্কেটের হোটেল গোল্ডেন স্নোভার কক্ষে ২৫ ডিসেম্বর সকাল ১০টায় যুবদল নেতা জিয়া উদ্দিন বাবলু মিয়াজীর (৪২) রক্তাক্ত দেহ পাওয়া যায়, পেটে ছুরিকাঘাতের চিহ্ন পাওয়া গিয়েছে।",
-     "বাবলু মিয়াজী বারইয়ারহাট পৌরসভা যুবদলকে যুগ্ম আহ্বায়ক ছিলেন এবং ৫ নম্বর ওয়ার্ডের পশ্চিম হিঙ্গুলী গ্রামের বাসিন্দা; তার বাবা, প্রয়াত নুরুল আবছার মিয়াজী, হিঙ্গুলী ইউনিয়ন পরিষদের সাবেক চেয়ারম্যান ছিলেন।",
-     "হোটেলের ব্যবস্থাপক মো. ইলিয়াস জানান, বাবলু মিয়াজী ওই সকালে দুজন সহচরসহ হোটেলে প্রবেশ করেন; কিছুক্ষণ পর তাদের একজন হোটেল থেকে বেরিয়ে যান, আর বাকিরা কক্ষে থেকে যায়।",
-     "পরে কক্ষে রক্তাক্ত অবস্থায় বাবলু মিয়াজীর দেহ দেখা যায় এবং হোটেল কর্তৃপক্ষ পুলিশকে জানায়।",
-     "পুলিশ ঘটনাস্থলে পৌঁছে কক্ষে উপস্থিত অপর ব্যক্তিকে হেফাজতে নিয়ে জিজ্ঞাসাবাদ শুরু করে। জোরারগঞ্জ থানার ওসি মোহাম্মদ আব্দুল হালিম জানান, মৃতের পেটে ছুরিকাঘাতের চিহ্ন রয়েছে।",
-     "মৃতের বড় ভাই আলমগীর রাসেল জানান, ৫ আগস্টের পর থেকে বাবলু মিয়াজীর ওপর হুমকি ও বাড়িতে ভাঙচুরের ঘটনা ঘটেছে; তিনি পূর্বে জোরারগঞ্জ থানায় নিরাপত্তা নিশ্চিত করতে সাধারণ ডায়েরি দাখিল করেও ছিলেন।",
-     "রাসেল আরও বলেন, শুক্রবার সকাল ১০টায় বাবলু মিয়াজীর সঙ্গে স্ত্রীর কথাবার্তা শেষ করে তিনি হোটেলে গিয়ে দেহটি রক্তাক্ত অবস্থায় দেখতে পান; কক্ষে আরেকজন ব্যক্তি শুয়ে ছিলেন, যাকে পরে পুলিশ হেফাজতে নিয়ে গিয়েছে।",
-     "হত্যাকাণ্ডের প্রকৃত কারণ ও জড়িত ব্যক্তিদের শনাক্তকরণে তদন্ত চলছে; পুলিশ হেফাজতে থাকা ব্যক্তিকে জিজ্ঞাসাবাদ চালিয়ে প্রয়োজনীয় আইনি ব্যবস্থা গ্রহণের নির্দেশ দিয়েছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#চট্টগ্রাম",
-     "#হত্যা"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "labels": [
-    "সর্বশেষ",
-    "আজকের খবর",
-    "জাতীয়",
-    "রাজনীতি",
-    "বাংলাদেশ",
-    "চট্টগ্রাম বিভাগ",
-    "শিরোনাম"
-   ],
-   "held_at": "2026-12-26T00:10:53Z",
-   "review_msg": 2653,
-   "hold_reason": "সংবেদনশীল: সামাজিক হিংসা",
-   "reminded": true
-  },
-  "ea8c010e92": {
-   "id": "ea8c010e92",
-   "event": "তপুর গোলে কিংসের শীর্ষস্থান ধরে রাখা",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/football/news-3993251",
-     "title": "তপুর গোলে শীর্ষস্থান ধরে রাখল কিংস",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "41609a62e2": {
-   "id": "41609a62e2",
-   "event": "জেমিনাইতে এআই মডেল ত্রুটি",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/technology/artificial-intelligence/n4gg0wk85q",
-     "title": "জেমিনাইতে ত্রুটি, ব্যবহার করা যাচ্ছে না পছন্দের এআই মডেল",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-13/xepmzrte/Gemini.Reuters.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "f0a3eeaaa3": {
-   "id": "f0a3eeaaa3",
-   "event": "দ্য সান সেট ইন দ্য ওয়েস্ট",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.haal.fashion/fashion/7jekssgqqb",
-     "title": "দ্য সান সেট ইন দ্য ওয়েস্ট",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/j9je2qvm/cw-1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "01a56731c7",
-   "event_link": "related"
-  },
-  "a2703a8323": {
-   "id": "a2703a8323",
-   "event": "দেশীয় মোটিফের ফ্রিজ ম্যাগনেট কোথায় পাবেন, দাম কেমন",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/lifestyle/interior/dhklfypc9h",
-     "title": "দেশীয় মোটিফের ফ্রিজ ম্যাগনেট কোথায় পাবেন, দাম কেমন",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "121467eff8": {
-   "id": "121467eff8",
-   "event": "শেখ সেলিম, সেলিম মাহমুদ, পরশ বিমানের টিকিট কেটেও এলেন না",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/rdnxpjdtms",
-     "title": "শেখ সেলিম, সেলিম মাহমুদ, পরশ বিমানের টিকিট কেটেও এলেন না",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/1dod3uga/Awami-Leader.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "9e67ad4c09": {
-   "id": "9e67ad4c09",
-   "event": "বাংলাদেশে রফতানি কমতেই ভারতে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বাংলাদেশে-রফতানি-কমতেই-ভারতে-পেঁয়াজের-দামে-ধস-আন্দোলনের-হুমকি",
-     "title": "বাংলাদেশে রফতানি কমতেই ভারতে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/00b35bf1-bb0b-484e-bff3-75d6efba8084-vVy9MF.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "22f2f2b02e",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-26T01:57:30Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "ভারতের মহারাষ্ট্রে পেঁয়াজের দাম কমে ১২ থেকে ১৪ রুপি",
-    "highlights": [
-     "মহারাষ্ট্রে",
-     "দাম কমে ১২ থেকে ১৪ রুপি"
-    ],
-    "paragraphs": [
-     "বাংলাদেশে পেঁয়াজ রফতানি কমে যাওয়ার উল্লেখযোগ্য প্রভাবে ভারতের মহারাষ্ট্রে স্থানীয় বাজারে পণ্যটির দাম বেশ কমে গেছে। বার্তা সংস্থা পিটিআইয়ের তথ্যে এই পরিস্থিতি উঠে এসেছে।",
-     "নভেম্বরের শেষ দিকে ভারতের বাজারে প্রতি কেজি পেঁয়াজের দাম ছিল ৪০ থেকে ৪৫ রুপি। কিন্তু ডিসেম্বরের শেষ দিকে তা কমে দাঁড়িয়েছে মাত্র ১২ থেকে ১৪ রুপিতে।",
-     "দাম কমে যাওয়ায় বীজ, সার, সেচ ও শ্রমিকের পেছনে করা বিনিয়োগ তুলে আনাই এখন কঠিন হয়ে পড়েছে চাষিদের জন্য।",
-     "এই সংকটময় পরিস্থিতি থেকে উত্তরণে সরকারের কাছে দুটি প্রধান দাবি জানিয়েছেন পেঁয়াজ চাষিরা। তাদের দাবি হলো ন্যূনতম দাম নির্ধারণ ও রফতানি বাজার উন্মুক্ত করা।",
-     "বিশেষ করে বাংলাদেশে পেঁয়াজ রফতানি বন্ধ বা কমে যাওয়ায় ভারতের স্থানীয় বাজারে সরবরাহের চাপ বেড়েছে বলে মনে করছেন চাষিরা।",
-     "পিটিআইয়ের প্রতিবেদনে বলা হয়েছে, দ্রুত কার্যকর পদক্ষেপ না নিলে রাজ্যজুড়ে বড় ধরনের আন্দোলনে নামতে পারেন চাষিরা।",
-     "এমন পরিস্থিতিতে পেঁয়াজের সরবরাহব্যবস্থার পাশাপাশি মহারাষ্ট্রের গ্রামীণ অর্থনীতিতেও নতুন অস্থিরতা তৈরির আশঙ্কা দেখা দিয়েছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "আন্তর্জাতিক"
-    ],
-    "hashtags": [
-     "#বাংলাদেশব্রিফ২৪",
-     "#আন্তর্জাতিক"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-26T01:57:44Z",
-   "review_msg": 2693,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনাম ৭-১১ শব্দের নিয়মের মধ্যে নেই এবং শিরোনামের শেষ পদে ত্রুটি রয়েছে।",
-   "reminded": true
-  },
-  "e4c49550aa": {
-   "id": "e4c49550aa",
-   "event": "দয়া করে আর রিমান্ড দিয়েন না: মাহি",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/‘আমার-অনাগত-শিশু-বাঁচবে-না-দয়া-করে-আর-রিমান্ড-দিয়েন-না’",
-     "title": "দয়া করে আর রিমান্ড দিয়েন না: মাহি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/491df45c-60b1-4d95-a021-189fe38bfa50-LppwgT.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "01a56731c7",
-   "event_link": "update"
-  },
-  "a3dac80046": {
-   "id": "a3dac80046",
-   "event": "দেশের টাকা দেশেই আছে, কেউ নিতে পারেনি: অর্থমন্ত্রী",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মৃত-ভিক্ষুকের-ঘরে-মিলল-বস্তাভর্তি-টাকা-ও-৮৪টি-নতুন-শাড়ি",
-     "title": "দেশের টাকা দেশেই আছে, কেউ নিতে পারেনি: অর্থমন্ত্রী",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/12905d45-4054-4d45-a65f-438fa4ee33c7-eY5JlH.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-26T01:35:05Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "চট্টগ্রামে সাইবার হামলা ও অর্থ পাচার নিয়ে কথা বললেন অর্থমন্ত্রী",
-    "highlights": [
-     "চট্টগ্রামে",
-     "কথা বললেন অর্থমন্ত্রী"
-    ],
-    "paragraphs": [
-     "দেশের অর্থ বাইরে পাচার কিংবা সাইবার হামলার মাধ্যমে সরিয়ে নেওয়ার আশঙ্কার মধ্যে অর্থ ও পরিকল্পনামন্ত্রী আমির খসরু মাহমুদ চৌধুরী জানিয়েছেন যে দেশের টাকা দেশেই রয়েছে।",
-     "সাম্প্রতিক সময়ে সাইবার হামলা বা অনলাইন ব্যাংকিংয়ের মাধ্যমে কেউ দেশের অর্থ বিদেশে নিতে পারেনি বলেও দাবি করেছেন তিনি।",
-     "শুক্রবার ২৫ ডিসেম্বর চট্টগ্রাম কলেজিয়েট স্কুলের ১৯০ বছর পূর্তি উপলক্ষে আয়োজিত পুনর্মিলনীর মূল অনুষ্ঠান শেষে সাংবাদিকদের প্রশ্নের জবাবে এসব কথা বলেন মন্ত্রী।",
-     "দেশের অর্থ বাইরে পাচার কিংবা সাইবার হামলার মাধ্যমে সরিয়ে নেওয়ার আশঙ্কার মধ্যেই তিনি এই মন্তব্য করেন।",
-     "ব্যাংকিং ও আর্থিক খাতের পরিস্থিতি নিয়ে আমির খসরু বলেন যে সার্বিক ব্যবস্থাপনার দিক থেকে বাংলাদেশ তুলনামূলক ভালো অবস্থানে রয়েছে।",
-     "দেশের বাইরে টাকা নিয়ে যাওয়ার কোনো সুযোগ নেই বলেও দাবি করেন তিনি।",
-     "তিনি আরও মন্তব্য করেন যে কয়েকটি ব্যাংকের বিদ্যমান সমস্যা সংশ্লিষ্ট ব্যাংকগুলোর নিজস্ব বিষয়।",
-     "বিশ্বের বিভিন্ন দেশের আর্থিক খাতের পরিস্থিতি তুলে ধরে তিনি কানাডাসহ বিভিন্ন দেশে আর্থিক খাতে নানা সংকট ও সতর্কতার চিত্র দেখতে পাওয়ার কথা জানান।",
-     "বাংলাদেশে এখন পর্যন্ত তেমন পরিস্থিতি তৈরি হয়নি উল্লেখ করে তিনি বলেন যে আগাম সতর্কতা ও প্রয়োজনীয় পদক্ষেপের কারণে পরিস্থিতি নিয়ন্ত্রণে রয়েছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#বাংলাদেশব্রিফ২৪",
-     "#সংবাদ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-26T01:35:10Z",
-   "review_msg": 2682,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামটি ৭ থেকে ১১ শব্দের নিয়ম মেনে তৈরি হয়নি (খসড়া শিরোনামটি ১২ শব্দের এবং শেষ পদ হিসেবে সংবাদের স্বাভাবিক শেষ-পদ ব্যবহার করা হয়নি)।; খসড়ার প্রথম অনুচ্ছেদটি ১৯ থেকে ২৫ শব্দের ইন্ট্রো বা ৫W১H কাঠামোর নিয়ম মানেনি এবং খসড়ার গঠন উল্টো পিরামিড শৈলীতে সাত থেকে এগারো অনুচ্ছেদে বিন্যস্ত নয়।",
-   "reminded": true
-  },
-  "349c505845": {
-   "id": "349c505845",
-   "event": "বিমানবন্দরে নিরাপত্তা জোরদার, ভারতের ফ্লাইটে বাড়তি নজরদারি",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বিমানবন্দরে-নিরাপত্তা-জোরদার-ভারতের-ফ্লাইটে-বাড়তি-নজরদারি",
-     "title": "বিমানবন্দরে নিরাপত্তা জোরদার, ভারতের ফ্লাইটে বাড়তি নজরদারি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/ecc2e049-81b3-469e-929b-7b428072937f-7RoCRD.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:35:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "22f2f2b02e",
-   "event_link": "related"
-  },
   "530c11fcac": {
    "id": "530c11fcac",
    "event": "সেলফি মিলেনিয়ালদের আগেও ছিল, কে তুলেছিল প্রথমটা",
@@ -21583,7 +21160,7 @@
    "event_ref": "f4e18ae113",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-27T12:21:06Z",
+   "wave_at": "2026-12-27T12:31:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22361,12 +21938,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T02:21:44Z",
-   "story": "e0b41fcde1",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-27T02:22:01Z",
    "story": "b6712e43cb",
@@ -23860,67 +23431,73 @@
    "story": "3f318ec0e1",
    "what": "বাদ",
    "why": "স্কোর কম (3): ২০২৬: যাদের হারিয়েছে শোবিজ"
+  },
+  {
+   "t": "2026-12-27T12:31:17Z",
+   "story": "886fb3ee75",
+   "what": "মেইন পেজের পালা",
+   "why": "পদ্মা সেতু হয়ে ৩১ ডিসেম্বর পর্যন্ত ট্রেন চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T12:24:38Z",
+   "t": "2026-12-27T12:34:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:24:55Z",
+   "t": "2026-12-27T12:34:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:25:11Z",
+   "t": "2026-12-27T12:34:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:25:27Z",
+   "t": "2026-12-27T12:35:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:25:43Z",
+   "t": "2026-12-27T12:35:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:25:59Z",
+   "t": "2026-12-27T12:35:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:26:16Z",
+   "t": "2026-12-27T12:35:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:26:32Z",
+   "t": "2026-12-27T12:36:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:26:48Z",
+   "t": "2026-12-27T12:36:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:27:04Z",
+   "t": "2026-12-27T12:36:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:27:26Z",
+   "t": "2026-12-27T12:36:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:27:42Z",
+   "t": "2026-12-27T12:37:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:27:58Z",
+   "t": "2026-12-27T12:37:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:28:14Z",
+   "t": "2026-12-27T12:37:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T12:28:49Z",
+   "t": "2026-12-27T12:38:04Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24313,7 +23890,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T12:31:07Z",
+ "main_next_at": "2026-12-27T12:41:18Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
