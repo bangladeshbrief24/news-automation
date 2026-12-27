@@ -3296,7 +3296,11 @@
   "https://bangla.thedailystar.net/news/bangladesh/news-3993956": "2026-12-27T19:29:50Z",
   "https://timestodaybd.com/details/কাঁচপুর-সেতুতে-আগুন": "2026-12-27T19:29:58Z",
   "https://timestodaybd.com/details/ভূমিকম্পে-কাঁপল-ভারত": "2026-12-27T19:29:58Z",
-  "https://timestodaybd.com/details/পুলিশ-মাঠে-না-থাকলে-যুবদল-মাঠে-থাকবে-যুবদল-সভাপতি": "2026-12-27T19:29:58Z"
+  "https://timestodaybd.com/details/পুলিশ-মাঠে-না-থাকলে-যুবদল-মাঠে-থাকবে-যুবদল-সভাপতি": "2026-12-27T19:29:58Z",
+  "https://khulnagazette.com/khulnanchal/jashore/510341/": "2026-12-27T19:59:59Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3993961": "2026-12-27T20:00:05Z",
+  "https://timestodaybd.com/details/আলীগের-নাশকতার-আশঙ্কা-নাটোরে-ট্রেনে-বিএনপির-তল্লাশি": "2026-12-27T20:00:14Z",
+  "https://timestodaybd.com/details/সোমবার-সর্বদলীয়-বৈঠক-ডেকেছেন-প্রধানমন্ত্রী-তারেক-রহমান": "2026-12-27T20:00:14Z"
  },
  "candidates": {
   "d9fe8e8692": {
@@ -16425,7 +16429,7 @@
     }
    ],
    "created": "2026-12-27T03:56:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16451,7 +16455,7 @@
     }
    ],
    "created": "2026-12-27T03:56:55Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16511,7 +16515,7 @@
     }
    ],
    "created": "2026-12-27T03:56:55Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -17937,7 +17941,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/district/35cfx5b4jq",
      "title": "খুলনায় হাতবোমা বিস্ফোরণ, নড়াইলে বালু ও গাছ ফেলে ঢাকা–বেনাপোল মহাসড়ক অবরোধ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/p7id5mru/norail-1.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-27%2Fp7id5mru%2Fnorail-1.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -18716,7 +18720,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T19:48:52Z",
+   "wave_at": "2026-12-27T19:58:55Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20906,6 +20910,43 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "8b6e5f4fc0": {
+   "id": "8b6e5f4fc0",
+   "event": "প্রধানমন্ত্রী তারেক রহমানের সোমবার সর্বদলীয় বৈঠক আহ্বান",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3993961",
+     "title": "সোমবার সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক রহমান",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/সোমবার-সর্বদলীয়-বৈঠক-ডেকেছেন-প্রধানমন্ত্রী-তারেক-রহমান",
+     "title": "সোমবার সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক রহমান",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/667c0b4c-ee31-4d49-af3d-f21cb97f9696-MYyrwz.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T20:02:21Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2,
+   "event_ref": "dc0be0e115",
+   "event_link": "related",
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
   }
  },
  "pages": {
@@ -21024,8 +21065,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-27",
-   "req": 38,
-   "tok": 174357,
+   "req": 39,
+   "tok": 179062,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21067,8 +21108,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-27",
-   "req": 11,
-   "tok": 127719,
+   "req": 12,
+   "tok": 138267,
    "cool_until": "2026-12-27T14:38:09Z"
   },
   "gemini-vision": {
@@ -21079,12 +21120,12 @@
   },
   "cohere-command": {
    "day": "2026-12-27",
-   "req": 8,
-   "tok": 93944,
+   "req": 9,
+   "tok": 102699,
    "cool_until": null
   }
  },
- "last_scan": "2026-12-27T19:29:45Z",
+ "last_scan": "2026-12-27T19:59:58Z",
  "last_global_post": "2026-12-27T02:11:00Z",
  "pending_msgs": {
   "151": {
@@ -21178,24 +21219,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T07:46:10Z",
-   "story": "4be2c97d34",
-   "what": "মেইন পেজের পালা",
-   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-27T07:56:12Z",
-   "story": "4be2c97d34",
-   "what": "মেইন পেজের পালা",
-   "why": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-27T07:56:47Z",
-   "story": "6bdc514161",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা cf433e6dfb, মিল 0.71): আওয়ামী লীগ লাঠি-সোঁটা দিয়ে সড়ক অবরোধ"
-  },
   {
    "t": "2026-12-27T07:56:47Z",
    "story": "cb44bfbfeb",
@@ -22677,67 +22700,85 @@
    "story": "37e013580c",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T19:58:55Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T20:02:21Z",
+   "story": "8b6e5f4fc0",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা dc0be0e115, মিল 0.54): প্রধানমন্ত্রী তারেক রহমানের সোমবার সর্বদলীয় বৈঠক আহ্বান"
+  },
+  {
+   "t": "2026-12-27T20:02:21Z",
+   "story": "8b6e5f4fc0",
+   "what": "needs_review",
+   "why": "প্রধানমন্ত্রী তারেক রহমানের সোমবার সর্বদলীয় বৈঠক আহ্বান | সূত্র 2 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T19:50:30Z",
+   "t": "2026-12-27T19:58:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:50:47Z",
+   "t": "2026-12-27T19:58:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:51:03Z",
+   "t": "2026-12-27T19:58:55Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-27T19:59:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:51:19Z",
+   "t": "2026-12-27T19:59:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:51:35Z",
+   "t": "2026-12-27T19:59:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:51:52Z",
+   "t": "2026-12-27T19:59:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:52:08Z",
+   "t": "2026-12-27T20:02:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:52:24Z",
+   "t": "2026-12-27T20:02:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:52:40Z",
+   "t": "2026-12-27T20:03:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:52:56Z",
+   "t": "2026-12-27T20:03:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:53:13Z",
+   "t": "2026-12-27T20:03:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:53:30Z",
+   "t": "2026-12-27T20:03:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:53:46Z",
+   "t": "2026-12-27T20:04:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T19:54:02Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-27T19:54:18Z",
+   "t": "2026-12-27T20:04:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -22764,7 +22805,7 @@
   },
   "npbnews": {
    "homepage": true,
-   "retry_at": "2026-12-27T19:52:23Z"
+   "retry_at": "2026-12-28T20:00:31Z"
   },
   "rumorscanner": {
    "homepage": true,
@@ -23130,7 +23171,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T19:58:52Z",
+ "main_next_at": "2026-12-27T20:08:55Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
@@ -23140,130 +23181,6 @@
   "expired": 1
  },
  "events": {
-  "239ee6c593": {
-   "tokens": [
-    "আটক",
-    "নব",
-    "সড়ক",
-    "হন"
-   ],
-   "headline": "সড়কে গাছ ফেলে যানবাহন আটকে ডাকাতির চেষ্টা",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-24T19:57:29Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/80afc77t6s"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "643b3284d4": {
-   "tokens": [
-    "আওয়",
-    "জধ",
-    "টদ",
-    "যক",
-    "রম"
-   ],
-   "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সংশ্লিষ্টদের গ্রেপ্তার",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-24T19:57:29Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/tbpevqo0zb",
-    "https://www.prothomalo.com/bangladesh/crime/6iyas3bb8o"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ed51956ad3": {
-   "tokens": [
-    "ইন",
-    "এখন",
-    "শক"
-   ],
-   "headline": "নিষিদ্ধ বালাইনাশক এখনো বাজারে",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "created": "2026-12-24T19:57:29Z",
-   "urls": [
-    "https://www.prothomalo.com/education/jnm28joo69",
-    "https://bangla.thedailystar.net/news/bangladesh/agriculture/news-3993131"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "5f1e74eae4": {
-   "tokens": [
-    "ইউন",
-    "উথইস",
-    "এআই",
-    "গব",
-    "শন",
-    "ষণ"
-   ],
-   "headline": "সাউথইস্ট ইউনিভার্সিটিতে এআই গবেষণা ও সুযোগ নিয়ে বিশেষ সেশন",
-   "region": "ঢাকা বিভাগ",
-   "category": "শিক্ষা",
-   "created": "2026-12-24T19:57:29Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/politics/news-3993091"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "e9dd115a4b": {
-   "tokens": [
-    "নত",
-    "পড়"
-   ],
-   "headline": "নতুন কাপড়ের সাধ্য নেই",
-   "region": "ঢাকা বিভাগ",
-   "category": "অর্থনীতি",
-   "created": "2026-12-24T19:57:29Z",
-   "urls": [
-    "https://www.dhakapost.com/country/507840",
-    "https://www.prothomalo.com/bangladesh/district/6s37jsh9b8"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9f13544b11": {
-   "tokens": [
-    "উপজ",
-    "নড়",
-    "পত",
-    "রম",
-    "সভ",
-    "সহ"
-   ],
-   "headline": "নড়িয়া উপজেলা আ. লীগের সহ-সভাপতি ও সাবেক চেয়ারম্যান গ্রেপ্তার",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-24T19:57:29Z",
-   "urls": [
-    "https://www.dhakapost.com/national/507839"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "3bd38b134e": {
-   "tokens": [
-    "ইলফলক",
-    "নত",
-    "পথ",
-    "মহ"
-   ],
-   "headline": "মহাকাশে নতুন মাইলফলকের পথে চীন",
-   "region": "আন্তর্জাতিক",
-   "category": "প্রযুক্তি",
-   "created": "2026-12-24T19:57:29Z",
-   "urls": [
-    "https://timestodaybd.com/details/মহাকাশে-নতুন-মাইলফলকের-পথে-চীন-চাঁদে-দুটিসহ-থাকছে-যেসব-অভিযান"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "ecc67d01b6": {
    "tokens": [],
    "headline": "খাল পরিষ্কারের বিল",
@@ -28381,7 +28298,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-26T14:50:48Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/crime/x49sfeo9g8"
+    "https://www.prothomalo.com/bangladesh/crime/x49sfeo9g8",
+    "https://timestodaybd.com/details/আলীগের-নাশকতার-আশঙ্কা-নাটোরে-ট্রেনে-বিএনপির-তল্লাশি"
    ],
    "updates": [],
    "status": "seen"
@@ -31383,7 +31301,8 @@
     "https://www.prothomalo.com/bangladesh/district/amq51560hn",
     "https://www.dhakapost.com/national/508534",
     "https://timestodaybd.com/details/যশোরে-আইনশৃঙ্খলা-নিয়ন্ত্রণে-সেনাবাহিনী-মোতায়েনের-সিদ্ধান্ত",
-    "https://www.prothomalo.com/bangladesh/258yf84mlj"
+    "https://www.prothomalo.com/bangladesh/258yf84mlj",
+    "https://khulnagazette.com/khulnanchal/jashore/510341/"
    ],
    "updates": [],
    "status": "seen"
@@ -31651,6 +31570,28 @@
    "created": "2026-12-27T19:30:04Z",
    "urls": [
     "https://timestodaybd.com/details/পুলিশ-মাঠে-না-থাকলে-যুবদল-মাঠে-থাকবে-যুবদল-সভাপতি"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "8b6e5f4fc0": {
+   "tokens": [
+    "আহ",
+    "ঠক",
+    "নমন",
+    "বদল",
+    "মব",
+    "রধ",
+    "রহম",
+    "সর"
+   ],
+   "headline": "প্রধানমন্ত্রী তারেক রহমানের সোমবার সর্বদলীয় বৈঠক আহ্বান",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-27T20:02:21Z",
+   "urls": [
+    "https://bangla.thedailystar.net/news/bangladesh/news-3993961",
+    "https://timestodaybd.com/details/সোমবার-সর্বদলীয়-বৈঠক-ডেকেছেন-প্রধানমন্ত্রী-তারেক-রহমান"
    ],
    "updates": [],
    "status": "seen"
