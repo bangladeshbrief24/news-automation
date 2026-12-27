@@ -19946,7 +19946,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T16:36:03Z",
+   "wave_at": "2026-12-27T16:46:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21448,12 +21448,6 @@
  "decisions": [
   {
    "t": "2026-12-27T04:26:11Z",
-   "story": "3dc8fbdd72",
-   "what": "queued",
-   "why": "হঠাৎ কেন ফেসবুকে ইন্নালিল্লাহি ওয়া ইন্না ইলাইহি রাজিউন লিখলেন সারজিস | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-27T04:26:11Z",
    "story": "1e7d61c319",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা adf90627a0, মিল 0.42): পেট্রাপোল সীমান্তে কড়াকড়ি, ভারী ব্যারিকেড দিল বিএসএফ"
@@ -22945,67 +22939,73 @@
    "story": "37e013580c",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T16:46:13Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T16:38:48Z",
+   "t": "2026-12-27T16:48:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:39:05Z",
+   "t": "2026-12-27T16:48:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:39:21Z",
+   "t": "2026-12-27T16:48:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:39:37Z",
+   "t": "2026-12-27T16:48:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:39:54Z",
+   "t": "2026-12-27T16:49:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:40:10Z",
+   "t": "2026-12-27T16:49:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:40:26Z",
+   "t": "2026-12-27T16:49:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:40:43Z",
+   "t": "2026-12-27T16:50:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:40:59Z",
+   "t": "2026-12-27T16:50:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:41:15Z",
+   "t": "2026-12-27T16:50:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:41:33Z",
+   "t": "2026-12-27T16:50:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:41:49Z",
+   "t": "2026-12-27T16:51:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:42:05Z",
+   "t": "2026-12-27T16:51:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:42:22Z",
+   "t": "2026-12-27T16:51:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:42:38Z",
+   "t": "2026-12-27T16:51:57Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23398,7 +23398,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T16:46:04Z",
+ "main_next_at": "2026-12-27T16:56:14Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
