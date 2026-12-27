@@ -3226,7 +3226,25 @@
   "https://bangla.thedailystar.net/news/bangladesh/news-3993881": "2026-12-27T15:59:21Z",
   "https://timestodaybd.com/details/‘বাংলাদেশ-৫৫-পেরিয়ে’-কনটেন্ট-নির্বাচনে-জুরি-সভাপতি-হলেন-অমিতাভ-রেজা-চৌধুরী-বাড়ল-জমা-দেওয়ার-সময়সীমা": "2026-12-27T15:59:27Z",
   "https://timestodaybd.com/details/বাগেরহাটে-প্রবেশের-চেষ্টাকালে-স্থানীয়দের-ধাওয়া-গোপালগঞ্জের-দিকে-পালাল-আলীগ": "2026-12-27T15:59:27Z",
-  "https://timestodaybd.com/details/বাংলাদেশের-পাটপণ্যে-পাল্টা-শুল্ক-আরোপ-করল-ভারত": "2026-12-27T15:59:27Z"
+  "https://timestodaybd.com/details/বাংলাদেশের-পাটপণ্যে-পাল্টা-শুল্ক-আরোপ-করল-ভারত": "2026-12-27T15:59:27Z",
+  "https://khulnagazette.com/politics/510330/": "2026-12-27T16:29:18Z",
+  "https://www.prothomalo.com/bangladesh/capital/cxr9mp4mt7": "2026-12-27T16:29:19Z",
+  "https://www.prothomalo.com/bangladesh/gabsqr1wv6": "2026-12-27T16:29:19Z",
+  "https://www.prothomalo.com/bangladesh/crime/yshore-aa-liiger-guli-bomaa-ddibir-esaai-niht": "2026-12-27T16:29:19Z",
+  "https://www.prothomalo.com/bangladesh/capital/1malm6wk79": "2026-12-27T16:29:19Z",
+  "https://www.prothomalo.com/video/bangladesh/13ivcx63t7": "2026-12-27T16:29:19Z",
+  "https://www.bondhushava.com/monobondu/d3i1unwswk": "2026-12-27T16:29:19Z",
+  "https://www.prothomalo.com/bangladesh/district/3pxoce36pf": "2026-12-27T16:29:19Z",
+  "https://www.prothomalo.com/video/international/eabpgyirnm": "2026-12-27T16:29:19Z",
+  "https://bangla.thedailystar.net/sports/cricket/news-3993906": "2026-12-27T16:29:22Z",
+  "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993901": "2026-12-27T16:29:22Z",
+  "https://bangla.thedailystar.net/news/bangladesh/accident-fire/news-3993896": "2026-12-27T16:29:22Z",
+  "https://www.dhakapost.com/national/508513": "2026-12-27T16:29:25Z",
+  "https://timestodaybd.com/details/এবার-সরকারকে-২৪-ঘণ্টার-আল্টিমেটাম-হেফাজতের": "2026-12-27T16:29:25Z",
+  "https://timestodaybd.com/details/ঢাকায়-যাব-কোথায়-উঠবো-শেখ-হাসিনার-চাঞ্চল্যকর-ফোনালাপ-ভাইরাল": "2026-12-27T16:29:25Z",
+  "https://timestodaybd.com/details/যশোরে-শতাধিক-বোমা-বিস্ফোরণ": "2026-12-27T16:29:25Z",
+  "https://timestodaybd.com/details/আদালত-বিচারকদের-নিরাপত্তা-চেয়ে-স্বরাষ্ট্র-মন্ত্রণালয়ে-প্রধান-বিচারপতির-চিঠি": "2026-12-27T16:29:25Z",
+  "https://timestodaybd.com/details/আবারও-পেছাল-শেখ-হাসিনার-দেশে-ফেরার-সময়": "2026-12-27T16:29:25Z"
  },
  "candidates": {
   "dc57db5ae4": {
@@ -16609,7 +16627,7 @@
     }
    ],
    "created": "2026-12-27T00:25:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20082,7 +20100,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-27T16:15:51Z",
+   "wave_at": "2026-12-27T16:26:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21274,6 +21292,42 @@
    "n_sources": 1,
    "event_ref": "0eccf0eafe",
    "event_link": "related"
+  },
+  "aa493bf2d0": {
+   "id": "aa493bf2d0",
+   "event": "যশোরে ডিবি কর্মকর্তা নিহত",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/politics/510330/",
+     "title": "যশোরে ডিবি কর্মকর্তা নিহত, সন্ত্রাস-নৈরাজ্য দমনের আহ্বান গোলাম পরওয়ারের",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/yshore-aa-liiger-guli-bomaa-ddibir-esaai-niht",
+     "title": "যশোরে আ. লীগের গুলি–বোমা, ডিবির এসআই নিহত",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/60suvqm7/SI_Th.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-27T16:29:30Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2,
+   "event_ref": "37e013580c",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21392,8 +21446,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-27",
-   "req": 31,
-   "tok": 145737,
+   "req": 32,
+   "tok": 149433,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21452,7 +21506,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-27T15:59:16Z",
+ "last_scan": "2026-12-27T16:29:17Z",
  "last_global_post": "2026-12-27T02:11:00Z",
  "pending_msgs": {
   "151": {
@@ -21546,24 +21600,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T04:26:11Z",
-   "story": "c8f18b385f",
-   "what": "queued",
-   "why": "সমালোচনার জবাব ম্যাচসেরা হয়ে দিলেন হামজা | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-27T04:26:11Z",
-   "story": "de4d1ca069",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 785e06ba52, মিল 0.50): আজ টিভিতে যা যা দেখবেন (২৭ ডিসেম্বর, ২০২৬)"
-  },
-  {
-   "t": "2026-12-27T04:26:11Z",
-   "story": "de4d1ca069",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): আজ টিভিতে যা যা দেখবেন (২৭ ডিসেম্বর, ২০২৬)"
-  },
   {
    "t": "2026-12-27T04:26:11Z",
    "story": "2ae6150858",
@@ -23045,67 +23081,85 @@
    "story": "37e013580c",
    "what": "মেইন পেজের পালা",
    "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T16:26:01Z",
+   "story": "37e013580c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-27T16:29:30Z",
+   "story": "aa493bf2d0",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 37e013580c, মিল 0.42): যশোরে ডিবি কর্মকর্তা নিহত"
+  },
+  {
+   "t": "2026-12-27T16:29:30Z",
+   "story": "aa493bf2d0",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T16:18:37Z",
+   "t": "2026-12-27T16:28:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:18:54Z",
+   "t": "2026-12-27T16:28:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:19:10Z",
+   "t": "2026-12-27T16:29:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:19:26Z",
+   "t": "2026-12-27T16:29:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:19:43Z",
+   "t": "2026-12-27T16:29:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:19:59Z",
+   "t": "2026-12-27T16:30:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:20:15Z",
+   "t": "2026-12-27T16:30:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:20:33Z",
+   "t": "2026-12-27T16:30:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:20:49Z",
+   "t": "2026-12-27T16:30:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:21:05Z",
+   "t": "2026-12-27T16:31:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:21:21Z",
+   "t": "2026-12-27T16:31:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:21:38Z",
+   "t": "2026-12-27T16:31:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:21:54Z",
+   "t": "2026-12-27T16:31:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:22:10Z",
+   "t": "2026-12-27T16:32:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T16:22:27Z",
+   "t": "2026-12-27T16:32:29Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23498,7 +23552,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T16:25:53Z",
+ "main_next_at": "2026-12-27T16:36:01Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
@@ -28045,7 +28099,8 @@
     "https://www.prothomalo.com/bangladesh/district/9a5bgy0neq",
     "https://timestodaybd.com/details/পাবনায়-বিএনপি-নেতাকে-গুলি-করে-হত্যা",
     "https://khulnagazette.com/bangladesh/510316/",
-    "https://www.prothomalo.com/bangladesh/district/x5ov02mvwh"
+    "https://www.prothomalo.com/bangladesh/district/x5ov02mvwh",
+    "https://www.prothomalo.com/bangladesh/district/3pxoce36pf"
    ],
    "updates": [],
    "status": "seen"
@@ -29452,7 +29507,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-26T13:50:30Z",
    "urls": [
-    "https://timestodaybd.com/details/চার-দাবিতে-সরকারকে-২৪-ঘণ্টা-সময়-দিল-হেফাজত"
+    "https://timestodaybd.com/details/চার-দাবিতে-সরকারকে-২৪-ঘণ্টা-সময়-দিল-হেফাজত",
+    "https://timestodaybd.com/details/এবার-সরকারকে-২৪-ঘণ্টার-আল্টিমেটাম-হেফাজতের"
    ],
    "updates": [],
    "status": "seen"
@@ -31936,7 +31992,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-27T14:59:11Z",
    "urls": [
-    "https://www.dhakapost.com/country/508491"
+    "https://www.dhakapost.com/country/508491",
+    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993901"
    ],
    "updates": [],
    "status": "seen"
@@ -31957,7 +32014,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-27T14:59:11Z",
    "urls": [
-    "https://www.dhakapost.com/law-courts/508495"
+    "https://www.dhakapost.com/law-courts/508495",
+    "https://timestodaybd.com/details/আদালত-বিচারকদের-নিরাপত্তা-চেয়ে-স্বরাষ্ট্র-মন্ত্রণালয়ে-প্রধান-বিচারপতির-চিঠি"
    ],
    "updates": [],
    "status": "seen"
@@ -32110,7 +32168,8 @@
    "category": "খেলাধুলা",
    "created": "2026-12-27T15:59:32Z",
    "urls": [
-    "https://www.prothomalo.com/sports/cricket/b5d76cde47"
+    "https://www.prothomalo.com/sports/cricket/b5d76cde47",
+    "https://bangla.thedailystar.net/sports/cricket/news-3993906"
    ],
    "updates": [],
    "status": "seen"
