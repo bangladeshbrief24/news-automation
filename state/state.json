@@ -6505,32 +6505,6 @@
   }
  },
  "stories": {
-  "80453f47bd": {
-   "id": "80453f47bd",
-   "event": "আবাসিক হোটেলে যুবদল নেতার লাশ উদ্ধার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "অপরাধ-আদালত সম্পর্কিত সংবাদ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/nh98ts1qqc",
-     "title": "আবাসিক হোটেলের কক্ষে মিলল যুবদল নেতার রক্তাক্ত লাশ, পেটে গভীর ক্ষতচিহ্ন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/ckc9ybo5/Ziauddin.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-25T12:05:09Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "b9d0bede01": {
    "id": "b9d0bede01",
    "event": "মসজিদে হামলা ও চুরির ঘটনা",
@@ -21592,7 +21566,7 @@
    "event_ref": "f4e18ae113",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-27T11:50:54Z",
+   "wave_at": "2026-12-27T12:00:59Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22072,12 +22046,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T02:01:11Z",
-   "story": "cac0232634",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি রাজনৈতিক সংঘর্ষ/অভিযোগ ও বিজিবি/সেনা/জাতীয় নিরাপত্তা সংক্রান্ত দাবির আওতাভুক্ত হওয়ায় স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true)।; খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়ম মানলেও, সংবাদের মূল বিষয়বস্তু নীতিমালার ৮ নম্বর অনুচ্ছেদ অনুযায়ী স্বয়ংক্রিয়ভাবে নিষিদ্ধ তালিকার অন্তর্ভুক্ত।"
-  },
   {
    "t": "2026-12-27T02:01:12Z",
    "story": "cac0232634",
@@ -23571,67 +23539,73 @@
    "story": "2ab2eac761",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-27T12:00:59Z",
+   "story": "886fb3ee75",
+   "what": "মেইন পেজের পালা",
+   "why": "পদ্মা সেতু হয়ে ৩১ ডিসেম্বর পর্যন্ত ট্রেন চলাচল বন্ধ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-27T11:54:27Z",
+   "t": "2026-12-27T12:04:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:54:43Z",
+   "t": "2026-12-27T12:05:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:55:00Z",
+   "t": "2026-12-27T12:05:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:55:16Z",
+   "t": "2026-12-27T12:05:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:55:32Z",
+   "t": "2026-12-27T12:05:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:55:48Z",
+   "t": "2026-12-27T12:06:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:56:05Z",
+   "t": "2026-12-27T12:06:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:56:21Z",
+   "t": "2026-12-27T12:06:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:56:37Z",
+   "t": "2026-12-27T12:06:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:56:53Z",
+   "t": "2026-12-27T12:07:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:57:09Z",
+   "t": "2026-12-27T12:07:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:57:26Z",
+   "t": "2026-12-27T12:07:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:57:42Z",
+   "t": "2026-12-27T12:08:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:57:58Z",
+   "t": "2026-12-27T12:08:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-27T11:58:14Z",
+   "t": "2026-12-27T12:08:34Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24024,7 +23998,7 @@
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
   ]
  },
- "main_next_at": "2026-12-27T12:00:55Z",
+ "main_next_at": "2026-12-27T12:11:00Z",
  "main_last_at": "2026-12-27T02:02:54Z",
  "regional": [],
  "regional_next_at": "2026-12-27T02:20:00Z",
