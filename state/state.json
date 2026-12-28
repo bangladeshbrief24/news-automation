@@ -18150,7 +18150,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T21:35:28Z",
+   "wave_at": "2026-12-28T21:45:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22068,7 +22068,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-28T21:10:17Z",
+ "last_scan": "2026-12-28T21:40:31Z",
  "last_global_post": "2026-12-28T01:56:39Z",
  "pending_msgs": {
   "151": {
@@ -22162,12 +22162,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T07:06:18Z",
-   "story": "707a3b56fd",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6a0958aa6d, মিল 0.48): হেফাজত আমিরের বার্তা/শেখ হাসিনার দেশে ফেরার ঘোষণা"
-  },
   {
    "t": "2026-12-28T07:06:18Z",
    "story": "707a3b56fd",
@@ -23661,67 +23655,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T21:45:28Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T21:35:43Z",
+   "t": "2026-12-28T21:46:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:35:59Z",
+   "t": "2026-12-28T21:46:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:36:15Z",
+   "t": "2026-12-28T21:46:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:36:30Z",
+   "t": "2026-12-28T21:46:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:36:46Z",
+   "t": "2026-12-28T21:47:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:37:04Z",
+   "t": "2026-12-28T21:47:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:37:21Z",
+   "t": "2026-12-28T21:47:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:37:37Z",
+   "t": "2026-12-28T21:47:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:37:52Z",
+   "t": "2026-12-28T21:48:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:38:08Z",
+   "t": "2026-12-28T21:48:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:38:24Z",
+   "t": "2026-12-28T21:48:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:38:39Z",
+   "t": "2026-12-28T21:48:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:38:55Z",
+   "t": "2026-12-28T21:49:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:39:11Z",
+   "t": "2026-12-28T21:49:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:39:26Z",
+   "t": "2026-12-28T21:49:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24121,7 +24121,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T21:45:28Z",
+ "main_next_at": "2026-12-28T21:55:28Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
