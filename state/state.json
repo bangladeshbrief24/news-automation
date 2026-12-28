@@ -3932,7 +3932,11 @@
   "https://www.prothomalo.com/bangladesh/district/ejyiqsbyuy": "2026-12-28T18:39:28Z",
   "https://www.prothomalo.com/video/entertainment/dhna57u2ep": "2026-12-28T18:39:28Z",
   "https://bangla.thedailystar.net/news/bangladesh/news-3994251": "2026-12-28T18:39:31Z",
-  "https://timestodaybd.com/details/মাশরাফি-ও-তার-বাবার-১০-দিনের-রিমান্ড-চাইবে-ডিবি": "2026-12-28T18:41:33Z"
+  "https://timestodaybd.com/details/মাশরাফি-ও-তার-বাবার-১০-দিনের-রিমান্ড-চাইবে-ডিবি": "2026-12-28T18:41:33Z",
+  "https://www.prothomalo.com/sports/cricket/s2egknv9sq": "2026-12-28T19:09:42Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3994256": "2026-12-28T19:09:45Z",
+  "https://www.dhakapost.com/national/508774": "2026-12-28T19:09:50Z",
+  "https://timestodaybd.com/details/নাশকতার-উদ্দেশ্যে-গোপালগঞ্জে-গিয়েছিলেন-মাশরাফি-দাবি-ডিবির": "2026-12-28T19:09:51Z"
  },
  "candidates": {
   "5bbdcf4ff6": {
@@ -18765,7 +18769,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T19:03:30Z",
+   "wave_at": "2026-12-28T19:13:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22016,6 +22020,88 @@
    "n_sources": 1,
    "event_ref": "92d2c4cfa9",
    "event_link": "update"
+  },
+  "1bb1bd49e5": {
+   "id": "1bb1bd49e5",
+   "event": "শামীমের ৬০ রানের পর আকবরের ৯৫, তবু ডি থ্রিতে আলো ছড়াতে পারছেন না তারকারা",
+   "region": "জাতীয়",
+   "category": "খেলাধুলা",
+   "business": false,
+   "score": 5,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/sports/cricket/s2egknv9sq",
+     "title": "শামীমের ৬০ রানের পর আকবরের ৯৫, তবু ডি থ্রিতে আলো ছড়াতে পারছেন না তারকারা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/3xkcbuzk/AKBOR-BATTING-DURING-D3-Match-2.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T19:09:58Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "9e0ab2bc0a": {
+   "id": "9e0ab2bc0a",
+   "event": "ধানমন্ডি ৩২ নম্বর: শতাধিক যুবককে লাঠিপেটা করে সরাল পুলিশ",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994256",
+     "title": "ধানমন্ডি ৩২ নম্বর: শতাধিক যুবককে লাঠিপেটা করে সরাল পুলিশ",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T19:09:58Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "0a1abeac8b",
+   "event_link": "related"
+  },
+  "ff5a286ce8": {
+   "id": "ff5a286ce8",
+   "event": "মাশরাফি গোপালগঞ্জে সন্ত্রাসী কর্মকাণ্ডে গিয়েছিলেন, দাবি ডিবির সন্ত্রাসী কর্মকাণ্ডে অংশ নিতে গোপালগঞ্জে গিয়েছিলেন সাবেক সংসদ সদস্য ও বাংলাদেশ জাতীয় ক্রিকেট দলের সাবেক অধিনায়ক মাশরাফি বিন মর্তুজা",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/508774",
+     "title": "মাশরাফি গোপালগঞ্জে সন্ত্রাসী কর্মকাণ্ডে গিয়েছিলেন, দাবি ডিবির সন্ত্রাসী কর্মকাণ্ডে অংশ নিতে গোপালগঞ্জে গিয়েছিলেন সাবেক সংসদ সদস্য ও বাংলাদেশ জাতীয় ক্রিকেট দলের সাবেক অধিনায়ক মাশরাফি বিন মর্তুজা...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T19:09:58Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "40b2ae612a",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -22134,8 +22220,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-28",
-   "req": 30,
-   "tok": 141075,
+   "req": 31,
+   "tok": 145192,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22193,7 +22279,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-28T18:39:26Z",
+ "last_scan": "2026-12-28T19:09:40Z",
  "last_global_post": "2026-12-28T01:56:39Z",
  "pending_msgs": {
   "151": {
@@ -22287,42 +22373,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T05:36:24Z",
-   "story": "b64c4d583f",
-   "what": "queued",
-   "why": "পুলিশের ওপর হামলা বরদাশত করা হবে না | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-28T05:36:24Z",
-   "story": "e8a3f9d4ac",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 8b6e5f4fc0, মিল 0.39): সর্বদলীয় বৈঠক ও রাজনৈতিক উন্নয়ন"
-  },
-  {
-   "t": "2026-12-28T05:36:24Z",
-   "story": "e8a3f9d4ac",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-28T05:36:24Z",
-   "story": "3dc305e0c3",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা e20bba4908, মিল 0.79): রাজধানী থেকে কার্যক্রম নিষিদ্ধ সংগঠনের গ্রেপ্তার"
-  },
-  {
-   "t": "2026-12-28T05:36:24Z",
-   "story": "3dc305e0c3",
-   "what": "queued",
-   "why": "রাজধানী থেকে কার্যক্রম নিষিদ্ধ সংগঠনের গ্রেপ্তার | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-28T05:42:13Z",
-   "story": "4aac554798",
-   "what": "মেইন পেজের পালা",
-   "why": "বেনাপোল সীমান্তে আইনশৃঙ্খলা বাহিনীর মহড়া → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-28T05:52:29Z",
    "story": "4aac554798",
@@ -23786,67 +23836,103 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T19:09:58Z",
+   "story": "1bb1bd49e5",
+   "what": "queued",
+   "why": "শামীমের ৬০ রানের পর আকবরের ৯৫, তবু ডি থ্রিতে আলো ছড়াতে পারছেন না তারকারা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-28T19:09:58Z",
+   "story": "9e0ab2bc0a",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 0a1abeac8b, মিল 0.53): ধানমন্ডি ৩২ নম্বর: শতাধিক যুবককে লাঠিপেটা করে সরাল পুলিশ"
+  },
+  {
+   "t": "2026-12-28T19:09:58Z",
+   "story": "9e0ab2bc0a",
+   "what": "queued",
+   "why": "ধানমন্ডি ৩২ নম্বর: শতাধিক যুবককে লাঠিপেটা করে সরাল পুলিশ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-28T19:09:58Z",
+   "story": "ff5a286ce8",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 40b2ae612a, মিল 0.55): মাশরাফি গোপালগঞ্জে সন্ত্রাসী কর্মকাণ্ডে গিয়েছিলেন, দাবি ডিবির সন্ত্রাসী কর্মকাণ্ডে অংশ নিতে গোপালগঞ্জে গিয়েছিলেন সাবেক সংসদ সদস্য ও বাংলাদেশ জাতীয় ক্রিকেট দলের সাবেক অধিনায়ক মাশরাফি বিন মর্তুজা"
+  },
+  {
+   "t": "2026-12-28T19:09:58Z",
+   "story": "ff5a286ce8",
+   "what": "বাদ",
+   "why": "গুজব (ফ্যাক্ট-চেক)"
+  },
+  {
+   "t": "2026-12-28T19:13:43Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T19:04:18Z",
+   "t": "2026-12-28T19:14:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:04:34Z",
+   "t": "2026-12-28T19:14:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:04:50Z",
+   "t": "2026-12-28T19:14:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:05:06Z",
+   "t": "2026-12-28T19:15:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:05:22Z",
+   "t": "2026-12-28T19:15:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:05:38Z",
+   "t": "2026-12-28T19:15:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:05:54Z",
+   "t": "2026-12-28T19:16:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:06:10Z",
+   "t": "2026-12-28T19:16:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:06:26Z",
+   "t": "2026-12-28T19:16:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:06:42Z",
+   "t": "2026-12-28T19:16:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:06:58Z",
+   "t": "2026-12-28T19:17:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:07:14Z",
+   "t": "2026-12-28T19:17:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:07:30Z",
+   "t": "2026-12-28T19:17:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:07:46Z",
+   "t": "2026-12-28T19:17:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:08:02Z",
+   "t": "2026-12-28T19:18:12Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24246,7 +24332,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T19:13:30Z",
+ "main_next_at": "2026-12-28T19:23:44Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
@@ -32720,7 +32806,50 @@
    "category": "রাজনীতি",
    "created": "2026-12-28T18:41:39Z",
    "urls": [
-    "https://timestodaybd.com/details/মাশরাফি-ও-তার-বাবার-১০-দিনের-রিমান্ড-চাইবে-ডিবি"
+    "https://timestodaybd.com/details/মাশরাফি-ও-তার-বাবার-১০-দিনের-রিমান্ড-চাইবে-ডিবি",
+    "https://timestodaybd.com/details/নাশকতার-উদ্দেশ্যে-গোপালগঞ্জে-গিয়েছিলেন-মাশরাফি-দাবি-ডিবির"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "1bb1bd49e5": {
+   "tokens": [
+    "60",
+    "95",
+    "আকব",
+    "আল",
+    "ছড়",
+    "তব",
+    "রক",
+    "রছ"
+   ],
+   "headline": "শামীমের ৬০ রানের পর আকবরের ৯৫, তবু ডি থ্রিতে আলো ছড়াতে পারছেন না তারকারা",
+   "region": "জাতীয়",
+   "category": "খেলাধুলা",
+   "created": "2026-12-28T19:09:58Z",
+   "urls": [
+    "https://www.prothomalo.com/sports/cricket/s2egknv9sq"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "9e0ab2bc0a": {
+   "tokens": [
+    "32",
+    "কর",
+    "নম",
+    "নমন",
+    "বকক",
+    "বর",
+    "শত",
+    "সর"
+   ],
+   "headline": "ধানমন্ডি ৩২ নম্বর: শতাধিক যুবককে লাঠিপেটা করে সরাল পুলিশ",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-28T19:09:58Z",
+   "urls": [
+    "https://bangla.thedailystar.net/news/bangladesh/news-3994256"
    ],
    "updates": [],
    "status": "seen"
