@@ -16912,7 +16912,7 @@
     }
    ],
    "created": "2026-12-28T03:35:58Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16991,7 +16991,7 @@
     }
    ],
    "created": "2026-12-28T03:35:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17017,7 +17017,7 @@
     }
    ],
    "created": "2026-12-28T03:35:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17043,7 +17043,7 @@
     }
    ],
    "created": "2026-12-28T03:35:58Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18513,7 +18513,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T19:23:51Z",
+   "wave_at": "2026-12-28T19:34:02Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21994,8 +21994,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-28",
-   "req": 16,
-   "tok": 76504,
+   "req": 21,
+   "tok": 103949,
    "cool_until": "2026-12-28T19:34:44Z"
   },
   "cloudflare-llama70b": {
@@ -22117,12 +22117,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T06:02:31Z",
-   "story": "4aac554798",
-   "what": "মেইন পেজের পালা",
-   "why": "বেনাপোল সীমান্তে আইনশৃঙ্খলা বাহিনীর মহড়া → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-28T06:06:27Z",
    "story": "28a24d2a9c",
@@ -23616,68 +23610,74 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T19:34:02Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T19:24:40Z",
+   "t": "2026-12-28T19:32:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:24:56Z",
+   "t": "2026-12-28T19:32:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:25:12Z",
+   "t": "2026-12-28T19:32:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:25:28Z",
+   "t": "2026-12-28T19:33:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:25:44Z",
+   "t": "2026-12-28T19:33:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:26:00Z",
+   "t": "2026-12-28T19:33:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:26:15Z",
+   "t": "2026-12-28T19:34:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:26:31Z",
+   "t": "2026-12-28T19:34:02Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-28T19:34:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:26:47Z",
+   "t": "2026-12-28T19:34:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T19:27:04Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-28T19:35:15Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-28T19:27:20Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-28T19:35:57Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-28T19:27:35Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-28T19:36:38Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-28T19:27:51Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-28T19:37:52Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-28T19:28:07Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-28T19:28:23Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-28T19:38:51Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
  "source_feeds": {
@@ -24076,7 +24076,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T19:33:52Z",
+ "main_next_at": "2026-12-28T19:44:02Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
