@@ -16139,7 +16139,7 @@
     }
    ],
    "created": "2026-12-27T14:29:09Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16254,7 +16254,7 @@
     }
    ],
    "created": "2026-12-27T14:29:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16280,7 +16280,7 @@
     }
    ],
    "created": "2026-12-27T14:29:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16306,7 +16306,7 @@
     }
    ],
    "created": "2026-12-27T14:29:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16362,7 +16362,7 @@
     }
    ],
    "created": "2026-12-27T14:29:09Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16389,7 +16389,7 @@
     }
    ],
    "created": "2026-12-27T14:29:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16417,7 +16417,7 @@
     }
    ],
    "created": "2026-12-27T14:29:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21534,7 +21534,7 @@
    "event_ref": "d1825f8137",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T06:12:49Z",
+   "wave_at": "2026-12-28T06:22:53Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22237,12 +22237,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T01:21:12Z",
-   "story": "838d462ba5",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনাম ৭-১১ শব্দের সীমার মধ্যে নেই এবং এটি নিয়মমাফিক ছাপা-সাংবাদিকতার কাঠামোগত শিরোনামের সঙ্গে মেলে না।"
-  },
   {
    "t": "2026-12-28T01:21:13Z",
    "story": "838d462ba5",
@@ -23736,67 +23730,73 @@
    "story": "4aac554798",
    "what": "মেইন পেজের পালা",
    "why": "বেনাপোল সীমান্তে আইনশৃঙ্খলা বাহিনীর মহড়া → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T06:22:53Z",
+   "story": "4aac554798",
+   "what": "মেইন পেজের পালা",
+   "why": "বেনাপোল সীমান্তে আইনশৃঙ্খলা বাহিনীর মহড়া → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T06:16:01Z",
+   "t": "2026-12-28T06:26:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:16:17Z",
+   "t": "2026-12-28T06:26:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:16:33Z",
+   "t": "2026-12-28T06:27:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:16:48Z",
+   "t": "2026-12-28T06:27:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:17:04Z",
+   "t": "2026-12-28T06:27:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:17:20Z",
+   "t": "2026-12-28T06:27:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:17:35Z",
+   "t": "2026-12-28T06:28:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:17:51Z",
+   "t": "2026-12-28T06:28:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:18:07Z",
+   "t": "2026-12-28T06:28:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:18:22Z",
+   "t": "2026-12-28T06:28:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:18:38Z",
+   "t": "2026-12-28T06:29:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:18:55Z",
+   "t": "2026-12-28T06:29:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:19:11Z",
+   "t": "2026-12-28T06:29:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:19:27Z",
+   "t": "2026-12-28T06:30:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T06:19:42Z",
+   "t": "2026-12-28T06:30:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24196,7 +24196,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T06:22:51Z",
+ "main_next_at": "2026-12-28T06:32:55Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
