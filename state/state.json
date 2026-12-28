@@ -21670,7 +21670,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/national/508561",
      "title": "দফায় দফায় ককটেল বিস্ফোরণে উত্তপ্ত বেনাপোল, সীমান্তে কড়া নজরদারি যশোরের বেনাপোল স্থলবন্দর এলাকায় দফায় দফায় ককটেল বিস্ফোরণের ঘটনা ঘটেছে। এ ঘটনায় বন্দর আতঙ্ক ও উত্তেজনা ছড়িয়ে পড়েছে পুরো...",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/benapol-20261228084612.jpg?cid=508561",
      "kind": "news"
     }
    ],
@@ -21678,7 +21678,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-28T03:40:26Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "4fa6412fb8": {
    "id": "4fa6412fb8",
@@ -21976,12 +21982,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-27T21:29:26Z",
-   "story": "37e013580c",
-   "what": "মেইন পেজের পালা",
-   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-27T21:39:27Z",
    "story": "37e013580c",
@@ -23475,13 +23475,15 @@
    "story": "4fa6412fb8",
    "what": "বাদ",
    "why": "স্কোর কম (3): মসজিদের নীরবতা থেকে মরুভূমির রোমাঞ্চে ইয়ামাল"
+  },
+  {
+   "t": "2026-12-28T03:40:26Z",
+   "story": "8f38da89ca",
+   "what": "মেইন পেজের পালা",
+   "why": "চীনে এআই চিপ রপ্তানি নিয়ন্ত্রণ বিলে সই না করলেও আইন হতে দেবেন ট্রাম্প → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-27T23:58:45Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-27T23:59:01Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23536,6 +23538,10 @@
   },
   {
    "t": "2026-12-28T03:30:24Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-28T03:40:26Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23935,7 +23941,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T03:40:24Z",
+ "main_next_at": "2026-12-28T03:50:26Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
