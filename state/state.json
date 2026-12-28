@@ -15865,7 +15865,7 @@
     }
    ],
    "created": "2026-12-27T12:28:32Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19644,7 +19644,7 @@
     }
    ],
    "created": "2026-12-27T21:00:30Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21424,7 +21424,7 @@
    "event_ref": "fa5f56a0fa",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T04:41:23Z",
+   "wave_at": "2026-12-28T04:51:31Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21808,24 +21808,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T00:56:04Z",
-   "story": "b24178ef3f",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_28.html"
-  },
-  {
-   "t": "2026-12-28T00:56:54Z",
-   "story": "d45a204980",
-   "what": "মেইন পেজের পালা",
-   "why": "চলচ্চিত্র নির্মাতা মোরশেদুল ইসলামকে গ্রেপ্তারের নিন্দা জানাল বাংলাদেশ শর্ট ফিল্ম ফোরাম → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-28T00:57:58Z",
-   "story": "d45a204980",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনাম ও মূল বিষয় (গ্রেপ্তার) সূত্রে উল্লেখ নেই; সূত্রে মোরশেদুল ইসলামের নিঃশর্ত মুক্তি দাবি করা হয়েছে, গ্রেপ্তার হওয়ার কোনো তথ্য নেই।; খসড়ার বিষয়বস্তুতে গ্রেপ্তার হওয়ার উল্লেখ রয়েছে, যা সূত্রে নেই; ফলে তথ্যের অমিল রয়েছে।"
-  },
   {
    "t": "2026-12-28T01:00:02Z",
    "story": "d45a204980",
@@ -23307,13 +23289,27 @@
    "story": "6d137bd768",
    "what": "মেইন পেজের পালা",
    "why": "রাজবাড়ীতে পৃথক হামলায় দুই ইউনিয়ন বিএনপি সভাপতি নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T04:51:31Z",
+   "story": "6d137bd768",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজবাড়ীতে পৃথক হামলায় দুই ইউনিয়ন বিএনপি সভাপতি নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T04:56:11Z",
+   "story": "398ca3b862",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-28T04:57:30Z",
+   "story": "8de5c95b1b",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-28T02:13:25Z",
-   "m": "AI: gemini-flash: JSON parse failed"
-  },
   {
    "t": "2026-12-28T02:29:35Z",
    "m": "AI: no provider with a key is configured"
@@ -23368,6 +23364,10 @@
   },
   {
    "t": "2026-12-28T04:41:23Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-28T04:51:31Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -23767,7 +23767,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T04:51:23Z",
+ "main_next_at": "2026-12-28T05:01:31Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
