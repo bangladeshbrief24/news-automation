@@ -18680,7 +18680,7 @@
     }
    ],
    "created": "2026-12-28T07:36:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18708,7 +18708,7 @@
     }
    ],
    "created": "2026-12-28T07:36:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18736,7 +18736,7 @@
     }
    ],
    "created": "2026-12-28T07:36:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18762,7 +18762,7 @@
     }
    ],
    "created": "2026-12-28T07:36:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18788,7 +18788,7 @@
     }
    ],
    "created": "2026-12-28T07:36:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18816,7 +18816,7 @@
     }
    ],
    "created": "2026-12-28T07:36:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18842,7 +18842,7 @@
     }
    ],
    "created": "2026-12-28T07:36:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18868,7 +18868,7 @@
     }
    ],
    "created": "2026-12-28T07:36:26Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21515,7 +21515,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-28T23:26:34Z",
+   "wave_at": "2026-12-28T23:36:46Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22199,12 +22199,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T07:36:26Z",
-   "story": "5c80b7f25a",
-   "what": "queued",
-   "why": "ভারতীয় পররাষ্ট্র মন্ত্রণালয় বাংলাদেশে চলাচলে সতর্কতা জারি | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-28T07:36:26Z",
    "story": "b8604ca7da",
@@ -23698,67 +23692,73 @@
    "story": "a7936d2e42",
    "what": "মেইন পেজের পালা",
    "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T23:36:46Z",
+   "story": "a7936d2e42",
+   "what": "মেইন পেজের পালা",
+   "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T23:26:50Z",
+   "t": "2026-12-28T23:37:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:27:06Z",
+   "t": "2026-12-28T23:37:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:27:21Z",
+   "t": "2026-12-28T23:37:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:27:37Z",
+   "t": "2026-12-28T23:37:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:27:53Z",
+   "t": "2026-12-28T23:38:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:28:08Z",
+   "t": "2026-12-28T23:38:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:28:24Z",
+   "t": "2026-12-28T23:38:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:28:40Z",
+   "t": "2026-12-28T23:38:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:28:55Z",
+   "t": "2026-12-28T23:39:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:29:11Z",
+   "t": "2026-12-28T23:39:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:29:27Z",
+   "t": "2026-12-28T23:39:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:29:42Z",
+   "t": "2026-12-28T23:39:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:29:58Z",
+   "t": "2026-12-28T23:40:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:30:14Z",
+   "t": "2026-12-28T23:40:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:30:29Z",
+   "t": "2026-12-28T23:40:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24158,7 +24158,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T23:36:34Z",
+ "main_next_at": "2026-12-28T23:46:47Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
