@@ -16071,7 +16071,7 @@
     }
    ],
    "created": "2026-12-27T13:58:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16097,7 +16097,7 @@
     }
    ],
    "created": "2026-12-27T13:58:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16125,7 +16125,7 @@
     }
    ],
    "created": "2026-12-27T13:58:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16179,7 +16179,7 @@
     }
    ],
    "created": "2026-12-27T13:58:57Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21672,7 +21672,7 @@
    "event_ref": "d1825f8137",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T05:42:13Z",
+   "wave_at": "2026-12-28T05:52:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22228,12 +22228,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T01:17:36Z",
-   "story": "a1903f3d68",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ ও নিষিদ্ধ রাজনৈতিক দলের কর্মসূচি সম্পর্কিত হওয়ার কারণে নীতিমালার ৮ নম্বর ধারা অনুযায়ী সংবেদনশীল হিসেবে স্বয়ংক্রিয়ভাবে অপ্রকাশ্য। এছাড়া খসড়ায় এমন অনেক তথ্য (রামদা ধরে জোর করে জয় বাংলা বলানো, চাকরি ছাড়ার হুমকি, যানজট, অতিরিক্ত পুলিশ মোতায়েন, থমথ"
-  },
   {
    "t": "2026-12-28T01:18:39Z",
    "story": "ebfbf1f12a",
@@ -23727,67 +23721,73 @@
    "story": "4aac554798",
    "what": "মেইন পেজের পালা",
    "why": "বেনাপোল সীমান্তে আইনশৃঙ্খলা বাহিনীর মহড়া → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T05:52:29Z",
+   "story": "4aac554798",
+   "what": "মেইন পেজের পালা",
+   "why": "বেনাপোল সীমান্তে আইনশৃঙ্খলা বাহিনীর মহড়া → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T05:46:26Z",
+   "t": "2026-12-28T05:56:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:46:41Z",
+   "t": "2026-12-28T05:56:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:46:57Z",
+   "t": "2026-12-28T05:57:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:47:13Z",
+   "t": "2026-12-28T05:57:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:47:30Z",
+   "t": "2026-12-28T05:57:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:47:45Z",
+   "t": "2026-12-28T05:58:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:48:01Z",
+   "t": "2026-12-28T05:58:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:48:17Z",
+   "t": "2026-12-28T05:58:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:48:32Z",
+   "t": "2026-12-28T05:58:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:48:48Z",
+   "t": "2026-12-28T05:59:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:49:04Z",
+   "t": "2026-12-28T05:59:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:49:20Z",
+   "t": "2026-12-28T05:59:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:49:38Z",
+   "t": "2026-12-28T05:59:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:50:01Z",
+   "t": "2026-12-28T06:00:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:50:22Z",
+   "t": "2026-12-28T06:00:24Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24187,7 +24187,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T05:52:14Z",
+ "main_next_at": "2026-12-28T06:02:30Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
