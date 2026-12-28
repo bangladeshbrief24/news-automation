@@ -7631,114 +7631,6 @@
   }
  },
  "stories": {
-  "60acd90094": {
-   "id": "60acd90094",
-   "event": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে ৯ বছরে ৫১ রুশ নাগরিকের মৃত্যু",
-   "region": "রংপুর বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/vpte247ds5",
-     "title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে ৯ বছরে ৫১ রুশ নাগরিকের মৃত্যু, পেছনে কী কারণ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/nywok6i7/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T12:50:19Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "93ad2d70f9",
-   "event_link": "related"
-  },
-  "9f82ef3ff4": {
-   "id": "9f82ef3ff4",
-   "event": "শেখ হাসিনার নামে ভুয়া স্বাক্ষরে চিঠি প্রকাশ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/joukv5r4xt",
-     "title": "শেখ হাসিনার দেশে ফেরার বাস্তবতা দেখা যাচ্ছে না",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/hpudu59w/hasina.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508181",
-     "title": "শেখ হাসিনার নামে ভুয়া স্বাক্ষরে চিঠি প্রকাশ, দা‌বি প্রেস মিনিস্টার সাইদুরের ভারতে অবস্থানরত ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হা‌সিনার নামে একটি খোলা চিঠি প্রকাশ করা হয়েছে। এ‌টি ভুয়া স্বাক্ষরে চিঠি বলে দাবি...",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/67652",
-     "title": "শেখ হাসিনার নামে ‘ভুয়া স্বাক্ষরে’ আবার চিঠি প্রকাশের অভিযোগ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T12:50:19Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3,
-   "event_ref": "0fb3c2412a",
-   "event_link": "related"
-  },
-  "1106946e16": {
-   "id": "1106946e16",
-   "event": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু",
-   "region": "খুলনা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/international/510142/",
-     "title": "ব্রাজিলে বৃদ্ধাশ্রমে আগুন লেগে ১৪ জনের মৃত্যু",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/21.11.26-2026-12-26T062010.497.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T12:50:19Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-26T17:19:03Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-26T17:19:28Z",
-   "review_msg": 2762,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
   "53e6418513": {
    "id": "53e6418513",
    "event": "D-Three shows in Khulna",
@@ -21338,7 +21230,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T12:36:21Z",
+   "wave_at": "2026-12-28T12:46:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22937,12 +22829,6 @@
  "decisions": [
   {
    "t": "2026-12-28T02:35:46Z",
-   "story": "7d8aea5ed7",
-   "what": "queued",
-   "why": "ক্ষমতা হারিয়ে পালিয়েছিলেন, দেশে ফেরার পর কী পরিণতি হয়েছিল তাঁদের | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-28T02:35:46Z",
    "story": "f31ebc9edb",
    "what": "queued",
    "why": "একজন বুয়াজিজি ও আরব বসন্ত, যে প্রশ্নের উত্তর জানা যায়নি | সূত্র 1 | স্কোর 5"
@@ -24434,67 +24320,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T12:46:34Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T12:40:19Z",
+   "t": "2026-12-28T12:50:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:40:35Z",
+   "t": "2026-12-28T12:50:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:40:51Z",
+   "t": "2026-12-28T12:50:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:41:07Z",
+   "t": "2026-12-28T12:51:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:41:23Z",
+   "t": "2026-12-28T12:51:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:41:39Z",
+   "t": "2026-12-28T12:51:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:41:56Z",
+   "t": "2026-12-28T12:52:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:42:12Z",
+   "t": "2026-12-28T12:52:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:42:28Z",
+   "t": "2026-12-28T12:52:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:42:44Z",
+   "t": "2026-12-28T12:52:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:43:00Z",
+   "t": "2026-12-28T12:53:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:43:17Z",
+   "t": "2026-12-28T12:53:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:43:33Z",
+   "t": "2026-12-28T12:53:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:43:49Z",
+   "t": "2026-12-28T12:53:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T12:44:05Z",
+   "t": "2026-12-28T12:54:10Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24894,7 +24786,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T12:46:22Z",
+ "main_next_at": "2026-12-28T12:56:34Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
