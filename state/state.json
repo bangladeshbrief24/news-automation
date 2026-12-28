@@ -16730,7 +16730,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16756,7 +16756,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16782,7 +16782,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16808,7 +16808,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16834,7 +16834,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16860,7 +16860,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16886,7 +16886,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16912,7 +16912,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16938,7 +16938,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16964,7 +16964,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16992,7 +16992,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17018,7 +17018,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17044,7 +17044,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17072,7 +17072,7 @@
     }
    ],
    "created": "2026-12-28T02:35:46Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18780,7 +18780,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T18:22:55Z",
+   "wave_at": "2026-12-28T18:33:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22168,12 +22168,6 @@
  "decisions": [
   {
    "t": "2026-12-28T05:36:24Z",
-   "story": "4aac554798",
-   "what": "queued",
-   "why": "বেনাপোল সীমান্তে আইনশৃঙ্খলা বাহিনীর মহড়া | সূত্র 2 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-28T05:36:24Z",
    "story": "8d8d6520bb",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 01e3fe834d, মিল 0.43): রাজধানীসহ বিভিন্ন স্থানে তাপমাত্রা বৃদ্ধি"
@@ -23665,67 +23659,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T18:33:04Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T18:23:43Z",
+   "t": "2026-12-28T18:33:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:23:59Z",
+   "t": "2026-12-28T18:34:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:24:14Z",
+   "t": "2026-12-28T18:34:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:24:30Z",
+   "t": "2026-12-28T18:34:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:24:46Z",
+   "t": "2026-12-28T18:34:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:25:02Z",
+   "t": "2026-12-28T18:35:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:25:18Z",
+   "t": "2026-12-28T18:35:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:25:33Z",
+   "t": "2026-12-28T18:35:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:25:49Z",
+   "t": "2026-12-28T18:35:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:26:05Z",
+   "t": "2026-12-28T18:36:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:26:21Z",
+   "t": "2026-12-28T18:36:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:26:36Z",
+   "t": "2026-12-28T18:36:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:26:52Z",
+   "t": "2026-12-28T18:37:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:27:08Z",
+   "t": "2026-12-28T18:37:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T18:27:24Z",
+   "t": "2026-12-28T18:37:33Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24125,7 +24125,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T18:32:56Z",
+ "main_next_at": "2026-12-28T18:43:05Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
