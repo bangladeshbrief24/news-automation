@@ -7424,42 +7424,6 @@
   }
  },
  "stories": {
-  "7f188c3e91": {
-   "id": "7f188c3e91",
-   "event": "হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ৪ দিনের রিমান্ডে",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510132/",
-     "title": "হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ৪ দিনের রিমান্ডে",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/law-courts/508158",
-     "title": "হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ৪ দিনের রিমান্ডে",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T11:50:07Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "da8dcfbe79",
-   "event_link": "update"
-  },
   "60acd90094": {
    "id": "60acd90094",
    "event": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে ৯ বছরে ৫১ রুশ নাগরিকের মৃত্যু",
@@ -21167,7 +21131,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T11:35:46Z",
+   "wave_at": "2026-12-28T11:46:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22766,12 +22730,6 @@
  "decisions": [
   {
    "t": "2026-12-28T02:35:46Z",
-   "story": "581103d914",
-   "what": "queued",
-   "why": "যুক্তরাষ্ট্রে ডিগ্রি থাকলেও চাকরি নেই, বেকারত্ব বেশি যেসব বিষয়ে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-28T02:35:46Z",
    "story": "c8653d9f90",
    "what": "queued",
    "why": "গুপ্তচর স্যাটেলাইট থেকে তোলা সুন্দরবনের পুরোনো ছবি নিয়ে গবেষণা | সূত্র 1 | স্কোর 5"
@@ -24263,67 +24221,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T11:46:01Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T11:39:43Z",
+   "t": "2026-12-28T11:49:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:39:59Z",
+   "t": "2026-12-28T11:50:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:40:15Z",
+   "t": "2026-12-28T11:50:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:40:31Z",
+   "t": "2026-12-28T11:50:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:40:49Z",
+   "t": "2026-12-28T11:50:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:41:05Z",
+   "t": "2026-12-28T11:51:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:41:21Z",
+   "t": "2026-12-28T11:51:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:41:38Z",
+   "t": "2026-12-28T11:51:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:41:54Z",
+   "t": "2026-12-28T11:52:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:42:10Z",
+   "t": "2026-12-28T11:52:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:42:26Z",
+   "t": "2026-12-28T11:52:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:42:42Z",
+   "t": "2026-12-28T11:52:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:42:59Z",
+   "t": "2026-12-28T11:53:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:43:15Z",
+   "t": "2026-12-28T11:53:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:43:31Z",
+   "t": "2026-12-28T11:53:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24723,7 +24687,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T11:45:46Z",
+ "main_next_at": "2026-12-28T11:56:01Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
