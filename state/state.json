@@ -3956,7 +3956,8 @@
   "https://www.prothomalo.com/bangladesh/crime/g5v6b8e4qi": "2026-12-28T21:10:19Z",
   "https://www.prothomalo.com/bangladesh/0pfndvojys": "2026-12-28T21:10:19Z",
   "https://timestodaybd.com/details/পাপ-করেন-হাসিনা-মাসুল-দেয়-বাংলাদেশ-আসিফ-নজরুল": "2026-12-28T21:10:26Z",
-  "https://timestodaybd.com/details/হাসপাতাল-থেকে-ফিরেই-জাপা-কার্যালয়ে-পাটওয়ারী-ফের-ভাঙচুরের-ঘোষণা": "2026-12-28T22:10:52Z"
+  "https://timestodaybd.com/details/হাসপাতাল-থেকে-ফিরেই-জাপা-কার্যালয়ে-পাটওয়ারী-ফের-ভাঙচুরের-ঘোষণা": "2026-12-28T22:10:52Z",
+  "https://timestodaybd.com/details/কিউবায়-মার্কিন-হামলা-নিরাপত্তা-পরিষদের-জরুরি-বৈঠক-চায়-রাশিয়া-চীন": "2026-12-28T22:40:54Z"
  },
  "candidates": {
   "5bbdcf4ff6": {
@@ -21546,7 +21547,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-28T22:46:13Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "a41f788091": {
    "id": "a41f788091",
@@ -21851,6 +21858,32 @@
    "n_sources": 1,
    "event_ref": "1e5fb73b84",
    "event_link": "related"
+  },
+  "f28ec9159a": {
+   "id": "f28ec9159a",
+   "event": "কিউবায় মার্কিন হামলা, নিরাপত্তা পরিষদের জরুরি বৈঠক চায় রাশিয়া-চীন",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/কিউবায়-মার্কিন-হামলা-নিরাপত্তা-পরিষদের-জরুরি-বৈঠক-চায়-রাশিয়া-চীন",
+     "title": "কিউবায় মার্কিন হামলা, নিরাপত্তা পরিষদের জরুরি বৈঠক চায় রাশিয়া-চীন",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/76be69d9-af69-4119-9f1c-521faeaf8c5c-bKziHK.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T22:40:58Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21969,8 +22002,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-28",
-   "req": 37,
-   "tok": 166968,
+   "req": 38,
+   "tok": 170298,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22028,7 +22061,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-28T22:10:43Z",
+ "last_scan": "2026-12-28T22:40:45Z",
  "last_global_post": "2026-12-28T01:56:39Z",
  "pending_msgs": {
   "151": {
@@ -22122,18 +22155,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T07:13:20Z",
-   "story": "5ca455957b",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-28T07:23:28Z",
-   "story": "5ca455957b",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-28T07:33:28Z",
    "story": "5ca455957b",
@@ -23621,67 +23642,79 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T22:40:58Z",
+   "story": "f28ec9159a",
+   "what": "queued",
+   "why": "কিউবায় মার্কিন হামলা, নিরাপত্তা পরিষদের জরুরি বৈঠক চায় রাশিয়া-চীন | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-28T22:46:13Z",
+   "story": "a7936d2e42",
+   "what": "মেইন পেজের পালা",
+   "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T22:36:28Z",
+   "t": "2026-12-28T22:46:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:36:44Z",
+   "t": "2026-12-28T22:47:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:37:00Z",
+   "t": "2026-12-28T22:47:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:37:15Z",
+   "t": "2026-12-28T22:47:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:37:31Z",
+   "t": "2026-12-28T22:47:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:37:47Z",
+   "t": "2026-12-28T22:48:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:38:03Z",
+   "t": "2026-12-28T22:48:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:38:18Z",
+   "t": "2026-12-28T22:48:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:38:34Z",
+   "t": "2026-12-28T22:48:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:38:50Z",
+   "t": "2026-12-28T22:49:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:39:06Z",
+   "t": "2026-12-28T22:49:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:39:21Z",
+   "t": "2026-12-28T22:49:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:39:39Z",
+   "t": "2026-12-28T22:49:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:39:55Z",
+   "t": "2026-12-28T22:50:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:40:11Z",
+   "t": "2026-12-28T22:50:26Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23720,7 +23753,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-28T19:44:04Z",
+  "llm": "2026-12-28T22:46:14Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z",
   "job:j94": "2026-12-28T01:28:01Z"
@@ -24081,7 +24114,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T22:46:13Z",
+ "main_next_at": "2026-12-28T22:56:14Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
@@ -24091,27 +24124,6 @@
   "expired": 1
  },
  "events": {
-  "33770951f5": {
-   "tokens": [
-    "অবস",
-    "কঠ",
-    "কম",
-    "তরণ",
-    "পথশ",
-    "বল",
-    "সরক"
-   ],
-   "headline": "সরকারের কঠোর অবস্থান ও পথশিশুদের কম্বল বিতরণ",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-25T22:17:55Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/excptxy1b2",
-    "https://timestodaybd.com/details/পথশিশুদের-কম্বল-বিতরণের-ভিডিও-দেখে-শনাক্ত-৩-বছর-পর-একমাত্র-ছেলেকে-ফিরে-পেলেন-মা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "35120b10dd": {
    "tokens": [
     "বভ",
@@ -32542,6 +32554,25 @@
    "created": "2026-12-28T22:10:56Z",
    "urls": [
     "https://timestodaybd.com/details/হাসপাতাল-থেকে-ফিরেই-জাপা-কার্যালয়ে-পাটওয়ারী-ফের-ভাঙচুরের-ঘোষণা"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "f28ec9159a": {
+   "tokens": [
+    "উব",
+    "জর",
+    "ঠক",
+    "পত",
+    "মল",
+    "ষদ"
+   ],
+   "headline": "কিউবায় মার্কিন হামলা, নিরাপত্তা পরিষদের জরুরি বৈঠক চায় রাশিয়া-চীন",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "created": "2026-12-28T22:40:58Z",
+   "urls": [
+    "https://timestodaybd.com/details/কিউবায়-মার্কিন-হামলা-নিরাপত্তা-পরিষদের-জরুরি-বৈঠক-চায়-রাশিয়া-চীন"
    ],
    "updates": [],
    "status": "seen"
