@@ -16820,7 +16820,7 @@
     }
    ],
    "created": "2026-12-27T17:29:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16908,7 +16908,7 @@
     }
    ],
    "created": "2026-12-27T17:29:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20816,7 +20816,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T09:14:20Z",
+   "wave_at": "2026-12-28T09:24:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22115,12 +22115,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T02:12:19Z",
-   "story": "9c1ff7b8ed",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় কিছু অতিরিক্ত তথ্য যোগ করা হয়েছে যা মূল সূত্রে ছিল না, যেমন সদস্য পদে মোট পদের বিপরীতে প্রার্থী সংখ্যা এবং কিছু সদস্য প্রার্থীর প্রাপ্ত ভোট যা মূল সূত্রের শেষের দিকে অসম্পূর্ণ ছিল।"
-  },
   {
    "t": "2026-12-28T02:12:20Z",
    "story": "9c1ff7b8ed",
@@ -23614,67 +23608,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T09:24:24Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T09:18:08Z",
+   "t": "2026-12-28T09:28:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:18:26Z",
+   "t": "2026-12-28T09:28:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:18:42Z",
+   "t": "2026-12-28T09:28:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:18:59Z",
+   "t": "2026-12-28T09:29:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:19:15Z",
+   "t": "2026-12-28T09:29:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:19:31Z",
+   "t": "2026-12-28T09:29:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:19:47Z",
+   "t": "2026-12-28T09:30:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:20:03Z",
+   "t": "2026-12-28T09:30:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:20:19Z",
+   "t": "2026-12-28T09:30:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:20:36Z",
+   "t": "2026-12-28T09:30:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:20:52Z",
+   "t": "2026-12-28T09:31:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:21:08Z",
+   "t": "2026-12-28T09:31:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:21:24Z",
+   "t": "2026-12-28T09:31:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:21:40Z",
+   "t": "2026-12-28T09:31:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:21:56Z",
+   "t": "2026-12-28T09:32:13Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24074,7 +24074,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T09:24:20Z",
+ "main_next_at": "2026-12-28T09:34:24Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
