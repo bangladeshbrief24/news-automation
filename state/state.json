@@ -3950,7 +3950,12 @@
   "https://www.prothomalo.com/politics/4nqkrp6hr9": "2026-12-28T20:40:10Z",
   "https://bangla.thedailystar.net/news/bangladesh/politics/news-3994266": "2026-12-28T20:40:12Z",
   "https://timestodaybd.com/details/২-জেলায়-চাকরি-দিচ্ছে-আরএফএল-গ্রুপ-আবেদন-অনলাইনে": "2026-12-28T20:40:17Z",
-  "https://timestodaybd.com/details/দান-সদকায়-কাদের-অধিকার-সবার-আগে": "2026-12-28T20:40:17Z"
+  "https://timestodaybd.com/details/দান-সদকায়-কাদের-অধিকার-সবার-আগে": "2026-12-28T20:40:17Z",
+  "https://www.prothomalo.com/world/8hffuras01": "2026-12-28T21:10:19Z",
+  "https://www.prothomalo.com/bangladesh/8ydstkh044": "2026-12-28T21:10:19Z",
+  "https://www.prothomalo.com/bangladesh/crime/g5v6b8e4qi": "2026-12-28T21:10:19Z",
+  "https://www.prothomalo.com/bangladesh/0pfndvojys": "2026-12-28T21:10:19Z",
+  "https://timestodaybd.com/details/পাপ-করেন-হাসিনা-মাসুল-দেয়-বাংলাদেশ-আসিফ-নজরুল": "2026-12-28T21:10:26Z"
  },
  "candidates": {
   "5bbdcf4ff6": {
@@ -18145,7 +18150,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T21:05:11Z",
+   "wave_at": "2026-12-28T21:15:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21798,6 +21803,94 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "5d03ef9369": {
+   "id": "5d03ef9369",
+   "event": "শেখ হাসিনার দেশে ফেরার ঘোষণা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/8ydstkh044",
+     "title": "শূন্যরেখায় এসে ভারতেই ফিরে গেলেন শেখ হাসিনা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/1ba3ywld/Hasina-1.jpg",
+     "kind": "news"
+    },
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/পাপ-করেন-হাসিনা-মাসুল-দেয়-বাংলাদেশ-আসিফ-নজরুল",
+     "title": "পাপ করেন হাসিনা, মাসুল দেয় বাংলাদেশ: আসিফ নজরুল",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/077eb287-5fa8-42b7-bb13-3d9e1068eb19-cAz6Sv.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T21:10:31Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2
+  },
+  "7fd9354d93": {
+   "id": "7fd9354d93",
+   "event": "আওয়ামী লীগ ও জাতীয় পার্টির কার্যালয়ে ভাঙচুর-আগুন",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/crime/g5v6b8e4qi",
+     "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও জাতীয় পার্টির কার্যালয়ে ভাঙচুর-আগুন",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/8blid1by/WhatsApp-Image-2026-12-28-at-6.44.34-PM.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T21:10:31Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "5a1e674c52": {
+   "id": "5a1e674c52",
+   "event": "৭ জেলায় সহিংসতায় নিহত ১৪",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/0pfndvojys",
+     "title": "৭ জেলায় সহিংসতায় নিহত ১৪",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/59bkltaj/Capture.PNG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T21:10:31Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "968a3c5915",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21916,8 +22009,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-28",
-   "req": 35,
-   "tok": 160171,
+   "req": 36,
+   "tok": 163737,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21975,7 +22068,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-28T20:40:06Z",
+ "last_scan": "2026-12-28T21:10:17Z",
  "last_global_post": "2026-12-28T01:56:39Z",
  "pending_msgs": {
   "151": {
@@ -22069,36 +22162,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T07:06:18Z",
-   "story": "e9b4963b05",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 8b6e5f4fc0, মিল 0.69): সর্বদলীয় বৈঠক বেনাপোল"
-  },
-  {
-   "t": "2026-12-28T07:06:18Z",
-   "story": "453a757564",
-   "what": "queued",
-   "why": "সাংবাদিকদের ওপর হামলা বেনাপোল | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-28T07:06:18Z",
-   "story": "2db6f84c65",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা fc571bad5b, মিল 0.42): বিএনপির সমাবেশ বেনাপোল"
-  },
-  {
-   "t": "2026-12-28T07:06:18Z",
-   "story": "2db6f84c65",
-   "what": "queued",
-   "why": "বিএনপির সমাবেশ বেনাপোল | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-28T07:06:18Z",
-   "story": "2be35526d3",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 94ab00fc67, মিল 0.42): বিসিএসের ক্যাডারের নাম বদল"
-  },
   {
    "t": "2026-12-28T07:06:18Z",
    "story": "2be35526d3",
@@ -23568,67 +23631,97 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T21:10:31Z",
+   "story": "5d03ef9369",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 50e5102717, মিল 0.62): শেখ হাসিনার দেশে ফেরার ঘোষণা"
+  },
+  {
+   "t": "2026-12-28T21:10:31Z",
+   "story": "7fd9354d93",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 283ce8b527, মিল 0.75): আওয়ামী লীগ ও জাতীয় পার্টির কার্যালয়ে ভাঙচুর-আগুন"
+  },
+  {
+   "t": "2026-12-28T21:10:31Z",
+   "story": "5a1e674c52",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 968a3c5915, মিল 0.53): ৭ জেলায় সহিংসতায় নিহত ১৪"
+  },
+  {
+   "t": "2026-12-28T21:10:31Z",
+   "story": "5a1e674c52",
+   "what": "queued",
+   "why": "৭ জেলায় সহিংসতায় নিহত ১৪ | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-28T21:15:17Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T21:05:44Z",
+   "t": "2026-12-28T21:15:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:06:00Z",
+   "t": "2026-12-28T21:16:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:06:16Z",
+   "t": "2026-12-28T21:16:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:06:32Z",
+   "t": "2026-12-28T21:16:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:06:48Z",
+   "t": "2026-12-28T21:16:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:07:04Z",
+   "t": "2026-12-28T21:17:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:07:20Z",
+   "t": "2026-12-28T21:17:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:07:36Z",
+   "t": "2026-12-28T21:17:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:07:52Z",
+   "t": "2026-12-28T21:17:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:08:07Z",
+   "t": "2026-12-28T21:18:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:08:23Z",
+   "t": "2026-12-28T21:18:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:08:39Z",
+   "t": "2026-12-28T21:18:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:08:55Z",
+   "t": "2026-12-28T21:19:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:09:11Z",
+   "t": "2026-12-28T21:19:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:09:28Z",
+   "t": "2026-12-28T21:19:32Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24028,7 +24121,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T21:15:12Z",
+ "main_next_at": "2026-12-28T21:25:17Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
@@ -24038,25 +24131,6 @@
   "expired": 1
  },
  "events": {
-  "b60af83b9a": {
-   "tokens": [
-    "জপথ",
-    "নত",
-    "মত",
-    "মরণ",
-    "রথমব",
-    "হক"
-   ],
-   "headline": "স্বাধীনতার পর প্রথমবারের মতো বাংলাদেশে রাজপথে জিন্নাহকে স্মরণ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-25T20:47:35Z",
-   "urls": [
-    "https://timestodaybd.com/details/স্বাধীনতার-পর-প্রথমবারের-মতো-বাংলাদেশে-রাজপথে-জিন্নাহকে-স্মরণ"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "93ad2d70f9": {
    "tokens": [
     "কর",
@@ -25358,7 +25432,9 @@
     "https://timestodaybd.com/details/‘শেখ-হাসিনা-আবার-দিল্লি-ফিরে-যাবেন’-রয়টার্সকে-জয়",
     "https://khulnagazette.com/bangladesh/510390/",
     "https://www.prothomalo.com/video/bangladesh/7gsj5wqnhl",
-    "https://timestodaybd.com/details/শীতেও-সড়কে-হাঁটুপানি-ভোগান্তিতে-পোশাক-শ্রমিক"
+    "https://timestodaybd.com/details/শীতেও-সড়কে-হাঁটুপানি-ভোগান্তিতে-পোশাক-শ্রমিক",
+    "https://www.prothomalo.com/bangladesh/8ydstkh044",
+    "https://timestodaybd.com/details/পাপ-করেন-হাসিনা-মাসুল-দেয়-বাংলাদেশ-আসিফ-নজরুল"
    ],
    "updates": [],
    "status": "seen"
@@ -30185,7 +30261,8 @@
     "https://timestodaybd.com/details/কিউবায়-হামলা-চালিয়েছে-যুক্তরাষ্ট্র-ট্রাম্প",
     "https://khulnagazette.com/international/510408/",
     "https://timestodaybd.com/details/কিউবায়-অবস্থানরত-রুশ-নাগরিকদের-সতর্ক-থাকার-নির্দেশ-মস্কোর",
-    "https://www.prothomalo.com/video/international/bmv9c5cin8"
+    "https://www.prothomalo.com/video/international/bmv9c5cin8",
+    "https://www.prothomalo.com/world/8hffuras01"
    ],
    "updates": [],
    "status": "seen"
@@ -31512,7 +31589,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-28T14:38:12Z",
    "urls": [
-    "https://www.prothomalo.com/video/bangladesh/wlpp8i4phx"
+    "https://www.prothomalo.com/video/bangladesh/wlpp8i4phx",
+    "https://www.prothomalo.com/bangladesh/crime/g5v6b8e4qi"
    ],
    "updates": [],
    "status": "seen"
@@ -32540,6 +32618,23 @@
    "created": "2026-12-28T20:40:21Z",
    "urls": [
     "https://timestodaybd.com/details/দান-সদকায়-কাদের-অধিকার-সবার-আগে"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "5a1e674c52": {
+   "tokens": [
+    "14",
+    "সত",
+    "সহ",
+    "হত"
+   ],
+   "headline": "৭ জেলায় সহিংসতায় নিহত ১৪",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-28T21:10:31Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/0pfndvojys"
    ],
    "updates": [],
    "status": "seen"
