@@ -7966,42 +7966,6 @@
   }
  },
  "stories": {
-  "acde95f608": {
-   "id": "acde95f608",
-   "event": "বহু ট্রেনের যাত্রা বাতিল",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510160/",
-     "title": "নিরাপত্তা ইস্যু : ১ জানুয়ারি পর্যন্ত বাতিল একাধিক ট্রেন",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/508209",
-     "title": "পশ্চিমাঞ্চলের ১৮ ট্রেনের যাত্রা বাতিল, পরিবর্তিত রুটে চলবে মোংলা কমিউটার নিরাপত্তাজনিত কারণে পশ্চিমাঞ্চলের ১৮টি আন্তঃনগর ও কমিউটার ট্রেন বন্ধ ঘোষণা করেছে বাংলাদেশ রেলওয়ে। এসব ট্রেন ২৬ ডিসেম্বর থেকে ৩১...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T14:20:27Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "ff79f2f5dc",
-   "event_link": "related"
-  },
   "9ffabbbc9f": {
    "id": "9ffabbbc9f",
    "event": "পশ্চিমাঞ্চলের ট্রেন বাতিল",
@@ -20575,7 +20539,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T14:09:50Z",
+   "wave_at": "2026-12-28T14:19:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22643,12 +22607,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-28T03:40:26Z",
-   "story": "8f38da89ca",
-   "what": "মেইন পেজের পালা",
-   "why": "চীনে এআই চিপ রপ্তানি নিয়ন্ত্রণ বিলে সই না করলেও আইন হতে দেবেন ট্রাম্প → মেইন: business | আঞ্চলিক সারি: business"
-  },
-  {
    "t": "2026-12-28T03:49:48Z",
    "story": "371d80ab00",
    "what": "মেয়াদ শেষ",
@@ -24141,67 +24099,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T14:19:54Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T14:11:10Z",
+   "t": "2026-12-28T14:21:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:11:26Z",
+   "t": "2026-12-28T14:21:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:11:41Z",
+   "t": "2026-12-28T14:21:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:11:57Z",
+   "t": "2026-12-28T14:22:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:12:13Z",
+   "t": "2026-12-28T14:22:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:12:29Z",
+   "t": "2026-12-28T14:22:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:12:45Z",
+   "t": "2026-12-28T14:22:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:13:00Z",
+   "t": "2026-12-28T14:23:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:13:16Z",
+   "t": "2026-12-28T14:23:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:13:32Z",
+   "t": "2026-12-28T14:23:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:13:48Z",
+   "t": "2026-12-28T14:23:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:14:04Z",
+   "t": "2026-12-28T14:24:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:14:19Z",
+   "t": "2026-12-28T14:24:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:14:35Z",
+   "t": "2026-12-28T14:24:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T14:14:51Z",
+   "t": "2026-12-28T14:24:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24601,7 +24565,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T14:19:51Z",
+ "main_next_at": "2026-12-28T14:29:55Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
