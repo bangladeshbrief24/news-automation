@@ -17103,7 +17103,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17131,7 +17131,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17157,7 +17157,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17183,7 +17183,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17211,7 +17211,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17237,7 +17237,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17291,7 +17291,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17325,7 +17325,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17353,7 +17353,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17381,7 +17381,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17407,7 +17407,7 @@
     }
    ],
    "created": "2026-12-28T04:36:22Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18204,7 +18204,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T20:24:35Z",
+   "wave_at": "2026-12-28T20:34:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22051,12 +22051,6 @@
   {
    "t": "2026-12-28T06:37:50Z",
    "story": "5021e41b4f",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 951d29a2a7, মিল 0.57): বিয়ে ঠিক হলে মেয়েদের ত্বক 'গ্লো' করার বিষয়ে স্বাস্থ্যগত আলোচনা"
-  },
-  {
-   "t": "2026-12-28T06:37:50Z",
-   "story": "5021e41b4f",
    "what": "বাদ",
    "why": "স্কোর কম (3): বিয়ে ঠিক হলে মেয়েদের ত্বক 'গ্লো' করার বিষয়ে স্বাস্থ্যগত আলোচনা"
   },
@@ -23547,67 +23541,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T20:34:48Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T20:25:38Z",
+   "t": "2026-12-28T20:34:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:25:54Z",
+   "t": "2026-12-28T20:34:48Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-28T20:35:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:26:09Z",
+   "t": "2026-12-28T20:35:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:26:25Z",
+   "t": "2026-12-28T20:35:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:26:41Z",
+   "t": "2026-12-28T20:35:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:26:56Z",
+   "t": "2026-12-28T20:36:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:27:12Z",
+   "t": "2026-12-28T20:36:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:27:28Z",
+   "t": "2026-12-28T20:36:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:27:43Z",
+   "t": "2026-12-28T20:36:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:27:59Z",
+   "t": "2026-12-28T20:37:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:28:15Z",
+   "t": "2026-12-28T20:37:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:28:30Z",
+   "t": "2026-12-28T20:37:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:28:46Z",
+   "t": "2026-12-28T20:37:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:29:02Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-28T20:29:17Z",
+   "t": "2026-12-28T20:38:11Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24006,7 +24006,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T20:34:35Z",
+ "main_next_at": "2026-12-28T20:44:48Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
