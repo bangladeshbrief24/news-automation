@@ -3946,7 +3946,11 @@
   "https://www.prothomalo.com/bangladesh/10tp84ext1": "2026-12-28T20:10:47Z",
   "https://www.prothomalo.com/bangladesh/zifykt6lyl": "2026-12-28T20:10:47Z",
   "https://bangla.thedailystar.net/news/bangladesh/news-3994261": "2026-12-28T20:10:49Z",
-  "https://timestodaybd.com/details/অফিসার-নিয়োগ-দেবে-ওয়ান-ব্যাংক": "2026-12-28T20:10:55Z"
+  "https://timestodaybd.com/details/অফিসার-নিয়োগ-দেবে-ওয়ান-ব্যাংক": "2026-12-28T20:10:55Z",
+  "https://www.prothomalo.com/politics/4nqkrp6hr9": "2026-12-28T20:40:10Z",
+  "https://bangla.thedailystar.net/news/bangladesh/politics/news-3994266": "2026-12-28T20:40:12Z",
+  "https://timestodaybd.com/details/২-জেলায়-চাকরি-দিচ্ছে-আরএফএল-গ্রুপ-আবেদন-অনলাইনে": "2026-12-28T20:40:17Z",
+  "https://timestodaybd.com/details/দান-সদকায়-কাদের-অধিকার-সবার-আগে": "2026-12-28T20:40:17Z"
  },
  "candidates": {
   "5bbdcf4ff6": {
@@ -18204,7 +18208,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T20:34:48Z",
+   "wave_at": "2026-12-28T20:44:52Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21777,6 +21781,86 @@
    "n_sources": 1,
    "event_ref": "b42060849b",
    "event_link": "related"
+  },
+  "a6a20acb98": {
+   "id": "a6a20acb98",
+   "event": "শেখ হাসিনাকে আশ্রয় ও রাজনৈতিক তৎপরতার সুযোগ দেওয়ায় ভারতের জবাবদিহি দাবি এনসিপির",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/politics/4nqkrp6hr9",
+     "title": "শেখ হাসিনাকে আশ্রয় ও রাজনৈতিক তৎপরতার সুযোগ দেওয়ায় ভারতের জবাবদিহি দাবি এনসিপির",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-03-12/2a6uh6fm/Untitled_5.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T20:40:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "f9c6166db3": {
+   "id": "f9c6166db3",
+   "event": "২ জেলায় চাকরি দিচ্ছে আরএফএল গ্রুপ, আবেদন অনলাইনে",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/২-জেলায়-চাকরি-দিচ্ছে-আরএফএল-গ্রুপ-আবেদন-অনলাইনে",
+     "title": "২ জেলায় চাকরি দিচ্ছে আরএফএল গ্রুপ, আবেদন অনলাইনে",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/74bfa4cd-6545-4463-802b-2b5a64e2a439-bRqGFz.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T20:40:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "d9e13ed036",
+   "event_link": "related"
+  },
+  "c94c77bcbe": {
+   "id": "c94c77bcbe",
+   "event": "দান-সদকায় কাদের অধিকার সবার আগে?",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 4,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/দান-সদকায়-কাদের-অধিকার-সবার-আগে",
+     "title": "দান-সদকায় কাদের অধিকার সবার আগে?",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/9b8cdf3e-79a8-4253-80ab-acf18ef6de42-Q9iCFt.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T20:40:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21895,8 +21979,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-28",
-   "req": 34,
-   "tok": 156756,
+   "req": 35,
+   "tok": 160171,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21954,7 +22038,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-28T20:09:54Z",
+ "last_scan": "2026-12-28T20:40:06Z",
  "last_global_post": "2026-12-28T01:56:39Z",
  "pending_msgs": {
   "151": {
@@ -22048,36 +22132,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T06:37:50Z",
-   "story": "5021e41b4f",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): বিয়ে ঠিক হলে মেয়েদের ত্বক 'গ্লো' করার বিষয়ে স্বাস্থ্যগত আলোচনা"
-  },
-  {
-   "t": "2026-12-28T06:37:50Z",
-   "story": "dcaec241a4",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা de59d3f80a, মিল 0.61): ক্রিকেটে ২৫ বলে বিশ্বরেকর্ডের হ্যাটট্রিক করে নতুন ইতিহাস গড়লেন সূর্যবংশী"
-  },
-  {
-   "t": "2026-12-28T06:37:50Z",
-   "story": "dcaec241a4",
-   "what": "queued",
-   "why": "ক্রিকেটে ২৫ বলে বিশ্বরেকর্ডের হ্যাটট্রিক করে নতুন ইতিহাস গড়লেন সূর্যবংশী | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-28T06:37:50Z",
-   "story": "ece20dfbdd",
-   "what": "needs_review",
-   "why": "চট্টগ্রামে বিএনপির অফিসে গুলিবর্ষণ-আগুন ও থানা ভাঙচুরের ঘটনা | সূত্র 1 | স্কোর 9"
-  },
-  {
-   "t": "2026-12-28T06:43:15Z",
-   "story": "5ca455957b",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-28T06:53:16Z",
    "story": "5ca455957b",
@@ -23547,67 +23601,97 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T20:40:21Z",
+   "story": "a6a20acb98",
+   "what": "queued",
+   "why": "শেখ হাসিনাকে আশ্রয় ও রাজনৈতিক তৎপরতার সুযোগ দেওয়ায় ভারতের জবাবদিহি দাবি এনসিপির | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-28T20:40:21Z",
+   "story": "f9c6166db3",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা d9e13ed036, মিল 0.48): ২ জেলায় চাকরি দিচ্ছে আরএফএল গ্রুপ, আবেদন অনলাইনে"
+  },
+  {
+   "t": "2026-12-28T20:40:21Z",
+   "story": "f9c6166db3",
+   "what": "queued",
+   "why": "২ জেলায় চাকরি দিচ্ছে আরএফএল গ্রুপ, আবেদন অনলাইনে | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-28T20:40:21Z",
+   "story": "c94c77bcbe",
+   "what": "queued",
+   "why": "দান-সদকায় কাদের অধিকার সবার আগে? | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-28T20:44:52Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T20:34:48Z",
+   "t": "2026-12-28T20:45:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:34:48Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-28T20:35:03Z",
+   "t": "2026-12-28T20:45:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:35:19Z",
+   "t": "2026-12-28T20:45:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:35:35Z",
+   "t": "2026-12-28T20:46:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:35:50Z",
+   "t": "2026-12-28T20:46:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:36:06Z",
+   "t": "2026-12-28T20:46:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:36:22Z",
+   "t": "2026-12-28T20:46:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:36:37Z",
+   "t": "2026-12-28T20:47:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:36:53Z",
+   "t": "2026-12-28T20:47:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:37:08Z",
+   "t": "2026-12-28T20:47:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:37:24Z",
+   "t": "2026-12-28T20:48:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:37:40Z",
+   "t": "2026-12-28T20:48:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:37:55Z",
+   "t": "2026-12-28T20:48:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T20:38:11Z",
+   "t": "2026-12-28T20:48:50Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-28T20:49:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23640,7 +23724,8 @@
    "retry_at": "2026-12-28T23:00:55Z"
   },
   "khulnagazette": "https://khulnagazette.com/feed/",
-  "prothomalo": "https://www.prothomalo.com/feed/"
+  "prothomalo": "https://www.prothomalo.com/feed/",
+  "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -24006,7 +24091,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T20:44:48Z",
+ "main_next_at": "2026-12-28T20:54:52Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
@@ -24016,47 +24101,6 @@
   "expired": 1
  },
  "events": {
-  "0cc3213611": {
-   "tokens": [
-    "অন",
-    "অব",
-    "আটক",
-    "এখন",
-    "কয়ল",
-    "খন",
-    "রণ",
-    "লয়",
-    "হত"
-   ],
-   "headline": "মেঘালয়ের অবৈধ কয়লাখনিতে বিস্ফোরণ, নিহত ৫, এখনো আটকা অনেকে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-25T20:14:59Z",
-   "urls": [
-    "https://www.prothomalo.com/world/india/siqh8he0v4"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "1ee3abd363": {
-   "tokens": [
-    "আব",
-    "বদল",
-    "বপদ",
-    "বহ",
-    "রত",
-    "রল"
-   ],
-   "headline": "বহিষ্কারাদেশ প্রত্যাহার, স্বপদে ফিরলেন যুবদল নেতা আবু জাহিদ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-25T20:14:59Z",
-   "urls": [
-    "https://timestodaybd.com/details/বহিষ্কারাদেশ-প্রত্যাহার-স্বপদে-ফিরলেন-যুবদল-নেতা-আবু-জাহিদ"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "b60af83b9a": {
    "tokens": [
     "জপথ",
@@ -30898,7 +30942,8 @@
    "created": "2026-12-28T07:06:18Z",
    "urls": [
     "https://www.prothomalo.com/video/bangladesh/d7u8kc6nb6",
-    "https://www.prothomalo.com/fun/206s5xgnh8"
+    "https://www.prothomalo.com/fun/206s5xgnh8",
+    "https://bangla.thedailystar.net/news/bangladesh/politics/news-3994266"
    ],
    "updates": [],
    "status": "seen"
@@ -32500,6 +32545,64 @@
    "created": "2026-12-28T20:11:23Z",
    "urls": [
     "https://timestodaybd.com/details/অফিসার-নিয়োগ-দেবে-ওয়ান-ব্যাংক"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "a6a20acb98": {
+   "tokens": [
+    "আশ",
+    "এনস",
+    "ওয়",
+    "জন",
+    "জব",
+    "তৎপরত",
+    "বদ",
+    "রত",
+    "রয়"
+   ],
+   "headline": "শেখ হাসিনাকে আশ্রয় ও রাজনৈতিক তৎপরতার সুযোগ দেওয়ায় ভারতের জবাবদিহি দাবি এনসিপির",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-28T20:40:21Z",
+   "urls": [
+    "https://www.prothomalo.com/politics/4nqkrp6hr9"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "f9c6166db3": {
+   "tokens": [
+    "অনল",
+    "আব",
+    "আরএফএল",
+    "ইন",
+    "কর",
+    "দন"
+   ],
+   "headline": "২ জেলায় চাকরি দিচ্ছে আরএফএল গ্রুপ, আবেদন অনলাইনে",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-28T20:40:21Z",
+   "urls": [
+    "https://timestodaybd.com/details/২-জেলায়-চাকরি-দিচ্ছে-আরএফএল-গ্রুপ-আবেদন-অনলাইনে"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c94c77bcbe": {
+   "tokens": [
+    "অধ",
+    "আগ",
+    "সদক",
+    "সব"
+   ],
+   "headline": "দান-সদকায় কাদের অধিকার সবার আগে?",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-28T20:40:21Z",
+   "urls": [
+    "https://timestodaybd.com/details/দান-সদকায়-কাদের-অধিকার-সবার-আগে"
    ],
    "updates": [],
    "status": "seen"
