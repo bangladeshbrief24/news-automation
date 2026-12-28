@@ -8120,32 +8120,6 @@
   }
  },
  "stories": {
-  "0211b5bd93": {
-   "id": "0211b5bd93",
-   "event": "শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/religion/islam/erdxxfhdcc",
-     "title": "শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/kb87mvxl/pexels-zaktech90-20449343.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T22:53:24Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "c635661952": {
    "id": "c635661952",
    "event": "ঘন কুয়াশার কারণে পাটুরিয়া-দৌলতদিয়া নৌ রুটে ফেরি চলাচল বন্ধ",
@@ -21549,7 +21523,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-28T22:46:13Z",
+   "wave_at": "2026-12-28T22:56:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22155,12 +22129,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T07:33:28Z",
-   "story": "5ca455957b",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-28T07:36:26Z",
    "story": "8883bfdfd6",
@@ -23654,67 +23622,73 @@
    "story": "a7936d2e42",
    "what": "মেইন পেজের পালা",
    "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T22:56:14Z",
+   "story": "a7936d2e42",
+   "what": "মেইন পেজের পালা",
+   "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T22:46:46Z",
+   "t": "2026-12-28T22:57:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:47:01Z",
+   "t": "2026-12-28T22:57:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:47:17Z",
+   "t": "2026-12-28T22:57:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:47:33Z",
+   "t": "2026-12-28T22:57:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:47:48Z",
+   "t": "2026-12-28T22:58:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:48:04Z",
+   "t": "2026-12-28T22:58:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:48:20Z",
+   "t": "2026-12-28T22:58:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:48:36Z",
+   "t": "2026-12-28T22:58:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:48:51Z",
+   "t": "2026-12-28T22:59:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:49:07Z",
+   "t": "2026-12-28T22:59:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:49:23Z",
+   "t": "2026-12-28T22:59:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:49:39Z",
+   "t": "2026-12-28T22:59:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:49:54Z",
+   "t": "2026-12-28T23:00:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:50:10Z",
+   "t": "2026-12-28T23:00:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T22:50:26Z",
+   "t": "2026-12-28T23:00:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24114,7 +24088,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T22:56:14Z",
+ "main_next_at": "2026-12-28T23:06:14Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
