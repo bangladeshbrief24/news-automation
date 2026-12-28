@@ -16853,7 +16853,7 @@
     }
    ],
    "created": "2026-12-28T02:05:13Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19127,7 +19127,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T17:52:34Z",
+   "wave_at": "2026-12-28T18:02:41Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21978,84 +21978,84 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
-    "any": 1
+    "business": 0,
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "posted": {
-    "total": 2,
-    "regional": 1,
-    "national": 1,
+    "total": 0,
+    "regional": 0,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "posted": {
     "total": 0,
     "regional": 0,
@@ -22066,12 +22066,12 @@
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
+    "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:18:13Z"
@@ -22245,12 +22245,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T05:06:15Z",
-   "story": "8d1f6be158",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 117b7a787c, মিল 0.58): টিভি সময়সূচি"
-  },
   {
    "t": "2026-12-28T05:06:15Z",
    "story": "8d1f6be158",
@@ -23744,67 +23738,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T18:02:41Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T17:53:37Z",
+   "t": "2026-12-28T18:02:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:53:53Z",
+   "t": "2026-12-28T18:03:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:54:09Z",
+   "t": "2026-12-28T18:03:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:54:25Z",
+   "t": "2026-12-28T18:03:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:54:41Z",
+   "t": "2026-12-28T18:04:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:54:58Z",
+   "t": "2026-12-28T18:04:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:55:14Z",
+   "t": "2026-12-28T18:04:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:55:30Z",
+   "t": "2026-12-28T18:04:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:55:45Z",
+   "t": "2026-12-28T18:05:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:56:01Z",
+   "t": "2026-12-28T18:05:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:56:17Z",
+   "t": "2026-12-28T18:05:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:56:33Z",
+   "t": "2026-12-28T18:05:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:56:49Z",
+   "t": "2026-12-28T18:06:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:57:05Z",
+   "t": "2026-12-28T18:06:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:57:21Z",
+   "t": "2026-12-28T18:06:43Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24202,7 +24202,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T18:02:34Z",
+ "main_next_at": "2026-12-28T18:12:41Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
