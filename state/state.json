@@ -6998,60 +6998,6 @@
   }
  },
  "stories": {
-  "4531a50cb0": {
-   "id": "4531a50cb0",
-   "event": "টিভিতে আজকের অনুষ্ঠানমালা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 1,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/i0o4kpy3ui",
-     "title": "আজ টিভিতে যা দেখবেন (২৬ ডিসেম্বর ২০২৬)",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-25/8ix4mlnl/WhatsApp-Image-2025-09-07-at-18.46.345cffd0da.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T01:49:03Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "572709c67e",
-   "event_link": "related"
-  },
-  "9f7d06bfd3": {
-   "id": "9f7d06bfd3",
-   "event": "রাজধানীর শপিং মল ও দর্শনীয় স্থান বন্ধ",
-   "region": "ঢাকা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 2,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/শনিবার-রাজধানীর-যেসব-মার্কেট-ও-দ",
-     "title": "শনিবার রাজধানীর যেসব মার্কেট ও দর্শনীয় স্থান বন্ধ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/35d4ae5f-4853-4374-8555-b7b5f3f62db3-9LtiZe.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T01:49:03Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "8628ba1e35": {
    "id": "8628ba1e35",
    "event": "বৃহত্তর যুদ্ধের প্রস্তুতি ইরানের, এবার নতুন কৌশল",
@@ -17493,15 +17439,49 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/khulnanchal/khulna/510285/",
      "title": "মাদক বিরোধের জেরে যুবককে কুপিয়ে জখম",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/21.11.26-2026-12-27T060027.373.jpg",
      "kind": "news"
     }
    ],
    "created": "2026-12-27T12:28:32Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-28T01:55:59Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "draft": {
+    "headline": "খুলনায় মাদক বিরোধের জেরে যুবককে কুপিয়ে জখম",
+    "highlights": [
+     "খুলনায়",
+     "কুপিয়ে জখম"
+    ],
+    "paragraphs": [
+     "খুলনা নগরীতে মাদকসংক্রান্ত বিরোধের জেরে পারভেজ হাওলাদার আলী নামের এক বাইশ বছর বয়সী যুবককে কুপিয়ে জখম করেছে দুর্বৃত্তরা।",
+     "রোববার দুপুরে সোনাডাঙ্গা থানার নবপল্লী এলাকার বালুর মাঠে এই হামলার ঘটনা ঘটে বলে জানা গেছে।",
+     "আহত পারভেজ হাওলাদার আলী নিউমার্কেট এলাকার সবুজ হাওলাদারের ছেলে বলে সূত্রে প্রকাশ করা হয়েছে।",
+     "মাদকসংক্রান্ত বিরোধের জেরে দুর্বৃত্তরা তার ওপর চড়াও হয়ে ধারালো অস্ত্র দিয়ে কুপিয়ে জখম করে।",
+     "হামলার পর হামলাকারীরা ঘটনাস্থল ত্যাগ করে এবং তাৎক্ষণিকভাবে তাদের নাম বা পরিচয় প্রকাশ করা হয়নি।",
+     "আহত যুবককে উদ্ধার করে চিকিৎসার জন্য হাসপাতালে পাঠানো হয়েছে বলে জানা গেছে।",
+     "এই হামলার ঘটনায় সোনাডাঙ্গা থানায় আইনগত ব্যবস্থা গ্রহণের প্রক্রিয়া চলমান রয়েছে বলে জানিয়েছে পুলিশ।"
+    ],
+    "topic_labels": [
+     "বাংলাদেশ"
+    ],
+    "hashtags": [
+     "#খুলনা",
+     "#অপরাধ"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "held_at": "2026-12-28T01:56:06Z",
+   "review_msg": 2889,
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে হতে হবে। খসড়া শিরোনামটি ৭ শব্দের কম (৬ শব্দ)।"
   },
   "e777a34390": {
    "id": "e777a34390",
@@ -18041,7 +18021,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "business"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_7204.html",
    "n_sources": 1,
@@ -18097,7 +18078,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798421971/bb24/card-1798421970.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122154363591085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122133904898692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133904898692424",
+    "business": "https://www.facebook.com/122150702703343368/posts/122155288545343368"
    },
    "ig": {
     "main": "ok"
@@ -21421,7 +21403,7 @@
    "day": "2026-12-28",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-28T01:52:03Z"
+   "cool_until": "2026-12-28T02:01:22Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -21431,8 +21413,8 @@
   },
   "gemini-flash": {
    "day": "2026-12-28",
-   "req": 58,
-   "tok": 136136,
+   "req": 62,
+   "tok": 144784,
    "cool_until": "2026-12-28T01:29:16Z"
   },
   "cloudflare-gptoss-120b": {
@@ -21455,8 +21437,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-28",
-   "req": 11,
-   "tok": 14927,
+   "req": 12,
+   "tok": 16263,
    "cool_until": null
   },
   "cohere-command": {
@@ -21467,7 +21449,7 @@
   }
  },
  "last_scan": "2026-12-28T01:34:58Z",
- "last_global_post": "2026-12-28T01:47:19Z",
+ "last_global_post": "2026-12-28T01:56:39Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -21560,42 +21542,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-27T16:26:01Z",
-   "story": "37e013580c",
-   "what": "মেইন পেজের পালা",
-   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-27T16:29:30Z",
-   "story": "aa493bf2d0",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 37e013580c, মিল 0.42): যশোরে ডিবি কর্মকর্তা নিহত"
-  },
-  {
-   "t": "2026-12-27T16:29:30Z",
-   "story": "aa493bf2d0",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-27T16:36:03Z",
-   "story": "37e013580c",
-   "what": "মেইন পেজের পালা",
-   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-27T16:46:13Z",
-   "story": "37e013580c",
-   "what": "মেইন পেজের পালা",
-   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-27T16:56:23Z",
-   "story": "37e013580c",
-   "what": "মেইন পেজের পালা",
-   "why": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-27T16:59:41Z",
    "story": "0d25921356",
@@ -23059,6 +23005,42 @@
    "story": "06427397cb",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_7204.html"
+  },
+  {
+   "t": "2026-12-28T01:55:59Z",
+   "story": "398ca3b862",
+   "what": "মেইন পেজের পালা",
+   "why": "মাদক বিরোধে যুবককে কুপিয়ে জখম → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T01:56:03Z",
+   "story": "398ca3b862",
+   "what": "সম্পাদক আপত্তি",
+   "why": "খসড়ায় এমন অনেক অতিরিক্ত তথ্য ও অনুমানমূলক বাক্য যোগ করা হয়েছে যা মূল সূত্রে ছিল না (যেমন: 'স্থানীয় সূত্রে জানা যায়, মাদক কেনাবেচা বা সংশ্লিষ্ট কোনো বিষয় নিয়ে এই বিরোধের সৃষ্টি হয়েছিল', 'আইনপ্রয়োগকারী সংস্থার পক্ষ থেকে তাদের শনাক্ত করার প্রক্রিয়া শুরু হতে পারে', 'চিকিৎসকরা তার সুচিকিৎসা নিশ"
+  },
+  {
+   "t": "2026-12-28T01:56:06Z",
+   "story": "398ca3b862",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনাম ৭-১১ শব্দের মধ্যে হতে হবে। খসড়া শিরোনামটি ৭ শব্দের কম (৬ শব্দ)।"
+  },
+  {
+   "t": "2026-12-28T01:56:06Z",
+   "story": "398ca3b862",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে হতে হবে। খসড়া শিরোনামটি ৭ শব্দের কম (৬ শব্দ)।"
+  },
+  {
+   "t": "2026-12-28T01:56:23Z",
+   "story": "06427397cb",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-28T01:56:35Z",
+   "story": "06427397cb",
+   "what": "পোস্ট",
+   "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_7204.html"
   }
  ],
  "errors": [
@@ -23515,10 +23497,11 @@
    "চুয়াডাঙ্গায় কেরু চিনিকলে যান্ত্রিক ত্রুটিতে আখ মাড়াই বন্ধ",
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে",
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন",
-   "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক"
+   "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক",
+   "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T01:55:59Z",
+ "main_next_at": "2026-12-28T01:57:06Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [
   {
@@ -23526,24 +23509,20 @@
    "sid": "06427397cb",
    "headline": "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_7204.html",
-   "pending": [
-    {
-     "page": "business",
-     "kind": "business"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "business"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-28T01:39:57Z",
-   "last_at": "2026-12-28T01:47:19Z",
+   "last_at": "2026-12-28T01:56:39Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-28T01:56:09Z",
+ "regional_next_at": "2026-12-28T02:05:47Z",
  "regional_stats": {
   "done": 91,
   "failed": 2,
