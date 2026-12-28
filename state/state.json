@@ -7237,112 +7237,6 @@
   }
  },
  "stories": {
-  "e8bbb7e790": {
-   "id": "e8bbb7e790",
-   "event": "যশোর-বেনাপোল সীমান্তে ৪৩ চেকপোস্ট স্থাপন",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/jashore/510108/",
-     "title": "যশোরের বিভিন্ন সীমান্ত-প্রবেশপথে ৪৩ চেকপোস্ট, কাউকে ঢুকতে দেয়া হবে না: পুলিশ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3993451",
-     "title": "অনুপ্রবেশ ও বিশৃঙ্খলা ঠেকাতে যশোর-বেনাপোলে ৪৩ চেকপোস্ট",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T09:49:40Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "ad6b426d7c": {
-   "id": "ad6b426d7c",
-   "event": "বেনাপোল সীমান্তে বিজিবি কড়া পাহারা",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/ke3lf1jfsd",
-     "title": "কামরুল হাসানের রেখার ছন্দে বাংলার প্রকৃতি ও জীবন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-25/l5j2hgfx/Capture.PNG",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/508125",
-     "title": "বেনাপোল সীমান্তে বিজিবির কড়া পাহারা, মহাসড়কে তল্লাশি যশোরের বেনাপোল দিয়ে ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার ফেরার ঘোষণায় সর্বোচ্চ নজরদারি করছে আইনশৃঙ্খলা বাহিনী। সীমান্তে কড়া পাহারায় রয়েছে...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T09:49:40Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "fb2f51d1b5",
-   "event_link": "related"
-  },
-  "7392b1e669": {
-   "id": "7392b1e669",
-   "event": "আ স ম আবদুর রবের জানাজা সম্পন্ন",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/30jxkr4eja",
-     "title": "স্বাধীনতার পর দুঃশাসনের বিরুদ্ধে দাঁড়িয়েছিলেন আ স ম আবদুর রব: রাষ্ট্রপতি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/3oolljcg/e2d40e4b-08f9-459e-b0c4-fcb355e06f74.jfif",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508128",
-     "title": "আ স ম আবদুর রবের জানাজা সম্পন্ন, অংশ নিলেন রাষ্ট্রপতি-প্রধানমন্ত্রী",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-26T09:49:40Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "b64aaa0703",
-   "event_link": "related"
-  },
   "7f188c3e91": {
    "id": "7f188c3e91",
    "event": "হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ৪ দিনের রিমান্ডে",
@@ -21086,7 +20980,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T09:34:26Z",
+   "wave_at": "2026-12-28T09:44:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22385,12 +22279,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T02:13:22Z",
-   "story": "9603ba346e",
-   "what": "মেইন পেজের পালা",
-   "why": "আমদানি-রপ্তানিতে নতুন নিবন্ধনব্যবস্থা আসছে → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-28T02:23:36Z",
    "story": "9603ba346e",
@@ -23884,67 +23772,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T09:44:40Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T09:37:50Z",
+   "t": "2026-12-28T09:48:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:38:06Z",
+   "t": "2026-12-28T09:48:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:38:23Z",
+   "t": "2026-12-28T09:49:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:38:39Z",
+   "t": "2026-12-28T09:49:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:38:55Z",
+   "t": "2026-12-28T09:49:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:39:11Z",
+   "t": "2026-12-28T09:49:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:39:27Z",
+   "t": "2026-12-28T09:50:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:39:44Z",
+   "t": "2026-12-28T09:50:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:40:00Z",
+   "t": "2026-12-28T09:50:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:40:16Z",
+   "t": "2026-12-28T09:50:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:40:33Z",
+   "t": "2026-12-28T09:51:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:40:49Z",
+   "t": "2026-12-28T09:51:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:41:05Z",
+   "t": "2026-12-28T09:51:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:41:22Z",
+   "t": "2026-12-28T09:52:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T09:41:38Z",
+   "t": "2026-12-28T09:52:17Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24344,7 +24238,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T09:44:26Z",
+ "main_next_at": "2026-12-28T09:54:41Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
