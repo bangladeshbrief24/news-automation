@@ -3909,7 +3909,12 @@
   "https://timestodaybd.com/details/নানকের-বাড়িতে-আগুন-বুলডোজার-দিয়ে-ভাঙা-হলো-আমুর-বাসভবন": "2026-12-28T17:08:56Z",
   "https://timestodaybd.com/details/জি-এম-কাদেরকে-গ্রেফতারের-দাবি-নাহিদ-ইসলামের": "2026-12-28T17:08:56Z",
   "https://timestodaybd.com/details/বিপদে-পড়লেই-ঐক্যের-ডাক-দেয়-সরকার-বাস্তবে-ঐক্য-ও-জুলাই-কোনোটাই-ধারণ-করে-না": "2026-12-28T17:08:56Z",
-  "https://timestodaybd.com/details/এবার-তুরস্ক-থেকে-ট্যাংকবিধ্বংসী-অ্যাটাক-হেলিকপ্টার-কিনছে-বাংলাদেশ": "2026-12-28T17:08:56Z"
+  "https://timestodaybd.com/details/এবার-তুরস্ক-থেকে-ট্যাংকবিধ্বংসী-অ্যাটাক-হেলিকপ্টার-কিনছে-বাংলাদেশ": "2026-12-28T17:08:56Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3994246": "2026-12-28T17:40:38Z",
+  "https://www.dhakapost.com/national/508768": "2026-12-28T17:40:42Z",
+  "https://timestodaybd.com/details/হাসিনার-দেশে-ফেরার-চেষ্টা-রাজনৈতিক-নাটক": "2026-12-28T17:40:43Z",
+  "https://timestodaybd.com/details/মাশরাফি-আমার-হিরো-ছিল-কিন্তু-ফ্যাসিস্টের-দলে-গিয়ে-তিনি-এখন-জিরো-হাসনাত-আব্দুল্লাহ": "2026-12-28T17:40:43Z",
+  "https://timestodaybd.com/details/শেখ-হাসিনা-‘মাদার-অব-শেমলেসনেস’-ধর্ম-প্রতিমন্ত্রী": "2026-12-28T17:40:43Z"
  },
  "candidates": {
   "36c91eafbc": {
@@ -19462,7 +19467,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T17:32:13Z",
+   "wave_at": "2026-12-28T17:42:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22275,6 +22280,40 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "4a9c85bf87": {
+   "id": "4a9c85bf87",
+   "event": "প্রশাসন ও পুলিশে বড় নিয়োগে আসছে বিশেষ বিসিএস",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994246",
+     "title": "প্রশাসন ও পুলিশে বড় নিয়োগে আসছে বিশেষ বিসিএস",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/508768",
+     "title": "প্রশাসন-পুলিশ ক্যাডার নিয়োগে ৩০০ নম্বরের বিশেষ বিসিএস প্রশাসন ও পুলিশ ক্যাডারে কর্মকর্তা নিয়োগে ৩০০ নম্বরের বিশেষ বিসিএস পরীক্ষা নেওয়ার বিধান যুক্ত করেছে সরকার। নতুন নিয়মে ১৫০...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T17:40:50Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2
   }
  },
  "pages": {
@@ -22393,8 +22432,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-28",
-   "req": 27,
-   "tok": 129068,
+   "req": 28,
+   "tok": 132495,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22452,7 +22491,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-28T17:08:43Z",
+ "last_scan": "2026-12-28T17:38:55Z",
  "last_global_post": "2026-12-28T01:56:39Z",
  "pending_msgs": {
   "151": {
@@ -22546,18 +22585,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T05:06:15Z",
-   "story": "d1b1843afd",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা b347bfcc05, মিল 0.64): হাটহাজারীতে সংঘর্ষ"
-  },
-  {
-   "t": "2026-12-28T05:06:15Z",
-   "story": "805469bd2e",
-   "what": "queued",
-   "why": "পানির সংকট থেকে আম-পেয়ারা-কমলা বাগান | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-28T05:06:15Z",
    "story": "1097cf09dd",
@@ -24045,73 +24072,84 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T17:40:50Z",
+   "story": "4a9c85bf87",
+   "what": "বাদ",
+   "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-28T17:42:27Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T17:33:18Z",
+   "t": "2026-12-28T17:43:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:33:33Z",
+   "t": "2026-12-28T17:43:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:33:49Z",
+   "t": "2026-12-28T17:44:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:34:05Z",
+   "t": "2026-12-28T17:44:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:34:21Z",
+   "t": "2026-12-28T17:44:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:34:37Z",
+   "t": "2026-12-28T17:44:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:34:53Z",
+   "t": "2026-12-28T17:45:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:35:09Z",
+   "t": "2026-12-28T17:45:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:35:25Z",
+   "t": "2026-12-28T17:45:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:35:41Z",
+   "t": "2026-12-28T17:45:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:35:57Z",
+   "t": "2026-12-28T17:46:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:36:13Z",
+   "t": "2026-12-28T17:46:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:36:29Z",
+   "t": "2026-12-28T17:46:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:36:45Z",
+   "t": "2026-12-28T17:46:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T17:37:01Z",
+   "t": "2026-12-28T17:47:13Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
   "pratidinkhulna": "https://pratidinkhulna.com/feed",
-  "prothomalo": "https://www.prothomalo.com/feed/",
   "dailystar": {
    "homepage": true,
    "retry_at": "2026-12-29T11:07:18Z"
@@ -24128,7 +24166,7 @@
   },
   "bonikbarta": {
    "homepage": true,
-   "retry_at": "2026-12-28T17:29:44Z"
+   "retry_at": "2026-12-29T17:40:48Z"
   },
   "npbnews": {
    "homepage": true,
@@ -24138,7 +24176,6 @@
    "homepage": true,
    "retry_at": "2026-12-28T23:00:55Z"
   },
-  "purbanchal": "https://purbanchal.com/feed/",
   "khulnagazette": "https://khulnagazette.com/feed/"
  },
  "alerts": {
@@ -24505,7 +24542,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T17:42:13Z",
+ "main_next_at": "2026-12-28T17:52:27Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
@@ -29212,7 +29249,8 @@
    "category": "অর্থনীতি",
    "created": "2026-12-27T14:29:09Z",
    "urls": [
-    "https://khulnagazette.com/bangladesh/510295/"
+    "https://khulnagazette.com/bangladesh/510295/",
+    "https://timestodaybd.com/details/হাসিনার-দেশে-ফেরার-চেষ্টা-রাজনৈতিক-নাটক"
    ],
    "updates": [],
    "status": "seen"
