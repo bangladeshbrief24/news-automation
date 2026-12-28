@@ -20292,7 +20292,8 @@
    "status": "queued",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "dhaka"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_28.html",
    "n_sources": 1,
@@ -20354,7 +20355,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798417860/bb24/card-1798417859.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122154360129085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122133901826692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122133901826692424",
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122142710282772872"
    },
    "ig": {
     "main": "ok"
@@ -21157,7 +21159,7 @@
    "day": "2026-12-28",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-28T00:46:18Z"
+   "cool_until": "2026-12-28T00:52:02Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -21191,8 +21193,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-28",
-   "req": 2,
-   "tok": 2722,
+   "req": 3,
+   "tok": 4083,
    "cool_until": null
   },
   "cohere-command": {
@@ -21203,7 +21205,7 @@
   }
  },
  "last_scan": "2026-12-28T00:33:16Z",
- "last_global_post": "2026-12-28T00:41:34Z",
+ "last_global_post": "2026-12-28T00:47:14Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -21296,18 +21298,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-27T12:28:32Z",
-   "story": "bda5dba1de",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-27T12:28:32Z",
-   "story": "398ca3b862",
-   "what": "queued",
-   "why": "মাদক বিরোধে যুবককে কুপিয়ে জখম | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-27T12:28:32Z",
    "story": "e777a34390",
@@ -22795,6 +22785,18 @@
    "story": "b24178ef3f",
    "what": "পোস্ট",
    "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_28.html"
+  },
+  {
+   "t": "2026-12-28T00:47:03Z",
+   "story": "b24178ef3f",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-28T00:47:13Z",
+   "story": "b24178ef3f",
+   "what": "পোস্ট",
+   "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_28.html"
   }
  ],
  "errors": [
@@ -23054,7 +23056,8 @@
    "মহাকাশ গবেষণায় নতুন আটটি মিশন পরিচালনা করবে চীন",
    "রাজনৈতিক বিতর্ক ও সংবেদনশীলতার কারণে সংবাদ প্রকাশ স্থগিত",
    "মাদারীপুরে জমি বিরোধে তুমুল সংঘর্ষ, ১৭ আহত",
-   "দেশে প্রথম ইমোশনাল ডোনারের মাধ্যমে কিডনি প্রতিস্থাপন সম্পন্ন"
+   "দেশে প্রথম ইমোশনাল ডোনারের মাধ্যমে কিডনি প্রতিস্থাপন সম্পন্ন",
+   "ঢাকায় আ.লীগের ছদ্মবেশে পরিকল্পনা ফাঁস করে ২০০ চেকপোস্ট স্থাপন করেছে"
   ],
   "rajshahi": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -23258,10 +23261,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_28.html",
    "pending": [
     {
-     "page": "dhaka",
-     "kind": "national"
-    },
-    {
      "page": "rajshahi",
      "kind": "national"
     },
@@ -23283,17 +23282,18 @@
     }
    ],
    "done": [
-    "khulna"
+    "khulna",
+    "dhaka"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-28T00:31:26Z",
-   "last_at": "2026-12-28T00:41:34Z",
+   "last_at": "2026-12-28T00:47:14Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-28T00:47:00Z",
+ "regional_next_at": "2026-12-28T00:55:43Z",
  "regional_stats": {
   "done": 91,
   "failed": 1,
