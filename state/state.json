@@ -17867,7 +17867,7 @@
     }
    ],
    "created": "2026-12-28T06:06:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17895,7 +17895,7 @@
     }
    ],
    "created": "2026-12-28T06:06:27Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17924,7 +17924,7 @@
     }
    ],
    "created": "2026-12-28T06:06:27Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17985,7 +17985,7 @@
     }
    ],
    "created": "2026-12-28T06:06:27Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -18081,7 +18081,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T21:55:42Z",
+   "wave_at": "2026-12-28T22:05:42Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22095,12 +22095,6 @@
  "decisions": [
   {
    "t": "2026-12-28T07:06:18Z",
-   "story": "886064e466",
-   "what": "queued",
-   "why": "বিআইআইএসএসে ইন্টার্ন নেওয়া হবে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-28T07:06:18Z",
    "story": "2ee322f934",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 8f484d2e08, মিল 0.39): ভারতে সড়ক দুর্ঘটনায় ৬ তরুণ ক্রিকেটারের মৃত্যু"
@@ -23592,67 +23586,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T22:05:42Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T21:56:13Z",
+   "t": "2026-12-28T22:06:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:56:29Z",
+   "t": "2026-12-28T22:06:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:56:45Z",
+   "t": "2026-12-28T22:07:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:57:01Z",
+   "t": "2026-12-28T22:07:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:57:16Z",
+   "t": "2026-12-28T22:07:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:57:32Z",
+   "t": "2026-12-28T22:07:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:57:47Z",
+   "t": "2026-12-28T22:08:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:58:03Z",
+   "t": "2026-12-28T22:08:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:58:19Z",
+   "t": "2026-12-28T22:08:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:58:34Z",
+   "t": "2026-12-28T22:08:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:58:50Z",
+   "t": "2026-12-28T22:09:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:59:06Z",
+   "t": "2026-12-28T22:09:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:59:22Z",
+   "t": "2026-12-28T22:09:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:59:38Z",
+   "t": "2026-12-28T22:09:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T21:59:54Z",
+   "t": "2026-12-28T22:10:10Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24052,7 +24052,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T22:05:42Z",
+ "main_next_at": "2026-12-28T22:15:42Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
