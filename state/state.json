@@ -21131,7 +21131,7 @@
    "event_ref": "968a3c5915",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T11:46:01Z",
+   "wave_at": "2026-12-28T11:56:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22730,12 +22730,6 @@
  "decisions": [
   {
    "t": "2026-12-28T02:35:46Z",
-   "story": "c8653d9f90",
-   "what": "queued",
-   "why": "গুপ্তচর স্যাটেলাইট থেকে তোলা সুন্দরবনের পুরোনো ছবি নিয়ে গবেষণা | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-28T02:35:46Z",
    "story": "f840a41ad4",
    "what": "queued",
    "why": "বাল্যবিবাহ প্রতিরোধে কার্যকর স্থানীয় উদ্যোগ শক্তিশালীকরণ | সূত্র 1 | স্কোর 5"
@@ -24227,67 +24221,73 @@
    "story": "5ca455957b",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T11:56:08Z",
+   "story": "5ca455957b",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T11:49:49Z",
+   "t": "2026-12-28T11:59:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:50:05Z",
+   "t": "2026-12-28T12:00:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:50:21Z",
+   "t": "2026-12-28T12:00:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:50:37Z",
+   "t": "2026-12-28T12:00:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:50:54Z",
+   "t": "2026-12-28T12:01:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:51:10Z",
+   "t": "2026-12-28T12:01:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:51:29Z",
+   "t": "2026-12-28T12:01:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:51:45Z",
+   "t": "2026-12-28T12:01:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:52:01Z",
+   "t": "2026-12-28T12:02:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:52:17Z",
+   "t": "2026-12-28T12:02:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:52:34Z",
+   "t": "2026-12-28T12:02:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:52:50Z",
+   "t": "2026-12-28T12:02:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:53:06Z",
+   "t": "2026-12-28T12:03:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:53:23Z",
+   "t": "2026-12-28T12:03:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T11:53:39Z",
+   "t": "2026-12-28T12:03:43Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24687,7 +24687,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T11:56:01Z",
+ "main_next_at": "2026-12-28T12:06:08Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
