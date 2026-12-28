@@ -3957,7 +3957,10 @@
   "https://www.prothomalo.com/bangladesh/0pfndvojys": "2026-12-28T21:10:19Z",
   "https://timestodaybd.com/details/পাপ-করেন-হাসিনা-মাসুল-দেয়-বাংলাদেশ-আসিফ-নজরুল": "2026-12-28T21:10:26Z",
   "https://timestodaybd.com/details/হাসপাতাল-থেকে-ফিরেই-জাপা-কার্যালয়ে-পাটওয়ারী-ফের-ভাঙচুরের-ঘোষণা": "2026-12-28T22:10:52Z",
-  "https://timestodaybd.com/details/কিউবায়-মার্কিন-হামলা-নিরাপত্তা-পরিষদের-জরুরি-বৈঠক-চায়-রাশিয়া-চীন": "2026-12-28T22:40:54Z"
+  "https://timestodaybd.com/details/কিউবায়-মার্কিন-হামলা-নিরাপত্তা-পরিষদের-জরুরি-বৈঠক-চায়-রাশিয়া-চীন": "2026-12-28T22:40:54Z",
+  "https://timestodaybd.com/details/চাঁপাইনবাবগঞ্জে-গুঁড়িয়ে-দেওয়া-হলো-আলীগ-কার্যালয়-ও-সাবেক-এমপির-বাসভবন": "2026-12-28T23:11:10Z",
+  "https://timestodaybd.com/details/শীতের-সকালে-ফজরের-নামাজ-কী-সুসংবাদ-দিয়েছেন-রাসুল-(সা)": "2026-12-28T23:11:10Z",
+  "https://www.npbnews.com/political-news/awami-league/68071": "2026-12-28T23:11:12Z"
  },
  "candidates": {
   "5bbdcf4ff6": {
@@ -21523,7 +21526,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-28T23:06:16Z",
+   "wave_at": "2026-12-28T23:16:19Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21858,6 +21861,84 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "b8635ebfde": {
+   "id": "b8635ebfde",
+   "event": "চাঁপাইনবাবগঞ্জে গুঁড়িয়ে দেওয়া হলো আ.লীগ কার্যালয় ও সাবেক এমপির বাসভবন",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/চাঁপাইনবাবগঞ্জে-গুঁড়িয়ে-দেওয়া-হলো-আলীগ-কার্যালয়-ও-সাবেক-এমপির-বাসভবন",
+     "title": "চাঁপাইনবাবগঞ্জে গুঁড়িয়ে দেওয়া হলো আ.লীগ কার্যালয় ও সাবেক এমপির বাসভবন",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/3c9f74c8-c8d4-44d4-9791-b595e6a2968e-XIL28s.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T23:11:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "07ff663659": {
+   "id": "07ff663659",
+   "event": "শীতের সকালে ফজরের নামাজ, কী সুসংবাদ দিয়েছেন রাসুল (সা.)",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/শীতের-সকালে-ফজরের-নামাজ-কী-সুসংবাদ-দিয়েছেন-রাসুল-(সা)",
+     "title": "শীতের সকালে ফজরের নামাজ, কী সুসংবাদ দিয়েছেন রাসুল (সা.)",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/108c3776-cc63-48d8-a464-061e4bbef43e-j2FyrQ.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T23:11:21Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "b867159f8c": {
+   "id": "b867159f8c",
+   "event": "পেট্রাপোলে হাসিনা এলেও আসেননি ওবায়দুল কাদের-কামাল, কোথায় ছিলেন তারা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/political-news/awami-league/68071",
+     "title": "পেট্রাপোলে হাসিনা এলেও আসেননি ওবায়দুল কাদের-কামাল, কোথায় ছিলেন তারা",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-28T23:11:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21976,8 +22057,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-28",
-   "req": 38,
-   "tok": 170298,
+   "req": 39,
+   "tok": 173774,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22035,7 +22116,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-28T22:40:45Z",
+ "last_scan": "2026-12-28T23:10:59Z",
  "last_global_post": "2026-12-28T01:56:39Z",
  "pending_msgs": {
   "151": {
@@ -22129,30 +22210,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T07:36:26Z",
-   "story": "0ac4137742",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-28T07:36:26Z",
-   "story": "ff263c1f1c",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা d492bfac29, মিল 0.51): ইসরায়েলি হামলার দৃশ্য টেলিভিশনে ধরা পড়েছে"
-  },
-  {
-   "t": "2026-12-28T07:36:26Z",
-   "story": "ff263c1f1c",
-   "what": "queued",
-   "why": "ইসরায়েলি হামলার দৃশ্য টেলিভিশনে ধরা পড়েছে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-28T07:36:26Z",
-   "story": "354df38c1b",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d2b3b1c860, মিল 0.53): বেনাপোল চেকপোস্টে নিরাপত্তা জোরদার"
-  },
   {
    "t": "2026-12-28T07:36:26Z",
    "story": "354df38c1b",
@@ -23628,67 +23685,91 @@
    "story": "a7936d2e42",
    "what": "মেইন পেজের পালা",
    "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T23:11:21Z",
+   "story": "b8635ebfde",
+   "what": "queued",
+   "why": "চাঁপাইনবাবগঞ্জে গুঁড়িয়ে দেওয়া হলো আ.লীগ কার্যালয় ও সাবেক এমপির বাসভবন | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-28T23:11:21Z",
+   "story": "07ff663659",
+   "what": "বাদ",
+   "why": "স্কোর কম (3): শীতের সকালে ফজরের নামাজ, কী সুসংবাদ দিয়েছেন রাসুল (সা.)"
+  },
+  {
+   "t": "2026-12-28T23:11:21Z",
+   "story": "b867159f8c",
+   "what": "queued",
+   "why": "পেট্রাপোলে হাসিনা এলেও আসেননি ওবায়দুল কাদের-কামাল, কোথায় ছিলেন তারা | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-28T23:16:19Z",
+   "story": "a7936d2e42",
+   "what": "মেইন পেজের পালা",
+   "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T23:06:16Z",
+   "t": "2026-12-28T23:16:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:06:17Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-28T23:06:32Z",
+   "t": "2026-12-28T23:16:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:06:48Z",
+   "t": "2026-12-28T23:17:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:07:04Z",
+   "t": "2026-12-28T23:17:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:07:20Z",
+   "t": "2026-12-28T23:17:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:07:35Z",
+   "t": "2026-12-28T23:17:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:07:51Z",
+   "t": "2026-12-28T23:18:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:08:07Z",
+   "t": "2026-12-28T23:18:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:08:23Z",
+   "t": "2026-12-28T23:18:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:08:38Z",
+   "t": "2026-12-28T23:18:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:08:54Z",
+   "t": "2026-12-28T23:19:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:09:10Z",
+   "t": "2026-12-28T23:19:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:09:25Z",
+   "t": "2026-12-28T23:19:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:09:41Z",
+   "t": "2026-12-28T23:20:00Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-28T23:20:15Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23718,7 +23799,7 @@
   },
   "rumorscanner": {
    "homepage": true,
-   "retry_at": "2026-12-28T23:00:55Z"
+   "retry_at": "2026-12-29T23:11:17Z"
   },
   "khulnagazette": "https://khulnagazette.com/feed/",
   "prothomalo": "https://www.prothomalo.com/feed/",
@@ -24088,7 +24169,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T23:16:17Z",
+ "main_next_at": "2026-12-28T23:26:20Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
@@ -24098,24 +24179,6 @@
   "expired": 1
  },
  "events": {
-  "35120b10dd": {
-   "tokens": [
-    "বভ",
-    "বর",
-    "মত",
-    "রক",
-    "লড"
-   ],
-   "headline": "বাবরের দেশের সার্বভৌমত্ব রক্ষার লড়াই",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-25T22:47:44Z",
-   "urls": [
-    "https://timestodaybd.com/details/দেশের-সার্বভৌমত্ব-রক্ষার-লড়াই-আজীবন-চালিয়ে-যাব-বাবর"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "4a83cf0a1e": {
    "tokens": [
     "কথ",
@@ -32547,6 +32610,44 @@
    "created": "2026-12-28T22:40:58Z",
    "urls": [
     "https://timestodaybd.com/details/কিউবায়-মার্কিন-হামলা-নিরাপত্তা-পরিষদের-জরুরি-বৈঠক-চায়-রাশিয়া-চীন"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b8635ebfde": {
+   "tokens": [
+    "ইনব",
+    "এমপ",
+    "ওয়",
+    "বগঞ",
+    "লয়",
+    "সভবন",
+    "হল"
+   ],
+   "headline": "চাঁপাইনবাবগঞ্জে গুঁড়িয়ে দেওয়া হলো আ.লীগ কার্যালয় ও সাবেক এমপির বাসভবন",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-28T23:11:21Z",
+   "urls": [
+    "https://timestodaybd.com/details/চাঁপাইনবাবগঞ্জে-গুঁড়িয়ে-দেওয়া-হলো-আলীগ-কার্যালয়-ও-সাবেক-এমপির-বাসভবন"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "b867159f8c": {
+   "tokens": [
+    "আস",
+    "এল",
+    "ওব",
+    "নন",
+    "য়দ"
+   ],
+   "headline": "পেট্রাপোলে হাসিনা এলেও আসেননি ওবায়দুল কাদের-কামাল, কোথায় ছিলেন তারা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-28T23:11:21Z",
+   "urls": [
+    "https://www.npbnews.com/political-news/awami-league/68071"
    ],
    "updates": [],
    "status": "seen"
