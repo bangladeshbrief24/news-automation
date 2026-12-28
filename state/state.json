@@ -17820,7 +17820,7 @@
     }
    ],
    "created": "2026-12-27T16:59:41Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18029,7 +18029,7 @@
     }
    ],
    "created": "2026-12-27T17:29:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18345,7 +18345,7 @@
     }
    ],
    "created": "2026-12-27T17:29:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18433,7 +18433,7 @@
     }
    ],
    "created": "2026-12-27T17:29:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18621,7 +18621,7 @@
     }
    ],
    "created": "2026-12-27T17:59:51Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21409,7 +21409,7 @@
    "event_ref": "fa5f56a0fa",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-28T05:11:45Z",
+   "wave_at": "2026-12-28T05:21:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22028,42 +22028,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T01:09:37Z",
-   "story": "caa08108dd",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় এমন সব তথ্য ও অনুমান যোগ করা হয়েছে যা মূল সূত্রে নেই, যেমন পিকআপ ভ্যানের দ্রুতগতি, টানেলের সংকীর্ণতা, স্থানীয় বাসিন্দাদের শোক ও আহ্বান, পুলিশের ভিডিও ফুটেজ সংগ্রহের কথা এবং ভবিষ্যতে নিয়ম কঠোর করার পরিকল্পনা। এছাড়া শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে এবং হাইলাইট নেই।"
-  },
-  {
-   "t": "2026-12-28T01:09:41Z",
-   "story": "caa08108dd",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং হাইলাইট নেই"
-  },
-  {
-   "t": "2026-12-28T01:09:41Z",
-   "story": "caa08108dd",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং হাইলাইট নেই"
-  },
-  {
-   "t": "2026-12-28T01:10:47Z",
-   "story": "9645691a39",
-   "what": "মেইন পেজের পালা",
-   "why": "বাঁশখালীতে দুই পুলিশ সদস্য আহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-28T01:10:54Z",
-   "story": "9645691a39",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংঘর্ষ বা রাজনৈতিক দলের কর্মসূচি সম্পর্কিত সংবেদনশীল বিষয় হওয়ায় নীতিমালা অনুযায়ী এই সংবাদ প্রকাশ করা যাবে না।"
-  },
-  {
-   "t": "2026-12-28T01:10:55Z",
-   "story": "9645691a39",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংঘর্ষ ও রাজনৈতিক দলের নাম সংক্রান্ত সংবেদনশীল তথ্য থাকায় এটি নীতিমালা অনুযায়ী স্বয়ংক্রিয়ভাবে ছাপার যোগ্য নয়।"
-  },
   {
    "t": "2026-12-28T01:10:56Z",
    "story": "9645691a39",
@@ -23527,67 +23491,103 @@
    "story": "9c1ff7b8ed",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-28T05:21:50Z",
+   "story": "6d137bd768",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজবাড়ীতে পৃথক হামলায় দুই ইউনিয়ন বিএনপি সভাপতি নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T05:23:57Z",
+   "story": "9603ba346e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-28T05:25:00Z",
+   "story": "d1a566aaf6",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-28T05:26:04Z",
+   "story": "7c7263b9a4",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-28T05:27:26Z",
+   "story": "c6a2813e99",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-28T05:28:30Z",
+   "story": "5f1dd5a1bd",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T05:16:14Z",
+   "t": "2026-12-28T05:25:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:16:30Z",
+   "t": "2026-12-28T05:25:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:16:47Z",
+   "t": "2026-12-28T05:26:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:17:02Z",
+   "t": "2026-12-28T05:26:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:17:18Z",
+   "t": "2026-12-28T05:26:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:17:34Z",
+   "t": "2026-12-28T05:26:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:17:50Z",
+   "t": "2026-12-28T05:27:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:18:06Z",
+   "t": "2026-12-28T05:27:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:18:21Z",
+   "t": "2026-12-28T05:27:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:18:38Z",
+   "t": "2026-12-28T05:27:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:18:54Z",
+   "t": "2026-12-28T05:28:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:19:10Z",
+   "t": "2026-12-28T05:28:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:19:26Z",
+   "t": "2026-12-28T05:28:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:19:41Z",
+   "t": "2026-12-28T05:29:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T05:19:57Z",
+   "t": "2026-12-28T05:29:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23987,7 +23987,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T05:21:45Z",
+ "main_next_at": "2026-12-28T05:31:50Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
