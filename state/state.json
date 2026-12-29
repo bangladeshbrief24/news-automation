@@ -7378,183 +7378,6 @@
   }
  },
  "stories": {
-  "3dd58be0dc": {
-   "id": "3dd58be0dc",
-   "event": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলা",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510282/",
-     "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতাকর্মীদের হামলা-গুলি, গুলিবিদ্ধ পুলিশ কর্মকর্তা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/2wlszeq9y3",
-     "title": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলা, এক পুলিশ কর্মকর্তা গুলিবিদ্ধ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/8iwbk7lf/Polic.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/চট্টগ্রামে-কার্যক্রম-নিষিদ্ধ-আলীগের-হামলায়-এসআই-গুলিবিদ্ধ-এমপির-গাড়িবহরেও-হামলা",
-     "title": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আ.লীগের হামলায় পুলিশ কর্মকর্তা গুলিবিদ্ধ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/bda4df4c-7e7f-4085-bf04-6d4206245091-HY7wf6.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T11:28:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3
-  },
-  "4d06f8ddc4": {
-   "id": "4d06f8ddc4",
-   "event": "নেপালে বিমান বিধ্বস্ত",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/international/510279/",
-     "title": "নেপালে উড়োজাহাজ বিধ্বস্ত, নিহত অন্তত ৪",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T11:28:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "f527f67e60": {
-   "id": "f527f67e60",
-   "event": "বিভিন্ন বিষয়",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.bigganchinta.com/others/e1y64dlqp4",
-     "title": "দুর্গন্ধ শুঁকলে কি নোংরা জিনিসের কণা নাকে ঢুকে যায়",
-     "image": "https://media.prothomalo.com/prothomalo/import/media/2016/06/07/8176c02db5bb1d7117d93494a1e896c8-32.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/508422",
-     "title": "বরিশালের ৫ জেলা থেকে ঢাকাগামী বাস বন্ধ, চরম ভোগান্তিতে যাত্রীরা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T11:28:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "9ac92b7f04",
-   "event_link": "related"
-  },
-  "951d29a2a7": {
-   "id": "951d29a2a7",
-   "event": "বিভিন্ন বিষয়",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": true,
-   "score": 5,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/religion/islam/8qj4elu324",
-     "title": "বেহেশতের পথ খুলে দেয় যে ৬ মহৎ গুণ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/8wr9cptz/pexels-tibvia-32367908.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508432",
-     "title": "দুর্ঘটনা, ভাড়া বৃদ্ধি ও বিআরটি বাতিলে কেটেছে সড়ক খাতের বছর",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নিরাপত্তার-কারণে-ভোমরা-স্থলবন্দরে-আমদানি-রপ্তানি-বন্ধ",
-     "title": "নিরাপত্তার কারণে ভোমরা স্থলবন্দরে আমদানি-রফতানি বন্ধ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e8e31365-fcca-474f-a733-acdb5fe31583-7O4Bo9.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T11:28:30Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3,
-   "event_ref": "9ac92b7f04",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
-  "46bdb0ec40": {
-   "id": "46bdb0ec40",
-   "event": "তানজিন তিশার জামিন বাতিল",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/n1r0jbkcjh",
-     "title": "অভিনেত্রী তানজিন তিশার জামিন বাতিল, গ্রেপ্তারি পরোয়ানা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/hkz4hxcc/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T11:28:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "3460ad8b9c",
-   "event_link": "update"
-  },
   "2ab2eac761": {
    "id": "2ab2eac761",
    "event": "প্রাথমিক বৃত্তি পরীক্ষা ২০২৬ বাংলা বিষয়ের সমার্থক শব্দ",
@@ -22453,7 +22276,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/7hfa91sqd2",
      "title": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/ispzsjk2/WhatsApp-Image-2026-12-29-at-3.32.21-PM-1.jpeg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-29%2Fispzsjk2%2FWhatsApp-Image-2026-12-29-at-3.32.21-PM-1.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -22463,7 +22286,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "40b2ae612a",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-29T11:26:51Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "31c01c73d4": {
    "id": "31c01c73d4",
@@ -22979,12 +22808,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T02:46:17Z",
-   "story": "b173385bf6",
-   "what": "queued",
-   "why": "ছেলেকে বাঁচাতে না পেরে অন্যদের জন্য হাসপাতাল বানালেন বাবা | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-29T02:46:17Z",
    "story": "d70221bd8b",
@@ -24478,67 +24301,73 @@
    "story": "330c1c1563",
    "what": "queued",
    "why": "মার্কিন বাহিনীর হাতে জীবিত ধরা পড়া এড়াতে নিজেকে হত্যার নির্দেশ রাউল কাস্ত্রোর | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-29T11:26:51Z",
+   "story": "0516e2a511",
+   "what": "মেইন পেজের পালা",
+   "why": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T11:14:53Z",
+   "t": "2026-12-29T11:25:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:15:09Z",
+   "t": "2026-12-29T11:26:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:15:25Z",
+   "t": "2026-12-29T11:26:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:15:41Z",
+   "t": "2026-12-29T11:26:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:15:58Z",
+   "t": "2026-12-29T11:26:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:16:14Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T11:16:30Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T11:16:46Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T11:16:46Z",
+   "t": "2026-12-29T11:26:52Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:17:02Z",
+   "t": "2026-12-29T11:27:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:17:19Z",
+   "t": "2026-12-29T11:27:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:17:35Z",
+   "t": "2026-12-29T11:27:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:17:51Z",
+   "t": "2026-12-29T11:27:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:18:07Z",
+   "t": "2026-12-29T11:28:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:18:24Z",
+   "t": "2026-12-29T11:28:30Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T11:28:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T11:29:02Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T11:29:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24944,7 +24773,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T11:26:46Z",
+ "main_next_at": "2026-12-29T11:36:52Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
