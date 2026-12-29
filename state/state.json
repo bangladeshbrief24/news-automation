@@ -7992,258 +7992,6 @@
   }
  },
  "stories": {
-  "3d6c0d23f9": {
-   "id": "3d6c0d23f9",
-   "event": "সারা দেশে নিরাপত্তার কারণে ট্রেন ও বাস চলাচল বন্ধ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নাশকতা-ঠেকাতে-রাজধানীতে-২০০-চেকপোস্ট",
-     "title": "নাশকতা ঠেকাতে রাজধানীতে ২০০ চেকপোস্ট",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/d1930de1-f5ce-4119-b6f8-250c13d8699c-R9va0J.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T13:58:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "37e013580c": {
-   "id": "37e013580c",
-   "event": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/jashore/510302/",
-     "title": "যশোরে সন্ত্রাসীদের বোমা ও গুলিতে পুলিশ সদস্য নিহত",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/27.12.26-12.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T13:58:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-28T00:04:13Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "যশোরে বোমা ও গুলিতে DB পুলিশ SI বাবলা দাস নিহত",
-    "highlights": [
-     "যশোরে",
-     "বোমা ও গুলিতে"
-    ],
-    "paragraphs": [
-     "রবিবার (২৭ ডিসেম্বর) সন্ধ্যা ৬ টার দিকে খুলনা বিভাগের যশোর শহরের বিমান অফিস মোড়ে DB (জেলা গোয়েন্দা) পুলিশের উপপরিদর্শক (SI) বাবলা দাস গুলিবিদ্ধ হয়ে নিহত হন।",
-     "হামলা চালানো ব্যক্তিরা আওয়ামী লীগের কর্মী হিসেবে পরিচিত এবং বোমা ও গুলির সমন্বয়ে আক্রমণটি করা হয়।",
-     "আহতদের মধ্যে SI বাবলা দাসের পাশাপাশি SI শফিকুল, এএসআই হাফিজুর রহমান, কনস্টেবল আরিফ, সোহেল, সাজিদ এবং সিভিল সার্জনের ড্রাইভার জিয়ারুল ইসলাম অন্তর্ভুক্ত, মোট ছয়জনের সঙ্গে অতিরিক্ত চার থেকে পাঁচজন আহত হয়, ফলে মোট আহতের সংখ্যা দশ থেকে এগারো জনে পৌঁছেছে।",
-     "আহতদের অবস্থা জরুরি বিভাগে নেওয়া হয়; বাবলা দাসের মরদেহ যশোরের ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতালের মর্গে রাখা হয়েছে।",
-     "হাসপাতালের জরুরি বিভাগের ডা. হেমন্ত পোদ্দার নিশ্চিত করেছেন যে আহতদের চিকিৎসা চলছে এবং অতিরিক্ত চার থেকে পাঁচজনের অবস্থাও পর্যবেক্ষণ করা হচ্ছে।",
-     "ঘটনার পূর্বে যশোর কেন্দ্রীয় কারাগারের গেটের সামনে ও পার্শ্ববর্তী এলাকায় আওয়ামী লীগের কর্মীরা শতাধিক ককটেল বিস্ফোরণ ঘটায়, যদিও সেদিন কোনো আহত হয়নি।",
-     "পুলিশের পক্ষ থেকে এখনো কোনো আনুষ্ঠানিক মন্তব্য পাওয়া যায়নি, তবে ঘটনাস্থলে ঊর্ধ্বতন কর্মকর্তারা দ্রুত উপস্থিত হন এবং পরিবারের সদস্যদের শোক প্রকাশের জন্য হাসপাতালে পৌঁছেছেন।",
-     "স্থানীয় কর্তৃপক্ষ ঘটনাস্থল সংরক্ষণ ও তদন্তের জন্য অতিরিক্ত নিরাপত্তা ব্যবস্থা গ্রহণের নির্দেশ দিয়েছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#যশোর",
-     "#ডিবিপুলিশ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-28T00:08:23Z",
-   "review_msg": 2853,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় আহতের মোট সংখ্যা (দশ থেকে এগারো জন) সূত্রের তথ্য (৪-৫ জন) সঙ্গে মেলে না; খসড়ায় বাবলা দাসকে 'আহত' হিসেবে উল্লেখ করা হয়েছে, যদিও সূত্রে তিনি গুলিবিদ্ধ হয়ে নিহত হয়েছেন; খসড়ায় 'মোট ছয়জনের সঙ্গে অতিরিক্ত চার থেকে পাঁচজন' বলে মোট আহতের সংখ্যা বাড়িয়ে বলা হয়েছে, যা সূত্রের সঙ্গে অসঙ্গত",
-   "reminded": true
-  },
-  "2acba95257": {
-   "id": "2acba95257",
-   "event": "রোনালদো–কোচের দ্বন্দ্বে পর্তুগাল দলে কী হয়েছিল, জানালেন কস্তা",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/football/biox3uzymt",
-     "title": "রোনালদো–কোচের দ্বন্দ্বে পর্তুগাল দলে কী হয়েছিল, জানালেন কস্তা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-06-17/cro563ll/928856_01_02__1_.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T13:58:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d757267058": {
-   "id": "d757267058",
-   "event": "চিতলমারীতে গ্রামীণ ব্যাংক ও এনসিপি কার্যালয়ে ভাঙচুর কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/2hjvqqttsb",
-     "title": "চিতলমারীতে গ্রামীণ ব্যাংক ও এনসিপি কার্যালয়ে ভাঙচুর কার্যক্রম নিষিদ্ধ আওয়ামী লীগের",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/1r8kj3ax/bagerhatAL.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T13:58:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e777a34390",
-   "event_link": "related"
-  },
-  "a0c86c698f": {
-   "id": "a0c86c698f",
-   "event": "আইনশৃঙ্খলা রক্ষায় দেশের কয়েক স্থানে সেনাবাহিনী, পুলিশ ও বিজিবি মোতায়েন",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/x6sikpip6u",
-     "title": "আইনশৃঙ্খলা রক্ষায় দেশের কয়েক স্থানে সেনাবাহিনী, পুলিশ ও বিজিবি মোতায়েন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/is30a6jx/BS.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T13:58:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "3e7e35c878": {
-   "id": "3e7e35c878",
-   "event": "বড়দিনের পরের দিনকে কেন ‘বক্সিং ডে’ বলা হয়",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.bondhushava.com/feature/0eajku758q",
-     "title": "বড়দিনের পরের দিনকে কেন ‘বক্সিং ডে’ বলা হয়",
-     "image": "https://media.prothomalo.com/prothomalo/import/media/2014/12/25/cd509431dbe97c255a32c921f5b18b49-07.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T13:58:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "1e112ca657",
-   "event_link": "related"
-  },
-  "3c554eb462": {
-   "id": "3c554eb462",
-   "event": "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে দক্ষ জনবল ও কর্মসংস্থান সৃষ্টিতে এমপ্লয়ার্স মিটিং অনুষ্ঠিত",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/education/campus/6lh6nvbcro",
-     "title": "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে দক্ষ জনবল ও কর্মসংস্থান সৃষ্টিতে এমপ্লয়ার্স মিটিং অনুষ্ঠিত",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T13:58:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "9daa50bd1a": {
-   "id": "9daa50bd1a",
-   "event": "ক্ষমা করো",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 2,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://nagorik.prothomalo.com/durporobash/b2crxk1qvc",
-     "title": "ক্ষমা করো",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/i2md3qpn/Untitled-2.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T13:58:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "fc571bad5b",
-   "event_link": "related"
-  },
   "61141d4974": {
    "id": "61141d4974",
    "event": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলিতে পুলিশের উপ-পরিদর্শক নিহত",
@@ -22543,7 +22291,7 @@
    "event_ref": "40b2ae612a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-29T13:48:14Z",
+   "wave_at": "2026-12-29T13:58:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23196,12 +22944,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T03:10:38Z",
-   "story": "a907159dbf",
-   "what": "মেইন পেজের পালা",
-   "why": "কার্যক্রম নিষিদ্ধ<|channel|>... বাসের ধাক্কায় প্রাণ গেল যুবদল নেতার → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-29T03:10:42Z",
    "story": "a907159dbf",
@@ -24695,67 +24437,73 @@
    "story": "0516e2a511",
    "what": "মেইন পেজের পালা",
    "why": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T13:58:17Z",
+   "story": "0516e2a511",
+   "what": "মেইন পেজের পালা",
+   "why": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T13:45:37Z",
+   "t": "2026-12-29T13:58:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:45:53Z",
+   "t": "2026-12-29T13:59:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:46:09Z",
+   "t": "2026-12-29T13:59:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:46:24Z",
+   "t": "2026-12-29T13:59:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:46:40Z",
+   "t": "2026-12-29T13:59:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:46:56Z",
+   "t": "2026-12-29T14:00:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:47:11Z",
+   "t": "2026-12-29T14:00:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:47:27Z",
+   "t": "2026-12-29T14:00:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:47:43Z",
+   "t": "2026-12-29T14:00:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:47:58Z",
+   "t": "2026-12-29T14:01:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:48:14Z",
+   "t": "2026-12-29T14:01:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:48:14Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T13:48:30Z",
+   "t": "2026-12-29T14:01:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:48:45Z",
+   "t": "2026-12-29T14:01:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:49:01Z",
+   "t": "2026-12-29T14:02:19Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T14:02:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25161,7 +24909,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T13:58:14Z",
+ "main_next_at": "2026-12-29T14:08:17Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
