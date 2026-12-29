@@ -20894,7 +20894,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T17:53:43Z",
+   "wave_at": "2026-12-29T18:03:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22306,100 +22306,100 @@
  },
  "pages": {
   "main": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "posted": {
-    "total": 2,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
-    "any": 1
+    "business": 0,
+    "any": 0
    },
    "next_at": "2026-12-02T23:16:59Z"
   },
   "khulna": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:52Z"
   },
   "dhaka": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:11Z"
   },
   "rajshahi": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:15:33Z"
   },
   "sylhet": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:09:26Z"
   },
   "barisal": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:21:52Z"
   },
   "chattogram": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
-    "national": 1,
+    "national": 0,
     "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:08:39Z"
   },
   "bangladeshbrief": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 1
+    "any": 0
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
   "business": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "posted": {
-    "total": 1,
+    "total": 0,
     "regional": 0,
     "national": 0,
-    "business": 1,
+    "business": 0,
     "any": 0
    },
    "next_at": "2026-12-02T23:18:13Z"
@@ -22574,12 +22574,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T07:17:43Z",
-   "story": "5a0a1c7a3f",
-   "what": "queued",
-   "why": "জাহাজভাঙায় সাত বছরে রেকর্ড মৃত্যু, গ্রিন ইয়ার্ডেও অনিরাপদ শ্রমিকরা | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-29T07:17:43Z",
    "story": "1feca6cfef",
@@ -24073,67 +24067,73 @@
    "story": "122d44cf57",
    "what": "মেইন পেজের পালা",
    "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T18:03:50Z",
+   "story": "122d44cf57",
+   "what": "মেইন পেজের পালা",
+   "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T17:59:49Z",
+   "t": "2026-12-29T18:09:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:00:05Z",
+   "t": "2026-12-29T18:10:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:00:21Z",
+   "t": "2026-12-29T18:10:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:00:37Z",
+   "t": "2026-12-29T18:10:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:00:53Z",
+   "t": "2026-12-29T18:11:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:01:09Z",
+   "t": "2026-12-29T18:11:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:01:25Z",
+   "t": "2026-12-29T18:11:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:01:40Z",
+   "t": "2026-12-29T18:11:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:01:56Z",
+   "t": "2026-12-29T18:12:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:02:12Z",
+   "t": "2026-12-29T18:12:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:02:28Z",
+   "t": "2026-12-29T18:12:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:02:44Z",
+   "t": "2026-12-29T18:12:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:03:00Z",
+   "t": "2026-12-29T18:13:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:03:16Z",
+   "t": "2026-12-29T18:13:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T18:03:32Z",
+   "t": "2026-12-29T18:13:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24539,7 +24539,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T18:03:43Z",
+ "main_next_at": "2026-12-29T18:13:50Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
