@@ -3586,7 +3586,8 @@
   "https://www.prothomalo.com/business/aje68a7uzh": "2026-12-29T20:58:49Z",
   "https://www.prothomalo.com/bangladesh/t1xl5gdzck": "2026-12-29T21:23:13Z",
   "https://www.dhakapost.com/national/509044": "2026-12-29T21:23:21Z",
-  "https://timestodaybd.com/details/ভোলায়-কার্যক্রম-নিষিদ্ধ-আলীগের-কার্যালয়ে-এনসিপির-ব্যানার": "2026-12-29T21:23:22Z"
+  "https://timestodaybd.com/details/ভোলায়-কার্যক্রম-নিষিদ্ধ-আলীগের-কার্যালয়ে-এনসিপির-ব্যানার": "2026-12-29T21:23:22Z",
+  "https://www.npbnews.com/sports-news/cricket/67772": "2026-12-29T21:53:38Z"
  },
  "candidates": {
   "a72db84789": {
@@ -8087,6 +8088,17 @@
    "kind": "news",
    "image": null,
    "added": "2026-12-29T13:49:12Z"
+  },
+  "c71225c480": {
+   "id": "c71225c480",
+   "url": "https://www.npbnews.com/sports-news/cricket/67772",
+   "title": "নতুন সূচিতে ভারতের বিপক্ষে চার সিরিজ বাংলাদেশ",
+   "source": "npbnews",
+   "source_name": "এনপিবি নিউজ",
+   "hint_region": null,
+   "kind": "news",
+   "image": null,
+   "added": "2026-12-29T21:53:38Z"
   }
  },
  "stories": {
@@ -20069,7 +20081,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T21:39:16Z",
+   "wave_at": "2026-12-29T21:49:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22246,8 +22258,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-29",
-   "req": 15,
-   "tok": 176153,
+   "req": 16,
+   "tok": 187000,
    "cool_until": null
   },
   "gemini-vision": {
@@ -22258,12 +22270,12 @@
   },
   "cohere-command": {
    "day": "2026-12-29",
-   "req": 7,
-   "tok": 83146,
+   "req": 8,
+   "tok": 93617,
    "cool_until": null
   }
  },
- "last_scan": "2026-12-29T21:20:21Z",
+ "last_scan": "2026-12-29T21:50:36Z",
  "last_global_post": "2026-12-29T01:42:08Z",
  "pending_msgs": {
   "151": {
@@ -22357,12 +22369,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T10:18:31Z",
-   "story": "515ed14365",
-   "what": "queued",
-   "why": "বেনাপোল স্থলবন্দর দিয়ে বাংলাদেশ ও ভারতের মধ্যে যাত্রী পারাপার শুরু | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-29T10:18:31Z",
    "story": "81b2aa117f",
@@ -23856,67 +23862,73 @@
    "story": "122d44cf57",
    "what": "মেইন পেজের পালা",
    "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T21:49:17Z",
+   "story": "122d44cf57",
+   "what": "মেইন পেজের পালা",
+   "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T21:42:41Z",
+   "t": "2026-12-29T21:47:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:42:57Z",
+   "t": "2026-12-29T21:48:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:43:13Z",
+   "t": "2026-12-29T21:48:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:43:28Z",
+   "t": "2026-12-29T21:48:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:43:44Z",
+   "t": "2026-12-29T21:49:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:44:00Z",
+   "t": "2026-12-29T21:49:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:44:16Z",
+   "t": "2026-12-29T21:49:17Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T21:49:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:44:32Z",
+   "t": "2026-12-29T21:49:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:44:47Z",
+   "t": "2026-12-29T21:50:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:45:03Z",
+   "t": "2026-12-29T21:50:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:45:19Z",
+   "t": "2026-12-29T21:50:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:45:35Z",
+   "t": "2026-12-29T21:55:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:45:50Z",
+   "t": "2026-12-29T21:55:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T21:46:06Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T21:46:22Z",
+   "t": "2026-12-29T21:55:32Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24321,7 +24333,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T21:49:16Z",
+ "main_next_at": "2026-12-29T21:59:17Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
