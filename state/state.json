@@ -7620,32 +7620,6 @@
   }
  },
  "stories": {
-  "2ab2eac761": {
-   "id": "2ab2eac761",
-   "event": "প্রাথমিক বৃত্তি পরীক্ষা ২০২৬ বাংলা বিষয়ের সমার্থক শব্দ",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/education/study/pl45p8uz9y",
-     "title": "প্রাথমিক বৃত্তি পরীক্ষা ২০২৬। বাংলা বিষয়ের ৩৫টি সমার্থক শব্দ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-03-31/myy7y5s7/343.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T11:58:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "891dba2907": {
    "id": "891dba2907",
    "event": "শেখ হাসিনার দেশে ফেরার ঘোষণা ও নিরাপত্তা ব্যবস্থা",
@@ -22530,7 +22504,7 @@
    "event_ref": "40b2ae612a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-29T11:47:12Z",
+   "wave_at": "2026-12-29T11:57:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23050,12 +23024,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T02:46:32Z",
-   "story": "d70221bd8b",
-   "what": "মেইন পেজের পালা",
-   "why": "দ্য গ্রেটেস্ট পুরস্কার জিতেই অবসরের বার্তা দিলেন রোনালদো → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-29T02:56:45Z",
    "story": "d70221bd8b",
@@ -24549,68 +24517,74 @@
    "story": "0516e2a511",
    "what": "মেইন পেজের পালা",
    "why": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T11:57:16Z",
+   "story": "0516e2a511",
+   "what": "মেইন পেজের পালা",
+   "why": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T11:45:19Z",
+   "t": "2026-12-29T11:56:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:45:35Z",
+   "t": "2026-12-29T11:56:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:45:51Z",
+   "t": "2026-12-29T11:56:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:46:07Z",
+   "t": "2026-12-29T11:57:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:46:23Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T11:46:40Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T11:46:56Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T11:47:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T11:47:12Z",
+   "t": "2026-12-29T11:57:16Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:47:28Z",
+   "t": "2026-12-29T11:57:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:47:45Z",
+   "t": "2026-12-29T11:57:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:48:01Z",
+   "t": "2026-12-29T11:58:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:48:17Z",
+   "t": "2026-12-29T11:58:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:48:33Z",
+   "t": "2026-12-29T11:58:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T11:49:21Z",
-   "m": "scan: 'list' object has no attribute 'get'"
+   "t": "2026-12-29T11:58:54Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T11:59:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T11:59:26Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T11:59:42Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T11:59:59Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25015,7 +24989,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T11:57:12Z",
+ "main_next_at": "2026-12-29T12:07:16Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
