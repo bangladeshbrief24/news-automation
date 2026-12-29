@@ -17350,7 +17350,7 @@
     }
    ],
    "created": "2026-12-28T17:09:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17376,7 +17376,7 @@
     }
    ],
    "created": "2026-12-28T17:09:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17404,7 +17404,7 @@
     }
    ],
    "created": "2026-12-28T17:09:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17430,7 +17430,7 @@
     }
    ],
    "created": "2026-12-28T17:09:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17456,7 +17456,7 @@
     }
    ],
    "created": "2026-12-28T17:09:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17482,7 +17482,7 @@
     }
    ],
    "created": "2026-12-28T17:09:02Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21961,7 +21961,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T09:05:27Z",
+   "wave_at": "2026-12-29T09:15:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22371,12 +22371,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T02:03:11Z",
-   "story": "c3492c2908",
-   "what": "মেইন পেজের পালা",
-   "why": "খালেদা জিয়ার প্রতি শ্রদ্ধা জানালেন দক্ষিণ এশীয় ৫ মন্ত্রী → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-29T02:03:37Z",
    "story": "c3492c2908",
@@ -23870,67 +23864,73 @@
    "story": "9d849baa17",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রীর ভারত সফর নিয়ে হুমায়ুন কবির মন্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T09:15:29Z",
+   "story": "9d849baa17",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রীর ভারত সফর নিয়ে হুমায়ুন কবির মন্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T09:04:06Z",
+   "t": "2026-12-29T09:13:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:04:22Z",
+   "t": "2026-12-29T09:13:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:04:38Z",
+   "t": "2026-12-29T09:14:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:04:54Z",
+   "t": "2026-12-29T09:14:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:05:11Z",
+   "t": "2026-12-29T09:14:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:05:27Z",
+   "t": "2026-12-29T09:14:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:05:27Z",
+   "t": "2026-12-29T09:15:13Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T09:15:29Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T09:15:29Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:05:43Z",
+   "t": "2026-12-29T09:15:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:05:59Z",
+   "t": "2026-12-29T09:16:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:06:15Z",
+   "t": "2026-12-29T09:16:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:06:32Z",
+   "t": "2026-12-29T09:16:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:06:48Z",
+   "t": "2026-12-29T09:16:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T09:07:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T09:07:20Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T09:07:36Z",
+   "t": "2026-12-29T09:17:07Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24336,7 +24336,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T09:15:27Z",
+ "main_next_at": "2026-12-29T09:25:29Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
