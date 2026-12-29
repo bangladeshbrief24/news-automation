@@ -8068,42 +8068,6 @@
   }
  },
  "stories": {
-  "aa493bf2d0": {
-   "id": "aa493bf2d0",
-   "event": "যশোরে ডিবি কর্মকর্তা নিহত",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/politics/510330/",
-     "title": "যশোরে ডিবি কর্মকর্তা নিহত, সন্ত্রাস-নৈরাজ্য দমনের আহ্বান গোলাম পরওয়ারের",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/crime/yshore-aa-liiger-guli-bomaa-ddibir-esaai-niht",
-     "title": "যশোরে আ. লীগের গুলি–বোমা, ডিবির এসআই নিহত",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/60suvqm7/SI_Th.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T16:29:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "37e013580c",
-   "event_link": "related"
-  },
   "0d25921356": {
    "id": "0d25921356",
    "event": "রাজনৈতিক প্রতিবাদে ঢাকার রাজপথে বিএনপি-জামায়াত-এনসিপি মিছিল ও স্বরাষ্ট্রমন্ত্রীর শাস্তি নিশ্চিতকরণ",
@@ -22124,7 +22088,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T16:22:57Z",
+   "wave_at": "2026-12-29T16:32:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22896,12 +22860,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T05:00:07Z",
-   "story": "1d8a064cae",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-29T05:01:13Z",
    "story": "3b8906a6c7",
@@ -24395,68 +24353,74 @@
    "story": "122d44cf57",
    "what": "মেইন পেজের পালা",
    "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T16:32:57Z",
+   "story": "122d44cf57",
+   "what": "মেইন পেজের পালা",
+   "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T16:18:44Z",
+   "t": "2026-12-29T16:29:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:19:01Z",
+   "t": "2026-12-29T16:30:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:19:16Z",
+   "t": "2026-12-29T16:30:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:19:32Z",
+   "t": "2026-12-29T16:30:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:20:35Z",
+   "t": "2026-12-29T16:30:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:20:51Z",
+   "t": "2026-12-29T16:31:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:21:06Z",
+   "t": "2026-12-29T16:31:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:21:22Z",
+   "t": "2026-12-29T16:31:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:21:38Z",
+   "t": "2026-12-29T16:31:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:21:54Z",
+   "t": "2026-12-29T16:32:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:22:09Z",
+   "t": "2026-12-29T16:32:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:22:25Z",
+   "t": "2026-12-29T16:32:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:22:41Z",
+   "t": "2026-12-29T16:32:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:22:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T16:22:57Z",
+   "t": "2026-12-29T16:32:57Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T16:33:13Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24861,7 +24825,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T16:32:57Z",
+ "main_next_at": "2026-12-29T16:42:57Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
