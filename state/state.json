@@ -7505,202 +7505,6 @@
   }
  },
  "stories": {
-  "3bbfade9c0": {
-   "id": "3bbfade9c0",
-   "event": "সীমান্তে প্রবেশ করলে গ্রেপ্তার হবে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510226/",
-     "title": "সীমান্ত পার হলেই হাসিনাকে গ্রেপ্তার করতে হবে : কেনেডি",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508329",
-     "title": "শেখ হাসিনাসহ দণ্ডিত পলাতকরা সীমান্ত দিয়ে ঢুকলেই গ্রেপ্তার আন্তর্জাতিক অপরাধ ট্রাইব্যুনালে দণ্ডপ্রাপ্ত বা বিচারাধীন কোনো আসামি অবৈধভাবে সীমান্ত পেরিয়ে বাংলাদেশে প্রবেশ করলে তাকে গ্রেপ্তার করা হবে। এ...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T05:56:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "9ec79aa267",
-   "event_link": "update"
-  },
-  "319d0de6fe": {
-   "id": "319d0de6fe",
-   "event": "বেনাপোল সীমান্তে বালুর ব্যারিকেড ও চেকপোস্ট",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3993686",
-     "title": "বেনাপোল সীমান্তে বালুর ব্যারিকেড, জায়গায় জায়গায় চেকপোস্ট, আকাশে ড্রোন",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T05:56:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b42060849b": {
-   "id": "b42060849b",
-   "event": "দোন্নারুম্মাকে বিশ্রাম দেওয়ার ইঙ্গিত মারেস্কার",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/football/news-3993691",
-     "title": "একের পর এক ভুলে এবার দোন্নারুম্মাকে বিশ্রাম দেওয়ার ইঙ্গিত মারেস্কার",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T05:56:30Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "48584f54e6": {
-   "id": "48584f54e6",
-   "event": "রাজশাহীতে স্টেশনে দাঁড়ানো ট্রেনে পেট্রল ঢালার সময় তরুণ আটক",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/vvwk0v9dq2",
-     "title": "রাজশাহীতে স্টেশনে দাঁড়ানো ট্রেনে পেট্রল ঢালার সময় তরুণ আটক",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/i87o2umf/rajshahidh060120261227img-20261227-wa00001.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T05:56:30Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "5b89995c59",
-   "event_link": "related"
-  },
-  "01e3fe834d": {
-   "id": "01e3fe834d",
-   "event": "রাজধানীতে কার্যক্রম নিষিদ্ধ সংগঠনের ৪০ নেতাকর্মীসহ গ্রেফতার ৪৮৫",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/রাজধানীতে-কার্যক্রম-নিষিদ্ধ-সংগঠনের-৪০-নেতাকর্মীসহ-গ্রেফতার-৪৮৫",
-     "title": "রাজধানীতে কার্যক্রম নিষিদ্ধ সংগঠনের ৪০ নেতাকর্মীসহ গ্রেফতার ৪৮৫",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/bc445c07-85a4-4a86-a196-8c65e93a8a3a-f82GPB.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T05:56:30Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e20bba4908",
-   "event_link": "update"
-  },
-  "29caaf8da1": {
-   "id": "29caaf8da1",
-   "event": "বিভিন্ন অন্যান্য সংবাদ",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/international/5r1oxbc6z4",
-     "title": "মাইনাস ১ ডিগ্রি তাপমাত্রায় ভূমি থেকে কয়েক মিটার ওপরে আটকা ৬৪ পর্যটক",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/pbyattoj/WEB.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508333",
-     "title": "টোল আদায়ে রেকর্ড, উড়ালসড়কে ব্যয় বৃদ্ধি: যেমন কাটল সেতু বিভাগের বছর",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ফরিদপুরে-সেনা-মোতায়েন-যান-চলাচল-স্বাভাবিক",
-     "title": "ফরিদপুরে সেনা মোতায়েন, যান চলাচল স্বাভাবিক",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b5c24831-678a-4242-ad58-c3508479bda1-W2LGjR.webp",
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/ncp/67740",
-     "title": "বাংলাদেশের জনগণ নেমে আসুন, নেমে পড়ুন: এনসিপি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T05:56:30Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 4,
-   "event_ref": "ca8c0c1889",
-   "event_link": "related"
-  },
   "ff19dfbca8": {
    "id": "ff19dfbca8",
    "event": "ক্যামেরুনে কনসার্টে ভিড়ে চাপা পড়ে ৯ নারী নিহত",
@@ -17926,7 +17730,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/bangladesh/capital/2qvnucfhky",
      "title": "ধানমন্ডি ৩২ নম্বর: শতাধিক যুবককে লাঠিপেটা করে ছত্রভঙ্গ করল পুলিশ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/i9jqyx99/Dhanmondi-32.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-28%2Fi9jqyx99%2FDhanmondi-32.jpg?rect=0%2C113%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -21082,7 +20886,7 @@
     }
    ],
    "created": "2026-12-29T02:46:17Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21848,7 +21652,7 @@
    "event_ref": "11a14bc64f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-29T05:46:13Z",
+   "wave_at": "2026-12-29T05:56:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22370,18 +22174,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T00:56:16Z",
-   "story": "1933f0648a",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: প্রথম আলো: অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com"
-  },
-  {
-   "t": "2026-12-29T00:56:18Z",
-   "story": "f28ec9159a",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-29T00:56:27Z",
    "story": "f28ec9159a",
@@ -23869,68 +23661,80 @@
    "story": "1a58c1aa8b",
    "what": "বাদ",
    "why": "আগেই প্রকাশিত"
+  },
+  {
+   "t": "2026-12-29T05:56:25Z",
+   "story": "4dfbf09104",
+   "what": "মেইন পেজের পালা",
+   "why": "কিউবার প্রেসিডেন্ট যুক্তরাষ্ট্রকে ‘নিশ্চিহ্ন’ বললেন → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T05:56:56Z",
+   "story": "d70221bd8b",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T03:20:52Z",
-   "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
+   "t": "2026-12-29T06:02:27Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T03:34:44Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:02:43Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T03:44:59Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:02:59Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T03:55:12Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:03:15Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T04:05:19Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:03:30Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T04:15:27Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:03:46Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T04:25:42Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:04:02Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T04:35:45Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:04:18Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T04:45:46Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:04:33Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T04:55:54Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:04:49Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T05:05:59Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:05:05Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T05:16:02Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:05:20Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T05:26:05Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:05:36Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T05:36:11Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:05:52Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T05:46:13Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-29T06:06:08Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24335,7 +24139,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T05:56:13Z",
+ "main_next_at": "2026-12-29T06:06:25Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
