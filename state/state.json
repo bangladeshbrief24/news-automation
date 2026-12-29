@@ -21807,7 +21807,8 @@
    "created": "2026-12-28T20:11:23Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "business"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_509.html",
    "n_sources": 1,
@@ -21860,7 +21861,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798507303/bb24/card-1798507303.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154450459085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154450459085510",
+    "business": "https://www.facebook.com/122150702703343368/posts/122155473285343368"
    },
    "ig": {
     "main": "ok"
@@ -22161,7 +22163,7 @@
     }
    ],
    "created": "2026-12-28T22:40:58Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -22560,7 +22562,7 @@
    "day": "2026-12-29",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-29T01:36:04Z"
+   "cool_until": "2026-12-29T01:46:54Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22594,8 +22596,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-29",
-   "req": 12,
-   "tok": 16208,
+   "req": 13,
+   "tok": 17564,
    "cool_until": null
   },
   "cohere-command": {
@@ -22606,7 +22608,7 @@
   }
  },
  "last_scan": "2026-12-29T01:15:14Z",
- "last_global_post": "2026-12-29T01:32:32Z",
+ "last_global_post": "2026-12-29T01:42:08Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22699,18 +22701,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T13:39:33Z",
-   "story": "00b12680bf",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 951d29a2a7, মিল 0.62): বিভিন্ন বিষয়ে বক্তব্য/প্রশ্ন"
-  },
-  {
-   "t": "2026-12-28T13:39:33Z",
-   "story": "76455f06ad",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা e6ea278d63, মিল 0.39): আগাথা ক্রিস্টির নিখোঁজ হওয়ার ১০০ বছর"
-  },
   {
    "t": "2026-12-28T13:39:33Z",
    "story": "76455f06ad",
@@ -24198,6 +24188,18 @@
    "story": "f28ec9159a",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_29.html"
+  },
+  {
+   "t": "2026-12-29T01:41:55Z",
+   "story": "92da3212d3",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-29T01:42:07Z",
+   "story": "92da3212d3",
+   "what": "পোস্ট",
+   "why": "The Business Story (business) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_509.html"
   }
  ],
  "errors": [
@@ -24660,57 +24662,33 @@
    "যুক্তরাষ্ট্রে কৌশলগত তেলের মজুত ৪৪ বছরের মধ্যে সর্বনিম্ন স্তরে",
    "ঢাকায় ৩১তম আন্তর্জাতিক বাণিজ্য মেলা ১ জানুয়ারি উদ্বোধন",
    "১৫ বাণিজ্যিক ব্যাংকে পর্যবেক্ষক নিয়োগ ও রদবদল দিল বাংলাদেশ ব্যাংক",
-   "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
+   "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ",
+   "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
  "main_next_at": "2026-12-29T01:42:16Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [
   {
-   "id": "j96",
-   "sid": "f28ec9159a",
-   "headline": "কিউবায় যুক্তরাষ্ট্রের হামলা রাশিয়া-চীন নিরাপত্তা পরিষদের জরুরি বৈঠক আহ্বান",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_29.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-29T00:30:11Z",
-   "last_at": "2026-12-29T01:32:32Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j97",
    "sid": "92da3212d3",
    "headline": "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_509.html",
-   "pending": [
-    {
-     "page": "business",
-     "kind": "business"
-    }
+   "pending": [],
+   "done": [
+    "business"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2026-12-29T01:22:07Z",
-   "last_at": null,
+   "last_at": "2026-12-29T01:42:08Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-29T01:41:30Z",
+ "regional_next_at": "2026-12-29T01:48:24Z",
  "regional_stats": {
-  "done": 92,
+  "done": 93,
   "failed": 2,
   "expired": 1
  },
@@ -33542,22 +33520,6 @@
  "seq_job": 97,
  "regional_recent": [
   {
-   "id": "j81",
-   "sid": "35fd507841",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-22T02:25:08Z"
-  },
-  {
    "id": "j82",
    "sid": "829b0685c3",
    "status": "complete",
@@ -33735,6 +33697,22 @@
    ],
    "failed": [],
    "t": "2026-12-28T02:06:00Z"
+  },
+  {
+   "id": "j96",
+   "sid": "f28ec9159a",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "dhaka",
+    "rajshahi",
+    "sylhet",
+    "barisal",
+    "chattogram",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2026-12-29T01:41:37Z"
   }
  ]
 }
