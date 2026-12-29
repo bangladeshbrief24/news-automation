@@ -18374,7 +18374,7 @@
     }
    ],
    "created": "2026-12-28T18:09:32Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20950,7 +20950,7 @@
     }
    ],
    "created": "2026-12-29T02:46:17Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21652,7 +21652,7 @@
    "event_ref": "11a14bc64f",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-29T05:56:25Z",
+   "wave_at": "2026-12-29T06:06:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22174,24 +22174,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T00:56:27Z",
-   "story": "f28ec9159a",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_29.html"
-  },
-  {
-   "t": "2026-12-29T00:57:16Z",
-   "story": "fb696a1cda",
-   "what": "মেইন পেজের পালা",
-   "why": "শাহবাগ থানায় সাংবাদিককে পেটানোর অভিযোগ বহিষ্কৃত ছাত্রদল নেতার বিরুদ্ধে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-29T00:58:21Z",
-   "story": "fb696a1cda",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে ‘পেটানোর’ শব্দ ব্যবহার করা হয়েছে, যদিও সূত্রে ‘মারধর’ উল্লেখ আছে; শিরোনাম সূত্রের সঙ্গে সঠিকভাবে মেলেনি।; শিরোনামে ‘বহিষ্কৃত নেতা নাঈমের বিরুদ্ধে’ বলা হয়েছে, তবে সূত্রে পুরো নাম ‘শাহাদাত হোসাইন ওরফে নাঈম’ উল্লেখ আছে; নামের সম্পূর্ণতা বজায় রাখা প্রয়োজন।"
-  },
   {
    "t": "2026-12-29T01:00:26Z",
    "story": "fb696a1cda",
@@ -23673,67 +23655,85 @@
    "story": "d70221bd8b",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T06:06:25Z",
+   "story": "4dfbf09104",
+   "what": "মেইন পেজের পালা",
+   "why": "কিউবার প্রেসিডেন্ট যুক্তরাষ্ট্রকে ‘নিশ্চিহ্ন’ বললেন → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T06:08:31Z",
+   "story": "80b1e7e762",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T06:09:51Z",
+   "story": "321c99224e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T06:02:27Z",
+   "t": "2026-12-29T06:12:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:02:43Z",
+   "t": "2026-12-29T06:13:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:02:59Z",
+   "t": "2026-12-29T06:13:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:03:15Z",
+   "t": "2026-12-29T06:13:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:03:30Z",
+   "t": "2026-12-29T06:13:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:03:46Z",
+   "t": "2026-12-29T06:14:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:04:02Z",
+   "t": "2026-12-29T06:14:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:04:18Z",
+   "t": "2026-12-29T06:14:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:04:33Z",
+   "t": "2026-12-29T06:14:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:04:49Z",
+   "t": "2026-12-29T06:15:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:05:05Z",
+   "t": "2026-12-29T06:15:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:05:20Z",
+   "t": "2026-12-29T06:15:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:05:36Z",
+   "t": "2026-12-29T06:15:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:05:52Z",
+   "t": "2026-12-29T06:16:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:06:08Z",
+   "t": "2026-12-29T06:16:25Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24139,7 +24139,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T06:06:25Z",
+ "main_next_at": "2026-12-29T06:16:26Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
