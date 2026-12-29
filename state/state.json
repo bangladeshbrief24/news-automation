@@ -22461,7 +22461,7 @@
    "event_ref": "40b2ae612a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-29T12:27:26Z",
+   "wave_at": "2026-12-29T12:37:29Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22981,12 +22981,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T02:56:52Z",
-   "story": "d70221bd8b",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে রয়েছে (শিরোনামে শব্দসংখ্যা ৯ হলেও এটি নির্দিষ্ট ব্যাকরণসম্মত কাঠামো বা শেষ-পদের নিয়ম যথাযথভাবে মানেনি)।"
-  },
   {
    "t": "2026-12-29T02:57:54Z",
    "story": "80b1e7e762",
@@ -24480,67 +24474,73 @@
    "story": "0516e2a511",
    "what": "মেইন পেজের পালা",
    "why": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T12:37:29Z",
+   "story": "0516e2a511",
+   "what": "মেইন পেজের পালা",
+   "why": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T12:28:15Z",
+   "t": "2026-12-29T12:36:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:28:32Z",
+   "t": "2026-12-29T12:36:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:28:48Z",
+   "t": "2026-12-29T12:36:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:29:04Z",
+   "t": "2026-12-29T12:37:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:29:21Z",
+   "t": "2026-12-29T12:37:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:29:37Z",
+   "t": "2026-12-29T12:37:30Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T12:37:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:29:53Z",
+   "t": "2026-12-29T12:38:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:30:09Z",
+   "t": "2026-12-29T12:38:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:30:25Z",
+   "t": "2026-12-29T12:38:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:30:42Z",
+   "t": "2026-12-29T12:38:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:30:58Z",
+   "t": "2026-12-29T12:39:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:31:14Z",
+   "t": "2026-12-29T12:39:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:31:30Z",
+   "t": "2026-12-29T12:39:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:31:47Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T12:32:03Z",
+   "t": "2026-12-29T12:39:56Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24946,7 +24946,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T12:37:27Z",
+ "main_next_at": "2026-12-29T12:47:30Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
