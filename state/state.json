@@ -18257,7 +18257,7 @@
     }
    ],
    "created": "2026-12-28T18:09:32Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18359,7 +18359,7 @@
     }
    ],
    "created": "2026-12-28T18:09:32Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20994,7 +20994,7 @@
     }
    ],
    "created": "2026-12-29T03:16:27Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21944,7 +21944,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T06:17:04Z",
+   "wave_at": "2026-12-29T06:27:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22274,30 +22274,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T01:08:54Z",
-   "story": "5a1e674c52",
-   "what": "মেইন পেজের পালা",
-   "why": "৭ জেলায় সহিংসতায় নিহত ১৪ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-29T01:08:57Z",
-   "story": "5a1e674c52",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামে ও মূল লেখায় ৭ জেলায় ১৪ জনের মৃত্যুর কথা বলা হয়েছে, যা প্রথম আলোর সূত্রে নেই। সূত্রে কেবল গোপালগঞ্জ ও নড়াইলের কালনা সেতু ও লোহাগড়ায় সংঘর্ষ এবং ৭ জনের মৃত্যুর কথা উল্লেখ আছে।"
-  },
-  {
-   "t": "2026-12-29T01:08:59Z",
-   "story": "5a1e674c52",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংঘর্ষ ও রাজনৈতিক নেত্রীর আগমন সংক্রান্ত সংবেদনশীল বিষয় হওয়ায় এটি নীতিমালা অনুযায়ী স্বয়ংক্রিয়ভাবে ছাপার যোগ্য নয়।"
-  },
-  {
-   "t": "2026-12-29T01:09:00Z",
-   "story": "5a1e674c52",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক সংঘর্ষ ও রাজনৈতিক নেত্রীর আগমন সংক্রান্ত সংবেদনশীল বিষয় হওয়ায় এটি নীতিমালা অনুযায়ী স্বয়ংক্রিয়ভাবে ছাপার যোগ্য নয়।"
-  },
   {
    "t": "2026-12-29T01:10:02Z",
    "story": "a6a20acb98",
@@ -23773,67 +23749,91 @@
    "story": "840da22cef",
    "what": "মেইন পেজের পালা",
    "why": "কিউবায় মার্কিন হামলার যৌক্তিকতা নিয়ে প্রশ্ন, ঘরে-বাইরে চাপে ট্রাম্প → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T06:27:14Z",
+   "story": "840da22cef",
+   "what": "মেইন পেজের পালা",
+   "why": "কিউবায় মার্কিন হামলার যৌক্তিকতা নিয়ে প্রশ্ন, ঘরে-বাইরে চাপে ট্রাম্প → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T06:31:11Z",
+   "story": "5d8f6f2255",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T06:32:30Z",
+   "story": "a907159dbf",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T06:33:50Z",
+   "story": "b915128376",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T06:22:56Z",
+   "t": "2026-12-29T06:33:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:23:16Z",
+   "t": "2026-12-29T06:33:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:23:31Z",
+   "t": "2026-12-29T06:33:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:23:47Z",
+   "t": "2026-12-29T06:33:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:24:03Z",
+   "t": "2026-12-29T06:34:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:24:19Z",
+   "t": "2026-12-29T06:34:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:24:34Z",
+   "t": "2026-12-29T06:34:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:24:50Z",
+   "t": "2026-12-29T06:34:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:25:06Z",
+   "t": "2026-12-29T06:35:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:25:22Z",
+   "t": "2026-12-29T06:35:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:25:37Z",
+   "t": "2026-12-29T06:35:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:25:53Z",
+   "t": "2026-12-29T06:35:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:26:09Z",
+   "t": "2026-12-29T06:36:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:26:24Z",
+   "t": "2026-12-29T06:36:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:26:40Z",
+   "t": "2026-12-29T06:36:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24239,7 +24239,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T06:27:06Z",
+ "main_next_at": "2026-12-29T06:37:15Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
