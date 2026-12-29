@@ -3965,17 +3965,6 @@
   "https://www.npbnews.com/political-news/bnp/68072": "2026-12-28T23:41:11Z"
  },
  "candidates": {
-  "9e380523ba": {
-   "id": "9e380523ba",
-   "url": "https://www.npbnews.com/bangladesh-news/noakhali/67710",
-   "title": "ওবায়দুল কাদেরের গ্রামের বাড়িতে আগুন",
-   "source": "npbnews",
-   "source_name": "এনপিবি নিউজ",
-   "hint_region": null,
-   "kind": "news",
-   "image": null,
-   "added": "2026-12-26T23:54:27Z"
-  },
   "e4f913f7db": {
    "id": "e4f913f7db",
    "url": "https://khulnagazette.com/khulnanchal/satkhira/510220/",
@@ -21517,7 +21506,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-28T23:47:01Z",
+   "wave_at": "2026-12-28T23:57:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22235,12 +22224,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T07:36:26Z",
-   "story": "2f8971d4bd",
-   "what": "queued",
-   "why": "চট্টগ্রামে তিন ভিক্ষু বেনাপোল থেকে ফিরতে পারছেন না | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-28T07:36:26Z",
    "story": "eb22b65f80",
@@ -23734,67 +23717,73 @@
    "story": "a7936d2e42",
    "what": "মেইন পেজের পালা",
    "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-28T23:57:05Z",
+   "story": "a7936d2e42",
+   "what": "মেইন পেজের পালা",
+   "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-28T23:47:02Z",
+   "t": "2026-12-28T23:56:34Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-28T23:56:49Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-28T23:57:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-28T23:57:06Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:47:22Z",
+   "t": "2026-12-28T23:57:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:47:37Z",
+   "t": "2026-12-28T23:57:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:47:53Z",
+   "t": "2026-12-28T23:57:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:48:09Z",
+   "t": "2026-12-28T23:58:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:48:24Z",
+   "t": "2026-12-28T23:58:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:48:40Z",
+   "t": "2026-12-28T23:58:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:48:56Z",
+   "t": "2026-12-28T23:58:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:49:11Z",
+   "t": "2026-12-28T23:59:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:49:27Z",
+   "t": "2026-12-28T23:59:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:49:43Z",
+   "t": "2026-12-28T23:59:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-28T23:49:58Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-28T23:50:14Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-28T23:50:30Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-28T23:50:45Z",
+   "t": "2026-12-28T23:59:58Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24194,7 +24183,7 @@
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ"
   ]
  },
- "main_next_at": "2026-12-28T23:57:02Z",
+ "main_next_at": "2026-12-29T00:07:06Z",
  "main_last_at": "2026-12-28T01:39:57Z",
  "regional": [],
  "regional_next_at": "2026-12-28T02:05:47Z",
