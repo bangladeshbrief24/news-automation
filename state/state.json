@@ -22454,7 +22454,7 @@
    "event_ref": "40b2ae612a",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-29T12:57:47Z",
+   "wave_at": "2026-12-29T13:07:52Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22817,7 +22817,7 @@
    "day": "2026-12-29",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-29T13:10:05Z"
+   "cool_until": "2026-12-30T01:10:18Z"
   },
   "groq-gptoss-20b": {
    "day": "2026-12-29",
@@ -22974,12 +22974,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T03:01:38Z",
-   "story": "a3786ef2cb",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-29T03:04:15Z",
    "story": "94c33f25b3",
@@ -24473,67 +24467,73 @@
    "story": "0516e2a511",
    "what": "মেইন পেজের পালা",
    "why": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T13:07:52Z",
+   "story": "0516e2a511",
+   "what": "মেইন পেজের পালা",
+   "why": "নাশকতার মামলায় সাবেক এমপি মাশরাফি ও তাঁর বাবার ছয় দিনের রিমান্ড মঞ্জুর → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T12:57:47Z",
+   "t": "2026-12-29T13:07:52Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:58:04Z",
+   "t": "2026-12-29T13:08:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:58:20Z",
+   "t": "2026-12-29T13:08:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:58:36Z",
+   "t": "2026-12-29T13:08:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:58:52Z",
+   "t": "2026-12-29T13:08:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:59:09Z",
+   "t": "2026-12-29T13:09:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:59:25Z",
+   "t": "2026-12-29T13:09:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:59:41Z",
+   "t": "2026-12-29T13:09:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T12:59:57Z",
+   "t": "2026-12-29T13:10:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:00:13Z",
+   "t": "2026-12-29T13:10:18Z",
+   "m": "review-draft: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
+  },
+  {
+   "t": "2026-12-29T13:10:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:00:30Z",
+   "t": "2026-12-29T13:10:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:00:46Z",
+   "t": "2026-12-29T13:11:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:01:02Z",
+   "t": "2026-12-29T13:11:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T13:01:18Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T13:01:35Z",
+   "t": "2026-12-29T13:11:39Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24939,7 +24939,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T13:07:47Z",
+ "main_next_at": "2026-12-29T13:17:52Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
