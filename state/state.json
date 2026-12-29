@@ -22127,7 +22127,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T07:24:44Z",
+   "wave_at": "2026-12-29T07:34:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22430,12 +22430,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T01:43:46Z",
-   "story": "1590dc627d",
-   "what": "মেইন পেজের পালা",
-   "why": "হাসিনার ওপর ভারতের প্রভাব আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-29T01:45:55Z",
    "story": "b444cab71c",
@@ -23929,67 +23923,73 @@
    "story": "fcb1e4eda4",
    "what": "মেইন পেজের পালা",
    "why": "প্রভিডেন্ট ফান্ডসহ নানান সুবিধায় চাকরি দেবে নগদ → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T07:34:45Z",
+   "story": "fcb1e4eda4",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রভিডেন্ট ফান্ডসহ নানান সুবিধায় চাকরি দেবে নগদ → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T07:26:19Z",
+   "t": "2026-12-29T07:32:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:26:35Z",
+   "t": "2026-12-29T07:32:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:26:51Z",
+   "t": "2026-12-29T07:33:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:27:06Z",
+   "t": "2026-12-29T07:33:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:27:22Z",
+   "t": "2026-12-29T07:33:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:27:38Z",
+   "t": "2026-12-29T07:33:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:27:54Z",
+   "t": "2026-12-29T07:34:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:28:09Z",
+   "t": "2026-12-29T07:34:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:28:25Z",
+   "t": "2026-12-29T07:34:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:28:41Z",
+   "t": "2026-12-29T07:34:45Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T07:35:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:28:57Z",
+   "t": "2026-12-29T07:35:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:29:12Z",
+   "t": "2026-12-29T07:35:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:29:28Z",
+   "t": "2026-12-29T07:35:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:29:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T07:30:00Z",
+   "t": "2026-12-29T07:36:04Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24395,7 +24395,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T07:34:45Z",
+ "main_next_at": "2026-12-29T07:44:45Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
