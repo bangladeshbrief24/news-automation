@@ -22013,7 +22013,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T08:35:23Z",
+   "wave_at": "2026-12-29T08:45:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22423,12 +22423,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T02:02:07Z",
-   "story": "a207925eec",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবেদনশীল বিষয় (আর্থিক দুর্নীতির অভিযোগ)"
-  },
   {
    "t": "2026-12-29T02:02:09Z",
    "story": "a207925eec",
@@ -23922,67 +23916,73 @@
    "story": "9d849baa17",
    "what": "মেইন পেজের পালা",
    "why": "প্রধানমন্ত্রীর ভারত সফর নিয়ে হুমায়ুন কবির মন্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T08:45:24Z",
+   "story": "9d849baa17",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রধানমন্ত্রীর ভারত সফর নিয়ে হুমায়ুন কবির মন্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T08:33:46Z",
+   "t": "2026-12-29T08:43:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:34:02Z",
+   "t": "2026-12-29T08:44:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:34:18Z",
+   "t": "2026-12-29T08:44:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:34:34Z",
+   "t": "2026-12-29T08:44:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:34:51Z",
+   "t": "2026-12-29T08:44:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:35:07Z",
+   "t": "2026-12-29T08:45:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:35:23Z",
+   "t": "2026-12-29T08:45:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:35:23Z",
+   "t": "2026-12-29T08:45:24Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:35:39Z",
+   "t": "2026-12-29T08:45:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:35:56Z",
+   "t": "2026-12-29T08:45:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:36:12Z",
+   "t": "2026-12-29T08:46:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:36:28Z",
+   "t": "2026-12-29T08:46:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:36:44Z",
+   "t": "2026-12-29T08:46:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:37:00Z",
+   "t": "2026-12-29T08:47:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T08:37:16Z",
+   "t": "2026-12-29T08:47:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24388,7 +24388,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T08:45:23Z",
+ "main_next_at": "2026-12-29T08:55:24Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
