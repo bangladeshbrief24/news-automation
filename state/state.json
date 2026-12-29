@@ -22417,7 +22417,7 @@
      "name": "এনপিবি নিউজ",
      "url": "https://www.npbnews.com/political-news/awami-league/68071",
      "title": "পেট্রাপোলে হাসিনা এলেও আসেননি ওবায়দুল কাদের-কামাল, কোথায় ছিলেন তারা",
-     "image": null,
+     "image": "https://img.npbnews.com/resize/1200x630x2/assets/news_photos/2026/12/29/image-68071-1798497767.webp",
      "kind": "news"
     }
    ],
@@ -22425,7 +22425,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-29T02:34:00Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "173b7ed9b9": {
    "id": "173b7ed9b9",
@@ -23217,7 +23223,7 @@
    "day": "2026-12-29",
    "req": 65,
    "tok": 157557,
-   "cool_until": "2026-12-29T02:21:34Z"
+   "cool_until": "2026-12-29T02:39:01Z"
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-29",
@@ -23344,12 +23350,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T17:22:03Z",
-   "story": "5ca455957b",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-28T17:32:13Z",
    "story": "5ca455957b",
@@ -24843,13 +24843,15 @@
    "story": "39de1ed3ed",
    "what": "অনুমতির জন্য আটকানো",
    "why": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক সংঘর্ষ ও সংবেদনশীল ঘটনা হওয়ায় এই সংবাদটি নীতিমালার নিয়মানুযায়ী স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য বা অনুমোদিত নয়।"
+  },
+  {
+   "t": "2026-12-29T02:34:00Z",
+   "story": "b867159f8c",
+   "what": "মেইন পেজের পালা",
+   "why": "পেট্রাপোলে হাসিনা এলেও আসেননি ওবায়দুল কাদের-কামাল, কোথায় ছিলেন তারা → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-28T23:57:53Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-28T23:58:08Z",
    "m": "review-draft: no provider with a key is configured"
@@ -24905,6 +24907,10 @@
   {
    "t": "2026-12-29T02:19:11Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T02:34:01Z",
+   "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
   }
  ],
  "source_feeds": {
@@ -25309,7 +25315,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T02:33:59Z",
+ "main_next_at": "2026-12-29T02:44:01Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
