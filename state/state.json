@@ -16929,7 +16929,7 @@
     }
    ],
    "created": "2026-12-28T14:38:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17019,7 +17019,7 @@
     }
    ],
    "created": "2026-12-28T14:38:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17071,7 +17071,7 @@
     }
    ],
    "created": "2026-12-28T14:38:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17099,7 +17099,7 @@
     }
    ],
    "created": "2026-12-28T14:38:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21944,7 +21944,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T06:27:14Z",
+   "wave_at": "2026-12-29T06:37:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22274,12 +22274,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T01:10:02Z",
-   "story": "a6a20acb98",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনাকে আশ্রয় ও রাজনৈতিক তৎপরতার সুযোগ দেওয়ায় ভারতের জবাবদিহি দাবি এনসিপির → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-29T01:15:30Z",
    "story": "5b4290a37b",
@@ -23773,67 +23767,73 @@
    "story": "b915128376",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T06:37:17Z",
+   "story": "840da22cef",
+   "what": "মেইন পেজের পালা",
+   "why": "কিউবায় মার্কিন হামলার যৌক্তিকতা নিয়ে প্রশ্ন, ঘরে-বাইরে চাপে ট্রাম্প → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T06:33:03Z",
+   "t": "2026-12-29T06:42:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:33:19Z",
+   "t": "2026-12-29T06:42:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:33:34Z",
+   "t": "2026-12-29T06:42:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:33:51Z",
+   "t": "2026-12-29T06:42:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:34:07Z",
+   "t": "2026-12-29T06:43:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:34:22Z",
+   "t": "2026-12-29T06:43:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:34:38Z",
+   "t": "2026-12-29T06:43:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:34:54Z",
+   "t": "2026-12-29T06:43:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:35:09Z",
+   "t": "2026-12-29T06:44:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:35:25Z",
+   "t": "2026-12-29T06:44:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:35:41Z",
+   "t": "2026-12-29T06:44:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:35:57Z",
+   "t": "2026-12-29T06:44:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:36:12Z",
+   "t": "2026-12-29T06:45:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:36:28Z",
+   "t": "2026-12-29T06:45:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T06:36:44Z",
+   "t": "2026-12-29T06:45:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24239,7 +24239,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T06:37:15Z",
+ "main_next_at": "2026-12-29T06:47:20Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
