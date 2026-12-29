@@ -18157,7 +18157,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T04:25:41Z",
+   "wave_at": "2026-12-29T04:35:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -19193,7 +19193,7 @@
     }
    ],
    "created": "2026-12-28T18:41:39Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20573,7 +20573,8 @@
    },
    "held_at": "2026-12-29T02:44:17Z",
    "review_msg": 2994,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক সংঘর্ষ, বিতর্ক বা রাজনৈতিক ব্যক্তিত্বের মন্তব্য সংক্রান্ত সংবেদনশীল খবর স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true নিয়ম অনুযায়ী)।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক সংঘর্ষ, বিতর্ক বা রাজনৈতিক ব্যক্তিত্বের মন্তব্য সংক্রান্ত সংবেদনশীল খবর স্বয়ংক্রিয়ভাবে প্রকাশের অযোগ্য (sensitive=true নিয়ম অনুযায়ী)।",
+   "reminded": true
   },
   "173b7ed9b9": {
    "id": "173b7ed9b9",
@@ -22258,18 +22259,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-28T23:47:01Z",
-   "story": "a7936d2e42",
-   "what": "মেইন পেজের পালা",
-   "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-28T23:57:05Z",
-   "story": "a7936d2e42",
-   "what": "মেইন পেজের পালা",
-   "why": "এক রাতেই ১২০০ হজ লাইসেন্স দিয়েছিল<|channel|>আওয়ামী লীগ সরকার, তথ্য চায় সংসদীয় কমিটি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
    "t": "2026-12-29T00:01:36Z",
    "story": "a3786ef2cb",
    "what": "অনুমতির জন্য আটকানো",
@@ -23756,13 +23745,21 @@
    "story": "b1aef8b4da",
    "what": "মেইন পেজের পালা",
    "why": "তিন বছর পর একসাথে তিন কোম্পানির আইপিও অনুমোদন দেওয়া হয়েছে → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T04:35:45Z",
+   "story": "b1aef8b4da",
+   "what": "মেইন পেজের পালা",
+   "why": "তিন বছর পর একসাথে তিন কোম্পানির আইপিও অনুমোদন দেওয়া হয়েছে → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T04:42:56Z",
+   "story": "d5854a5e40",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-29T01:44:01Z",
-   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
-  },
   {
    "t": "2026-12-29T01:47:12Z",
    "m": "AI: no provider with a key is configured"
@@ -23817,6 +23814,10 @@
   },
   {
    "t": "2026-12-29T04:25:42Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T04:35:45Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -24222,7 +24223,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T04:35:42Z",
+ "main_next_at": "2026-12-29T04:45:45Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
