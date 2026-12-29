@@ -17308,7 +17308,7 @@
     }
    ],
    "created": "2026-12-28T15:38:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17340,7 +17340,7 @@
     }
    ],
    "created": "2026-12-28T15:38:41Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17437,7 +17437,7 @@
     }
    ],
    "created": "2026-12-28T15:38:41Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17464,7 +17464,7 @@
     }
    ],
    "created": "2026-12-28T15:38:41Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17493,7 +17493,7 @@
     }
    ],
    "created": "2026-12-28T15:38:41Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17582,7 +17582,7 @@
     }
    ],
    "created": "2026-12-28T15:38:41Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22127,7 +22127,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T07:34:45Z",
+   "wave_at": "2026-12-29T07:44:50Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22430,12 +22430,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T01:45:55Z",
-   "story": "b444cab71c",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-29T01:47:12Z",
    "story": "1590dc627d",
@@ -23929,67 +23923,73 @@
    "story": "fcb1e4eda4",
    "what": "মেইন পেজের পালা",
    "why": "প্রভিডেন্ট ফান্ডসহ নানান সুবিধায় চাকরি দেবে নগদ → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T07:44:50Z",
+   "story": "fcb1e4eda4",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রভিডেন্ট ফান্ডসহ নানান সুবিধায় চাকরি দেবে নগদ → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T07:32:39Z",
+   "t": "2026-12-29T07:43:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:32:55Z",
+   "t": "2026-12-29T07:43:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:33:10Z",
+   "t": "2026-12-29T07:43:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:33:26Z",
+   "t": "2026-12-29T07:44:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:33:42Z",
+   "t": "2026-12-29T07:44:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:33:57Z",
+   "t": "2026-12-29T07:44:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:34:13Z",
+   "t": "2026-12-29T07:44:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:34:29Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T07:34:45Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T07:34:45Z",
+   "t": "2026-12-29T07:44:50Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:35:01Z",
+   "t": "2026-12-29T07:45:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:35:17Z",
+   "t": "2026-12-29T07:45:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:35:32Z",
+   "t": "2026-12-29T07:45:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:35:48Z",
+   "t": "2026-12-29T07:45:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:36:04Z",
+   "t": "2026-12-29T07:46:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T07:46:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T07:46:44Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24395,7 +24395,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T07:44:45Z",
+ "main_next_at": "2026-12-29T07:54:50Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
