@@ -7146,42 +7146,6 @@
   }
  },
  "stories": {
-  "ff19dfbca8": {
-   "id": "ff19dfbca8",
-   "event": "ক্যামেরুনে কনসার্টে ভিড়ে চাপা পড়ে ৯ নারী নিহত",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/africa/ky6uqkzywq",
-     "title": "ক্যামেরুনে কনসার্টে ঢোকার সময় ভিড়ে চাপা পড়ে ৯ নারী নিহত",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/6e6h70mu/Cameroon.webp",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/কনসার্টে-প্রবেশের-সময়-হুড়োহুড়ি-প্রাণ-গেল-৯-তরুণীর",
-     "title": "কনসার্টে প্রবেশের সময় হুড়োহুড়ি, প্রাণ গেল ৯ তরুণীর",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/d82b5c12-9901-4a9f-9f15-a0c96847298d-HNzq38.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T07:26:43Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "e3f4ad0fba",
-   "event_link": "related"
-  },
   "6bdc514161": {
    "id": "6bdc514161",
    "event": "আওয়ামী লীগ লাঠি-সোঁটা দিয়ে সড়ক অবরোধ",
@@ -22161,7 +22125,14 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-29T07:24:44Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": [],
+   "main_tries": 1
   },
   "88f76377bc": {
    "id": "88f76377bc",
@@ -22306,14 +22277,14 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-29",
-   "req": 15,
-   "tok": 61194,
+   "req": 16,
+   "tok": 64299,
    "cool_until": null
   },
   "groq-qwen": {
    "day": "2026-12-29",
-   "req": 0,
-   "tok": 0,
+   "req": 1,
+   "tok": 3802,
    "cool_until": null
   },
   "groq-vision": {
@@ -22336,9 +22307,9 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-29",
-   "req": 15,
-   "tok": 71965,
-   "cool_until": "2026-12-29T07:10:04Z"
+   "req": 21,
+   "tok": 100927,
+   "cool_until": "2026-12-29T13:23:57Z"
   },
   "cloudflare-llama70b": {
    "day": "2026-12-29",
@@ -22348,8 +22319,8 @@
   },
   "zai-glm-flash": {
    "day": "2026-12-29",
-   "req": 4,
-   "tok": 45313,
+   "req": 5,
+   "tok": 53971,
    "cool_until": null
   },
   "gemini-vision": {
@@ -22459,24 +22430,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T01:42:31Z",
-   "story": "d5854a5e40",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়া শিরোনামটি ৭-১১ শব্দের মধ্যে নয় এবং এতে অতিরিক্ত শব্দ ও ভুল বিন্যাস রয়েছে।"
-  },
-  {
-   "t": "2026-12-29T01:42:42Z",
-   "story": "d5854a5e40",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামটি ৭-১১ শব্দের নিয়মের মধ্যে থাকলেও খসড়ায় এমন কিছু তথ্য ও বাক্য গঠন ব্যবহার করা হয়েছে যা হুবহু অনুকরণ বা অতিরিক্ত সংযোজন হিসেবে এসেছে।"
-  },
-  {
-   "t": "2026-12-29T01:42:42Z",
-   "story": "d5854a5e40",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনামটি ৭-১১ শব্দের নিয়মের মধ্যে থাকলেও খসড়ায় এমন কিছু তথ্য ও বাক্য গঠন ব্যবহার করা হয়েছে যা হুবহু অনুকরণ বা অতিরিক্ত সংযোজন হিসেবে এসেছে।"
-  },
   {
    "t": "2026-12-29T01:43:46Z",
    "story": "1590dc627d",
@@ -23958,68 +23911,86 @@
    "story": "4757e929f5",
    "what": "অনুমতির জন্য আটকানো",
    "why": "কড়া সম্পাদকের আপত্তি: Draft contains statements not present in the source (e.g., “সন্ত্রাসী সমর্থন ও প্রচার বন্ধ করতে”, “মন্ত্রণালয় পূর্বে মিডিয়াকে দলীয় সন্ত্রাসী প্রচার বন্ধ করার জন্য সতর্কতা জারি করেছিল”, “প্রচার-প্রসারণ” শব্দবন্ধ), uses wording that is not verbatim from the source, and adds d"
+  },
+  {
+   "t": "2026-12-29T07:21:06Z",
+   "story": "fcb1e4eda4",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রভিডেন্ট ফান্ডসহ নানান সুবিধায় চাকরি দেবে নগদ → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T07:23:05Z",
+   "story": "0a1abeac8b",
+   "what": "সম্পাদক আপত্তি",
+   "why": "খসড়ায় 'শতাধিক যুবক' উল্লেখ করা হয়েছে, কিন্তু সূত্রে 'প্রায় ৫০ জনের একটি দল' বলা হয়েছে; সংখ্যা মেলে না।; খসড়ায় 'রাত ৯:১০ টায় পুলিশ লাঠিপেটা করে শতাধিক যুবককে ছত্রভঙ্গ করল' বলা হয়েছে, কিন্তু সূত্রে এই সময়ে 'আরও বেশ কয়েকজন আসার চেষ্টা করলে পুলিশ ধাওয়া দিয়ে সরিয়ে দেয়' এবং লাঠিপেটা সাড়ে দ"
+  },
+  {
+   "t": "2026-12-29T07:24:44Z",
+   "story": "fcb1e4eda4",
+   "what": "মেইন পেজের পালা",
+   "why": "প্রভিডেন্ট ফান্ডসহ নানান সুবিধায় চাকরি দেবে নগদ → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T07:08:45Z",
+   "t": "2026-12-29T07:26:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:09:01Z",
+   "t": "2026-12-29T07:26:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:09:17Z",
+   "t": "2026-12-29T07:26:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:09:33Z",
+   "t": "2026-12-29T07:27:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:09:48Z",
+   "t": "2026-12-29T07:27:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:10:26Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:27:38Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:11:05Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:27:54Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:11:50Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:28:09Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:12:34Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:28:25Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:13:14Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:28:41Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:14:09Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:28:57Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:15:01Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:29:12Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:15:41Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:29:28Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:16:22Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:29:44Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T07:17:17Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-29T07:30:00Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24424,7 +24395,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T07:20:47Z",
+ "main_next_at": "2026-12-29T07:34:45Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
