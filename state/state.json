@@ -7442,338 +7442,6 @@
   }
  },
  "stories": {
-  "877aa84cde": {
-   "id": "877aa84cde",
-   "event": "হাসিনার দেশে ফেরা নিয়ে তথ্য",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510213/",
-     "title": "হাসিনার দেশে ফেরা নিয়ে যে তথ্য দিলেন হাছান মাহমুদ",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ইরানের-পরমাণুনীতিতে-পরিবর্তন-আসেনি-আরাঘচি",
-     "title": "ইরানের পরমাণুনীতিতে পরিবর্তন আসেনি: আরাঘচি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/163cbcd9-9957-4eea-a28c-68b4a6bd5c3c-ERstIJ.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "930af3bbfb",
-   "event_link": "related"
-  },
-  "16a4292495": {
-   "id": "16a4292495",
-   "event": "বিল্লালের মাসে আয় ৫০ হাজার টাকা",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/mixy3x9szg",
-     "title": "একসময় ভিক্ষা করতেন, এখন পানের দোকান করে বিল্লালের মাসে আয় ৫০ হাজার টাকা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/lp1ji0zn/Matlab-1.jfif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e154f33aac",
-   "event_link": "related"
-  },
-  "a62a3ed303": {
-   "id": "a62a3ed303",
-   "event": "কিউবা প্রেসিডেন্টের আত্মসমর্পণ না করার ঘোষণা",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/usa/ketpgb9vlm",
-     "title": "যুক্তরাষ্ট্রের আগ্রাসনের মুখে আত্মসমর্পণ করবে না কিউবা: প্রেসিডেন্ট দিয়াজ-কানেল",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-07-12/slas6ta6/Cuba.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d1b3f08b93": {
-   "id": "d1b3f08b93",
-   "event": "সকালেই পড়ুন আলোচিত ৫ খবর",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/eqlbglmxti",
-     "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "116a0d39d4": {
-   "id": "116a0d39d4",
-   "event": "বাংলা একাডেমি–জাদুঘর–গ্রন্থকেন্দ্র–নজরুল ইনস্টিটিউটের প্রধানকে সরানো",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/1mokb5yfxx",
-     "title": "‘অসম্মানজনকভাবে’ সরানো হলো বাংলা একাডেমি–জাদুঘর–গ্রন্থকেন্দ্র–নজরুল ইনস্টিটিউটের প্রধানকে, প্রতিক্রিয়া",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2024-06/d6da106c-3f9e-49f7-8309-70ed8857adce/Ministry_of_Cultural_Affairs.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d57d3113cb",
-   "event_link": "related"
-  },
-  "82fbe83cdd": {
-   "id": "82fbe83cdd",
-   "event": "ঢাকা কি মায়ার নগরী, নাকি মৃত্যুফাঁদ?",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/opinion/508318",
-     "title": "ঢাকা কি মায়ার নগরী, নাকি মৃত্যুফাঁদ? ইউনুস রাজু",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "b5298d40b3",
-   "event_link": "related"
-  },
-  "f9339b60ff": {
-   "id": "f9339b60ff",
-   "event": "পশ্চিমাঞ্চলের ৩ ট্রেন আজও বিলম্ব",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508312",
-     "title": "পশ্চিমাঞ্চলের ৩ ট্রেন আজও বিলম্ব, অপেক্ষায় যাত্রীরা নাটোরের নলডাঙ্গায় পরপর দুই দিন ট্রেন দুর্ঘটনার প্রভাব এখনো কাটেনি পশ্চিমাঞ্চলের রেল যোগাযোগে। দুর্ঘটনার পর রেল চলাচল স্বাভাবিক হলেও...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "a33cf460f6": {
-   "id": "a33cf460f6",
-   "event": "বিএনপির পক্ষে ফেসবুক পোস্ট",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বিএনপির-পক্ষে-ফেসবুক-পোস্ট-স্ত্রীর-সিজারের-টাকা-ছিনিয়ে-নিল-আলীগ-সন্ত্রাসীরা",
-     "title": "বিএনপির পক্ষে ফেসবুক পোস্ট, স্ত্রীর সিজারের টাকা ছিনিয়ে নিল আ.লীগ সন্ত্রাসীরা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/8d92ae0b-0874-4cbb-a994-5168d5ba86dc-8Y819N.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "6cfe0fdf06": {
-   "id": "6cfe0fdf06",
-   "event": "স্বল্প অভিজ্ঞতায় চাকরি দেবে ব্র্যাক এনজিও",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/স্বল্প-অভিজ্ঞতায়-চাকরি-দেবে-ব্র্যাক-এনজিও",
-     "title": "স্বল্প অভিজ্ঞতায় চাকরি দেবে ব্র্যাক এনজিও",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/3ea9b2da-aa2b-433d-b0d5-f5f76293e00f-qa3cTt.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "b0d5ad47b2",
-   "event_link": "related"
-  },
-  "561c47e2de": {
-   "id": "561c47e2de",
-   "event": "বেনাপোলে লাঠিসোঁটা হাতে রাস্তায় বিএনপি-জামায়াতকর্মীরা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বেনাপোলে-লাঠিসোঁটা-হাতে-রাস্তায়-বিএনপি-জামায়াতকর্মীরা-প্রস্তুত-প্রিজন-ভ্যান",
-     "title": "বেনাপোলে লাঠিসোঁটা হাতে রাস্তায় বিএনপি-জামায়াতকর্মীরা, প্রস্তুত প্রিজন ভ্যান",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/29eed51d-985b-4fb7-a57d-15d880178893-qDijrP.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "a3ced42880",
-   "event_link": "related"
-  },
-  "05b0aaca18": {
-   "id": "05b0aaca18",
-   "event": "পদ ফিরে পেলেন বহিষ্কার ছাত্রদল নেতা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/পদ-ফিরে-পেলেন-বহিষ্কার-ছাত্রদল-নেতা",
-     "title": "পদ ফিরে পেলেন বহিষ্কার ছাত্রদল নেতা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/99fe712a-76e3-491e-be42-f61ff91cc980-wAEGWN.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "ac2fb53325": {
-   "id": "ac2fb53325",
-   "event": "স্টেশনে দাঁড়িয়ে থাকা ট্রেনে পেট্রলবোমা নিক্ষেপ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/স্টেশনে-দাঁড়িয়ে-থাকা-ট্রেনে-পেট্রলবোমা-নিক্ষেপ-আটক-১",
-     "title": "স্টেশনে দাঁড়িয়ে থাকা ট্রেনে পেট্রলবোমা নিক্ষেপ, আটক ১",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/77e17cdb-9e9c-4703-939c-02cc4d7e7f3b-Csk0YS.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T04:56:17Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "3bbfade9c0": {
    "id": "3bbfade9c0",
    "event": "সীমান্তে প্রবেশ করলে গ্রেপ্তার হবে",
@@ -17540,7 +17208,7 @@
     }
    ],
    "created": "2026-12-28T14:38:12Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17628,7 +17296,7 @@
     }
    ],
    "created": "2026-12-28T14:38:12Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18721,7 +18389,7 @@
     }
    ],
    "created": "2026-12-28T18:09:32Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18968,7 +18636,7 @@
     }
    ],
    "created": "2026-12-28T18:09:32Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19122,7 +18790,7 @@
     }
    ],
    "created": "2026-12-28T18:09:32Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19339,7 +19007,7 @@
     }
    ],
    "created": "2026-12-28T18:41:39Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19407,7 +19075,7 @@
     }
    ],
    "created": "2026-12-28T18:41:39Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21388,7 +21056,8 @@
    },
    "held_at": "2026-12-29T02:56:52Z",
    "review_msg": 2997,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে রয়েছে (শিরোনামে শব্দসংখ্যা ৯ হলেও এটি নির্দিষ্ট ব্যাকরণসম্মত কাঠামো বা শেষ-পদের নিয়ম যথাযথভাবে মানেনি)।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে রয়েছে (শিরোনামে শব্দসংখ্যা ৯ হলেও এটি নির্দিষ্ট ব্যাকরণসম্মত কাঠামো বা শেষ-পদের নিয়ম যথাযথভাবে মানেনি)।",
+   "reminded": true
   },
   "80b1e7e762": {
    "id": "80b1e7e762",
@@ -22099,7 +21768,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/world/south-america/w8km76rnuw",
      "title": "সম্পর্ক ছিন্নের পর কিউবার প্রেসিডেন্ট বললেন, যুক্তরাষ্ট্র তাঁর দেশকে ‘নিশ্চিহ্ন’ করতে চায়",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/bsv3bjze/DIAZ.avif",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-29%2Fbsv3bjze%2FDIAZ.avif?rect=0%2C0%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -22109,7 +21778,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "11a14bc64f",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-29T04:55:54Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "55fc9869f8": {
    "id": "55fc9869f8",
@@ -22593,54 +22268,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T00:20:10Z",
-   "story": "d620bee2eb",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় 'নিষিদ্ধ আওয়ামী সন্ত্রাসীদের' উল্লেখ আছে, যা সূত্রে নেই; সূত্রে 'নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের নেতাকর্মীরা' বলা হয়েছে।; খসড়ায় 'এসআই' উপাধি যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই।; খসড়ায় বাবলা দাসের ক্যারিয়ার সংক্রান্ত তথ্য (২০১৮ সালে পদ গ্রহণ, পূর্বে কাজের অভিজ্ঞতা, গত দেড় বছর দা"
-  },
-  {
-   "t": "2026-12-29T00:20:11Z",
-   "story": "d620bee2eb",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ায় 'নিষিদ্ধ আওয়ামী সন্ত্রাসীদের' উল্লেখ আছে, যা সূত্রে নেই; সূত্রে 'নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের নেতাকর্মীরা' বলা হয়েছে।; খসড়ায় 'এসআই' উপাধি যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই।; খসড়ায় বাবলা দাসের ক্যারিয়ার সংক্রান্ত তথ্য (২০১৮ সালে পদ গ্রহণ, পূর্বে কাজের "
-  },
-  {
-   "t": "2026-12-29T00:21:14Z",
-   "story": "cc7e0e45d5",
-   "what": "মেইন পেজের পালা",
-   "why": "কুষ্টিয়া জেলা কারাগারে বিশৃঙ্খলা তৈরির চেষ্টায় বন্দী নিহত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-29T00:22:19Z",
-   "story": "cc7e0e45d5",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় ঘটনাটির তারিখ হিসেবে \"১ জুলাই\" উল্লেখ করা হয়েছে, যা সূত্রে নেই;; খসড়ায় \"কমিটি রিপোর্টের ভিত্তিতে প্রয়োজনীয় শাস্তিমূলক ব্যবস্থা নেওয়া হবে\" এবং \"এই ঘটনার পর কুষ্টিয়া জেলায় নিরাপত্তা বৃদ্ধি এবং অতিরিক্ত নিরাপত্তা ব্যবস্থা গ্রহণের পরিকল্পনা\" gibi অতিরিক্ত তথ্য যোগ করা হয়েছে, যা সূত্রে উল্লে"
-  },
-  {
-   "t": "2026-12-29T00:25:25Z",
-   "story": "cc7e0e45d5",
-   "what": "স্বয়ংক্রিয় যাচাই আপত্তি",
-   "why": "সূত্রে নেই এমন সংখ্যা: 24"
-  },
-  {
-   "t": "2026-12-29T00:25:26Z",
-   "story": "cc7e0e45d5",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "স্বয়ংক্রিয় যাচাই: সূত্রে নেই এমন সংখ্যা: 24"
-  },
-  {
-   "t": "2026-12-29T00:26:30Z",
-   "story": "f28ec9159a",
-   "what": "মেইন পেজের পালা",
-   "why": "কিউবায় মার্কিন হামলা, নিরাপত্তা পরিষদের জরুরি বৈঠক চায় রাশিয়া-চীন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-29T00:27:34Z",
-   "story": "f28ec9159a",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় \"এফপিআই রশিদার মাধ্যমে\" উল্লেখ আছে, যা সূত্রে \"এএফপির বরাতে\" বলা হয়েছে; তথ্যের সূত্রের সঙ্গে অমিল।; খসড়ায় কিছু বাক্যাংশ সূত্রের শব্দচয়ন থেকে প্রায় হুবহু কপি করা হয়েছে, যা হুবহু কপি নয় শর্তের লঙ্ঘন।"
-  },
   {
    "t": "2026-12-29T00:29:41Z",
    "story": "f28ec9159a",
@@ -24092,13 +23719,57 @@
    "story": "6d422ae096",
    "what": "queued",
    "why": "পা জড়িয়ে স্ত্রীর আহাজারি | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-29T04:55:54Z",
+   "story": "4dfbf09104",
+   "what": "মেইন পেজের পালা",
+   "why": "কিউবার প্রেসিডেন্ট যুক্তরাষ্ট্রকে ‘নিশ্চিহ্ন’ বললেন → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T04:57:45Z",
+   "story": "1590dc627d",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T04:58:48Z",
+   "story": "40b2ae612a",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T05:00:07Z",
+   "story": "1d8a064cae",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T05:01:13Z",
+   "story": "3b8906a6c7",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T05:02:17Z",
+   "story": "a207925eec",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T05:03:41Z",
+   "story": "c3492c2908",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-29T05:04:44Z",
+   "story": "283ce8b527",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-29T02:06:07Z",
-   "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
-  },
   {
    "t": "2026-12-29T02:19:11Z",
    "m": "AI: no provider with a key is configured"
@@ -24154,6 +23825,10 @@
   {
    "t": "2026-12-29T04:45:46Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T04:55:54Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -24191,7 +23866,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-29T01:47:12Z",
+  "llm": "2026-12-29T04:55:54Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z",
   "job:j94": "2026-12-28T01:28:01Z"
@@ -24558,7 +24233,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T04:55:46Z",
+ "main_next_at": "2026-12-29T05:05:55Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
