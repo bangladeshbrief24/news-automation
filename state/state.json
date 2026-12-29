@@ -22088,7 +22088,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T16:32:57Z",
+   "wave_at": "2026-12-29T16:42:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22860,12 +22860,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T05:01:13Z",
-   "story": "3b8906a6c7",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-29T05:02:17Z",
    "story": "a207925eec",
@@ -24359,67 +24353,73 @@
    "story": "122d44cf57",
    "what": "মেইন পেজের পালা",
    "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T16:42:58Z",
+   "story": "122d44cf57",
+   "what": "মেইন পেজের পালা",
+   "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T16:29:48Z",
+   "t": "2026-12-29T16:40:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:30:04Z",
+   "t": "2026-12-29T16:40:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:30:20Z",
+   "t": "2026-12-29T16:40:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:30:35Z",
+   "t": "2026-12-29T16:40:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:30:51Z",
+   "t": "2026-12-29T16:41:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:31:07Z",
+   "t": "2026-12-29T16:41:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:31:23Z",
+   "t": "2026-12-29T16:41:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:31:38Z",
+   "t": "2026-12-29T16:41:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:31:54Z",
+   "t": "2026-12-29T16:42:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:32:10Z",
+   "t": "2026-12-29T16:42:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:32:25Z",
+   "t": "2026-12-29T16:42:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:32:41Z",
+   "t": "2026-12-29T16:42:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:32:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T16:32:57Z",
+   "t": "2026-12-29T16:42:58Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T16:33:13Z",
+   "t": "2026-12-29T16:43:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T16:43:30Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24825,7 +24825,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T16:42:57Z",
+ "main_next_at": "2026-12-29T16:52:58Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
