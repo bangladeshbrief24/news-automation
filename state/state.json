@@ -3578,7 +3578,8 @@
   "https://www.prothomalo.com/politics/5e6wc1jn2e": "2026-12-29T19:50:11Z",
   "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3994551": "2026-12-29T19:50:14Z",
   "https://www.dhakapost.com/national/509041": "2026-12-29T19:50:18Z",
-  "https://timestodaybd.com/details/অতিথিদের-বের-করে-ওয়েল-পার্ক-হোটেলে-এনসিপির-তালা": "2026-12-29T19:50:19Z"
+  "https://timestodaybd.com/details/অতিথিদের-বের-করে-ওয়েল-পার্ক-হোটেলে-এনসিপির-তালা": "2026-12-29T19:50:19Z",
+  "https://timestodaybd.com/details/খালেদা-জিয়ার-ত্যাগের-ইতিহাস-বাংলাদেশের-জন্মলগ্ন-থেকেই-সূচিত-স্পিকার": "2026-12-29T20:21:31Z"
  },
  "candidates": {
   "e351c7db8b": {
@@ -20433,7 +20434,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T20:05:30Z",
+   "wave_at": "2026-12-29T20:15:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22237,6 +22238,32 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "3f421c28a7": {
+   "id": "3f421c28a7",
+   "event": "খালেদা জিয়ার ত্যাগের ইতিহাস বাংলাদেশের জন্মলগ্ন থেকেই সূচিত",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/খালেদা-জিয়ার-ত্যাগের-ইতিহাস-বাংলাদেশের-জন্মলগ্ন-থেকেই-সূচিত-স্পিকার",
+     "title": "খালেদা জিয়ার ত্যাগের ইতিহাস বাংলাদেশের জন্মলগ্ন থেকেই সূচিত: স্পিকার",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/7d521620-139b-46d0-8a49-569df4cf1bea-dOEUEM.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-29T20:21:49Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22355,8 +22382,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-29",
-   "req": 39,
-   "tok": 174730,
+   "req": 40,
+   "tok": 178091,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22415,7 +22442,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-29T19:50:07Z",
+ "last_scan": "2026-12-29T20:20:08Z",
  "last_global_post": "2026-12-29T01:42:08Z",
  "pending_msgs": {
   "151": {
@@ -22509,18 +22536,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T08:35:23Z",
-   "story": "9d849baa17",
-   "what": "মেইন পেজের পালা",
-   "why": "প্রধানমন্ত্রীর ভারত সফর নিয়ে হুমায়ুন কবির মন্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-29T08:45:24Z",
-   "story": "9d849baa17",
-   "what": "মেইন পেজের পালা",
-   "why": "প্রধানমন্ত্রীর ভারত সফর নিয়ে হুমায়ুন কবির মন্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-29T08:55:24Z",
    "story": "9d849baa17",
@@ -24008,67 +24023,79 @@
    "story": "122d44cf57",
    "what": "মেইন পেজের পালা",
    "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T20:15:38Z",
+   "story": "122d44cf57",
+   "what": "মেইন পেজের পালা",
+   "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T20:21:49Z",
+   "story": "3f421c28a7",
+   "what": "queued",
+   "why": "খালেদা জিয়ার ত্যাগের ইতিহাস বাংলাদেশের জন্মলগ্ন থেকেই সূচিত | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T20:10:33Z",
+   "t": "2026-12-29T20:19:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:10:49Z",
+   "t": "2026-12-29T20:20:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:11:05Z",
+   "t": "2026-12-29T20:22:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:11:21Z",
+   "t": "2026-12-29T20:22:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:11:37Z",
+   "t": "2026-12-29T20:22:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:11:53Z",
+   "t": "2026-12-29T20:22:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:12:09Z",
+   "t": "2026-12-29T20:23:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:12:25Z",
+   "t": "2026-12-29T20:23:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:12:41Z",
+   "t": "2026-12-29T20:23:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:12:57Z",
+   "t": "2026-12-29T20:23:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:13:13Z",
+   "t": "2026-12-29T20:24:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:13:29Z",
+   "t": "2026-12-29T20:24:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:13:45Z",
+   "t": "2026-12-29T20:24:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:14:00Z",
+   "t": "2026-12-29T20:25:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T20:14:16Z",
+   "t": "2026-12-29T20:25:16Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24094,20 +24121,18 @@
   },
   "npbnews": {
    "homepage": true,
-   "retry_at": "2026-12-29T20:11:17Z"
+   "retry_at": "2026-12-30T20:21:46Z"
   },
   "rumorscanner": {
    "homepage": true,
    "retry_at": "2026-12-29T23:11:17Z"
   },
-  "khulnagazette": "https://khulnagazette.com/feed/",
-  "prothomalo": "https://www.prothomalo.com/feed/",
-  "purbanchal": "https://purbanchal.com/feed/"
+  "prothomalo": "https://www.prothomalo.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-29T17:13:19Z",
+  "llm": "2026-12-29T20:15:38Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z",
   "job:j94": "2026-12-28T01:28:01Z"
@@ -24474,7 +24499,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T20:15:30Z",
+ "main_next_at": "2026-12-29T20:25:39Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
@@ -24484,21 +24509,6 @@
   "expired": 1
  },
  "events": {
-  "10c00248f7": {
-   "tokens": [
-    "বক",
-    "হত"
-   ],
-   "headline": "ভাঙ্গায় গুলিতে যুবক নিহত",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-26T19:52:29Z",
-   "urls": [
-    "https://khulnagazette.com/bangladesh/510185/"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "500cf7d0d6": {
    "tokens": [
     "জনক",
@@ -33472,6 +33482,22 @@
    "created": "2026-12-29T19:50:25Z",
    "urls": [
     "https://timestodaybd.com/details/অতিথিদের-বের-করে-ওয়েল-পার্ক-হোটেলে-এনসিপির-তালা"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "3f421c28a7": {
+   "tokens": [
+    "ইত",
+    "জন",
+    "মলগ"
+   ],
+   "headline": "খালেদা জিয়ার ত্যাগের ইতিহাস বাংলাদেশের জন্মলগ্ন থেকেই সূচিত",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-29T20:21:49Z",
+   "urls": [
+    "https://timestodaybd.com/details/খালেদা-জিয়ার-ত্যাগের-ইতিহাস-বাংলাদেশের-জন্মলগ্ন-থেকেই-সূচিত-স্পিকার"
    ],
    "updates": [],
    "status": "seen"
