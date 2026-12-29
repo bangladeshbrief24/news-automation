@@ -3475,7 +3475,20 @@
   "https://timestodaybd.com/details/বুধবার-টানা-৯-ঘণ্টা-বিদ্যুৎ-থাকবে-না-রাজধানীর-যেসব-এলাকায়": "2026-12-29T14:49:34Z",
   "https://timestodaybd.com/details/দেশজুড়ে-শুরু-হচ্ছে-যৌথ-অভিযান-৫-জেলায়-সেনা-মোতায়েন-স্বরাষ্ট্রমন্ত্রী": "2026-12-29T14:49:34Z",
   "https://timestodaybd.com/details/আয়কর-রিটার্ন-দাখিলের-সময়-বাড়ানোর-খবর-ভুয়া-এনবিআর": "2026-12-29T14:49:34Z",
-  "https://timestodaybd.com/details/আলীগকে-‘চার্জ’-দিতেই-মুখ-দেখিয়েছেন-হাসিনা-এমপি-খোকন-তালুকদার": "2026-12-29T14:49:34Z"
+  "https://timestodaybd.com/details/আলীগকে-‘চার্জ’-দিতেই-মুখ-দেখিয়েছেন-হাসিনা-এমপি-খোকন-তালুকদার": "2026-12-29T14:49:34Z",
+  "https://khulnagazette.com/international/510544/": "2026-12-29T15:19:30Z",
+  "https://khulnagazette.com/bangladesh/510541/": "2026-12-29T15:19:30Z",
+  "https://www.prothomalo.com/bangladesh/district/438o5moxyh": "2026-12-29T15:19:31Z",
+  "https://www.prothomalo.com/bangladesh/t9q3pxfxjd": "2026-12-29T15:19:31Z",
+  "https://www.prothomalo.com/entertainment/ott/dp8hg1b46z": "2026-12-29T15:19:31Z",
+  "https://www.prothomalo.com/business/bank/0pg5kpbb0u": "2026-12-29T15:19:31Z",
+  "https://www.prothomalo.com/bangladesh/0tasyndhl0": "2026-12-29T15:19:31Z",
+  "https://www.dhakapost.com/national/509007": "2026-12-29T15:19:38Z",
+  "https://timestodaybd.com/details/ঐতিহ্যবাহী-পণ্যের-বিকাশে-‘এক-গ্রাম-এক-পণ্য’-নীতি-নিয়েছে-সরকার-প্রধানমন্ত্রী": "2026-12-29T15:19:39Z",
+  "https://timestodaybd.com/details/কামান-রকেট-ও-ক্ষেপণাস্ত্রে-সজ্জিত-টি১২৯-যেসব-সক্ষমতা-রয়েছে-এই-হেলিকপ্টারে": "2026-12-29T15:19:39Z",
+  "https://timestodaybd.com/details/চাকরি-দেবে-নগদ-কর্মস্থল-ঢাকা-1": "2026-12-29T15:19:39Z",
+  "https://timestodaybd.com/details/আদালতে-স্ত্রীকে-যা-বললেন-মাশরাফি": "2026-12-29T15:19:39Z",
+  "https://timestodaybd.com/details/কালীগঞ্জের-ইউএনও-হলেন-লাক্স-সুপারস্টার-সোহানিয়া": "2026-12-29T15:19:39Z"
  },
  "candidates": {
   "e351c7db8b": {
@@ -22690,6 +22703,208 @@
    "n_sources": 1,
    "event_ref": "dd1a1ea89f",
    "event_link": "related"
+  },
+  "1b196a8b3c": {
+   "id": "1b196a8b3c",
+   "event": "শেখ হাসিনা ও বেগম জিয়া",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/international/510544/",
+     "title": "শেখ হাসিনা স্বেচ্ছায় বাংলাদেশে ফেরার সিদ্ধান্ত নিয়েছিলেন",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-29T15:20:03Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "d191c16fb9": {
+   "id": "d191c16fb9",
+   "event": "চট্টগ্রামে তিন তারকা হোটেল বন্ধ",
+   "region": "চট্টগ্রাম বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/438o5moxyh",
+     "title": "চট্টগ্রামে তিন তারকা হোটেল বন্ধ করে দিলেন এনসিপির নেতা-কর্মীরা",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/8xspoerb/NCP.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-29T15:20:03Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "2f8971d4bd",
+   "event_link": "related"
+  },
+  "6accd4230e": {
+   "id": "6accd4230e",
+   "event": "প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/t9q3pxfxjd",
+     "title": "বিদেশে যাওয়ার আবেদন নাকচ, প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা নিতে প্রধানমন্ত্রীর নির্দেশ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-20/8khx5ne8/Capture.PNG",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-29T15:20:03Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "d10c70f7df",
+   "event_link": "related"
+  },
+  "607662d751": {
+   "id": "607662d751",
+   "event": "‘হ্যারি পটার’ ভিডিও",
+   "region": "আন্তর্জাতিক",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/entertainment/ott/dp8hg1b46z",
+     "title": "ঝড় তুলেছে ‘হ্যারি পটার’, তিন দিনেই ৪ কোটি ভিউ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/xs6x2j98/MV5BNWI1ODYwMDItMzcxMi00ZTE3LThhY2MtNmJjNjk3NjUyZDBiXkEyXkFqcGc.V1.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-29T15:20:03Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "077b50093f",
+   "event_link": "related"
+  },
+  "122d44cf57": {
+   "id": "122d44cf57",
+   "event": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 9,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/business/bank/0pg5kpbb0u",
+     "title": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন দেড় কোটি টাকার গাড়ি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-02%2Fza0i4bv4%2FBDBank.jpg?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-29T15:20:03Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-29T15:20:03Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
+  },
+  "d7ddbac2a8": {
+   "id": "d7ddbac2a8",
+   "event": "সারা দেশে যৌথ অভিযান",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 9,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/0tasyndhl0",
+     "title": "সেনাবাহিনী, পুলিশ, এসআরবি, বিজিবির সমন্বয়ে সারা দেশে যৌথ অভিযান শুরু",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/mzwusncv/Salahuddin-Home-01.jpeg",
+     "kind": "news"
+    },
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/509007",
+     "title": "সন্ত্রাস নির্মূল ও জননিরাপত্তা নিশ্চিতে সারা দেশে ‘যৌথ অপারেশন’ শুরু দেশে জননিরাপত্তা ও শান্তিশৃঙ্খলা সুসংহত করতে এবং সন্ত্রাসের শিকড় সমূলে উপড়ে ফেলতে সারা দেশে ‘যৌথ অপারেশন’ শুরু হয়েছে। এই...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-29T15:20:03Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2
+  },
+  "781bb34b23": {
+   "id": "781bb34b23",
+   "event": "ঐতিহ্যবাহী পণ্য, কামান, চাকরি, লাক্স সুপারস্টার",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 5,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ঐতিহ্যবাহী-পণ্যের-বিকাশে-‘এক-গ্রাম-এক-পণ্য’-নীতি-নিয়েছে-সরকার-প্রধানমন্ত্রী",
+     "title": "ঐতিহ্যবাহী পণ্যের বিকাশে ‘এক গ্রাম এক পণ্য’ নীতি নিয়েছে সরকার: প্রধানমন্ত্রী",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/ff776332-2f39-4543-ae35-74b5863b60cf-bAex3n.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-29T15:20:03Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22844,8 +23059,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2026-12-29",
-   "req": 3,
-   "tok": 36434,
+   "req": 4,
+   "tok": 47537,
    "cool_until": "2026-12-29T13:47:33Z"
   },
   "zai-glm-flash": {
@@ -22867,7 +23082,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-29T14:49:24Z",
+ "last_scan": "2026-12-29T15:19:28Z",
  "last_global_post": "2026-12-29T01:42:08Z",
  "pending_msgs": {
   "151": {
@@ -22961,72 +23176,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "f06f3a0849",
-   "what": "queued",
-   "why": "রাজনৈতিক ঐক্যই সবচেয়ে বেশি জরুরি | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "5fd902fa89",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): সকালেই পড়ুন আলোচিত ৫ খবর"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "011f5b992c",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 11a14bc64f, মিল 0.48): কিউবা দাবি না মানলে সর্বাত্মক হামলার হুমকি ট্রাম্পের কিউবার রাজধানী হাভানার শিপইয়ার্ডে যুক্তরাষ্ট্রের হামলার পর প্রথমবারের মতো কথা বলেছেন দেশটির প্রেসিডেন্ট ডোনাল্ড ট্রাম্প"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "011f5b992c",
-   "what": "queued",
-   "why": "কিউবা দাবি না মানলে সর্বাত্মক হামলার হুমকি ট্রাম্পের কিউবার রাজধানী হাভানার শিপইয়ার্ডে যুক্তরাষ্ট্রের হামলার পর প্রথমবারের মতো কথা বলেছেন দেশটির প্রেসিডেন্ট ডোনাল্ড ট্রাম্প | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "f24259112f",
-   "what": "queued",
-   "why": "এবার তুরস্ক থেকে ‘অ্যাটাক হেলিকপ্টার’ কিনছে বাংলাদেশ, চুক্তি সই আজ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "968e9d0761",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা fa5f56a0fa, মিল 0.48): গাজায় নিহত ৭৫ হাজার ফিলিস্তিনি, যুদ্ধবিরতির মধ্যেও হামলা"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "968e9d0761",
-   "what": "queued",
-   "why": "গাজায় নিহত ৭৫ হাজার ফিলিস্তিনি, যুদ্ধবিরতির মধ্যেও হামলা | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "9c3708631c",
-   "what": "queued",
-   "why": "সাবেক পররাষ্ট্রমন্ত্রী হাছান মাহমুদের ভবনে ভাঙচুর | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "cd4cf23aab",
-   "what": "queued",
-   "why": "২৪ ঘণ্টার মধ্যে ভারতের কাছে ব্যাখ্যা তলবের দাবি আখতার হোসেনের | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "0011197df4",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা fa5f56a0fa, মিল 0.53): ইউক্রেনে রাশিয়ার ড্রোন হামলায় নিহত ৭ জন"
-  },
-  {
-   "t": "2026-12-29T03:47:04Z",
-   "story": "0011197df4",
-   "what": "queued",
-   "why": "ইউক্রেনে রাশিয়ার ড্রোন হামলায় নিহত ৭ জন | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-29T03:52:02Z",
    "story": "a41f788091",
@@ -24460,67 +24609,133 @@
    "story": "0586b0a39b",
    "what": "মেইন পেজের পালা",
    "why": "ভারতে শেখ হাসিনার চলাচলে কোনো বিধিনিষেধ নেই: নয়াদিল্লি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "1b196a8b3c",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা cd16085ea7, মিল 0.75): শেখ হাসিনা ও বেগম জিয়া"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "d191c16fb9",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 2f8971d4bd, মিল 0.42): চট্টগ্রামে তিন তারকা হোটেল বন্ধ"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "d191c16fb9",
+   "what": "queued",
+   "why": "চট্টগ্রামে তিন তারকা হোটেল বন্ধ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "6accd4230e",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা d10c70f7df, মিল 0.50): প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "6accd4230e",
+   "what": "queued",
+   "why": "প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "607662d751",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 077b50093f, মিল 0.58): ‘হ্যারি পটার’ ভিডিও"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "607662d751",
+   "what": "queued",
+   "why": "‘হ্যারি পটার’ ভিডিও | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "122d44cf57",
+   "what": "queued",
+   "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি | সূত্র 1 | স্কোর 9"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "d7ddbac2a8",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা fd10e3ce78, মিল 0.67): সারা দেশে যৌথ অভিযান"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "781bb34b23",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা de59d3f80a, মিল 0.70): ঐতিহ্যবাহী পণ্য, কামান, চাকরি, লাক্স সুপারস্টার"
+  },
+  {
+   "t": "2026-12-29T15:20:03Z",
+   "story": "122d44cf57",
+   "what": "মেইন পেজের পালা",
+   "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-29T15:07:57Z",
+   "t": "2026-12-29T15:18:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:08:13Z",
+   "t": "2026-12-29T15:18:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:08:29Z",
+   "t": "2026-12-29T15:18:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:08:45Z",
+   "t": "2026-12-29T15:19:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:09:01Z",
+   "t": "2026-12-29T15:19:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:09:17Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T15:09:33Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-29T15:09:36Z",
+   "t": "2026-12-29T15:20:04Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:09:52Z",
+   "t": "2026-12-29T15:20:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:10:08Z",
+   "t": "2026-12-29T15:20:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:10:24Z",
+   "t": "2026-12-29T15:20:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:10:40Z",
+   "t": "2026-12-29T15:21:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:10:56Z",
+   "t": "2026-12-29T15:21:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:11:11Z",
+   "t": "2026-12-29T15:21:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-29T15:11:27Z",
+   "t": "2026-12-29T15:21:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T15:22:11Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-29T15:22:27Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24926,7 +25141,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T15:19:36Z",
+ "main_next_at": "2026-12-29T15:30:04Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
@@ -24936,98 +25151,6 @@
   "expired": 1
  },
  "events": {
-  "b45313b9e8": {
-   "tokens": [
-    "ইন",
-    "লল",
-    "হত"
-   ],
-   "headline": "ভাঙ্গা রেললাইন ও জুলাই হত্যা",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-26T14:50:48Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/01ykja2f2q"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "4e93498eb3": {
-   "tokens": [
-    "তল"
-   ],
-   "headline": "পিস্তল ঠেকিয়ে সোনা লুট",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-26T14:50:48Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/crime/x49sfeo9g8",
-    "https://timestodaybd.com/details/আলীগের-নাশকতার-আশঙ্কা-নাটোরে-ট্রেনে-বিএনপির-তল্লাশি"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c95406c76b": {
-   "tokens": [
-    "অভ",
-    "আবদ"
-   ],
-   "headline": "অভিনেতা আবদুল কাদের",
-   "region": "ঢাকা বিভাগ",
-   "category": "বিনোদন",
-   "created": "2026-12-26T14:50:48Z",
-   "urls": [
-    "https://www.prothomalo.com/entertainment/tv/8hm9mv9gmj"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "217766daf6": {
-   "tokens": [],
-   "headline": "মীমের বিয়ে",
-   "region": "ঢাকা বিভাগ",
-   "category": "বিনোদন",
-   "created": "2026-12-26T14:50:48Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/uxnyoq4p68"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "2bf281c860": {
-   "tokens": [
-    "কপ",
-    "দক",
-    "বস"
-   ],
-   "headline": "দক্ষিণ সুদানে হেলিকপ্টার বিধ্বস্ত",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-26T14:50:48Z",
-   "urls": [
-    "https://timestodaybd.com/details/দক্ষিণ-সুদানে-সামরিক-হেলিকপ্টার-বিধ্বস্ত-নিহত-১৫",
-    "https://bangla.thedailystar.net/news/bangladesh/news-3993686"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "e7aede5f00": {
-   "tokens": [
-    "তব",
-    "বক",
-    "রদল"
-   ],
-   "headline": "ছাত্রদল, আ.লীগ নেতাদের বক্তব্য",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-26T14:50:48Z",
-   "urls": [
-    "https://timestodaybd.com/details/নিষিদ্ধ-আওয়ামী-সন্ত্রাসীদের-সর্বোচ্চ-শক্তি-দিয়ে-মোকাবিলার-ঘোষণা-ছাত্রদল-সভাপতির",
-    "https://www.prothomalo.com/world/middle-east/zer9xzeqp9"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "551ef901da": {
    "tokens": [
     "আমদ",
@@ -27567,7 +27690,8 @@
    "urls": [
     "https://www.prothomalo.com/sports/cricket/b5d76cde47",
     "https://bangla.thedailystar.net/sports/cricket/news-3993906",
-    "https://www.npbnews.com/political-news/ncp/68046"
+    "https://www.npbnews.com/political-news/ncp/68046",
+    "https://timestodaybd.com/details/ঐতিহ্যবাহী-পণ্যের-বিকাশে-‘এক-গ্রাম-এক-পণ্য’-নীতি-নিয়েছে-সরকার-প্রধানমন্ত্রী"
    ],
    "updates": [],
    "status": "seen"
@@ -28551,7 +28675,9 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-28T02:05:13Z",
    "urls": [
-    "https://timestodaybd.com/details/বিশেষ-অভিযানে-বেনাপোলে-এসআরবির-বিশাল-বহর"
+    "https://timestodaybd.com/details/বিশেষ-অভিযানে-বেনাপোলে-এসআরবির-বিশাল-বহর",
+    "https://www.prothomalo.com/bangladesh/0tasyndhl0",
+    "https://www.dhakapost.com/national/509007"
    ],
    "updates": [],
    "status": "seen"
@@ -31044,7 +31170,8 @@
     "https://timestodaybd.com/details/মাশরাফি-ও-তার-বাবার-১০-দিনের-রিমান্ড-চাইবে-ডিবি",
     "https://timestodaybd.com/details/নাশকতার-উদ্দেশ্যে-গোপালগঞ্জে-গিয়েছিলেন-মাশরাফি-দাবি-ডিবির",
     "https://www.dhakapost.com/law-courts/508888",
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3994371"
+    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3994371",
+    "https://timestodaybd.com/details/আদালতে-স্ত্রীকে-যা-বললেন-মাশরাফি"
    ],
    "updates": [],
    "status": "seen"
@@ -33222,7 +33349,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-29T14:20:08Z",
    "urls": [
-    "https://khulnagazette.com/bangladesh/510534/"
+    "https://khulnagazette.com/bangladesh/510534/",
+    "https://khulnagazette.com/international/510544/"
    ],
    "updates": [],
    "status": "seen"
@@ -33449,6 +33577,74 @@
    "created": "2026-12-29T14:49:56Z",
    "urls": [
     "https://bangla.thedailystar.net/news/bangladesh/news-3994496"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d191c16fb9": {
+   "tokens": [
+    "চট",
+    "টগ",
+    "বন",
+    "রক"
+   ],
+   "headline": "চট্টগ্রামে তিন তারকা হোটেল বন্ধ",
+   "region": "চট্টগ্রাম বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2026-12-29T15:20:03Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/438o5moxyh"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "6accd4230e": {
+   "tokens": [
+    "রক",
+    "রশ",
+    "সক",
+    "হফ",
+    "ৎস"
+   ],
+   "headline": "প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-29T15:20:03Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/t9q3pxfxjd"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "607662d751": {
+   "tokens": [
+    "পট"
+   ],
+   "headline": "‘হ্যারি পটার’ ভিডিও",
+   "region": "আন্তর্জাতিক",
+   "category": "বিনোদন",
+   "created": "2026-12-29T15:20:03Z",
+   "urls": [
+    "https://www.prothomalo.com/entertainment/ott/dp8hg1b46z"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "122d44cf57": {
+   "tokens": [
+    "10",
+    "ঋণ",
+    "এমড",
+    "কম",
+    "রম",
+    "হল"
+   ],
+   "headline": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-29T15:20:03Z",
+   "urls": [
+    "https://www.prothomalo.com/business/bank/0pg5kpbb0u"
    ],
    "updates": [],
    "status": "seen"
