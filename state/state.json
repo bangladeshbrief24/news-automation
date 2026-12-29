@@ -8134,341 +8134,6 @@
   }
  },
  "stories": {
-  "34c03a8a0e": {
-   "id": "34c03a8a0e",
-   "event": "যশোর-বেনাপোল মহাসড়কে সেনাবাহিনীর টহল",
-   "region": "খুলনা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/jashore/510188/",
-     "title": "যশোর-বেনাপোল মহাসড়কে সাঁজোয়া যান নিয়ে সেনাবাহিনীর টহল",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/যশোর-বেনাপোল-সড়কে-সেনা-সদস্যদের-অবস্থান",
-     "title": "যশোর-বেনাপোল সড়কে সেনা সদস্যদের অবস্থান",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/54a720a8-bc6b-4c9f-a6d5-73e2797e4616-nJanlc.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "db54269d17": {
-   "id": "db54269d17",
-   "event": "বাবার কথা রাখতে চার দশক ধরে ছয় ভাইয়ের যৌথ পরিবার",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/ob0r5krnsg",
-     "title": "বাবার কথা রাখতে চার দশক ধরে ছয় ভাইয়ের যৌথ পরিবার, রান্নাও হয় একই হাঁড়িতে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/8x8dwnrd/CumillaBrothers-1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "af0ffa041e": {
-   "id": "af0ffa041e",
-   "event": "রেড ব্রাইড থেকে গাউন গ্ল্যাম: লালে লাল ১৬ তারকার পার্সোনাল রেড কার্পেট লুক",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.haal.fashion/celeb/look/lsnno8nth2",
-     "title": "রেড ব্রাইড থেকে গাউন গ্ল্যাম: লালে লাল ১৬ তারকার পার্সোনাল রেড কার্পেট লুক",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/i4c0c7gt/lal56346.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "892da70176": {
-   "id": "892da70176",
-   "event": "আসামে বাঙালি মুসলমানদের ওপর নিপীড়ন, বাংলাদেশের জন্য কী তাৎপর্য?",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "ধর্মীয় বা সাম্প্রদায়িক ঘটনা",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3993656",
-     "title": "আসামে বাঙালি মুসলমানদের ওপর নিপীড়ন, বাংলাদেশের জন্য কী তাৎপর্য?",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "f70dd9023f",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: ধর্মীয় বা সাম্প্রদায়িক ঘটনা"
-  },
-  "72ea67ec42": {
-   "id": "72ea67ec42",
-   "event": "খালেদা জিয়ার স্মরণসভা",
-   "region": "ঢাকা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508289",
-     "title": "খালেদা জিয়ার স্মরণসভা : ঢাকায় আসছেন দ‌ক্ষিণ এশিয়ার ৫ মন্ত্রী সাবেক প্রধানমন্ত্রী বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী উপলক্ষ্যে এক স্মরণসভার আয়োজন করেছে সরকার। এতে অংশ নিতে ঢাকা আসছেন পাকিস্তান, নেপাল...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "170b368ba4": {
-   "id": "170b368ba4",
-   "event": "বরগুনায় সংঘর্ষের ঘটনায় সাবেক এমপিসহ ১১৭ জনের বিরুদ্ধে মামলা",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/508285",
-     "title": "বরগুনায় সংঘর্ষের ঘটনায় সাবেক এমপিসহ ১১৭ জনের বিরুদ্ধে মামলা বরগুনায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে বিএনপি ও পুলিশের সংঘর্ষের ঘটনায় সাবেক সংসদ সদস্যসহ ১১৭ জনের নাম উল্লেখ করে...",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/barguna-20261227081522.jpg?cid=508285",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-27T03:23:23Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": []
-  },
-  "34cea60291": {
-   "id": "34cea60291",
-   "event": "বিশ্বে দূষিত শহরের তালিকায় তৃতীয় ঢাকা",
-   "region": "ঢাকা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508282",
-     "title": "বিশ্বে দূষিত শহরের তালিকায় তৃতীয় ঢাকা, বায়ুর মান ‘খুবই অস্বাস্থ্যকর’",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "465cbfaa79": {
-   "id": "465cbfaa79",
-   "event": "ডোনারুম্মার বড় ভুলের পরও হালান্ডের নৈপুণ্যে জয় সিটির",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ডোনারুম্মার-বড়-ভুলেও-থামেনি-সিটি-হালান্ডের-নৈপুণ্যে-জয়-ড্রয়ে-হতাশ-লিভারপুল",
-     "title": "ডোনারুম্মার বড় ভুলের পরও হালান্ডের নৈপুণ্যে জয় সিটির, ড্রয়ে হতাশ লিভারপুল",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/869a7a13-7fcd-4294-83c3-08cfdab4961f-hK3vqw.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b437a84ca6": {
-   "id": "b437a84ca6",
-   "event": "রাজধানী থেকে কিশোরগঞ্জের সাবেক মহিলা ভাইস চেয়ারম্যান গ্রেফতার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/রাজধানী-থেকে-কিশোরগঞ্জের-সাবেক-মহিলা-ভাইস-চেয়ারম্যান-গ্রেফতার",
-     "title": "রাজধানী থেকে কিশোরগঞ্জের সাবেক মহিলা ভাইস চেয়ারম্যান গ্রেফতার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b724c43c-64c1-4cc1-a7bb-740664479dea-Er7Xzq.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "ac700b9479": {
-   "id": "ac700b9479",
-   "event": "চবির ১ নম্বর গেইটে রাতভর ককটেল বিস্ফোরণ",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/চবির-১-নম্বর-গেইটে-রাতভর-ককটেল-বিস্ফোরণ",
-     "title": "চবির ১ নম্বর গেইটে রাতভর ককটেল বিস্ফোরণ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/e67a814d-2be6-4b26-92d9-9c2af26840c5-n3HsqS.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "53de1b4413",
-   "event_link": "related"
-  },
-  "a33f75b3ed": {
-   "id": "a33f75b3ed",
-   "event": "ম্যানইউ ও আর্সেনালের ম্যাচসহ আজ টিভিতে খেলার ব্যস্ত সূচি",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ম্যানইউ-ও-আর্সেনাল-ম্যাচসহ-আজ-টিভিতে-খেলার-ব্যস্ত-সূচি",
-     "title": "ম্যানইউ ও আর্সেনালের ম্যাচসহ আজ টিভিতে খেলার ব্যস্ত সূচি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f609086b-f69e-4810-956c-8cb79c7013f7-tt9RXP.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "a44f1341f7",
-   "event_link": "related"
-  },
-  "2dd5b5a587": {
-   "id": "2dd5b5a587",
-   "event": "দেশজুড়ে বাড়বে শীত, পাঁচ দিন ঘন কুয়াশার সতর্কতা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/দেশজুড়ে-বাড়বে-শীত-পাঁচ-দিন-ঘন-কুয়াশার-সতর্কতা",
-     "title": "দেশজুড়ে বাড়বে শীত, পাঁচ দিন ঘন কুয়াশার সতর্কতা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/288fb29e-8c8a-482a-8383-4bda33745d70-lYqiXy.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-27T02:55:56Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "f6f46f851a",
-   "event_link": "related"
-  },
   "4c946ae5f2": {
    "id": "4c946ae5f2",
    "event": "খুলনা বিভাগে বনের দস্যুতা ও হাতবোমা বিস্ফোরণে আহত",
@@ -19386,7 +19051,7 @@
     }
    ],
    "created": "2026-12-28T13:39:33Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21934,7 +21599,8 @@
    },
    "held_at": "2026-12-29T01:00:27Z",
    "review_msg": 2961,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে ফলাফল (যেমন হাতকড়া পরিয়ে রাখা) অনুপস্থিত, শিরোনাম নীতি লঙ্ঘন; খসড়ায় ‘নাঈম দ্য ডেইলি স্টারকে বলেন, “আওয়ামী লীগের সঙ্গে সংশ্লিষ্টতার কারণে …”’ যুক্ত করা হয়েছে, যা সূত্রে নেই; খসড়ার শিরোনাম ৭-১১ শব্দের নিয়ম মেনে না (শব্দ সংখ্যা সঠিক হলেও ফলাফল অংশ অনুপস্থিত); খসড়ায় অতিরিক্ত তথ্য (নাঈমের মন্তব্য) যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনামে ফলাফল (যেমন হাতকড়া পরিয়ে রাখা) অনুপস্থিত, শিরোনাম নীতি লঙ্ঘন; খসড়ায় ‘নাঈম দ্য ডেইলি স্টারকে বলেন, “আওয়ামী লীগের সঙ্গে সংশ্লিষ্টতার কারণে …”’ যুক্ত করা হয়েছে, যা সূত্রে নেই; খসড়ার শিরোনাম ৭-১১ শব্দের নিয়ম মেনে না (শব্দ সংখ্যা সঠিক হলেও ফলাফল অংশ অনুপস্থিত); খসড়ায় অতিরিক্ত তথ্য (নাঈমের মন্তব্য) যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই",
+   "reminded": true
   },
   "92da3212d3": {
    "id": "92da3212d3",
@@ -23256,16 +22922,47 @@
     }
    ],
    "created": "2026-12-29T02:46:17Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-29T02:46:32Z",
+   "wave_at": "2026-12-29T02:56:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "draft": {
+    "headline": "দুবাইতে গ্রেটেস্ট পুরস্কার পেয়ে অবসরের বার্তা দিলেন রোনালদো",
+    "highlights": [
+     "দুবাইতে",
+     "অবসরের বার্তা"
+    ],
+    "paragraphs": [
+     "সোমবার দুবাইয়ে আয়োজিত গ্লোব সকার অ্যাওয়ার্ডস অনুষ্ঠানে দ্য গ্রেটেস্ট পুরস্কার গ্রহণের পর ফুটবল থেকে অবসরের বার্তা দিয়েছেন ক্রিশ্চিয়ানো রোনালদো।",
+     "টাইমস টুডে ও টিওয়াইসি স্পোর্টসের প্রতিবেদনে জানানো হয়েছে, বিদায়ের আগে এক হাজার গোল পূর্ণ করার লক্ষ্য রয়েছে এই পর্তুগিজ তারকার।",
+     "একই অনুষ্ঠানে তিনি ও আর্জেন্টাইন তারকা লিওনেল মেসি খুব শিগগিরই ফুটবলকে বিদায় জানাবেন বলে উল্লেখ করেছেন পর্তুগিজ তারকা।",
+     "ক্যারিয়ারের ৯৯২ গোলের স্বীকৃতি হিসেবে সমসংখ্যক ক্রিস্টাল দিয়ে সাজানো বিশেষ একটি ট্রফি তুলে দেয়া হয় রোনালদোর হাতে।",
+     "ফুটবলের শেষ অধ্যায়ে এসে এই ঐতিহাসিক মাইলফলকের অপেক্ষায় রয়েছেন তিনি এবং এই অর্জনকে নিজের প্রথম চ্যাম্পিয়নস লিগ শিরোপার চেয়েও বড় করে দেখছেন।",
+     "নিজের ও সতীর্থের অবসর প্রসঙ্গে রোনালদো বলেন, এই প্রজন্মের কথা বললে, মেসি ও আমি খুব শিগগিরই অবসর নেব।",
+     "তরুণ প্রজন্মের ফুটবলারদের তিনি ফুটবলের আগামী দিনের নেতৃত্বে দেখছেন এবং তারা অনুপ্রেরণা হয়ে উঠবেন বলে তার বিশ্বাস।",
+     "হাজার গোলের অনন্য কীর্তি গড়তে পর্তুগিজ ফরোয়ার্ডের প্রয়োজন আর মাত্র আট গোল এবং এই মাইলফলককে তিনি অন্যতম সেরা অর্জন হিসেবে বিবেচনা করছেন।",
+     "আগামী ফেব্রুয়ারিতে ৪২ বছর পূর্ণ করতে যাওয়া রোনালদো বর্তমানে খেলছেন সৌদি আরবের ক্লাব আল নাসরে এবং ৩৯ বছর বয়সী মেসি খেলছেন ইন্টার মায়ামিতে।"
+    ],
+    "topic_labels": [
+     "খেলাধুলা",
+     "আন্তর্জাতিক"
+    ],
+    "hashtags": [
+     "#রোনালদো",
+     "#ফুটবল"
+    ],
+    "added_facts": [],
+    "unclear": []
+   },
+   "held_at": "2026-12-29T02:56:52Z",
+   "review_msg": 2997,
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে রয়েছে (শিরোনামে শব্দসংখ্যা ৯ হলেও এটি নির্দিষ্ট ব্যাকরণসম্মত কাঠামো বা শেষ-পদের নিয়ম যথাযথভাবে মানেনি)।"
   },
   "80b1e7e762": {
    "id": "80b1e7e762",
@@ -23291,7 +22988,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-29T02:57:54Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   }
  },
  "pages": {
@@ -23434,9 +23137,9 @@
   },
   "gemini-flash": {
    "day": "2026-12-29",
-   "req": 74,
-   "tok": 179244,
-   "cool_until": "2026-12-29T02:51:37Z"
+   "req": 80,
+   "tok": 195033,
+   "cool_until": "2026-12-29T03:03:00Z"
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-29",
@@ -23563,48 +23266,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-28T18:09:32Z",
-   "story": "63bbdc0fea",
-   "what": "queued",
-   "why": "বাংলাদেশের পাটপণ্য রপ্তানিকারকদের ওপর ভারতের নতুন শুল্ক, বহাল থাকছে আগেরটিও | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-28T18:09:32Z",
-   "story": "0a4e5c9f84",
-   "what": "queued",
-   "why": "২০৩০ সালে মিসরের সিসি সত্যিই ক্ষমতা ছাড়বেন? | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-28T18:09:32Z",
-   "story": "a207925eec",
-   "what": "queued",
-   "why": "জিয়াউল, তার স্ত্রী ও মেয়ের ক্রোক করা সম্পদ দেখভালে রিসিভার নিয়োগ বরখাস্তকৃত মেজর জেনারেল জিয়াউল আহসান, তার স্ত্রী নুসরাত জাহান ও মেয়ে তাসফিয়া আহসান জীতার নামে থাকা ক্রোক ও অবরুদ্ধ... | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-28T18:12:51Z",
-   "story": "5ca455957b",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-28T18:22:55Z",
-   "story": "5ca455957b",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-28T18:33:04Z",
-   "story": "5ca455957b",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-28T18:41:39Z",
-   "story": "2dc6c8e880",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-28T18:41:39Z",
    "story": "d5854a5e40",
@@ -25062,13 +24723,51 @@
    "story": "d70221bd8b",
    "what": "মেইন পেজের পালা",
    "why": "দ্য গ্রেটেস্ট পুরস্কার জিতেই অবসরের বার্তা দিলেন রোনালদো → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T02:56:45Z",
+   "story": "d70221bd8b",
+   "what": "মেইন পেজের পালা",
+   "why": "দ্য গ্রেটেস্ট পুরস্কার জিতেই অবসরের বার্তা দিলেন রোনালদো → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
+  },
+  {
+   "t": "2026-12-29T02:56:49Z",
+   "story": "d70221bd8b",
+   "what": "সম্পাদক আপত্তি",
+   "why": "খসড়ার শেষ অনুচ্ছেদে এমবাপ্পের রিয়াল মাদ্রিদ ও ব্যালন ডি অর জয়ের আশাবাদের তথ্যটি সূত্রে নেই"
+  },
+  {
+   "t": "2026-12-29T02:56:51Z",
+   "story": "d70221bd8b",
+   "what": "সম্পাদক আপত্তি",
+   "why": "খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে রয়েছে (শিরোনামে শব্দসংখ্যা ৯ হলেও এটি নির্দিষ্ট ব্যাকরণসম্মত কাঠামো বা শেষ-পদের নিয়ম যথাযথভাবে মানেনি)।"
+  },
+  {
+   "t": "2026-12-29T02:56:52Z",
+   "story": "d70221bd8b",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শিরোনামটি ৭ থেকে ১১ শব্দের নিয়মের বাইরে রয়েছে (শিরোনামে শব্দসংখ্যা ৯ হলেও এটি নির্দিষ্ট ব্যাকরণসম্মত কাঠামো বা শেষ-পদের নিয়ম যথাযথভাবে মানেনি)।"
+  },
+  {
+   "t": "2026-12-29T02:57:54Z",
+   "story": "80b1e7e762",
+   "what": "মেইন পেজের পালা",
+   "why": "দুই দফা কমে আজ যে দামে বিক্রি হচ্ছে স্বর্ণ → মেইন: business | আঞ্চলিক সারি: business"
+  },
+  {
+   "t": "2026-12-29T02:57:59Z",
+   "story": "80b1e7e762",
+   "what": "সম্পাদক আপত্তি",
+   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়ম মেনে প্রস্তুত করা হয়নি এবং ক্রিয়ার যথাযথ ব্যবহার নেই।"
+  },
+  {
+   "t": "2026-12-29T03:01:38Z",
+   "story": "a3786ef2cb",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-28T23:58:24Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-28T23:58:40Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25123,6 +24822,10 @@
   },
   {
    "t": "2026-12-29T02:46:37Z",
+   "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
+  },
+  {
+   "t": "2026-12-29T02:58:00Z",
    "m": "AI: gemini-flash: HTTP 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\""
   }
  ],
@@ -25528,7 +25231,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-29T02:56:37Z",
+ "main_next_at": "2026-12-29T03:08:00Z",
  "main_last_at": "2026-12-29T01:22:07Z",
  "regional": [],
  "regional_next_at": "2026-12-29T01:48:24Z",
