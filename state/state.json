@@ -17686,7 +17686,7 @@
     }
    ],
    "created": "2026-12-29T14:49:56Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23329,7 +23329,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T06:40:54Z",
+   "wave_at": "2026-12-30T06:50:57Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23777,12 +23777,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:22:06Z",
-   "story": "499d600042",
-   "what": "মেইন পেজের পালা",
-   "why": "নিহত দুই বন্দীর একজনের আর ৯ দিন পর কারামুক্ত হওয়ার কথা ছিল → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-30T01:24:47Z",
    "story": "46412cfbdc",
@@ -25276,67 +25270,73 @@
    "story": "5dec44d376",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে ১৮০ কেজি কাঁকড়া ও ৩শ’ কেজি মাছ জব্দ, আটক ২ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T06:50:57Z",
+   "story": "5dec44d376",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে ১৮০ কেজি কাঁকড়া ও ৩শ’ কেজি মাছ জব্দ, আটক ২ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T06:38:48Z",
+   "t": "2026-12-30T06:48:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:39:04Z",
+   "t": "2026-12-30T06:49:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:39:20Z",
+   "t": "2026-12-30T06:49:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:39:35Z",
+   "t": "2026-12-30T06:49:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:39:51Z",
+   "t": "2026-12-30T06:49:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:40:07Z",
+   "t": "2026-12-30T06:50:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:40:23Z",
+   "t": "2026-12-30T06:50:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:40:38Z",
+   "t": "2026-12-30T06:50:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:40:54Z",
+   "t": "2026-12-30T06:50:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:40:55Z",
+   "t": "2026-12-30T06:50:57Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:41:11Z",
+   "t": "2026-12-30T06:51:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:41:26Z",
+   "t": "2026-12-30T06:51:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:41:42Z",
+   "t": "2026-12-30T06:51:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:41:58Z",
+   "t": "2026-12-30T06:52:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:42:14Z",
+   "t": "2026-12-30T06:52:16Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25747,7 +25747,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T06:50:55Z",
+ "main_next_at": "2026-12-30T07:00:57Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
