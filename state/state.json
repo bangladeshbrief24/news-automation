@@ -20293,7 +20293,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T16:33:45Z",
+   "wave_at": "2026-12-30T16:43:51Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22130,12 +22130,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-30T04:53:54Z",
-   "story": "7615d5dfc9",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
    "t": "2026-12-30T04:54:57Z",
    "story": "6b9e2f9294",
    "what": "বাদ",
@@ -23628,67 +23622,73 @@
    "story": "692471aa95",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T16:43:51Z",
+   "story": "692471aa95",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T16:35:23Z",
+   "t": "2026-12-30T16:45:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:35:40Z",
+   "t": "2026-12-30T16:45:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:35:56Z",
+   "t": "2026-12-30T16:46:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:36:12Z",
+   "t": "2026-12-30T16:46:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:36:29Z",
+   "t": "2026-12-30T16:46:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:36:45Z",
+   "t": "2026-12-30T16:46:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:37:01Z",
+   "t": "2026-12-30T16:47:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:37:17Z",
+   "t": "2026-12-30T16:47:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:37:34Z",
+   "t": "2026-12-30T16:47:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:37:50Z",
+   "t": "2026-12-30T16:47:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:38:06Z",
+   "t": "2026-12-30T16:48:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:38:22Z",
+   "t": "2026-12-30T16:48:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:38:38Z",
+   "t": "2026-12-30T16:48:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:38:55Z",
+   "t": "2026-12-30T16:49:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T16:39:12Z",
+   "t": "2026-12-30T16:49:17Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24099,7 +24099,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T16:43:46Z",
+ "main_next_at": "2026-12-30T16:53:53Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
