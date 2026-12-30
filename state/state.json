@@ -19029,7 +19029,7 @@
     }
    ],
    "created": "2026-12-29T18:50:12Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23188,7 +23188,7 @@
    "event_ref": "e271cd1fcc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T10:37:03Z",
+   "wave_at": "2026-12-30T10:47:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23761,12 +23761,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T02:25:32Z",
-   "story": "eb4bd3df5d",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 46283b0c16, মিল 0.83): প্রধানমন্ত্রীর সিনেমা দেখে বাড়ি ফেরা"
-  },
   {
    "t": "2026-12-30T02:25:32Z",
    "story": "6495124aa3",
@@ -25260,67 +25254,73 @@
    "story": "5bba61e0a3",
    "what": "মেইন পেজের পালা",
    "why": "খালেদা জিয়া কোনো দলের সম্পত্তি নন, তিনি দেশের সম্পদ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T10:47:07Z",
+   "story": "5bba61e0a3",
+   "what": "মেইন পেজের পালা",
+   "why": "খালেদা জিয়া কোনো দলের সম্পত্তি নন, তিনি দেশের সম্পদ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T10:40:44Z",
+   "t": "2026-12-30T10:50:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:41:00Z",
+   "t": "2026-12-30T10:51:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:41:15Z",
+   "t": "2026-12-30T10:51:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:41:31Z",
+   "t": "2026-12-30T10:51:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:41:47Z",
+   "t": "2026-12-30T10:51:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:42:03Z",
+   "t": "2026-12-30T10:52:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:42:18Z",
+   "t": "2026-12-30T10:52:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:42:34Z",
+   "t": "2026-12-30T10:52:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:42:52Z",
+   "t": "2026-12-30T10:52:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:43:08Z",
+   "t": "2026-12-30T10:53:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:43:24Z",
+   "t": "2026-12-30T10:53:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:43:40Z",
+   "t": "2026-12-30T10:53:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:43:55Z",
+   "t": "2026-12-30T10:53:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:44:11Z",
+   "t": "2026-12-30T10:54:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:44:27Z",
+   "t": "2026-12-30T10:54:31Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25731,7 +25731,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T10:47:03Z",
+ "main_next_at": "2026-12-30T10:57:10Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
