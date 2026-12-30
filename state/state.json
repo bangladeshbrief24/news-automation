@@ -3170,7 +3170,8 @@
   "https://timestodaybd.com/details/জিয়া-পরিবার-বাংলাদেশকে-গৌরবান্বিত-করেছে-পানিসম্পদ-মন্ত্রী": "2026-12-30T21:01:48Z",
   "https://timestodaybd.com/details/খালেদা-জিয়ার-মৃত্যুবার্ষিকীতে-চবিতে-স্মরণসভা-ও-দোয়া": "2026-12-30T21:01:48Z",
   "https://timestodaybd.com/details/নতুন-বছরের-প্রথম-দিন-থেকেই-আয়কর-রিটার্নে-জরিমানা-কত-শতাংশ": "2026-12-30T21:31:52Z",
-  "https://www.prothomalo.com/bangladesh/district/tv1n4w4lah": "2026-12-30T22:31:06Z"
+  "https://www.prothomalo.com/bangladesh/district/tv1n4w4lah": "2026-12-30T22:31:06Z",
+  "https://timestodaybd.com/details/বিমানবন্দর-থেকে-বাড়ি-ফেরা-হলো-না-পথেই-প্রাণ-গেল-প্রবাসীর": "2026-12-30T23:30:20Z"
  },
  "candidates": {
   "90ea793f09": {
@@ -16966,7 +16967,7 @@
     }
    ],
    "created": "2026-12-30T07:26:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16994,7 +16995,7 @@
     }
    ],
    "created": "2026-12-30T07:26:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17022,7 +17023,7 @@
     }
    ],
    "created": "2026-12-30T07:26:41Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20666,7 +20667,7 @@
    "event_ref": "005d28b296",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T23:13:59Z",
+   "wave_at": "2026-12-30T23:24:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -20943,6 +20944,34 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "0311258607": {
+   "id": "0311258607",
+   "event": "বিমানবন্দর থেকে বাড়ি ফেরা হলো না, পথেই প্রাণ গেল প্রবাসীর",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/বিমানবন্দর-থেকে-বাড়ি-ফেরা-হলো-না-পথেই-প্রাণ-গেল-প্রবাসীর",
+     "title": "বিমানবন্দর থেকে বাড়ি ফেরা হলো না, পথেই প্রাণ গেল প্রবাসীর",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/dac79d9d-d64f-4e86-99f9-363c16e79bd1-MGsYh4.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T23:30:23Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "ee281e5a7f",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21061,8 +21090,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-30",
-   "req": 39,
-   "tok": 174886,
+   "req": 40,
+   "tok": 178292,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21121,7 +21150,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-30T22:59:22Z",
+ "last_scan": "2026-12-30T23:29:31Z",
  "last_global_post": "2026-12-30T01:57:24Z",
  "pending_msgs": {
   "151": {
@@ -21219,24 +21248,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T08:56:26Z",
-   "story": "40274bf43c",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা f3def5e9e4, মিল 1.00): গোপালগঞ্জে সড়ক দুর্ঘটনায় সেনাসদস্য আহত"
-  },
-  {
-   "t": "2026-12-30T09:04:52Z",
-   "story": "5d633cc24d",
-   "what": "মেইন পেজের পালা",
-   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-30T09:15:07Z",
-   "story": "5d633cc24d",
-   "what": "মেইন পেজের পালা",
-   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-30T09:25:22Z",
    "story": "5d633cc24d",
@@ -22718,67 +22729,85 @@
    "story": "692471aa95",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-30T23:24:05Z",
+   "story": "80f4dc77eb",
+   "what": "মেইন পেজের পালা",
+   "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T23:30:23Z",
+   "story": "0311258607",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা ee281e5a7f, মিল 0.39): বিমানবন্দর থেকে বাড়ি ফেরা হলো না, পথেই প্রাণ গেল প্রবাসীর"
+  },
+  {
+   "t": "2026-12-30T23:30:23Z",
+   "story": "0311258607",
+   "what": "queued",
+   "why": "বিমানবন্দর থেকে বাড়ি ফেরা হলো না, পথেই প্রাণ গেল প্রবাসীর | সূত্র 1 | স্কোর 5"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T23:19:43Z",
+   "t": "2026-12-30T23:28:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:19:59Z",
+   "t": "2026-12-30T23:29:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:20:15Z",
+   "t": "2026-12-30T23:29:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:20:31Z",
+   "t": "2026-12-30T23:30:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:20:48Z",
+   "t": "2026-12-30T23:30:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:21:04Z",
+   "t": "2026-12-30T23:31:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:21:20Z",
+   "t": "2026-12-30T23:31:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:21:36Z",
+   "t": "2026-12-30T23:31:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:21:52Z",
+   "t": "2026-12-30T23:32:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:22:09Z",
+   "t": "2026-12-30T23:32:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:22:25Z",
+   "t": "2026-12-30T23:32:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:22:41Z",
+   "t": "2026-12-30T23:32:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:22:58Z",
+   "t": "2026-12-30T23:33:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:23:14Z",
+   "t": "2026-12-30T23:33:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:23:30Z",
+   "t": "2026-12-30T23:33:38Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23188,7 +23217,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T23:24:00Z",
+ "main_next_at": "2026-12-30T23:34:06Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
@@ -32759,6 +32788,24 @@
    "created": "2026-12-30T22:31:18Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/district/tv1n4w4lah"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "0311258607": {
+   "tokens": [
+    "দর",
+    "নবন",
+    "পথ",
+    "রব",
+    "হল"
+   ],
+   "headline": "বিমানবন্দর থেকে বাড়ি ফেরা হলো না, পথেই প্রাণ গেল প্রবাসীর",
+   "region": "জাতীয়",
+   "category": "দুর্ঘটনা",
+   "created": "2026-12-30T23:30:23Z",
+   "urls": [
+    "https://timestodaybd.com/details/বিমানবন্দর-থেকে-বাড়ি-ফেরা-হলো-না-পথেই-প্রাণ-গেল-প্রবাসীর"
    ],
    "updates": [],
    "status": "seen"
