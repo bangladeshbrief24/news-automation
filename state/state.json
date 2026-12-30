@@ -3919,7 +3919,28 @@
   "https://www.dhakapost.com/national/509186": "2026-12-30T10:56:50Z",
   "https://www.dhakapost.com/national/509181": "2026-12-30T10:56:50Z",
   "https://timestodaybd.com/details/গভীর-রাতে-এক্সকাভেটর-দিয়ে-গুঁড়িয়ে-দেওয়া-হলো-নিষিদ্ধ-আলীগের-কার্যালয়": "2026-12-30T10:56:51Z",
-  "https://www.npbnews.com/political-news/bnp/68308": "2026-12-30T10:56:52Z"
+  "https://www.npbnews.com/political-news/bnp/68308": "2026-12-30T10:56:52Z",
+  "https://khulnagazette.com/khulnanchal/jhineidha/510636/": "2026-12-30T11:26:49Z",
+  "https://pratidinkhulna.com/news/13823": "2026-12-30T11:26:50Z",
+  "https://www.prothomalo.com/onnoalo/stories/9b0uxfhdev": "2026-12-30T11:26:50Z",
+  "https://www.bigganchinta.com/physics/cabg7jo7bj": "2026-12-30T11:26:50Z",
+  "https://www.prothomalo.com/bangladesh/district/hph81o1024": "2026-12-30T11:26:50Z",
+  "https://nagorik.prothomalo.com/durporobash/vwz29a8mc4": "2026-12-30T11:26:50Z",
+  "https://www.prothomalo.com/video/bangladesh/zu656qwk3p": "2026-12-30T11:26:50Z",
+  "https://www.prothomalo.com/politics/sag9cujssj": "2026-12-30T11:26:50Z",
+  "https://www.prothomalo.com/video/bangladesh/aoq7o23n1k": "2026-12-30T11:26:50Z",
+  "https://www.prothomalo.com/bangladesh/capital/iv2ukduafi": "2026-12-30T11:26:50Z",
+  "https://www.prothomalo.com/bangladesh/crime/rtzoky2gm5": "2026-12-30T11:26:50Z",
+  "https://www.prothomalo.com/bangladesh/8gzqrn4rwk": "2026-12-30T11:26:50Z",
+  "https://nagorik.prothomalo.com/durporobash/7wsk94g5nj": "2026-12-30T11:26:50Z",
+  "https://www.prothomalo.com/world/usa/k55w6k5zje": "2026-12-30T11:26:50Z",
+  "https://bangla.thedailystar.net/sports/other-sports/news-3994736": "2026-12-30T11:26:59Z",
+  "https://www.dhakapost.com/national/509195": "2026-12-30T11:27:08Z",
+  "https://www.dhakapost.com/economy/509186": "2026-12-30T11:27:08Z",
+  "https://timestodaybd.com/details/লস-অ্যাঞ্জেলেসে-পাওয়া-‘স্নো-লেপার্ড-অ্যাওয়ার্ড’-হাতে-পেলেন-নাজিফা-তুষি": "2026-12-30T11:27:09Z",
+  "https://timestodaybd.com/details/সাবেক-এমপি-টিপু-সুলতান-গ্রেফতার": "2026-12-30T11:27:09Z",
+  "https://timestodaybd.com/details/চট্টগ্রাম-বন্দরে-পড়ে-থাকা-১৩-কোটি-টাকার-পণ্য-নিলামে": "2026-12-30T11:27:09Z",
+  "https://timestodaybd.com/details/আতশবাজি-ও-ফানুস-মুক্ত-নববর্ষ-উদযাপনের-আহ্বান": "2026-12-30T11:27:09Z"
  },
  "candidates": {
   "7000bfb787": {
@@ -22977,7 +22998,7 @@
    "event_ref": "e271cd1fcc",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T11:17:28Z",
+   "wave_at": "2026-12-30T11:27:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23310,6 +23331,32 @@
    "n_sources": 2,
    "event_ref": "bfb0556425",
    "event_link": "related"
+  },
+  "8cfadea03e": {
+   "id": "8cfadea03e",
+   "event": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে বাফুফের দোয়া ও খাবার বিতরণ",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/video/bangladesh/zu656qwk3p",
+     "title": "‘আপসহীন নেত্রী’ খালেদা জিয়ার প্রয়াণের এক বছর",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/vk838v5n/WEB.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T11:27:21Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -23428,8 +23475,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-30",
-   "req": 23,
-   "tok": 105812,
+   "req": 24,
+   "tok": 109955,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23488,7 +23535,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-30T10:56:39Z",
+ "last_scan": "2026-12-30T11:26:47Z",
  "last_global_post": "2026-12-30T01:57:24Z",
  "pending_msgs": {
   "151": {
@@ -23586,18 +23633,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T02:26:05Z",
-   "story": "8a77fc45d5",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
-  {
-   "t": "2026-12-30T02:27:08Z",
-   "story": "f2dca90e88",
-   "what": "মেইন পেজের পালা",
-   "why": "কিউবার প্রেসিডেন্টকে পুতিনের ফোন, মার্কিন হামলাকে অবৈধ বলে মন্তব্য → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-30T02:37:21Z",
    "story": "f2dca90e88",
@@ -25085,67 +25120,79 @@
    "story": "5bba61e0a3",
    "what": "মেইন পেজের পালা",
    "why": "খালেদা জিয়া কোনো দলের সম্পত্তি নন, তিনি দেশের সম্পদ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T11:27:21Z",
+   "story": "8cfadea03e",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা fef0634718, মিল 1.00): খালেদা জিয়ার মৃত্যুবার্ষিকীতে বাফুফের দোয়া ও খাবার বিতরণ"
+  },
+  {
+   "t": "2026-12-30T11:27:37Z",
+   "story": "5bba61e0a3",
+   "what": "মেইন পেজের পালা",
+   "why": "খালেদা জিয়া কোনো দলের সম্পত্তি নন, তিনি দেশের সম্পদ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T11:20:40Z",
+   "t": "2026-12-30T11:31:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:20:55Z",
+   "t": "2026-12-30T11:31:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:21:11Z",
+   "t": "2026-12-30T11:31:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:21:27Z",
+   "t": "2026-12-30T11:32:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:21:43Z",
+   "t": "2026-12-30T11:32:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:21:58Z",
+   "t": "2026-12-30T11:32:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:22:14Z",
+   "t": "2026-12-30T11:32:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:22:30Z",
+   "t": "2026-12-30T11:33:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:22:46Z",
+   "t": "2026-12-30T11:33:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:23:01Z",
+   "t": "2026-12-30T11:33:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:23:17Z",
+   "t": "2026-12-30T11:34:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:23:33Z",
+   "t": "2026-12-30T11:34:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:23:49Z",
+   "t": "2026-12-30T11:34:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:24:04Z",
+   "t": "2026-12-30T11:34:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T11:24:20Z",
+   "t": "2026-12-30T11:35:05Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25153,17 +25200,17 @@
   "pratidinkhulna": "https://pratidinkhulna.com/feed",
   "dailystar": {
    "homepage": true,
-   "retry_at": "2026-12-30T11:18:47Z"
+   "retry_at": "2026-12-31T11:26:58Z"
   },
   "dhakapost": {
    "homepage": true,
-   "retry_at": "2026-12-30T11:18:57Z"
+   "retry_at": "2026-12-31T11:27:08Z"
   },
   "timestoday": "https://timestodaybd.com/feed/",
   "tbs": "https://www.tbsnews.net/rss.xml",
   "dissent": {
    "homepage": true,
-   "retry_at": "2026-12-30T11:19:12Z"
+   "retry_at": "2026-12-31T11:27:19Z"
   },
   "bonikbarta": {
    "homepage": true,
@@ -25556,7 +25603,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T11:27:30Z",
+ "main_next_at": "2026-12-30T11:37:40Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
@@ -25943,7 +25990,8 @@
    "category": "অন্যান্য",
    "created": "2026-12-27T14:29:09Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/bdnqe9pxhr"
+    "https://www.prothomalo.com/bangladesh/bdnqe9pxhr",
+    "https://timestodaybd.com/details/লস-অ্যাঞ্জেলেসে-পাওয়া-‘স্নো-লেপার্ড-অ্যাওয়ার্ড’-হাতে-পেলেন-নাজিফা-তুষি"
    ],
    "updates": [],
    "status": "seen"
@@ -35296,7 +35344,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2026-12-30T10:26:47Z",
    "urls": [
-    "https://timestodaybd.com/details/খালেদা-জিয়ার-মৃত্যুবার্ষিকীতে-বাফুফের-দোয়া-ও-খাবার-বিতরণ"
+    "https://timestodaybd.com/details/খালেদা-জিয়ার-মৃত্যুবার্ষিকীতে-বাফুফের-দোয়া-ও-খাবার-বিতরণ",
+    "https://www.prothomalo.com/video/bangladesh/zu656qwk3p"
    ],
    "updates": [],
    "status": "seen"
