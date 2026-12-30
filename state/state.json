@@ -21931,7 +21931,8 @@
     "main",
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_30.html",
    "n_sources": 1,
@@ -21991,7 +21992,8 @@
     "main": "https://www.facebook.com/122152202895085510/posts/122154531303085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122134081406692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122142951914772872",
-    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153607206737459"
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153607206737459",
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122137862918812234"
    },
    "ig": {
     "main": "ok"
@@ -23122,7 +23124,7 @@
    "day": "2026-12-30",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-30T01:29:46Z"
+   "cool_until": "2026-12-30T01:37:29Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -23156,8 +23158,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-30",
-   "req": 7,
-   "tok": 9490,
+   "req": 8,
+   "tok": 10850,
    "cool_until": null
   },
   "cohere-command": {
@@ -23168,7 +23170,7 @@
   }
  },
  "last_scan": "2026-12-30T01:23:25Z",
- "last_global_post": "2026-12-30T01:24:58Z",
+ "last_global_post": "2026-12-30T01:32:41Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -23265,18 +23267,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-29T15:52:35Z",
-   "story": "0c0cf35d39",
-   "what": "queued",
-   "why": "হাসিনাকে পেট্রাপোলে যেতে দেওয়ার কারণ জানাল ভারত | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-29T15:52:35Z",
-   "story": "122d44cf57",
-   "what": "মেইন পেজের পালা",
-   "why": "খেলাপি ঋণ ১০%–এর কম হলে ব্যাংকের চেয়ারম্যান–এমডি পাবেন গাড়ি → মেইন: business | আঞ্চলিক সারি: business"
-  },
   {
    "t": "2026-12-29T16:02:40Z",
    "story": "122d44cf57",
@@ -24764,6 +24754,18 @@
    "story": "46412cfbdc",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_30.html"
+  },
+  {
+   "t": "2026-12-30T01:32:30Z",
+   "story": "46412cfbdc",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-30T01:32:40Z",
+   "story": "46412cfbdc",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_30.html"
   }
  ],
  "errors": [
@@ -25088,7 +25090,8 @@
    "মাদারীপুরে জমি বিরোধে তুমুল সংঘর্ষ, ১৭ আহত",
    "দেশে প্রথম ইমোশনাল ডোনারের মাধ্যমে কিডনি প্রতিস্থাপন সম্পন্ন",
    "ঢাকায় আ.লীগের ছদ্মবেশে পরিকল্পনা ফাঁস করে ২০০ চেকপোস্ট স্থাপন করেছে",
-   "কিউবায় যুক্তরাষ্ট্রের হামলা রাশিয়া-চীন নিরাপত্তা পরিষদের জরুরি বৈঠক আহ্বান"
+   "কিউবায় যুক্তরাষ্ট্রের হামলা রাশিয়া-চীন নিরাপত্তা পরিষদের জরুরি বৈঠক আহ্বান",
+   "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক"
   ],
   "barisal": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -25242,10 +25245,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_30.html",
    "pending": [
     {
-     "page": "sylhet",
-     "kind": "national"
-    },
-    {
      "page": "barisal",
      "kind": "national"
     },
@@ -25261,17 +25260,18 @@
    "done": [
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-30T01:02:07Z",
-   "last_at": "2026-12-30T01:24:58Z",
+   "last_at": "2026-12-30T01:32:41Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-30T01:32:17Z",
+ "regional_next_at": "2026-12-30T01:42:14Z",
  "regional_stats": {
   "done": 94,
   "failed": 2,
