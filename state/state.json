@@ -17997,7 +17997,7 @@
     }
    ],
    "created": "2026-12-29T16:20:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18025,7 +18025,7 @@
     }
    ],
    "created": "2026-12-29T16:20:19Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -23100,7 +23100,7 @@
    "event_ref": "f8569ca65d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T08:13:07Z",
+   "wave_at": "2026-12-30T08:24:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23454,8 +23454,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-30",
-   "req": 15,
-   "tok": 69889,
+   "req": 17,
+   "tok": 76900,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23485,8 +23485,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-30",
-   "req": 21,
-   "tok": 100174,
+   "req": 26,
+   "tok": 123737,
    "cool_until": "2026-12-30T08:05:49Z"
   },
   "cloudflare-llama70b": {
@@ -23499,7 +23499,7 @@
    "day": "2026-12-30",
    "req": 4,
    "tok": 48902,
-   "cool_until": "2026-12-30T08:15:07Z"
+   "cool_until": "2026-12-30T08:19:54Z"
   },
   "gemini-vision": {
    "day": "2026-12-30",
@@ -23612,18 +23612,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:40:29Z",
-   "story": "9027217fb8",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবেদনশীলতা: রাজনৈতিক অভিযোগ বা রাজনৈতিক ব্যক্তিত্বের মন্তব্য সংক্রান্ত বিষয় অন্তর্ভুক্ত রয়েছে।; সূত্র ও খসড়ার তথ্যের অমিল: খসড়ার চতুর্থ অনুচ্ছেদে 'শেখ হাসিনা' নামটির উল্লেখ রয়েছে, যা মূল সূত্রে নেই।; সূত্র ও খসড়ার তথ্যের অমিল: খসড়ায় এমন অনেক অতিরিক্ত অনুচ্ছেদ ও বিবরণ যোগ করা হয়েছে যা মূল সূত"
-  },
-  {
-   "t": "2026-12-30T01:40:31Z",
-   "story": "9027217fb8",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামটি ৭-১১ শব্দের নিয়মের বাইরে এবং সূত্রের মূল বক্তব্য সঠিকভাবে প্রতিফলিত করেনি; খসড়ার বাক্যগুলো মূল সূত্রের সঙ্গে অনেক মিলে গেছে এবং উল্টো পিরামিড কাঠামোর মান বজায় রাখেনি"
-  },
   {
    "t": "2026-12-30T01:40:31Z",
    "story": "9027217fb8",
@@ -25111,68 +25099,80 @@
    "story": "5d633cc24d",
    "what": "মেইন পেজের পালা",
    "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T08:16:51Z",
+   "story": "39774eee8d",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনাম সূত্রের সঙ্গে মেলে না এবং শিরোনাম নীতিমালা (৭‑১১ শব্দ, ‘স্থান + কে/কী + ঘটনা + ফলাফল’ ফরম্যাট) অনুসরণ করছে না।"
+  },
+  {
+   "t": "2026-12-30T08:24:11Z",
+   "story": "5d633cc24d",
+   "what": "মেইন পেজের পালা",
+   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T08:04:16Z",
+   "t": "2026-12-30T08:20:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:04:32Z",
+   "t": "2026-12-30T08:21:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:04:47Z",
+   "t": "2026-12-30T08:21:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:05:03Z",
+   "t": "2026-12-30T08:21:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:05:19Z",
+   "t": "2026-12-30T08:21:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:05:34Z",
+   "t": "2026-12-30T08:22:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:06:36Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-30T08:22:21Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:07:35Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-30T08:22:37Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:09:00Z",
-   "m": "review-draft: groq-qwen: request too large for its per-minute limit"
+   "t": "2026-12-30T08:22:53Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:09:44Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-30T08:23:08Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:10:26Z",
-   "m": "reviews: 'list' object has no attribute 'get'"
+   "t": "2026-12-30T08:23:24Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:11:10Z",
-   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
+   "t": "2026-12-30T08:23:40Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:11:51Z",
-   "m": "reviews: 'list' object has no attribute 'get'"
+   "t": "2026-12-30T08:23:56Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:13:07Z",
-   "m": "review-draft: groq-qwen: request too large for its per-minute limit"
+   "t": "2026-12-30T08:24:11Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:14:09Z",
-   "m": "AI: groq-qwen: request too large for its per-minute limit"
+   "t": "2026-12-30T08:24:12Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25581,7 +25581,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T08:24:09Z",
+ "main_next_at": "2026-12-30T08:34:12Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
