@@ -8587,32 +8587,6 @@
   }
  },
  "stories": {
-  "4841d68acd": {
-   "id": "4841d68acd",
-   "event": "শেখ হাসিনা দেশে ফেরার ঘোষণা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510390/",
-     "title": "‘জানুয়ারিতে আবার দেশে ফেরার চেষ্টা করব’ দিল্লি ফিরছেন শেখ হাসিনা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T08:36:50Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "5bc81f1879": {
    "id": "5bc81f1879",
    "event": "বেনাপোল সীমান্তে অনুপ্রবেশ নেই বলে বিজিবি",
@@ -23118,7 +23092,7 @@
    "event_ref": "f8569ca65d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T08:34:15Z",
+   "wave_at": "2026-12-30T08:44:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23664,12 +23638,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:41:38Z",
-   "story": "81b2aa117f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংঘর্ষ ও মামলা সংক্রান্ত সংবেদনশীল সংবাদ স্বয়ংক্রিয়ভাবে প্রকাশের জন্য অনুমোদিত নয়।"
-  },
   {
    "t": "2026-12-30T01:41:39Z",
    "story": "81b2aa117f",
@@ -25163,67 +25131,73 @@
    "story": "5d633cc24d",
    "what": "মেইন পেজের পালা",
    "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T08:44:17Z",
+   "story": "5d633cc24d",
+   "what": "মেইন পেজের পালা",
+   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T08:30:50Z",
+   "t": "2026-12-30T08:40:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:31:06Z",
+   "t": "2026-12-30T08:41:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:31:22Z",
+   "t": "2026-12-30T08:41:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:31:37Z",
+   "t": "2026-12-30T08:41:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:31:53Z",
+   "t": "2026-12-30T08:41:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:32:09Z",
+   "t": "2026-12-30T08:42:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:32:25Z",
+   "t": "2026-12-30T08:42:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:32:40Z",
+   "t": "2026-12-30T08:42:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:32:56Z",
+   "t": "2026-12-30T08:42:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:33:12Z",
+   "t": "2026-12-30T08:43:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:33:28Z",
+   "t": "2026-12-30T08:43:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:33:43Z",
+   "t": "2026-12-30T08:43:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:33:59Z",
+   "t": "2026-12-30T08:44:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:34:15Z",
+   "t": "2026-12-30T08:44:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T08:34:16Z",
+   "t": "2026-12-30T08:44:24Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25634,7 +25608,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T08:44:16Z",
+ "main_next_at": "2026-12-30T08:54:24Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
