@@ -6554,40 +6554,6 @@
   }
  },
  "stories": {
-  "4a9c85bf87": {
-   "id": "4a9c85bf87",
-   "event": "প্রশাসন ও পুলিশে বড় নিয়োগে আসছে বিশেষ বিসিএস",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994246",
-     "title": "প্রশাসন ও পুলিশে বড় নিয়োগে আসছে বিশেষ বিসিএস",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508768",
-     "title": "প্রশাসন-পুলিশ ক্যাডার নিয়োগে ৩০০ নম্বরের বিশেষ বিসিএস প্রশাসন ও পুলিশ ক্যাডারে কর্মকর্তা নিয়োগে ৩০০ নম্বরের বিশেষ বিসিএস পরীক্ষা নেওয়ার বিধান যুক্ত করেছে সরকার। নতুন নিয়মে ১৫০...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T17:40:50Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "1d8a064cae": {
    "id": "1d8a064cae",
    "event": "বিওএ মহাসচিব ও সহসভাপতির পদত্যাগ",
@@ -20105,7 +20071,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T17:34:41Z",
+   "wave_at": "2026-12-30T17:44:46Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22378,12 +22344,6 @@
  "decisions": [
   {
    "t": "2026-12-30T05:25:06Z",
-   "story": "9252386443",
-   "what": "queued",
-   "why": "অভিনেত্রীর পুরুষদের নিয়ে মন্তব্য | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-30T05:25:06Z",
    "story": "81c9a7d1e1",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা caf491de02, মিল 0.64): স্ট্যান্ডার্ড ইসলামী ব্যাংক চাকরি"
@@ -23875,67 +23835,73 @@
    "story": "692471aa95",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T17:44:46Z",
+   "story": "692471aa95",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T17:36:05Z",
+   "t": "2026-12-30T17:46:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:36:21Z",
+   "t": "2026-12-30T17:46:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:36:37Z",
+   "t": "2026-12-30T17:46:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:36:53Z",
+   "t": "2026-12-30T17:46:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:37:10Z",
+   "t": "2026-12-30T17:47:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:37:26Z",
+   "t": "2026-12-30T17:47:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:37:42Z",
+   "t": "2026-12-30T17:47:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:37:58Z",
+   "t": "2026-12-30T17:48:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:38:14Z",
+   "t": "2026-12-30T17:48:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:38:31Z",
+   "t": "2026-12-30T17:48:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:38:47Z",
+   "t": "2026-12-30T17:48:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:39:03Z",
+   "t": "2026-12-30T17:49:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:39:19Z",
+   "t": "2026-12-30T17:49:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:39:36Z",
+   "t": "2026-12-30T17:49:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:39:52Z",
+   "t": "2026-12-30T17:49:56Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23974,7 +23940,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2026-12-30T14:42:17Z",
+  "llm": "2026-12-30T17:44:47Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z",
   "job:j94": "2026-12-28T01:28:01Z"
@@ -24346,7 +24312,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T17:44:43Z",
+ "main_next_at": "2026-12-30T17:54:47Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
