@@ -20780,7 +20780,7 @@
    "event_ref": "005d28b296",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T22:33:13Z",
+   "wave_at": "2026-12-30T22:43:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21333,12 +21333,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T08:56:26Z",
-   "story": "25d0af2f9a",
-   "what": "queued",
-   "why": "প্রধানমন্ত্রী স্বাধীনতা ও সার্বভৌমত্বের প্রশ্নে কোনো আপস করা হবে না; উপবৃত্তি বিতরণ কার্যক্রম উদ্বোধন | সূত্র 1 | স্কোর 8"
-  },
   {
    "t": "2026-12-30T08:56:26Z",
    "story": "5a658ee6cd",
@@ -22832,67 +22826,73 @@
    "story": "80f4dc77eb",
    "what": "মেইন পেজের পালা",
    "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T22:43:28Z",
+   "story": "80f4dc77eb",
+   "what": "মেইন পেজের পালা",
+   "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T22:39:24Z",
+   "t": "2026-12-30T22:49:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:39:40Z",
+   "t": "2026-12-30T22:49:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:39:57Z",
+   "t": "2026-12-30T22:50:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:40:13Z",
+   "t": "2026-12-30T22:50:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:40:29Z",
+   "t": "2026-12-30T22:50:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:40:45Z",
+   "t": "2026-12-30T22:51:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:41:01Z",
+   "t": "2026-12-30T22:51:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:41:17Z",
+   "t": "2026-12-30T22:51:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:41:33Z",
+   "t": "2026-12-30T22:51:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:41:49Z",
+   "t": "2026-12-30T22:52:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:42:06Z",
+   "t": "2026-12-30T22:52:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:42:22Z",
+   "t": "2026-12-30T22:52:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:42:38Z",
+   "t": "2026-12-30T22:52:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:42:54Z",
+   "t": "2026-12-30T22:53:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T22:43:10Z",
+   "t": "2026-12-30T22:53:26Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23302,7 +23302,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T22:43:13Z",
+ "main_next_at": "2026-12-30T22:53:29Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
