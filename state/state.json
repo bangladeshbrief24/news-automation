@@ -3168,7 +3168,8 @@
   "https://www.prothomalo.com/bangladesh/gry7p3kcsv": "2026-12-30T20:29:10Z",
   "https://timestodaybd.com/details/বরিশালে-নিজ-ঘর-থেকে-মা-ছেলের-রক্তাক্ত-লাশ-উদ্ধার": "2026-12-30T20:29:19Z",
   "https://timestodaybd.com/details/জিয়া-পরিবার-বাংলাদেশকে-গৌরবান্বিত-করেছে-পানিসম্পদ-মন্ত্রী": "2026-12-30T21:01:48Z",
-  "https://timestodaybd.com/details/খালেদা-জিয়ার-মৃত্যুবার্ষিকীতে-চবিতে-স্মরণসভা-ও-দোয়া": "2026-12-30T21:01:48Z"
+  "https://timestodaybd.com/details/খালেদা-জিয়ার-মৃত্যুবার্ষিকীতে-চবিতে-স্মরণসভা-ও-দোয়া": "2026-12-30T21:01:48Z",
+  "https://timestodaybd.com/details/নতুন-বছরের-প্রথম-দিন-থেকেই-আয়কর-রিটার্নে-জরিমানা-কত-শতাংশ": "2026-12-30T21:31:52Z"
  },
  "candidates": {
   "90ea793f09": {
@@ -16719,7 +16720,7 @@
     }
    ],
    "created": "2026-12-30T05:25:06Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16779,7 +16780,7 @@
     }
    ],
    "created": "2026-12-30T05:25:06Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16805,7 +16806,7 @@
     }
    ],
    "created": "2026-12-30T05:25:06Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16833,7 +16834,7 @@
     }
    ],
    "created": "2026-12-30T05:25:06Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16859,7 +16860,7 @@
     }
    ],
    "created": "2026-12-30T05:25:06Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16885,7 +16886,7 @@
     }
    ],
    "created": "2026-12-30T05:25:06Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16937,7 +16938,7 @@
     }
    ],
    "created": "2026-12-30T05:25:06Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -21129,6 +21130,32 @@
    "n_sources": 1,
    "event_ref": "077b50093f",
    "event_link": "related"
+  },
+  "029a1afdc0": {
+   "id": "029a1afdc0",
+   "event": "আয়কর রিটার্নে জরিমানা",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "business": true,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/নতুন-বছরের-প্রথম-দিন-থেকেই-আয়কর-রিটার্নে-জরিমানা-কত-শতাংশ",
+     "title": "নতুন বছরের প্রথম দিন থেকেই আয়কর রিটার্নে জরিমানা, কত শতাংশ",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/25a9655c-0ec9-4928-b06a-ea583dc688b8-iFEjg2.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T21:31:57Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -21247,8 +21274,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-30",
-   "req": 37,
-   "tok": 168090,
+   "req": 38,
+   "tok": 171579,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21307,7 +21334,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-30T20:58:49Z",
+ "last_scan": "2026-12-30T21:28:52Z",
  "last_global_post": "2026-12-30T01:57:24Z",
  "pending_msgs": {
   "151": {
@@ -21405,12 +21432,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T08:56:26Z",
-   "story": "6b9786bd42",
-   "what": "queued",
-   "why": "কিউবাকে মুক্ত দেশ হিসেবে দেখতে চায় ওয়াশিংটন, দাবি ট্রাম্পের | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2026-12-30T08:56:26Z",
    "story": "77ce9cff35",
@@ -22904,67 +22925,73 @@
    "story": "80f4dc77eb",
    "what": "মেইন পেজের পালা",
    "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T21:31:57Z",
+   "story": "029a1afdc0",
+   "what": "queued",
+   "why": "আয়কর রিটার্নে জরিমানা | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T21:18:48Z",
+   "t": "2026-12-30T21:25:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:19:04Z",
+   "t": "2026-12-30T21:25:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:19:20Z",
+   "t": "2026-12-30T21:25:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:19:37Z",
+   "t": "2026-12-30T21:25:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:19:53Z",
+   "t": "2026-12-30T21:26:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:20:09Z",
+   "t": "2026-12-30T21:26:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:20:25Z",
+   "t": "2026-12-30T21:26:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:20:41Z",
+   "t": "2026-12-30T21:26:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:20:58Z",
+   "t": "2026-12-30T21:27:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:21:14Z",
+   "t": "2026-12-30T21:27:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:21:30Z",
+   "t": "2026-12-30T21:27:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:21:46Z",
+   "t": "2026-12-30T21:28:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:22:03Z",
+   "t": "2026-12-30T21:28:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:22:03Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-30T21:28:36Z",
+   "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:22:19Z",
+   "t": "2026-12-30T21:28:52Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23384,137 +23411,6 @@
   "expired": 1
  },
  "events": {
-  "1862ed4f08": {
-   "tokens": [
-    "কশন",
-    "নন",
-    "নব",
-    "বইম",
-    "বব",
-    "লয়"
-   ],
-   "headline": "ঢাকা বিশ্ববিদ্যালয়ে শুরু তিন দিনব্যাপী নন-ফিকশন বইমেলা",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "created": "2026-12-27T20:30:28Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/j57c8d4s5v"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "cb02e6ddc7": {
-   "tokens": [
-    "আব",
-    "আসছ",
-    "তন",
-    "বদল",
-    "বর",
-    "হচ"
-   ],
-   "headline": "বিজিবির নাম বদলে আবার বিডিআর হচ্ছে, পোশাকেও আসছে পরিবর্তন",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-27T20:30:28Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/b5kcm00vip",
-    "https://www.prothomalo.com/lifestyle/vmz4hv2qxf"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "caf491de02": {
-   "tokens": [
-    "262",
-    "ইসল",
-    "কর",
-    "চলচ",
-    "যম",
-    "রক",
-    "রশ"
-   ],
-   "headline": "চলচ্চিত্রকার মোরশেদুল ইসলামের মুক্তির দাবিতে ২৬২ দৃশ্যমাধ্যম কর্মীর বিবৃতি",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-27T20:30:28Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993966",
-    "https://timestodaybd.com/details/চাকরি-দেবে-স্ট্যান্ডার্ড-ইসলামী-ব্যাংক-পাবেন-সপ্তাহিক-২দিন-ছুটি"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "8de5c95b1b": {
-   "tokens": [
-    "জনক",
-    "ধর",
-    "রদল"
-   ],
-   "headline": "দুজনকে ধরে পুলিশে দিল ছাত্রদল",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-27T21:00:30Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/capital/ql7y59ke95"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "1e29be382e": {
-   "tokens": [
-    "64",
-    "এল",
-    "ওয়",
-    "বপ",
-    "মন",
-    "শন"
-   ],
-   "headline": "৬৪ জেলার দায়িত্বপ্রাপ্ত মন্ত্রীদের এলাকায় যাওয়ার নির্দেশনা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-27T21:00:30Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/ze92z2i4yc"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "60bbded807": {
-   "tokens": [
-    "এমপ",
-    "জর",
-    "ঠক",
-    "মধ",
-    "যর"
-   ],
-   "headline": "মধ্যরাতে ডিএমপির জরুরি বৈঠক",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-27T21:00:30Z",
-   "urls": [
-    "https://www.dhakapost.com/national/508541",
-    "https://timestodaybd.com/details/মধ্যরাতে-ডিএমপির-জরুরি-বৈঠক"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "3f43cbe2b3": {
-   "tokens": [
-    "17",
-    "যশ",
-    "রণক"
-   ],
-   "headline": "রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-27T21:00:30Z",
-   "urls": [
-    "https://timestodaybd.com/details/রণক্ষেত্র-যশোর-গুলিবিদ্ধ-১৭",
-    "https://pratidinkhulna.com/news/13812"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "8bd44f2a22": {
    "tokens": [
     "অফ",
@@ -33045,6 +32941,21 @@
    "created": "2026-12-30T20:29:39Z",
    "urls": [
     "https://timestodaybd.com/details/বরিশালে-নিজ-ঘর-থেকে-মা-ছেলের-রক্তাক্ত-লাশ-উদ্ধার"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "029a1afdc0": {
+   "tokens": [
+    "আয়ক",
+    "জর"
+   ],
+   "headline": "আয়কর রিটার্নে জরিমানা",
+   "region": "জাতীয়",
+   "category": "অর্থনীতি",
+   "created": "2026-12-30T21:31:57Z",
+   "urls": [
+    "https://timestodaybd.com/details/নতুন-বছরের-প্রথম-দিন-থেকেই-আয়কর-রিটার্নে-জরিমানা-কত-শতাংশ"
    ],
    "updates": [],
    "status": "seen"
