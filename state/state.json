@@ -8538,332 +8538,6 @@
   }
  },
  "stories": {
-  "e9b4963b05": {
-   "id": "e9b4963b05",
-   "event": "সর্বদলীয় বৈঠক বেনাপোল",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510373/",
-     "title": "যমুনায় প্রধানমন্ত্রীর সভাপতিত্বে সর্বদলীয় বৈঠক",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/সর্বদলীয়-বৈঠকে-বেনাপোলে-হাসিনার-ফাঁসি-কার্যকরের-সিদ্ধান্ত-হয়েছে-দাবি-হাসনাতের",
-     "title": "সর্বদলীয় বৈঠকে বেনাপোলে হাসিনার ফাঁসি কার্যকরের সিদ্ধান্ত হয়েছে, দাবি হাসনাতের",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/26058e69-27ff-41c4-a9b4-fff75bc6a338-sm4vyP.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "453a757564": {
-   "id": "453a757564",
-   "event": "সাংবাদিকদের ওপর হামলা বেনাপোল",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/jashore/510370/",
-     "title": "বেনাপোলে সাংবাদিকদের ওপর হামলা, আহত অন্তত ১৫",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "2db6f84c65": {
-   "id": "2db6f84c65",
-   "event": "বিএনপির সমাবেশ বেনাপোল",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/d7u8kc6nb6",
-     "title": "বেনাপোলে বিএনপির সমাবেশ, সতর্ক অবস্থায় আইনশৃঙ্খলা বাহিনী",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/7dfr31r0/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "fc571bad5b",
-   "event_link": "related"
-  },
-  "2be35526d3": {
-   "id": "2be35526d3",
-   "event": "বিসিএসের ক্যাডারের নাম বদল",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/chakri/chakri-news/hxw5qdrxuw",
-     "title": "বদলে গেল বিসিএসের একটি ক্যাডারের নাম",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2024-09-11/iziiqddx/%E0%A6%AA%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF%20%E0%A7%A9.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "94ab00fc67",
-   "event_link": "related"
-  },
-  "a4d05ed6e7": {
-   "id": "a4d05ed6e7",
-   "event": "অনেকে বলছিলেন পালিয়ে থাকো",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/entertainment/tv/lnr47nllq9",
-     "title": "‘অনেকে বলছিলেন পালিয়ে থাকো’",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/ru1trkz1/Tanjintisha20250707100156463.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "707a3b56fd": {
-   "id": "707a3b56fd",
-   "event": "হেফাজত আমিরের বার্তা/শেখ হাসিনার দেশে ফেরার ঘোষণা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/politics/azvd5fmgzs",
-     "title": "শেখ হাসিনার দেশে ফেরার ঘোষণা: সবাইকে রাস্তায় নামার আহ্বান হেফাজত আমিরের",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/hm0otgs1/a3e98c74-cd33-432a-9056-8599f13a7055.jfif",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/দেশবাসীর-প্রতি-হেফাজত-আমিরের-বিশেষ-বার্তা",
-     "title": "দেশবাসীর প্রতি হেফাজত আমিরের বিশেষ বার্তা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f3ae1acf-52bf-48a7-9cf0-9b7244231cab-V8Pmdz.webp",
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/67943",
-     "title": "দেশবাসীর উদ্দেশে হেফাজত আমিরের বিশেষ বার্তা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3,
-   "event_ref": "6a0958aa6d",
-   "event_link": "related"
-  },
-  "886064e466": {
-   "id": "886064e466",
-   "event": "বিআইআইএসএসে ইন্টার্ন নেওয়া হবে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/chakri/employment/899ou0tvds",
-     "title": "বিআইআইএসএসে ইন্টার্ন নেওয়া হবে, মাসিক ভাতা ১০ হাজার",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-09-19/aaz5vrml/49.%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%B6%E0%A6%BF%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%81%E0%A6%AF%E0%A7%8B%E0%A6%97%E2%80%93%E0%A7%A7.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "2ee322f934": {
-   "id": "2ee322f934",
-   "event": "ভারতে সড়ক দুর্ঘটনায় ৬ তরুণ ক্রিকেটারের মৃত্যু",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3994046",
-     "title": "ভারতে সড়ক দুর্ঘটনায় ৬ তরুণ ক্রিকেটারের মৃত্যু",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "8f484d2e08",
-   "event_link": "related"
-  },
-  "af1c017be7": {
-   "id": "af1c017be7",
-   "event": "শেখ হাসিনা প্রকাশ্যে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/politics/508604",
-     "title": "আড়াই বছর পর প্রকাশ্যে শেখ হাসিনা, দিলেন বক্তব্য ২০২৪ সালের গণঅভ্যুত্থানে দেশ ছেড়ে পালিয়ে যাওয়ার দীর্ঘ ২৮ মাস পর প্রকাশ্যে এসেছেন ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা। আজ...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "e5c1dc28fe": {
-   "id": "e5c1dc28fe",
-   "event": "পেট্রাপোলে শেখ হাসিনা নেওয়া হচ্ছে ইমিগ্রেশন সেন্টার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/পেট্রাপোলে-হাসিনা-নেওয়া-হচ্ছে-ইমিগ্রেশন-সেন্টারে-আনন্দবাজার",
-     "title": "পেট্রাপোলে হাসিনা, নেওয়া হচ্ছে ইমিগ্রেশন সেন্টারে: আনন্দবাজার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/2f1e38ae-4592-4820-8b1b-953bb113d3d7-k6RAbZ.webp",
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/awami-league/67940",
-     "title": "পেট্রাপোলে শেখ হাসিনা, নেওয়া হচ্ছে ইমিগ্রেশন সেন্টারের দিকে",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "baf213fc22": {
-   "id": "baf213fc22",
-   "event": "অবরুদ্ধ খুলনা",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/অবরুদ্ধ-খুলনা-যানবাহনের-পাশাপাশি-খেয়া-পারাপারও-বন্ধ",
-     "title": "অবরুদ্ধ খুলনা: যানবাহনের পাশাপাশি খেয়া পারাপারও বন্ধ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/aac2e960-b901-4a17-8f3a-822e06cb2fa3-Jk1LVX.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:06:18Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "8883bfdfd6": {
    "id": "8883bfdfd6",
    "event": "শেখ হাসিনার দেশে ফেরার ঘোষণা",
@@ -23537,7 +23211,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T07:01:07Z",
+   "wave_at": "2026-12-30T07:11:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23985,12 +23659,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:24:57Z",
-   "story": "46412cfbdc",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_30.html"
-  },
   {
    "t": "2026-12-30T01:32:30Z",
    "story": "46412cfbdc",
@@ -25484,67 +25152,73 @@
    "story": "5dec44d376",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে ১৮০ কেজি কাঁকড়া ও ৩শ’ কেজি মাছ জব্দ, আটক ২ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T07:11:08Z",
+   "story": "5dec44d376",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে ১৮০ কেজি কাঁকড়া ও ৩শ’ কেজি মাছ জব্দ, আটক ২ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T06:59:01Z",
+   "t": "2026-12-30T07:08:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:59:17Z",
+   "t": "2026-12-30T07:08:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:59:32Z",
+   "t": "2026-12-30T07:08:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:59:48Z",
+   "t": "2026-12-30T07:09:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:00:04Z",
+   "t": "2026-12-30T07:09:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:00:20Z",
+   "t": "2026-12-30T07:09:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:00:35Z",
+   "t": "2026-12-30T07:09:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:00:51Z",
+   "t": "2026-12-30T07:10:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:01:07Z",
+   "t": "2026-12-30T07:10:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:01:08Z",
+   "t": "2026-12-30T07:10:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T07:10:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T07:11:08Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T07:11:09Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:01:24Z",
+   "t": "2026-12-30T07:11:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:01:40Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T07:01:55Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T07:02:11Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T07:02:27Z",
+   "t": "2026-12-30T07:11:40Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25955,7 +25629,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T07:11:08Z",
+ "main_next_at": "2026-12-30T07:21:09Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
