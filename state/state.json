@@ -18997,7 +18997,7 @@
     }
    ],
    "created": "2026-12-29T18:20:09Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22794,7 +22794,7 @@
    "event_ref": "f8569ca65d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T10:05:55Z",
+   "wave_at": "2026-12-30T10:16:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23718,12 +23718,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:53:44Z",
-   "story": "7615d5dfc9",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম ৭-১১ শব্দের সীমা, স্থান উল্লেখ এবং ক্রিয়ার শেষ‑পদ (যেমন “পালিত”) মেনে না চলা; বর্তমান শিরোনাম ‘জাতীয় রাজনীতিতে বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী পালন’ শিরোনাম নীতিমালার সঙ্গে সঙ্গত নয়।; খসড়ায় ‘দুই সন্তানসহ ক্যান্টনমেন্টের বাসভবনে বসবাস করতেন, যেখানে তিনি বিশ্ববিদ্যালয়ে পড়াশোনা ও"
-  },
   {
    "t": "2026-12-30T01:53:53Z",
    "story": "7615d5dfc9",
@@ -25217,67 +25211,73 @@
    "story": "5d633cc24d",
    "what": "মেইন পেজের পালা",
    "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T10:16:05Z",
+   "story": "5d633cc24d",
+   "what": "মেইন পেজের পালা",
+   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T10:10:45Z",
+   "t": "2026-12-30T10:20:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:11:01Z",
+   "t": "2026-12-30T10:21:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:11:16Z",
+   "t": "2026-12-30T10:21:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:11:32Z",
+   "t": "2026-12-30T10:21:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:11:48Z",
+   "t": "2026-12-30T10:21:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:12:04Z",
+   "t": "2026-12-30T10:22:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:12:20Z",
+   "t": "2026-12-30T10:22:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:12:35Z",
+   "t": "2026-12-30T10:22:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:12:51Z",
+   "t": "2026-12-30T10:22:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:13:09Z",
+   "t": "2026-12-30T10:23:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:13:25Z",
+   "t": "2026-12-30T10:23:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:13:41Z",
+   "t": "2026-12-30T10:23:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:13:57Z",
+   "t": "2026-12-30T10:24:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:14:13Z",
+   "t": "2026-12-30T10:24:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T10:14:29Z",
+   "t": "2026-12-30T10:24:32Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25688,7 +25688,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T10:15:56Z",
+ "main_next_at": "2026-12-30T10:26:30Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
