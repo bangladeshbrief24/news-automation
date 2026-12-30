@@ -18684,16 +18684,19 @@
     }
    ],
    "created": "2026-12-30T11:57:33Z",
-   "status": "queued",
+   "status": "held",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T20:06:46Z",
+   "wave_at": "2026-12-30T20:16:51Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "held_at": "2026-12-30T20:17:17Z",
+   "review_msg": 3139,
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
   },
   "9d046ab9a6": {
    "id": "9d046ab9a6",
@@ -21133,7 +21136,7 @@
      "name": "দ্য ডেইলি স্টার বাংলা",
      "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994881",
      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত",
-     "image": null,
+     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%AE%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%B9%E0%A6%BE%E0%A6%9F-%E0%A7%A7.jpg",
      "kind": "news"
     }
    ],
@@ -21143,7 +21146,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "005d28b296",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-30T20:18:21Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "f4b8ed372e": {
    "id": "f4b8ed372e",
@@ -21556,24 +21565,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T08:02:03Z",
-   "story": "f5fd1fb9df",
-   "what": "queued",
-   "why": "তুরস্কের টি-১২৯ হেলিকপ্টার তথ্য | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-30T08:02:03Z",
-   "story": "5d633cc24d",
-   "what": "মেইন পেজের পালা",
-   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-30T08:13:07Z",
-   "story": "5d633cc24d",
-   "what": "মেইন পেজের পালা",
-   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-30T08:16:51Z",
    "story": "39774eee8d",
@@ -23055,67 +23046,85 @@
    "story": "692471aa95",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T20:16:51Z",
+   "story": "692471aa95",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T20:17:17Z",
+   "story": "692471aa95",
+   "what": "অনুমতির জন্য আটকানো",
+   "why": "সূত্রের লেখা পড়া যায়নি"
+  },
+  {
+   "t": "2026-12-30T20:18:21Z",
+   "story": "80f4dc77eb",
+   "what": "মেইন পেজের পালা",
+   "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T20:07:52Z",
+   "t": "2026-12-30T20:18:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:08:08Z",
+   "t": "2026-12-30T20:18:22Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T20:18:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:08:24Z",
+   "t": "2026-12-30T20:18:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:08:41Z",
+   "t": "2026-12-30T20:19:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:08:57Z",
+   "t": "2026-12-30T20:19:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:09:13Z",
+   "t": "2026-12-30T20:19:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:09:30Z",
+   "t": "2026-12-30T20:20:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:09:46Z",
+   "t": "2026-12-30T20:20:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:10:02Z",
+   "t": "2026-12-30T20:20:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:10:18Z",
+   "t": "2026-12-30T20:20:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:10:35Z",
+   "t": "2026-12-30T20:21:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:10:51Z",
+   "t": "2026-12-30T20:21:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:11:07Z",
+   "t": "2026-12-30T20:21:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:11:23Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T20:11:39Z",
+   "t": "2026-12-30T20:21:55Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23526,7 +23535,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T20:16:47Z",
+ "main_next_at": "2026-12-30T20:28:22Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
