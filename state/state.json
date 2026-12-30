@@ -8330,302 +8330,6 @@
   }
  },
  "stories": {
-  "1f9c98670a": {
-   "id": "1f9c98670a",
-   "event": "শেখ হাসিনাকে পেট্রাপোলে ইমিগ্রেশন সেন্টারে নেওয়া হচ্ছে এবং আওয়ামী লীগের জমায়েতের খবর",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 10,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/fu75pfo7xv",
-     "title": "পেট্রাপোলে শেখ হাসিনা, ইমিগ্রেশন সেন্টারের দিকে নেওয়া হচ্ছে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/r96sq1ga/Sheikh-Hasina.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/international/508604",
-     "title": "আড়াই বছর পর প্রকাশ্যে শেখ হাসিনা, দিলেন বক্তব্য ২০২৪ সালের গণঅভ্যুত্থানে দেশ ছেড়ে পালিয়ে যাওয়ার দীর্ঘ ২৮ মাস পর প্রকাশ্যে এসেছেন ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা। আজ...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:37:50Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "d105513ec2": {
-   "id": "d105513ec2",
-   "event": "ইরানের সঙ্গে সরাসরি আলোচনায় বসতে চায় যুক্তরাষ্ট্র",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/middle-east/c576btvel5",
-     "title": "ইরানের সঙ্গে এবার সরাসরি আলোচনায় বসতে চায় যুক্তরাষ্ট্র: তেহরান",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-06-27/251uekul/Vance.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:37:50Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "5ca455957b": {
-   "id": "5ca455957b",
-   "event": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষে ৩ জন নিহত",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/27ps45do83",
-     "title": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষ, নিহত ৩",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-28%2Fk81kaf1k%2Fgopalgonjdh070920261228img-20261228-wa0000.jpg?rect=0%2C60%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:37:50Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "968a3c5915",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-28T22:36:12Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": []
-  },
-  "8d1a2cff35": {
-   "id": "8d1a2cff35",
-   "event": "কারিগরি শিক্ষাপ্রতিষ্ঠানে ২০২৭ সালের ছুটির তালিকা প্রকাশ, বন্ধ ৫৪ দিন",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/education/qyik0utwn1",
-     "title": "কারিগরি শিক্ষাপ্রতিষ্ঠানে ২০২৭ সালের ছুটির তালিকা প্রকাশ, বন্ধ ৫৪ দিন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-06-22/tisn9l7v/%E0%A7%AC.JPG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:37:50Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "c7a692dd14": {
-   "id": "c7a692dd14",
-   "event": "সাইবার নিরাপত্তায় নাগরিক প্রস্তুতির গুরুত্ব নিয়ে আলোচনা",
-   "region": "জাতীয়",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.haal.fashion/lifestyle/uwvl58h5uk",
-     "title": "সাইবার নিরাপত্তা শুধু প্রযুক্তির বিষয় নয়, নাগরিক প্রস্তুতিও জরুরি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/e8ynuy9v/hero-3.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:37:50Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "40e842b63a": {
-   "id": "40e842b63a",
-   "event": "এসআরবি অধিনায়কের কণ্ঠ নকল করে পাওনা টাকা উদ্ধারের ফাঁদে পড়ে তরুণ গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/crime/9a0q5o4o71",
-     "title": "এসআরবি অধিনায়কের কণ্ঠ নকল করে ‎পাওনা টাকা উদ্ধারসহ নানা ব্যাপারে সহায়তার ‘ফাঁদ’, তরুণ গ্রেপ্তার",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/5l3kqqq0/Rashibul.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:37:50Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "5021e41b4f": {
-   "id": "5021e41b4f",
-   "event": "বিয়ে ঠিক হলে মেয়েদের ত্বক 'গ্লো' করার বিষয়ে স্বাস্থ্যগত আলোচনা",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 3,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/lifestyle/beauty/lmz2ktp1gz",
-     "title": "বিয়ে ঠিক হলে কি মেয়েদের ত্বক সত্যিই ‘গ্লো’ করে",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:37:50Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "951d29a2a7",
-   "event_link": "related"
-  },
-  "dcaec241a4": {
-   "id": "dcaec241a4",
-   "event": "ক্রিকেটে ২৫ বলে বিশ্বরেকর্ডের হ্যাটট্রিক করে নতুন ইতিহাস গড়লেন সূর্যবংশী",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/২৫-বলেই-বিশ্বরেকর্ডের-হ্যাটট্রিক-ক্রিকেটে-নতুন-ইতিহাস-গড়লেন-সূর্যবংশী",
-     "title": "২৫ বলেই বিশ্বরেকর্ডের হ্যাটট্রিক, ক্রিকেটে নতুন ইতিহাস গড়লেন সূর্যবংশী",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b63e07ec-fb7e-4586-9f16-bee4260ca985-WFm8Pw.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:37:50Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "de59d3f80a",
-   "event_link": "related"
-  },
-  "ece20dfbdd": {
-   "id": "ece20dfbdd",
-   "event": "চট্টগ্রামে বিএনপির অফিসে গুলিবর্ষণ-আগুন ও থানা ভাঙচুরের ঘটনা",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/উত্তাল-চট্টগ্রাম-বিএনপির-অফিসে-গুলিবর্ষণ-আগুন-থানা-ভাঙচুর",
-     "title": "উত্তাল চট্টগ্রাম: বিএনপির অফিসে গুলিবর্ষণ-আগুন, থানা ভাঙচুর",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/855cfa05-99d3-4c85-b5d1-aad389a87eff-Y4tlqm.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:37:50Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "draft": {
-    "headline": "চট্টগ্রাম ফটিকছড়িতে বিএনপি অফিসে আগুন, থানা আক্রমণ, বহু আহত",
-    "highlights": [
-     "ফটিকছড়িতে",
-     "বহু আহত"
-    ],
-    "paragraphs": [
-     "২৮ ডিসেম্বর ভোরে চট্টগ্রাম ফটিকছড়িতে বিএনপি কার্যালয়ে অগ্নিকাণ্ড এবং থানা আক্রমণ ঘটায়, বহু পথচারী গুরুতর আহত হয়।",
-     "অভিযুক্তরা সড়ক অবরোধ করে বিভিন্ন স্থানে অগ্নিসংযোগ চালিয়ে যান; পাইন্দং, পেলা গাজীর দিঘি, বিবিরহাট বাসস্ট্যান্ড, উপজেলা বিএনপি কার্যালয় ও ১ ও ২ নম্বর আড্ডা মার্কেটেও একই রকম হিংসা দেখা যায়।",
-     "ফটিকছড়ির বিএনপি অফিসে আগুন লাগার সঙ্গে সঙ্গে প্রতিবেশী থানায়ও আক্রমণ হয়, যা স্থানীয়দের মধ্যে আতঙ্ক সৃষ্টি করে।",
-     "অবরোধকারীরা সড়কে আগুন জ্বালিয়ে চলাচল বাধা দেন এবং হিংসাত্মক আক্রমণের ফলে একাধিক পথচারী গুরুতরভাবে আহত হন, তবে আহতদের পরিচয় এখনো প্রকাশিত হয়নি।",
-     "স্থানীয় সূত্র অনুযায়ী, নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের নেতাকর্মীরা এই ভাঙচুর ও আগুনের দায়িত্ব নিচ্ছেন বলে অভিযোগ করা হয়েছে।",
-     "অতিরিক্ত পুলিশ সুপার কাজী তারেক আজিজ ঘটনাস্থলে অতিরিক্ত পুলিশ মোতায়েনের কথা জানান, তিনি বলেন অবরোধ ও ভাঙচুরের পরিসর কমাতে কঠোর পদক্ষেপ নেওয়া হবে।",
-     "ফায়ার সার্ভিসের কর্মীরা ঘটনাস্থলে পৌঁছে দ্রুত আগুন নিভিয়ে নিরাপত্তা বজায় রাখে।",
-     "এখন পর্যন্ত অবরোধ ও ভাঙচুরের পরিসর হ্রাস পেয়েছে, তবে নিরাপত্তা নিশ্চিত করতে পুলিশ ও ফায়ার সার্ভিস সমন্বয় কাজ চালিয়ে যাচ্ছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#চট্টগ্রাম",
-     "#ফটিকছড়ি"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "labels": [
-    "সর্বশেষ",
-    "আজকের খবর",
-    "জাতীয়",
-    "রাজনীতি",
-    "বাংলাদেশ",
-    "চট্টগ্রাম বিভাগ",
-    "শিরোনাম"
-   ],
-   "held_at": "2026-12-28T13:32:12Z",
-   "review_msg": 2942,
-   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "reminded": true
-  },
   "e9b4963b05": {
    "id": "e9b4963b05",
    "event": "সর্বদলীয় বৈঠক বেনাপোল",
@@ -23625,7 +23329,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T06:30:38Z",
+   "wave_at": "2026-12-30T06:40:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24073,12 +23777,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:21:03Z",
-   "story": "f049173606",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক সংঘর্ষ বা অভিযোগ সংক্রান্ত সংবেদনশীল বিষয় হওয়ায় নিয়ম অনুযায়ী এই সংবাদ স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয়।"
-  },
   {
    "t": "2026-12-30T01:22:06Z",
    "story": "499d600042",
@@ -25572,67 +25270,73 @@
    "story": "5dec44d376",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে ১৮০ কেজি কাঁকড়া ও ৩শ’ কেজি মাছ জব্দ, আটক ২ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T06:40:54Z",
+   "story": "5dec44d376",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে ১৮০ কেজি কাঁকড়া ও ৩শ’ কেজি মাছ জব্দ, আটক ২ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T06:28:32Z",
+   "t": "2026-12-30T06:38:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:28:48Z",
+   "t": "2026-12-30T06:39:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:29:04Z",
+   "t": "2026-12-30T06:39:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:29:20Z",
+   "t": "2026-12-30T06:39:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:29:35Z",
+   "t": "2026-12-30T06:39:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:29:51Z",
+   "t": "2026-12-30T06:40:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:30:07Z",
+   "t": "2026-12-30T06:40:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:30:22Z",
+   "t": "2026-12-30T06:40:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:30:38Z",
+   "t": "2026-12-30T06:40:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:30:39Z",
+   "t": "2026-12-30T06:40:55Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:30:55Z",
+   "t": "2026-12-30T06:41:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:31:11Z",
+   "t": "2026-12-30T06:41:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:31:26Z",
+   "t": "2026-12-30T06:41:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:31:42Z",
+   "t": "2026-12-30T06:41:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:31:58Z",
+   "t": "2026-12-30T06:42:14Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26043,7 +25747,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T06:40:39Z",
+ "main_next_at": "2026-12-30T06:50:55Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
