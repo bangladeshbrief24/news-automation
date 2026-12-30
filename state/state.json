@@ -18180,7 +18180,7 @@
     }
    ],
    "created": "2026-12-29T17:20:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18206,7 +18206,7 @@
     }
    ],
    "created": "2026-12-29T17:20:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18294,7 +18294,7 @@
     }
    ],
    "created": "2026-12-29T17:20:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18322,7 +18322,7 @@
     }
    ],
    "created": "2026-12-29T17:20:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18350,7 +18350,7 @@
     }
    ],
    "created": "2026-12-29T17:20:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18443,7 +18443,7 @@
     }
    ],
    "created": "2026-12-29T17:20:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18469,7 +18469,7 @@
     }
    ],
    "created": "2026-12-29T17:20:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22889,7 +22889,7 @@
    "event_ref": "f8569ca65d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T09:04:52Z",
+   "wave_at": "2026-12-30T09:15:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23813,12 +23813,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:51:42Z",
-   "story": "2bb90fbaf8",
-   "what": "মেইন পেজের পালা",
-   "why": "বিজিবি সড়ক যোগাযোগ সচল করেছে চার জেলায় → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
   {
    "t": "2026-12-30T01:51:46Z",
    "story": "2bb90fbaf8",
@@ -25312,67 +25306,73 @@
    "story": "5d633cc24d",
    "what": "মেইন পেজের পালা",
    "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T09:15:07Z",
+   "story": "5d633cc24d",
+   "what": "মেইন পেজের পালা",
+   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T09:09:46Z",
+   "t": "2026-12-30T09:19:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:10:02Z",
+   "t": "2026-12-30T09:20:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:10:18Z",
+   "t": "2026-12-30T09:20:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:10:34Z",
+   "t": "2026-12-30T09:20:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:10:50Z",
+   "t": "2026-12-30T09:20:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:11:06Z",
+   "t": "2026-12-30T09:21:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:11:22Z",
+   "t": "2026-12-30T09:21:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:11:38Z",
+   "t": "2026-12-30T09:21:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:11:54Z",
+   "t": "2026-12-30T09:22:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:12:10Z",
+   "t": "2026-12-30T09:22:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:12:26Z",
+   "t": "2026-12-30T09:22:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:12:42Z",
+   "t": "2026-12-30T09:22:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:12:57Z",
+   "t": "2026-12-30T09:23:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:13:13Z",
+   "t": "2026-12-30T09:23:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T09:13:29Z",
+   "t": "2026-12-30T09:23:38Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25783,7 +25783,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T09:14:54Z",
+ "main_next_at": "2026-12-30T09:25:07Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
