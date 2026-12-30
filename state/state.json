@@ -6586,40 +6586,6 @@
   }
  },
  "stories": {
-  "173b7ed9b9": {
-   "id": "173b7ed9b9",
-   "event": "বিএনপির তিন নেতাকে শৃঙ্খলা ভঙ্গের অভিযোগে গ্রেপ্তার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/আপা-আসবে-ধরব-এবং-ছিঁড়ব-আইনের-শাসনেও-যাব-না-এনসিপি-নেতা-বুলু",
-     "title": "আপা আসবে, ধরব এবং ছিঁড়ব-আইনের শাসনেও যাব না: এনসিপি নেতা বুলু",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/08cdb44c-0868-41c3-8e9e-9c65031095de-tUb2Wk.webp",
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/political-news/bnp/68072",
-     "title": "দলীয় শৃঙ্খলা ভঙ্গের অভিযোগে বিএনপির তিন নেতাকে শোকজ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T23:41:16Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "a0e8e3dab5": {
    "id": "a0e8e3dab5",
    "event": "দিল্লির মদদে আওয়ামী লীগকে পুনর্বাসনের চেষ্টা",
@@ -20667,7 +20633,7 @@
    "event_ref": "005d28b296",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T23:24:05Z",
+   "wave_at": "2026-12-30T23:34:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21248,12 +21214,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T09:25:22Z",
-   "story": "5d633cc24d",
-   "what": "মেইন পেজের পালা",
-   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-30T09:35:30Z",
    "story": "5d633cc24d",
@@ -22747,67 +22707,73 @@
    "story": "0311258607",
    "what": "queued",
    "why": "বিমানবন্দর থেকে বাড়ি ফেরা হলো না, পথেই প্রাণ গেল প্রবাসীর | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-30T23:34:13Z",
+   "story": "80f4dc77eb",
+   "what": "মেইন পেজের পালা",
+   "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T23:28:58Z",
+   "t": "2026-12-30T23:39:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:29:14Z",
+   "t": "2026-12-30T23:40:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:29:31Z",
+   "t": "2026-12-30T23:40:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:30:39Z",
+   "t": "2026-12-30T23:40:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:30:56Z",
+   "t": "2026-12-30T23:41:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:31:12Z",
+   "t": "2026-12-30T23:41:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:31:28Z",
+   "t": "2026-12-30T23:41:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:31:44Z",
+   "t": "2026-12-30T23:41:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:32:01Z",
+   "t": "2026-12-30T23:42:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:32:17Z",
+   "t": "2026-12-30T23:42:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:32:33Z",
+   "t": "2026-12-30T23:42:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:32:49Z",
+   "t": "2026-12-30T23:42:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:33:06Z",
+   "t": "2026-12-30T23:43:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:33:22Z",
+   "t": "2026-12-30T23:43:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:33:38Z",
+   "t": "2026-12-30T23:43:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23217,7 +23183,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T23:34:06Z",
+ "main_next_at": "2026-12-30T23:44:14Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
