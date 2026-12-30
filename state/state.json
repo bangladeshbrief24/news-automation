@@ -17825,7 +17825,7 @@
     }
    ],
    "created": "2026-12-29T15:52:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17859,7 +17859,7 @@
     }
    ],
    "created": "2026-12-29T15:52:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -17915,7 +17915,7 @@
     }
    ],
    "created": "2026-12-29T15:52:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17943,7 +17943,7 @@
     }
    ],
    "created": "2026-12-29T15:52:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17969,7 +17969,7 @@
     }
    ],
    "created": "2026-12-29T15:52:35Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23191,7 +23191,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T07:41:41Z",
+   "wave_at": "2026-12-30T07:51:49Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23549,12 +23549,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:35:18Z",
-   "story": "6accd4230e",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে ৭-১১ শব্দের নিয়ম ও ক্রিয়ার সঠিক ব্যবহার মানা হয়নি; খসড়ার কিছু বাক্য উৎস থেকে হুবহু কপি করা হয়েছে"
-  },
   {
    "t": "2026-12-30T01:35:57Z",
    "story": "6accd4230e",
@@ -25048,67 +25042,73 @@
    "story": "9480fefd5d",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় সেনা মোতায়েন, সকাল থেকে যৌথ অভিযান শুরু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T07:51:49Z",
+   "story": "9480fefd5d",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় সেনা মোতায়েন, সকাল থেকে যৌথ অভিযান শুরু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T07:39:34Z",
+   "t": "2026-12-30T07:49:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:39:49Z",
+   "t": "2026-12-30T07:49:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:40:05Z",
+   "t": "2026-12-30T07:50:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:40:21Z",
+   "t": "2026-12-30T07:50:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:40:37Z",
+   "t": "2026-12-30T07:50:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:40:53Z",
+   "t": "2026-12-30T07:51:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:41:09Z",
+   "t": "2026-12-30T07:51:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:41:25Z",
+   "t": "2026-12-30T07:51:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:41:41Z",
+   "t": "2026-12-30T07:51:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:41:41Z",
+   "t": "2026-12-30T07:51:50Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:41:57Z",
+   "t": "2026-12-30T07:52:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:42:13Z",
+   "t": "2026-12-30T07:52:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:42:29Z",
+   "t": "2026-12-30T07:52:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:42:45Z",
+   "t": "2026-12-30T07:52:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:43:01Z",
+   "t": "2026-12-30T07:53:09Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25518,7 +25518,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T07:51:41Z",
+ "main_next_at": "2026-12-30T08:01:50Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
