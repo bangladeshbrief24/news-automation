@@ -8554,298 +8554,6 @@
   }
  },
  "stories": {
-  "8883bfdfd6": {
-   "id": "8883bfdfd6",
-   "event": "শেখ হাসিনার দেশে ফেরার ঘোষণা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510378/",
-     "title": "সীমান্ত থেকে ফিরে গেলেন হাসিনা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994061",
-     "title": "পেট্রাপোল থেকে ফিরে গেলেন শেখ হাসিনা: এএনআই",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/international/508617",
-     "title": "সীমান্ত থেকে ফিরে গেছেন শেখ হাসিনা ভারতের পেট্রাপোল সীমান্তে গিয়েও বাংলাদেশে প্রবেশ করতে পারেননি ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা। কলকাতাভিত্তিক সংবাদমাধ্যম আনন্দবাজার জানিয়েছে, প্রত্যার্বতনের অনুকূল...",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বাংলাদেশে-প্রবেশের-অনুমতি-পেলেন-না-হাসিনা-ভারতীয়-গণমাধ্যমের-দাবি",
-     "title": "বাংলাদেশে প্রবেশের অনুমতি পেলেন না হাসিনা, ভারতীয় গণমাধ্যমের দাবি",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/bed354e0-22a4-40e4-abe6-b08ea8f8f9f1-wasKRX.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 4
-  },
-  "0ac4137742": {
-   "id": "0ac4137742",
-   "event": "প্রাথমিক বৃত্তি পরীক্ষা ২০২৬‑এর ইংরেজি অংশের প্রশ্নপত্র",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/education/examination/ke1qdabt2z",
-     "title": "প্রাথমিক বৃত্তি পরীক্ষা–২০২৬। ইংরেজি—Wh Question পরীক্ষায় থাকবে ১০টি, নম্বর থাকবে ৫",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-04-15/j9vz8sr0/%E0%A7%A7%E0%A7%AA.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "ff263c1f1c": {
-   "id": "ff263c1f1c",
-   "event": "ইসরায়েলি হামলার দৃশ্য টেলিভিশনে ধরা পড়েছে",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/international/s6ivny8dyl",
-     "title": "সরাসরি টেলিভিশন সম্প্রচারে ধরা পড়ল ইসরায়েলি হামলার দৃশ্য",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/dih040hq/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d492bfac29",
-   "event_link": "update"
-  },
-  "354df38c1b": {
-   "id": "354df38c1b",
-   "event": "বেনাপোল চেকপোস্টে নিরাপত্তা জোরদার",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/e6e34qc09u",
-     "title": "বেনাপোলে নিরাপত্তা জোরদার, বিএনপি–জামায়াত–এনসিপির অবস্থান",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/6f3anhvi/WhatsApp-Image-2026-12-28-at-1.07.27-PM-1.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d2b3b1c860",
-   "event_link": "related"
-  },
-  "5c80b7f25a": {
-   "id": "5c80b7f25a",
-   "event": "ভারতীয় পররাষ্ট্র মন্ত্রণালয় বাংলাদেশে চলাচলে সতর্কতা জারি",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/india/6dsumafcwy",
-     "title": "বাংলাদেশে শিক্ষার্থীসহ নিজেদের নাগরিকদের চলাচলে সতর্ক থাকার পরামর্শ ভারতের পররাষ্ট্র মন্ত্রণালয়ের",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/zjkbqb7q/Untitled-7.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b8604ca7da": {
-   "id": "b8604ca7da",
-   "event": "স্যাজিটেরিয়াসে ব্ল্যাকহোল ও স্থান‑কাল বিকৃতি",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.bigganchinta.com/space/rra51u4uwe",
-     "title": "রহস্যময় স্যাজিটেরিয়াস এ ব্ল্যাকহোল এবং স্থান-কালের বিকৃতি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/70pnin97/WhatsApp-Image-2026-12-28-at-1.04.55-PM.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "2f8971d4bd": {
-   "id": "2f8971d4bd",
-   "event": "চট্টগ্রামে তিন ভিক্ষু বেনাপোল থেকে ফিরতে পারছেন না",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/chepg2yoao",
-     "title": "‘বেনাপোলে এসে ফেঁসে গেছি’, চট্টগ্রামে ফিরতে পারছেন না তিন ভিক্ষু",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/otl4ho97/jessoredh055220261228img20261228102014743hdr.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "2e38941a7d",
-   "event_link": "related"
-  },
-  "eb22b65f80": {
-   "id": "eb22b65f80",
-   "event": "বেনাপোল চেকপোস্টে সাংবাদিকসহ অন্তত আটজন আহত",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994056",
-     "title": "বেনাপোল চেকপোস্ট এলাকায় হামলায় দুই সাংবাদিকসহ আহত অন্তত ৮",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "7e51ce5b79": {
-   "id": "7e51ce5b79",
-   "event": "ট্রান্সকম গ্রুপ লোকবল নিয়োগ করবে",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": true,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/লোকবল-নিয়োগ-দেবে-ট্রান্সকম-গ্রুপ",
-     "title": "লোকবল নিয়োগ দেবে ট্রান্সকম গ্রুপ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/909f53dd-4176-4ec1-8f5b-630082c422d0-mH2IMR.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "febfa931ed": {
-   "id": "febfa931ed",
-   "event": "হরমুজে মাইন বিস্ফোরণে তিন তেলবাহী জাহাজে আগুন",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/হরমুজে-মাইন-বিস্ফোরণে-তিন-তেলবাহী-জাহাজে-আগু",
-     "title": "হরমুজে মাইন বিস্ফোরণে তিন তেলবাহী জাহাজে আগুন",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b070dfdb-9200-4d36-89f0-a155f8d57675-TX8nAL.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T07:36:26Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "01cdb84503",
-   "event_link": "related"
-  },
   "f9cac11c64": {
    "id": "f9cac11c64",
    "event": "বিয়ের পর বিপদ টের পাওয়া যায়",
@@ -23483,7 +23191,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T07:31:34Z",
+   "wave_at": "2026-12-30T07:41:41Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23841,12 +23549,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:35:16Z",
-   "story": "6accd4230e",
-   "what": "মেইন পেজের পালা",
-   "why": "প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-30T01:35:18Z",
    "story": "6accd4230e",
@@ -25340,67 +25042,73 @@
    "story": "9480fefd5d",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় সেনা মোতায়েন, সকাল থেকে যৌথ অভিযান শুরু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T07:41:41Z",
+   "story": "9480fefd5d",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় সেনা মোতায়েন, সকাল থেকে যৌথ অভিযান শুরু → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T07:29:27Z",
+   "t": "2026-12-30T07:39:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:29:43Z",
+   "t": "2026-12-30T07:39:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:29:58Z",
+   "t": "2026-12-30T07:40:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:30:14Z",
+   "t": "2026-12-30T07:40:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:30:30Z",
+   "t": "2026-12-30T07:40:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:30:46Z",
+   "t": "2026-12-30T07:40:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:31:02Z",
+   "t": "2026-12-30T07:41:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:31:18Z",
+   "t": "2026-12-30T07:41:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:31:34Z",
+   "t": "2026-12-30T07:41:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:31:35Z",
+   "t": "2026-12-30T07:41:41Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:31:51Z",
+   "t": "2026-12-30T07:41:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:32:07Z",
+   "t": "2026-12-30T07:42:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:32:23Z",
+   "t": "2026-12-30T07:42:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:32:39Z",
+   "t": "2026-12-30T07:42:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:32:55Z",
+   "t": "2026-12-30T07:43:01Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25810,7 +25518,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T07:41:35Z",
+ "main_next_at": "2026-12-30T07:51:41Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
