@@ -17500,7 +17500,7 @@
     }
    ],
    "created": "2026-12-29T14:20:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17526,7 +17526,7 @@
     }
    ],
    "created": "2026-12-29T14:20:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17554,7 +17554,7 @@
     }
    ],
    "created": "2026-12-29T14:20:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17582,7 +17582,7 @@
     }
    ],
    "created": "2026-12-29T14:20:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17634,7 +17634,7 @@
     }
    ],
    "created": "2026-12-29T14:20:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17726,7 +17726,7 @@
     }
    ],
    "created": "2026-12-29T14:20:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17754,7 +17754,7 @@
     }
    ],
    "created": "2026-12-29T14:20:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17780,7 +17780,7 @@
     }
    ],
    "created": "2026-12-29T14:20:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17806,7 +17806,7 @@
     }
    ],
    "created": "2026-12-29T14:20:08Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22633,7 +22633,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T06:10:16Z",
+   "wave_at": "2026-12-30T06:20:28Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23853,12 +23853,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:18:39Z",
-   "story": "2ddd0459a1",
-   "what": "মেইন পেজের পালা",
-   "why": "সেনাবাহিনী, পুলিশ, বিজিবির সমন্বয়ে যৌথ অভিযান শুরু → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-30T01:18:42Z",
    "story": "2ddd0459a1",
@@ -25352,67 +25346,73 @@
    "story": "32bbbf3575",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T06:20:28Z",
+   "story": "32bbbf3575",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T06:08:25Z",
+   "t": "2026-12-30T06:17:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:08:41Z",
+   "t": "2026-12-30T06:18:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:08:57Z",
+   "t": "2026-12-30T06:18:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:09:13Z",
+   "t": "2026-12-30T06:18:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:09:29Z",
+   "t": "2026-12-30T06:18:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:09:45Z",
+   "t": "2026-12-30T06:19:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:10:01Z",
+   "t": "2026-12-30T06:19:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:10:16Z",
+   "t": "2026-12-30T06:19:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:10:17Z",
+   "t": "2026-12-30T06:19:56Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T06:20:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T06:20:28Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T06:20:31Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:10:33Z",
+   "t": "2026-12-30T06:20:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:10:49Z",
+   "t": "2026-12-30T06:21:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:11:05Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T06:11:21Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T06:11:37Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T06:11:53Z",
+   "t": "2026-12-30T06:21:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25823,7 +25823,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T06:20:17Z",
+ "main_next_at": "2026-12-30T06:30:31Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
