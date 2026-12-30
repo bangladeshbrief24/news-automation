@@ -20905,7 +20905,7 @@
    "event_ref": "005d28b296",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T21:22:03Z",
+   "wave_at": "2026-12-30T21:42:38Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21432,18 +21432,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T08:56:26Z",
-   "story": "77ce9cff35",
-   "what": "queued",
-   "why": "সালতামামি: ইরান যুদ্ধ, এপস্টিন-আতঙ্ক আর নির্বাচনে ভরাডুবিতে ট্রাম্পের স্বপ্নভঙ্গ | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-30T08:56:26Z",
-   "story": "4f71ac894d",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): ইনবক্সে যৌন ইঙ্গিতপূর্ণ বার্তা, স্ক্রিনশট প্রকাশ করে নায়িকার ক্ষোভ"
-  },
   {
    "t": "2026-12-30T08:56:26Z",
    "story": "6b91977f2d",
@@ -22931,68 +22919,80 @@
    "story": "029a1afdc0",
    "what": "queued",
    "why": "আয়কর রিটার্নে জরিমানা | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-30T21:32:36Z",
+   "story": "80f4dc77eb",
+   "what": "মেইন পেজের পালা",
+   "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T21:42:38Z",
+   "story": "80f4dc77eb",
+   "what": "মেইন পেজের পালা",
+   "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T21:25:04Z",
+   "t": "2026-12-30T21:39:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:25:20Z",
+   "t": "2026-12-30T21:39:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:25:37Z",
+   "t": "2026-12-30T21:39:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:25:53Z",
+   "t": "2026-12-30T21:39:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:26:09Z",
+   "t": "2026-12-30T21:40:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:26:25Z",
+   "t": "2026-12-30T21:40:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:26:42Z",
+   "t": "2026-12-30T21:40:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:26:58Z",
+   "t": "2026-12-30T21:41:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:27:14Z",
+   "t": "2026-12-30T21:41:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:27:31Z",
+   "t": "2026-12-30T21:41:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:27:47Z",
+   "t": "2026-12-30T21:41:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:28:03Z",
+   "t": "2026-12-30T21:42:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:28:20Z",
+   "t": "2026-12-30T21:42:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:28:36Z",
+   "t": "2026-12-30T21:42:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T21:28:52Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-30T21:42:39Z",
+   "m": "AI: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -23401,7 +23401,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T21:32:03Z",
+ "main_next_at": "2026-12-30T21:52:39Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
