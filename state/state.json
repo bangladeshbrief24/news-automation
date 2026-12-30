@@ -8310,153 +8310,6 @@
   }
  },
  "stories": {
-  "28a24d2a9c": {
-   "id": "28a24d2a9c",
-   "event": "খুলনায় চাঁদা না পেয়ে বন কর্মকর্তার বাড়িতে গুলি, গ্যারেজে আগুন",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/khulna/510363/",
-     "title": "খুলনায় চাঁদা না পেয়ে বন কর্মকর্তার বাড়িতে গুলি, গ্যারেজে আগুন",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:06:27Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e2f2c35295",
-   "event_link": "related"
-  },
-  "619223c4d1": {
-   "id": "619223c4d1",
-   "event": "ঢাকায় ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৯৮ জনসহ গ্রেপ্তার ৫৮৮",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/crime/jhv1y8mqxm",
-     "title": "ঢাকায় ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৯৮ জনসহ গ্রেপ্তার ৫৮৮",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/guiu8r1g/rumorscanne_2.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:06:27Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "3dc305e0c3",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
-  },
-  "76ef272418": {
-   "id": "76ef272418",
-   "event": "শ্রীপুরে রাত থেকে ঢাকা–ময়মনসিংহ মহাসড়কে পাল্টাপাল্টি ধাওয়া, ভাঙচুর–আগুন",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/4r5v2hkh3i",
-     "title": "শ্রীপুরে রাত থেকে ঢাকা–ময়মনসিংহ মহাসড়কে পাল্টাপাল্টি ধাওয়া, ভাঙচুর–আগুন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/hba8w42r/Sreepur-1.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:06:27Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
-  },
-  "c64e319883": {
-   "id": "c64e319883",
-   "event": "বিভিন্ন বিনোদন ও খেলাধুলা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/entertainment/nxrzpjfg5a",
-     "title": "সাদনিমা বিনতে নোমানের অভিনয়জীবনের বড় টার্নিং পয়েন্ট কোনটি?",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/7nzdeu63/3SadnimaBinteNoman.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:06:27Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "609dc2519d": {
-   "id": "609dc2519d",
-   "event": "বিভিন্ন রাজনৈতিক ও আন্তর্জাতিক খবর",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994031",
-     "title": "পেট্রাপোল সীমান্তে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা: রয়টার্স",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/‘তিন-বছর-ধরে-মৃত্যুর-হুমকি-পেয়েছি’-কোহলিকে-নিয়ে-ক্রিস-লিনের-চাঞ্চল্যকর-তথ্য",
-     "title": "‘তিন বছর ধরে মৃত্যুর হুমকি পেয়েছি’, কোহলিকে নিয়ে ক্রিস লিনের চাঞ্চল্যকর তথ্য",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/5686ff44-7773-41c4-9a66-a6da60b86399-L6kZcg.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T06:06:27Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "dcd57673e7",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
-  },
   "1f9c98670a": {
    "id": "1f9c98670a",
    "event": "শেখ হাসিনাকে পেট্রাপোলে ইমিগ্রেশন সেন্টারে নেওয়া হচ্ছে এবং আওয়ামী লীগের জমায়েতের খবর",
@@ -22780,7 +22633,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T06:00:09Z",
+   "wave_at": "2026-12-30T06:10:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24000,12 +23853,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:17:28Z",
-   "story": "46412cfbdc",
-   "what": "পোস্ট",
-   "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_30.html"
-  },
   {
    "t": "2026-12-30T01:18:39Z",
    "story": "2ddd0459a1",
@@ -25499,67 +25346,73 @@
    "story": "32bbbf3575",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T06:10:16Z",
+   "story": "32bbbf3575",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T05:58:18Z",
+   "t": "2026-12-30T06:08:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:58:34Z",
+   "t": "2026-12-30T06:08:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:58:50Z",
+   "t": "2026-12-30T06:08:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:59:06Z",
+   "t": "2026-12-30T06:09:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:59:22Z",
+   "t": "2026-12-30T06:09:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:59:37Z",
+   "t": "2026-12-30T06:09:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:59:53Z",
+   "t": "2026-12-30T06:10:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:00:09Z",
+   "t": "2026-12-30T06:10:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:00:10Z",
+   "t": "2026-12-30T06:10:17Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:00:26Z",
+   "t": "2026-12-30T06:10:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:00:42Z",
+   "t": "2026-12-30T06:10:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:00:58Z",
+   "t": "2026-12-30T06:11:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:01:14Z",
+   "t": "2026-12-30T06:11:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:01:30Z",
+   "t": "2026-12-30T06:11:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T06:01:46Z",
+   "t": "2026-12-30T06:11:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25970,7 +25823,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T06:10:10Z",
+ "main_next_at": "2026-12-30T06:20:17Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
