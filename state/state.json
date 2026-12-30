@@ -3139,7 +3139,12 @@
   "https://timestodaybd.com/details/বাংলাদেশ-সেনাবাহিনীতে-অফিসার-ক্যাডেট-পদে-চাকরির-সুযোগ": "2026-12-30T17:28:13Z",
   "https://timestodaybd.com/details/‘কাদেরকে-ধাক্কা-দিয়ে-বাস-থেকে-নামিয়ে-দেন-নানকের-লোকজন-মারেন-কামালকে-চড়’": "2026-12-30T17:28:13Z",
   "https://timestodaybd.com/details/আলোকসজ্জায়-বেগম-খালেদা-জিয়াকে-স্মরণ-‘ঢাকা-আই’-এর-বসুন্ধরায়-গড়ে-উঠছে-আধুনিক-বিনোদন-নগরী": "2026-12-30T17:28:13Z",
-  "https://timestodaybd.com/details/হাসিনার-পেট্রাপোল-কাণ্ডে-ভারতের-ভূমিকা-নিয়ে-যা-বলল-পাকিস্তান": "2026-12-30T17:28:13Z"
+  "https://timestodaybd.com/details/হাসিনার-পেট্রাপোল-কাণ্ডে-ভারতের-ভূমিকা-নিয়ে-যা-বলল-পাকিস্তান": "2026-12-30T17:28:13Z",
+  "https://khulnagazette.com/bangladesh/510701/": "2026-12-30T17:58:10Z",
+  "https://khulnagazette.com/khulnanchal/khulna/510698/": "2026-12-30T17:58:10Z",
+  "https://www.prothomalo.com/video/bangladesh/wp8i3yqhm5": "2026-12-30T17:58:11Z",
+  "https://timestodaybd.com/details/নিক্সন-চৌধুরীর-এপিএস-গ্রেফতার": "2026-12-30T17:58:19Z",
+  "https://timestodaybd.com/details/ঢাবিতে-ছাত্রশক্তি-ও-বাম-সংগঠনের-সংঘর্ষ-আহত-৭": "2026-12-30T17:58:19Z"
  },
  "candidates": {
   "90ea793f09": {
@@ -16586,7 +16591,7 @@
     }
    ],
    "created": "2026-12-30T01:54:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16614,7 +16619,7 @@
     }
    ],
    "created": "2026-12-30T01:54:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16648,7 +16653,7 @@
     }
    ],
    "created": "2026-12-30T01:54:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20071,7 +20076,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T17:44:46Z",
+   "wave_at": "2026-12-30T17:54:53Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22066,6 +22071,114 @@
    "blog": null,
    "n_sources": 1,
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+  },
+  "9a9029d764": {
+   "id": "9a9029d764",
+   "event": "সুন্দরবনে জোড়া খুন, প্রধান আসামি গ্রেফতার",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/khulnanchal/khulna/510698/",
+     "title": "সুন্দরবনে জোড়া খুন, প্রধান আসামি গ্রেফতার",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T17:58:28Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "e4249a2638": {
+   "id": "e4249a2638",
+   "event": "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি",
+   "region": "আন্তর্জাতিক",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/video/bangladesh/wp8i3yqhm5",
+     "title": "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/m78bu05i/SN.png",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T17:58:28Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "aff6592a15",
+   "event_link": "related"
+  },
+  "45cc66409e": {
+   "id": "45cc66409e",
+   "event": "নিক্সন চৌধুরীর এপিএস গ্রেফতার",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/নিক্সন-চৌধুরীর-এপিএস-গ্রেফতার",
+     "title": "নিক্সন চৌধুরীর এপিএস গ্রেফতার",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/163f370b-e711-495e-b9ab-00d0faf048cb-gvAKku.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T17:58:28Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "6c272fc7a2",
+   "event_link": "related"
+  },
+  "ef055e1619": {
+   "id": "ef055e1619",
+   "event": "ঢাবিতে ছাত্রশক্তি ও বাম সংগঠনের সংঘর্ষ, আহত ৭",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ঢাবিতে-ছাত্রশক্তি-ও-বাম-সংগঠনের-সংঘর্ষ-আহত-৭",
+     "title": "ঢাবিতে ছাত্রশক্তি ও বাম সংগঠনের সংঘর্ষ, আহত ৭",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/8c338f9a-b20c-4131-a12b-4d972d50075c-rhEIHF.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T17:58:28Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22184,8 +22297,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-30",
-   "req": 30,
-   "tok": 139971,
+   "req": 31,
+   "tok": 143912,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22223,7 +22336,7 @@
    "day": "2026-12-30",
    "req": 11,
    "tok": 118040,
-   "cool_until": "2026-12-30T14:26:21Z"
+   "cool_until": "2026-12-30T23:58:27Z"
   },
   "zai-glm-flash": {
    "day": "2026-12-30",
@@ -22244,7 +22357,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-30T17:27:59Z",
+ "last_scan": "2026-12-30T17:58:08Z",
  "last_global_post": "2026-12-30T01:57:24Z",
  "pending_msgs": {
   "151": {
@@ -22342,48 +22455,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T05:25:06Z",
-   "story": "81c9a7d1e1",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা caf491de02, মিল 0.64): স্ট্যান্ডার্ড ইসলামী ব্যাংক চাকরি"
-  },
-  {
-   "t": "2026-12-30T05:25:06Z",
-   "story": "86d685a2f5",
-   "what": "queued",
-   "why": "কিউবাকে অস্ত্র তৈরির প্রযুক্তি | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-30T05:26:10Z",
-   "story": "8a77fc45d5",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
-  {
-   "t": "2026-12-30T05:29:43Z",
-   "story": "32bbbf3575",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-30T05:39:55Z",
-   "story": "32bbbf3575",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-30T05:50:01Z",
-   "story": "32bbbf3575",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-30T05:55:23Z",
-   "story": "b2214adbb9",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা e2937be577, মিল 0.67): দৌলতদিয়া‑পাটুরিয়া ফেরি চলাচল শুরু"
-  },
   {
    "t": "2026-12-30T06:00:09Z",
    "story": "32bbbf3575",
@@ -23841,67 +23912,109 @@
    "story": "692471aa95",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T17:54:53Z",
+   "story": "692471aa95",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T17:58:28Z",
+   "story": "9a9029d764",
+   "what": "queued",
+   "why": "সুন্দরবনে জোড়া খুন, প্রধান আসামি গ্রেফতার | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-30T17:58:28Z",
+   "story": "e4249a2638",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা aff6592a15, মিল 0.42): লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি"
+  },
+  {
+   "t": "2026-12-30T17:58:28Z",
+   "story": "e4249a2638",
+   "what": "queued",
+   "why": "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-30T17:58:28Z",
+   "story": "45cc66409e",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 6c272fc7a2, মিল 0.42): নিক্সন চৌধুরীর এপিএস গ্রেফতার"
+  },
+  {
+   "t": "2026-12-30T17:58:28Z",
+   "story": "45cc66409e",
+   "what": "queued",
+   "why": "নিক্সন চৌধুরীর এপিএস গ্রেফতার | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-30T17:58:28Z",
+   "story": "ef055e1619",
+   "what": "queued",
+   "why": "ঢাবিতে ছাত্রশক্তি ও বাম সংগঠনের সংঘর্ষ, আহত ৭ | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T17:46:09Z",
+   "t": "2026-12-30T17:55:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:46:25Z",
+   "t": "2026-12-30T17:56:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:46:41Z",
+   "t": "2026-12-30T17:56:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:46:57Z",
+   "t": "2026-12-30T17:56:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:47:14Z",
+   "t": "2026-12-30T17:57:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:47:30Z",
+   "t": "2026-12-30T17:57:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:47:46Z",
+   "t": "2026-12-30T17:57:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:48:02Z",
+   "t": "2026-12-30T17:57:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:48:19Z",
+   "t": "2026-12-30T17:58:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:48:35Z",
+   "t": "2026-12-30T17:58:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:48:51Z",
+   "t": "2026-12-30T17:59:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:49:08Z",
+   "t": "2026-12-30T17:59:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:49:24Z",
+   "t": "2026-12-30T17:59:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:49:40Z",
+   "t": "2026-12-30T17:59:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T17:49:56Z",
+   "t": "2026-12-30T18:00:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23923,7 +24036,7 @@
   },
   "bonikbarta": {
    "homepage": true,
-   "retry_at": "2026-12-30T17:50:09Z"
+   "retry_at": "2026-12-31T17:58:24Z"
   },
   "npbnews": {
    "homepage": true,
@@ -24312,7 +24425,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T17:54:47Z",
+ "main_next_at": "2026-12-30T18:04:53Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
@@ -24322,206 +24435,6 @@
   "expired": 1
  },
  "events": {
-  "d1a566aaf6": {
-   "tokens": [
-    "উদ",
-    "ধন",
-    "পদ"
-   ],
-   "headline": "পদ্মা ব্যারাজের কাজের উদ্বোধন মার্চে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/rj9oojgwu1"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "caa08108dd": {
-   "tokens": [
-    "উল",
-    "কআপ",
-    "কর",
-    "ণফ",
-    "বক"
-   ],
-   "headline": "কর্ণফুলী টানেলে পিকআপ উল্টে দুই যুবক মৃত্যু",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/lys9stgxm9",
-    "https://timestodaybd.com/details/কর্ণফুলী-টানেলে-পিকআপ-উল্টে-দুই-শ্রমিক-নিহত"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9645691a39": {
-   "tokens": [
-    "আহত",
-    "শখ",
-    "সদস"
-   ],
-   "headline": "বাঁশখালীতে দুই পুলিশ সদস্য আহত",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/rr23p662dn"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "a65731fe91": {
-   "tokens": [
-    "12",
-    "আওয",
-    "যক",
-    "রম",
-    "সত",
-    "সহ"
-   ],
-   "headline": "১২ জেলায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সহিংসতা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/1soumy88q4"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "371d80ab00": {
-   "tokens": [
-    "এসআই",
-    "যশ",
-    "রণ",
-    "হত"
-   ],
-   "headline": "যশোরে গুলি–বোমা বিস্ফোরণে ডিবির এসআই নিহত",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://www.prothomalo.com/video/bangladesh/hoflehft03"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "066e4e3334": {
-   "tokens": [
-    "1407",
-    "গক"
-   ],
-   "headline": "ঢাকার বাজারে স্কিপ নেটিং সুবিধা নিলেন ১৪০৭ বিনিয়োগকারী",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://www.prothomalo.com/business/market/bv5zqm2k8k",
-    "https://timestodaybd.com/details/আলীগকে-‘চার্জ’-দিতেই-মুখ-দেখিয়েছেন-হাসিনা-এমপি-খোকন-তালুকদার"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "7c7263b9a4": {
-   "tokens": [
-    "আল",
-    "ইত",
-    "চক",
-    "চন",
-    "নমন",
-    "নয়",
-    "রধ",
-    "সফ"
-   ],
-   "headline": "প্রধানমন্ত্রীর সফর নিয়ে ঢাকা-নয়াদিল্লি ইতিবাচক আলোচনা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/news-3993931",
-    "https://bangla.thedailystar.net/sports/cricket/news-3993986",
-    "https://timestodaybd.com/details/অনিশ্চিত-ভবিষ্যতের-মাঝে-হামজার-সাথে-সাক্ষাৎ-মিসর-কোচের"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "01cdb84503": {
-   "tokens": [
-    "অনল",
-    "ইন",
-    "নদ",
-    "রণ"
-   ],
-   "headline": "ব্যাংকের অনলাইন সেবা চালু, লেনদেনে সীমা নির্ধারণ",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://bangla.thedailystar.net/economy/bank/news-3993926"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "c6a2813e99": {
-   "tokens": [
-    "ককট",
-    "কদ",
-    "গর",
-    "রণ",
-    "সত"
-   ],
-   "headline": "ককটেল বিস্ফোরণ নিয়ে মার্কিন নাগরিকদের সতর্ক",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/news-3993921",
-    "https://www.prothomalo.com/bangladesh/zob2cyvf9j"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "b0d78d1a5c": {
-   "tokens": [
-    "এমপ",
-    "যশ"
-   ],
-   "headline": "যশোরে এমপির ভাই গুলিবিদ্ধ",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://timestodaybd.com/details/যশোরে-এমপির-ভাই-গুলিবিদ্ধ",
-    "https://www.prothomalo.com/bangladesh/district/amq51560hn",
-    "https://www.dhakapost.com/national/508534",
-    "https://timestodaybd.com/details/যশোরে-আইনশৃঙ্খলা-নিয়ন্ত্রণে-সেনাবাহিনী-মোতায়েনের-সিদ্ধান্ত",
-    "https://www.prothomalo.com/bangladesh/258yf84mlj",
-    "https://khulnagazette.com/khulnanchal/jashore/510341/",
-    "https://timestodaybd.com/details/যশোরে-প্রতিমন্ত্রী-ও-জামায়াত-এমপির-অংশগ্রহণে-সর্বদলীয়-বিক্ষোভ-মিছিল"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "3dc6a9fd65": {
-   "tokens": [
-    "এসআই",
-    "বছ",
-    "বল",
-    "হব"
-   ],
-   "headline": "সাড়ে তিন বছরের ছেলের মাথায় হাত বুলানো হবে না এসআই বাবলা দাসের",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-27T17:29:49Z",
-   "urls": [
-    "https://timestodaybd.com/details/সাড়ে-তিন-বছরের-ছেলের-মাথায়-আর-হাত-বুলানো-হবে-না-এসআই-বাবলা-দাসের"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "9603ba346e": {
    "tokens": [
     "আমদ",
@@ -33884,7 +33797,8 @@
    "category": "রাজনীতি",
    "created": "2026-12-30T16:58:21Z",
    "urls": [
-    "https://www.prothomalo.com/business/economics/nmhem5xdnx"
+    "https://www.prothomalo.com/business/economics/nmhem5xdnx",
+    "https://khulnagazette.com/bangladesh/510701/"
    ],
    "updates": [],
    "status": "seen"
@@ -34049,6 +33963,72 @@
    "created": "2026-12-30T17:28:39Z",
    "urls": [
     "https://timestodaybd.com/details/‘কাদেরকে-ধাক্কা-দিয়ে-বাস-থেকে-নামিয়ে-দেন-নানকের-লোকজন-মারেন-কামালকে-চড়’"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "9a9029d764": {
+   "tokens": [
+    "আস",
+    "দরবন",
+    "ফত",
+    "রধ"
+   ],
+   "headline": "সুন্দরবনে জোড়া খুন, প্রধান আসামি গ্রেফতার",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-30T17:58:28Z",
+   "urls": [
+    "https://khulnagazette.com/khulnanchal/khulna/510698/"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "e4249a2638": {
+   "tokens": [
+    "ওয",
+    "লস"
+   ],
+   "headline": "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি",
+   "region": "আন্তর্জাতিক",
+   "category": "বিনোদন",
+   "created": "2026-12-30T17:58:28Z",
+   "urls": [
+    "https://www.prothomalo.com/video/bangladesh/wp8i3yqhm5"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "45cc66409e": {
+   "tokens": [
+    "এপ",
+    "এস",
+    "ফত",
+    "সন"
+   ],
+   "headline": "নিক্সন চৌধুরীর এপিএস গ্রেফতার",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-30T17:58:28Z",
+   "urls": [
+    "https://timestodaybd.com/details/নিক্সন-চৌধুরীর-এপিএস-গ্রেফতার"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "ef055e1619": {
+   "tokens": [
+    "আহত",
+    "গঠন",
+    "ঘর",
+    "রশক"
+   ],
+   "headline": "ঢাবিতে ছাত্রশক্তি ও বাম সংগঠনের সংঘর্ষ, আহত ৭",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-30T17:58:28Z",
+   "urls": [
+    "https://timestodaybd.com/details/ঢাবিতে-ছাত্রশক্তি-ও-বাম-সংগঠনের-সংঘর্ষ-আহত-৭"
    ],
    "updates": [],
    "status": "seen"
