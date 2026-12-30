@@ -18201,7 +18201,7 @@
     }
    ],
    "created": "2026-12-30T11:57:33Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20666,7 +20666,7 @@
    "event_ref": "005d28b296",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T23:03:50Z",
+   "wave_at": "2026-12-30T23:13:59Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21219,18 +21219,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T08:56:26Z",
-   "story": "e92b3f436a",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d10c70f7df, মিল 0.50): ক্যালেন্ডার তো বদলাবেই, নতুন বছরে নিজেকে বদলাতে করুন এই ৮ প্রশ্ন"
-  },
-  {
-   "t": "2026-12-30T08:56:26Z",
-   "story": "e92b3f436a",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): ক্যালেন্ডার তো বদলাবেই, নতুন বছরে নিজেকে বদলাতে করুন এই ৮ প্রশ্ন"
-  },
   {
    "t": "2026-12-30T08:56:26Z",
    "story": "40274bf43c",
@@ -22718,67 +22706,79 @@
    "story": "80f4dc77eb",
    "what": "মেইন পেজের পালা",
    "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T23:13:59Z",
+   "story": "80f4dc77eb",
+   "what": "মেইন পেজের পালা",
+   "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T23:17:31Z",
+   "story": "692471aa95",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T23:09:03Z",
+   "t": "2026-12-30T23:19:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:09:19Z",
+   "t": "2026-12-30T23:19:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:09:35Z",
+   "t": "2026-12-30T23:20:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:09:51Z",
+   "t": "2026-12-30T23:20:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:10:07Z",
+   "t": "2026-12-30T23:20:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:10:24Z",
+   "t": "2026-12-30T23:21:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:10:40Z",
+   "t": "2026-12-30T23:21:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:10:56Z",
+   "t": "2026-12-30T23:21:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:11:12Z",
+   "t": "2026-12-30T23:21:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:11:28Z",
+   "t": "2026-12-30T23:22:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:11:44Z",
+   "t": "2026-12-30T23:22:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:12:01Z",
+   "t": "2026-12-30T23:22:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:12:17Z",
+   "t": "2026-12-30T23:22:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:12:33Z",
+   "t": "2026-12-30T23:23:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T23:12:49Z",
+   "t": "2026-12-30T23:23:30Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23188,7 +23188,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T23:13:50Z",
+ "main_next_at": "2026-12-30T23:24:00Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
