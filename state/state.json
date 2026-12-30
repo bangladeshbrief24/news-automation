@@ -8569,224 +8569,6 @@
   }
  },
  "stories": {
-  "f9cac11c64": {
-   "id": "f9cac11c64",
-   "event": "বিয়ের পর বিপদ টের পাওয়া যায়",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/fun/s894p53cwb",
-     "title": "যে বিপদ টের পাওয়া যায় বিয়ের পর!",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/39pnelv9/bipod-web.jpg.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T08:07:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "b42060849b",
-   "event_link": "related"
-  },
-  "81bff71a99": {
-   "id": "81bff71a99",
-   "event": "শেখ হাসিনার দেশে ফেরার ঘোষণা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/pettraapole-shekh-haasinaa",
-     "title": "পেট্রাপোলে শেখ হাসিনা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/ndxwpwag/Sheikh_Hasina.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/‘শেখ-হাসিনা-আবার-দিল্লি-ফিরে-যাবেন’-রয়টার্সকে-জয়",
-     "title": "‘শেখ হাসিনা আবার দিল্লি ফিরে যাবেন’ রয়টার্সকে জয়",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/22a92369-b10d-47f9-b5df-b15d71d0debf-MA1gke.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T08:07:08Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "0c952a9447": {
-   "id": "0c952a9447",
-   "event": "ফটিকছড়ি থানায় ছাত্রলীগ-যুবলীগের হামলা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/28fw5co70h",
-     "title": "ফটিকছড়ি থানায় ছাত্রলীগ-যুবলীগের হামলা, পুলিশের তিনটি গাড়িতে আগুন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/qfcdmcz3/7ccb9c19-2ec0-4a64-b524-bd6264cf0a39.jfif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T08:07:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "917a26bfc7": {
-   "id": "917a26bfc7",
-   "event": "২০২৬ সালে বক্স অফিসের সেরা ৬ সিনেমা",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/২০২৬-সালে-বক্স-অফিসের-সেরা-৬-সিনেমা",
-     "title": "২০২৬ সালে বক্স অফিসের সেরা ৬ সিনেমা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/7bc8742c-21c9-4614-abd5-1cc7cb85d70c-SmeWKb.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T08:07:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "4c23f532bd": {
-   "id": "4c23f532bd",
-   "event": "মার্কিন হামলার কয়েক ঘণ্টা আগে কিউবার প্রেসিডেন্টের বক্তব্য",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মার্কিন-হামলার-কয়েক-ঘণ্টা-আগে-যা-বলেছিলেন-কিউবার-প্রেসিডেন্ট",
-     "title": "মার্কিন হামলার কয়েক ঘণ্টা আগে যা বলেছিলেন কিউবার প্রেসিডেন্ট",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4c810518-7270-4c8a-ba22-c2c2d2fe4a35-soO9N4.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T08:07:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "47ecc2ad6b": {
-   "id": "47ecc2ad6b",
-   "event": "প্রেম থেকে বিয়ে, ১৩ বছরের পথচলা শেষে বিচ্ছেদ বান্নাহ-সানিয়ার",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/প্রেম-থেকে-বিয়ে-১৩-বছরের-পথচলা-শেষে-বিচ্ছেদ-বান্নাহ-সানিয়ার",
-     "title": "প্রেম থেকে বিয়ে, ১৩ বছরের পথচলা শেষে বিচ্ছেদ বান্নাহ-সানিয়ার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/94853621-b1a8-424e-bb9a-d31023a935e1-q2soUG.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T08:07:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d861412805": {
-   "id": "d861412805",
-   "event": "বিয়ের দুই সপ্তাহ না পেরোতেই বিষাদের ছায়া, অনুশীলন মাঠে লুটিয়ে পড়ে প্রাণ গেল ফুটবলারের",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বিয়ের-দুই-সপ্তাহ-না-পেরোতেই-বিষাদের-ছায়া-অনুশীলন-মাঠে-লুটিয়ে-পড়ে-প্রাণ-গেল-ফুটবলারের",
-     "title": "বিয়ের দুই সপ্তাহ না পেরোতেই বিষাদের ছায়া, অনুশীলন মাঠে লুটিয়ে পড়ে প্রাণ গেল ফুটবলারের",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/9dbf8f1f-0007-45a4-ae7b-4a687cd48c94-er1QGI.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T08:07:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "8a8cf9c5a4": {
-   "id": "8a8cf9c5a4",
-   "event": "বাংলাদেশে অবস্থানরত ভারতীয়দের নতুন নির্দেশনা দিল ভারত",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বাংলাদেশে-অবস্থানরত-ভারতীয়দের-নতুন-নির্দেশনা-দিল-ভারত",
-     "title": "বাংলাদেশে অবস্থানরত ভারতীয়দের নতুন নির্দেশনা দিল ভারত",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/3eec2a9c-2f17-41e5-8fc7-ea163f6b9ac5-30wOaJ.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T08:07:08Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "4841d68acd": {
    "id": "4841d68acd",
    "event": "শেখ হাসিনা দেশে ফেরার ঘোষণা",
@@ -23318,7 +23100,7 @@
    "event_ref": "f8569ca65d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T08:02:03Z",
+   "wave_at": "2026-12-30T08:13:07Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23672,8 +23454,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-30",
-   "req": 12,
-   "tok": 58467,
+   "req": 15,
+   "tok": 69889,
    "cool_until": null
   },
   "groq-qwen": {
@@ -23703,8 +23485,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-30",
-   "req": 9,
-   "tok": 40709,
+   "req": 21,
+   "tok": 100174,
    "cool_until": "2026-12-30T08:05:49Z"
   },
   "cloudflare-llama70b": {
@@ -23717,7 +23499,7 @@
    "day": "2026-12-30",
    "req": 4,
    "tok": 48902,
-   "cool_until": "2026-12-30T08:03:46Z"
+   "cool_until": "2026-12-30T08:15:07Z"
   },
   "gemini-vision": {
    "day": "2026-12-30",
@@ -23830,12 +23612,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:40:26Z",
-   "story": "9027217fb8",
-   "what": "মেইন পেজের পালা",
-   "why": "ভারতকে স্পষ্ট বার্তা দেওয়া হয়েছে: হুমায়ুন কবির → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-30T01:40:29Z",
    "story": "9027217fb8",
@@ -25329,68 +25105,74 @@
    "story": "5d633cc24d",
    "what": "মেইন পেজের পালা",
    "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T08:13:07Z",
+   "story": "5d633cc24d",
+   "what": "মেইন পেজের পালা",
+   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T07:52:37Z",
+   "t": "2026-12-30T08:04:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:52:53Z",
+   "t": "2026-12-30T08:04:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:53:09Z",
+   "t": "2026-12-30T08:04:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:53:28Z",
+   "t": "2026-12-30T08:05:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:53:44Z",
+   "t": "2026-12-30T08:05:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:54:00Z",
+   "t": "2026-12-30T08:05:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:54:16Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-30T08:06:36Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-30T07:54:32Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-30T08:07:35Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-30T07:54:47Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-30T08:09:00Z",
+   "m": "review-draft: groq-qwen: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-30T07:55:03Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-30T08:09:44Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-30T07:55:19Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-30T08:10:26Z",
+   "m": "reviews: 'list' object has no attribute 'get'"
   },
   {
-   "t": "2026-12-30T07:55:35Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-30T08:11:10Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-30T07:55:51Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-30T08:11:51Z",
+   "m": "reviews: 'list' object has no attribute 'get'"
   },
   {
-   "t": "2026-12-30T08:02:03Z",
-   "m": "AI: no provider with a key is configured"
+   "t": "2026-12-30T08:13:07Z",
+   "m": "review-draft: groq-qwen: request too large for its per-minute limit"
   },
   {
-   "t": "2026-12-30T08:02:19Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-30T08:14:09Z",
+   "m": "AI: groq-qwen: request too large for its per-minute limit"
   }
  ],
  "source_feeds": {
@@ -25799,7 +25581,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T08:12:03Z",
+ "main_next_at": "2026-12-30T08:24:09Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
