@@ -3144,7 +3144,14 @@
   "https://khulnagazette.com/khulnanchal/khulna/510698/": "2026-12-30T17:58:10Z",
   "https://www.prothomalo.com/video/bangladesh/wp8i3yqhm5": "2026-12-30T17:58:11Z",
   "https://timestodaybd.com/details/নিক্সন-চৌধুরীর-এপিএস-গ্রেফতার": "2026-12-30T17:58:19Z",
-  "https://timestodaybd.com/details/ঢাবিতে-ছাত্রশক্তি-ও-বাম-সংগঠনের-সংঘর্ষ-আহত-৭": "2026-12-30T17:58:19Z"
+  "https://timestodaybd.com/details/ঢাবিতে-ছাত্রশক্তি-ও-বাম-সংগঠনের-সংঘর্ষ-আহত-৭": "2026-12-30T17:58:19Z",
+  "https://www.prothomalo.com/entertainment/world-cinema/pvjp5w0l9h": "2026-12-30T18:28:25Z",
+  "https://www.prothomalo.com/sports/cricket/xyy7dbptcf": "2026-12-30T18:28:25Z",
+  "https://www.prothomalo.com/bangladesh/capital/0wd6k2m6d4": "2026-12-30T18:28:25Z",
+  "https://www.prothomalo.com/bangladesh/district/wdab5tku8z": "2026-12-30T18:28:25Z",
+  "https://bangla.thedailystar.net/international/news-3994876": "2026-12-30T18:28:28Z",
+  "https://www.dhakapost.com/country/509296": "2026-12-30T18:28:33Z",
+  "https://timestodaybd.com/details/একযোগে-পদোন্নতি-পেলেন-৩১৪-পুলিশ-কর্মকর্তা": "2026-12-30T18:28:34Z"
  },
  "candidates": {
   "90ea793f09": {
@@ -16240,7 +16247,7 @@
     }
    ],
    "created": "2026-12-30T02:25:32Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16268,7 +16275,7 @@
     }
    ],
    "created": "2026-12-30T02:25:32Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16296,7 +16303,7 @@
     }
    ],
    "created": "2026-12-30T02:25:32Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16385,7 +16392,7 @@
     }
    ],
    "created": "2026-12-30T02:25:32Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16437,7 +16444,7 @@
     }
    ],
    "created": "2026-12-30T02:25:32Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19611,7 +19618,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T18:15:10Z",
+   "wave_at": "2026-12-30T18:25:17Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21714,6 +21721,168 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "449896a0b6": {
+   "id": "449896a0b6",
+   "event": "দেশের দর্শক নেটফ্লিক্সের শীর্ষ ১০ সিনেমা",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 5,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/entertainment/world-cinema/pvjp5w0l9h",
+     "title": "বছর শেষে দেশের দর্শক নেটফ্লিক্সের কোন ১০ সিনেমায় মেতেছেন",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T18:28:40Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "dae3eee6e4": {
+   "id": "dae3eee6e4",
+   "event": "গম্ভীরকে শামির খোঁচা, ‘হিটলার নয়, কোচের বন্ধু হওয়া উচিত’",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/sports/cricket/xyy7dbptcf",
+     "title": "গম্ভীরকে শামির খোঁচা, ‘হিটলার নয়, কোচের বন্ধু হওয়া উচিত’",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-11/a71a8baa-d318-4338-8b1d-7fb16f256fee/954538_01_02__1_.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T18:28:40Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "80482281d6": {
+   "id": "80482281d6",
+   "event": "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/capital/0wd6k2m6d4",
+     "title": "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/5wd63nb3/Tauhiduzzaman-Tuhin.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T18:28:40Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "3e6e715c93": {
+   "id": "3e6e715c93",
+   "event": "প্রতিমন্ত্রী শামা ওবায়েদ ভারত সরকারকে জবাব দিতে হবে",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/district/wdab5tku8z",
+     "title": "কেন এই নাটক করতে দেওয়া হলো, ভারত সরকারকে জবাব দিতে হবে: প্রতিমন্ত্রী শামা ওবায়েদ",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/6cd9gq9g/faridpurShama-obaed-1.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T18:28:40Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "3cef7bffd3",
+   "event_link": "related"
+  },
+  "f3421004db": {
+   "id": "f3421004db",
+   "event": "কিউবা থেকে ট্রাম্পের বাসভবনে হামলা হতে পারে",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/international/news-3994876",
+     "title": "কিউবা থেকে ট্রাম্পের বাসভবনে হামলা হতে পারে, তথ্য দিয়েছিল ইসরায়েল",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T18:28:40Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "11a14bc64f",
+   "event_link": "related"
+  },
+  "32bdb90fad": {
+   "id": "32bdb90fad",
+   "event": "বরিশালে ৬ বছরের শিশুসহ মায়ের রক্তাক্ত মরদেহ উদ্ধার",
+   "region": "বরিশাল বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/country/509296",
+     "title": "বরিশালে ঘর থেকে ৬ বছরের শিশুসহ মায়ের রক্তাক্ত মরদেহ উদ্ধার বরিশালের গৌরনদীতে নিজ ঘর থেকে মা ও ছেলের রক্তাক্ত মরদেহ উদ্ধার করেছে পুলিশ। তাদের মাথায় ইট দিয়ে আঘাত করে...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T18:28:40Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "854facc3cb",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21832,8 +22001,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-30",
-   "req": 31,
-   "tok": 143912,
+   "req": 32,
+   "tok": 147854,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21892,7 +22061,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-30T17:58:08Z",
+ "last_scan": "2026-12-30T18:28:22Z",
  "last_global_post": "2026-12-30T01:57:24Z",
  "pending_msgs": {
   "151": {
@@ -21990,66 +22159,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T06:20:28Z",
-   "story": "32bbbf3575",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-30T06:27:14Z",
-   "story": "5dec44d376",
-   "what": "queued",
-   "why": "সুন্দরবনে ১৮০ কেজি কাঁকড়া ও ৩শ’ কেজি মাছ জব্দ, আটক ২ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-30T06:27:14Z",
-   "story": "bcc3091db2",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা d620bee2eb, মিল 0.69): যশোরে ডিবির এসআই বাবলা দাস হত্যার ঘটনায় গ্রেপ্তার ২"
-  },
-  {
-   "t": "2026-12-30T06:27:14Z",
-   "story": "bcc3091db2",
-   "what": "queued",
-   "why": "যশোরে ডিবির এসআই বাবলা দাস হত্যার ঘটনায় গ্রেপ্তার ২ | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2026-12-30T06:27:14Z",
-   "story": "2210753423",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা de59d3f80a, মিল 0.42): বুড়িমারী সীমান্তে বাংলাদেশিকে গুলি করে মৃত্যু, লাশ নিয়ে গেল বিএসএফ"
-  },
-  {
-   "t": "2026-12-30T06:27:14Z",
-   "story": "2210753423",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-30T06:27:14Z",
-   "story": "bd9b747093",
-   "what": "queued",
-   "why": "নারায়ণগঞ্জে ডাইং কারখানায় বয়লার বিস্ফোরণে কিশোরসহ দগ্ধ ৩ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-30T06:27:14Z",
-   "story": "7de8bb7131",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা 951d29a2a7, মিল 0.62): বিনোদন, খেলাধুলা, আন্তর্জাতিক বিষয়"
-  },
-  {
-   "t": "2026-12-30T06:27:14Z",
-   "story": "370294399d",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 94c33f25b3, মিল 0.43): অটোমেশনে কাজ হারানোর ঝুঁকিতে ৫ খাতের কর্মীরা"
-  },
-  {
-   "t": "2026-12-30T06:27:14Z",
-   "story": "370294399d",
-   "what": "queued",
-   "why": "অটোমেশনে কাজ হারানোর ঝুঁকিতে ৫ খাতের কর্মীরা | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-30T06:30:38Z",
    "story": "5dec44d376",
@@ -23489,67 +23598,127 @@
    "story": "692471aa95",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T18:25:17Z",
+   "story": "692471aa95",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T18:28:40Z",
+   "story": "449896a0b6",
+   "what": "queued",
+   "why": "দেশের দর্শক নেটফ্লিক্সের শীর্ষ ১০ সিনেমা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-30T18:28:40Z",
+   "story": "dae3eee6e4",
+   "what": "queued",
+   "why": "গম্ভীরকে শামির খোঁচা, ‘হিটলার নয়, কোচের বন্ধু হওয়া উচিত’ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-30T18:28:40Z",
+   "story": "80482281d6",
+   "what": "queued",
+   "why": "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-30T18:28:40Z",
+   "story": "3e6e715c93",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 3cef7bffd3, মিল 0.56): প্রতিমন্ত্রী শামা ওবায়েদ ভারত সরকারকে জবাব দিতে হবে"
+  },
+  {
+   "t": "2026-12-30T18:28:40Z",
+   "story": "3e6e715c93",
+   "what": "queued",
+   "why": "প্রতিমন্ত্রী শামা ওবায়েদ ভারত সরকারকে জবাব দিতে হবে | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-30T18:28:40Z",
+   "story": "f3421004db",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 11a14bc64f, মিল 0.42): কিউবা থেকে ট্রাম্পের বাসভবনে হামলা হতে পারে"
+  },
+  {
+   "t": "2026-12-30T18:28:40Z",
+   "story": "f3421004db",
+   "what": "queued",
+   "why": "কিউবা থেকে ট্রাম্পের বাসভবনে হামলা হতে পারে | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-30T18:28:40Z",
+   "story": "32bdb90fad",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 854facc3cb, মিল 0.39): বরিশালে ৬ বছরের শিশুসহ মায়ের রক্তাক্ত মরদেহ উদ্ধার"
+  },
+  {
+   "t": "2026-12-30T18:28:40Z",
+   "story": "32bdb90fad",
+   "what": "queued",
+   "why": "বরিশালে ৬ বছরের শিশুসহ মায়ের রক্তাক্ত মরদেহ উদ্ধার | সূত্র 1 | স্কোর 8"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T18:16:17Z",
+   "t": "2026-12-30T18:26:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:16:33Z",
+   "t": "2026-12-30T18:26:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:16:49Z",
+   "t": "2026-12-30T18:26:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:17:05Z",
+   "t": "2026-12-30T18:27:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:17:21Z",
+   "t": "2026-12-30T18:27:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:17:38Z",
+   "t": "2026-12-30T18:27:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:17:54Z",
+   "t": "2026-12-30T18:27:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:18:10Z",
+   "t": "2026-12-30T18:28:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:18:27Z",
+   "t": "2026-12-30T18:28:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:18:43Z",
+   "t": "2026-12-30T18:28:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:18:59Z",
+   "t": "2026-12-30T18:29:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:19:15Z",
+   "t": "2026-12-30T18:29:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:19:32Z",
+   "t": "2026-12-30T18:29:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:19:48Z",
+   "t": "2026-12-30T18:30:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T18:20:04Z",
+   "t": "2026-12-30T18:30:17Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23960,7 +24129,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T18:25:12Z",
+ "main_next_at": "2026-12-30T18:35:18Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
@@ -23970,134 +24139,6 @@
   "expired": 1
  },
  "events": {
-  "9603ba346e": {
-   "tokens": [
-    "আমদ",
-    "আসছ",
-    "ধনব",
-    "নত",
-    "বন",
-    "যবস",
-    "রপ"
-   ],
-   "headline": "আমদানি-রপ্তানিতে নতুন নিবন্ধনব্যবস্থা আসছে",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-27T17:59:51Z",
-   "urls": [
-    "https://www.prothomalo.com/business/5svrr2lz66"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "d45a204980": {
-   "tokens": [
-    "ইসল",
-    "চলচ",
-    "মক",
-    "রশ",
-    "শর"
-   ],
-   "headline": "চলচ্চিত্র নির্মাতা মোরশেদুল ইসলামকে গ্রেপ্তারের নিন্দা জানাল বাংলাদেশ শর্ট ফিল্ম ফোরাম",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-27T17:59:51Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/lzpsaslaad"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "010d7170ea": {
-   "tokens": [],
-   "headline": "ফ্ল্যাট কেনায় সাধ ও সাধ্যের হিসাব মেলাচ্ছেন ক্রেতা–বিক্রেতারা",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "created": "2026-12-27T17:59:51Z",
-   "urls": [
-    "https://www.prothomalo.com/business/industry/uouy61wuht"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "bdb5053292": {
-   "tokens": [
-    "বরফঢ",
-    "মস",
-    "রড"
-   ],
-   "headline": "বিষাদ ও বরফঢাকা আর্মস্টারডাম",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "created": "2026-12-27T17:59:51Z",
-   "urls": [
-    "https://nagorik.prothomalo.com/durporobash/08zpvqyh4q"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "d855719e1d": {
-   "tokens": [
-    "কর",
-    "চশ",
-    "রল",
-    "লঙ",
-    "লড"
-   ],
-   "headline": "পাঁচশো রানের ম্যাচে লড়াই করে হারল শ্রীলঙ্কা",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "created": "2026-12-27T17:59:51Z",
-   "urls": [
-    "https://bangla.thedailystar.net/sports/cricket/news-3993941"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "43a7d8cc84": {
-   "tokens": [
-    "ঈম",
-    "ওয়",
-    "তন",
-    "বর",
-    "রত",
-    "হওয়"
-   ],
-   "headline": "ভারতের চাপিয়ে দেওয়া জাতীয় সংগীত পরিবর্তনে সোচ্চার হওয়া ঈমানি দাবি",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "created": "2026-12-27T17:59:51Z",
-   "urls": [
-    "https://timestodaybd.com/details/ভারতের-চাপিয়ে-দেওয়া-জাতীয়-সংগীত-পরিবর্তনে-সোচ্চার-হওয়া-ঈমানি-দাবি"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "b24178ef3f": {
-   "tokens": [
-    "অভ",
-    "আইনশ",
-    "কল",
-    "খল",
-    "ছদ",
-    "জধ",
-    "নত",
-    "পন",
-    "মব",
-    "যক",
-    "যশ",
-    "রম"
-   ],
-   "headline": "রাজধানী ঘিরে ছদ্মবেশে আ.লীগের নতুন পরিকল্পনা ফাঁস ও যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের বিরুদ্ধে আইনশৃঙ্খলা বাহিনীর অভিযান শুরু",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-27T17:59:51Z",
-   "urls": [
-    "https://timestodaybd.com/details/রাজধানী-ঘিরে-ছদ্মবেশে-আলীগের-নতুন-পরিকল্পনা-ফাঁস"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "08cbb8856d": {
    "tokens": [
     "উড",
@@ -33333,7 +33374,8 @@
    "created": "2026-12-30T16:58:21Z",
    "urls": [
     "https://www.prothomalo.com/business/economics/nmhem5xdnx",
-    "https://khulnagazette.com/bangladesh/510701/"
+    "https://khulnagazette.com/bangladesh/510701/",
+    "https://timestodaybd.com/details/একযোগে-পদোন্নতি-পেলেন-৩১৪-পুলিশ-কর্মকর্তা"
    ],
    "updates": [],
    "status": "seen"
@@ -33564,6 +33606,114 @@
    "created": "2026-12-30T17:58:28Z",
    "urls": [
     "https://timestodaybd.com/details/ঢাবিতে-ছাত্রশক্তি-ও-বাম-সংগঠনের-সংঘর্ষ-আহত-৭"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "449896a0b6": {
+   "tokens": [
+    "10",
+    "টফ",
+    "দর",
+    "শক"
+   ],
+   "headline": "দেশের দর্শক নেটফ্লিক্সের শীর্ষ ১০ সিনেমা",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2026-12-30T18:28:40Z",
+   "urls": [
+    "https://www.prothomalo.com/entertainment/world-cinema/pvjp5w0l9h"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "dae3eee6e4": {
+   "tokens": [
+    "উচ",
+    "গম",
+    "টল",
+    "নয়",
+    "বন",
+    "রক",
+    "হওয়"
+   ],
+   "headline": "গম্ভীরকে শামির খোঁচা, ‘হিটলার নয়, কোচের বন্ধু হওয়া উচিত’",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-30T18:28:40Z",
+   "urls": [
+    "https://www.prothomalo.com/sports/cricket/xyy7dbptcf"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "80482281d6": {
+   "tokens": [
+    "সদ",
+    "সদস"
+   ],
+   "headline": "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-30T18:28:40Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/capital/0wd6k2m6d4"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "3e6e715c93": {
+   "tokens": [
+    "ওব",
+    "জব",
+    "মন",
+    "রক",
+    "রত",
+    "সরক",
+    "হব"
+   ],
+   "headline": "প্রতিমন্ত্রী শামা ওবায়েদ ভারত সরকারকে জবাব দিতে হবে",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2026-12-30T18:28:40Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/district/wdab5tku8z"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "f3421004db": {
+   "tokens": [
+    "উব",
+    "মল",
+    "সভবন",
+    "হত"
+   ],
+   "headline": "কিউবা থেকে ট্রাম্পের বাসভবনে হামলা হতে পারে",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2026-12-30T18:28:40Z",
+   "urls": [
+    "https://bangla.thedailystar.net/international/news-3994876"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "32bdb90fad": {
+   "tokens": [
+    "উদ",
+    "বছ",
+    "বর",
+    "মরদ",
+    "রক",
+    "সহ"
+   ],
+   "headline": "বরিশালে ৬ বছরের শিশুসহ মায়ের রক্তাক্ত মরদেহ উদ্ধার",
+   "region": "বরিশাল বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-30T18:28:40Z",
+   "urls": [
+    "https://www.dhakapost.com/country/509296"
    ],
    "updates": [],
    "status": "seen"
