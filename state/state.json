@@ -8062,289 +8062,6 @@
   }
  },
  "stories": {
-  "6d13d53d0c": {
-   "id": "6d13d53d0c",
-   "event": "শেখ হাসিনার দেশে ফেরার ঘোষণা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510348/",
-     "title": "কলকাতায় পৌঁছেছেন হাসিনা, পায়ে হেঁটে সীমান্ত পার হওয়ার পরিকল্পনা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/international/508563",
-     "title": "পেট্রাপোলের দিকে যাচ্ছে আওয়ামী লীগ নেতাদের গাড়ি বহর",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/২-লাখের-নিচে-নামল-স্বর্ণের-দাম-ভরি-কত",
-     "title": "২ লাখের নিচে নামল স্বর্ণের দাম, ভরি কত",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/758f07c6-4ede-4082-af64-aeeb96503aed-PwqyoZ.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T04:06:10Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3
-  },
-  "aff6592a15": {
-   "id": "aff6592a15",
-   "event": "ক্রিকেটার মার্করামের ব্যাট ছুড়ে দেওয়া",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/cricket/bs85i9zx0u",
-     "title": "২০ ইনিংসে সেঞ্চুরি নেই, রাগের মাথায় ব্যাট ছুড়ে দর্শককে আঘাত, শাস্তি পেতে পারেন মার্করাম",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/vahh4gs2/2026-12-27T140643Z1561737470UP1EMCR13761GRTRMADP3CRICKET-TEST-ZAF-ENG.JPG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T04:06:10Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "fc571bad5b",
-   "event_link": "related"
-  },
-  "a2e186b12c": {
-   "id": "a2e186b12c",
-   "event": "বিএনপি নেতাকে পিটিয়ে ও কুপিয়ে হত্যা",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/entertainment/up5mkmyaml",
-     "title": "তারকার রানওয়েতে বাগ্বিতণ্ডা, দেশে ফিরে জেলে আরও যা আলোচনায়",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T04:06:10Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d10c70f7df": {
-   "id": "d10c70f7df",
-   "event": "মেয়র-প্রশাসক বদলায়",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/4aw3b894cq",
-     "title": "মেয়র-প্রশাসক বদলায়, ঢাকা উত্তর সিটিতে আসে নতুন অ্যাপ–ওয়েবসাইট, বিভ্রান্ত মানুষ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-27/dmdu9cj0/WhatsApp-Image-2026-12-27-at-11.06.50-AM.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T04:06:10Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "11a14bc64f": {
-   "id": "11a14bc64f",
-   "event": "কিউবায় যুক্তরাষ্ট্রের হামলার আশঙ্কা",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/qv6900cgzs",
-     "title": "কিউবায় যুক্তরাষ্ট্রের হামলার আশঙ্কা, ট্রাম্পকে সতর্ক করলেন আইনপ্রণেতারা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-26/hj2woau1/Woody-Williams-at-sea.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T04:06:10Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e9d95946b4",
-   "event_link": "related"
-  },
-  "7c13a1b106": {
-   "id": "7c13a1b106",
-   "event": "ক্রিকেট খেলার আলোচনা",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3993986",
-     "title": "চোট থেকে ফিরেই হ্যাটট্রিক, আলোনসোর চোখে পেদ্রোই সেরা",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/অনিশ্চিত-ভবিষ্যতের-মাঝে-হামজার-সাথে-সাক্ষাৎ-মিসর-কোচের",
-     "title": "অনিশ্চিত ভবিষ্যৎ, হামজাকে নিয়ে বড় সিদ্ধান্তের আভাস, সাক্ষাৎ মিসর কোচের",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/41f9ca66-e362-4dca-a40a-0d5ac9b6ee9d-bxJeHq.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T04:06:10Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "f0734ac24e": {
-   "id": "f0734ac24e",
-   "event": "স্যামসাং ইলেকট্রনিক্সের সিস্টেমে হ্যাকারদের হানা",
-   "region": "আন্তর্জাতিক",
-   "category": "প্রযুক্তি",
-   "business": true,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/international/news-3993981",
-     "title": "ভেন্ডরের মাধ্যমে স্যামসাং ইলেকট্রনিক্সের সিস্টেমে হ্যাকারদের হানা, তথ্য ফাঁস",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T04:06:10Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "d57d3113cb",
-   "event_link": "related"
-  },
-  "d1825f8137": {
-   "id": "d1825f8137",
-   "event": "বেনাপোলে আইনশৃঙ্খলা বাহিনীর মহড়া",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/508568",
-     "title": "বেনাপোলে দফায় দফায় আইনশৃঙ্খলা বাহিনীর মহড়া, প্রস্তুত সাঁজোয়া যান যশোরের বেনাপোল স্থলবন্দর এলাকায় থমথমে পরিস্থিতির মধ্যে দফায় দফায় মহড়া চালাচ্ছে আইনশৃঙ্খলা রক্ষাকারী বাহিনী। বন্দরের গুরুত্বপূর্ণ পয়েন্টগুলোতে বাড়ানো হয়েছে নিরাপত্তা...",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/ansar-1-20261228093447.jpg?cid=508568",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/‘বেনাপোলের-আশপাশে-আলীগের-কোনো-সাংগঠনিক-অস্তিত্ব-নেই’",
-     "title": "‘বেনাপোলের আশপাশে আ.লীগের কোনো সাংগঠনিক অস্তিত্ব নেই’",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/9a49d2a1-e8a9-4441-a02c-872e0dc257cb-jyut41.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T04:06:10Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "a0c86c698f",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
-  },
-  "2c2289e8b4": {
-   "id": "2c2289e8b4",
-   "event": "নড়াইলের কালনা সেতুতে গুলিতে নিহত ১",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নড়াইলের-কালনা-সেতুতে-গুলিতে-নিহত-১-আহত-১৯",
-     "title": "নড়াইলের কালনা সেতুতে গুলিতে নিহত ১, আহত ১৯",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/57d4a9fe-1d86-48bf-a755-84ad8f49e253-hYva2v.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T04:06:10Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "4b7161fb1b",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-28T04:31:10Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": []
-  },
   "4d757aaa7d": {
    "id": "4d757aaa7d",
    "event": "দরজা খুলতেই হুড়োহুড়ি, প্রবেশ করতে যেন প্রতিযোগিতা চলে এই রেস্তোরাঁয়",
@@ -21363,7 +21080,7 @@
     }
    ],
    "created": "2026-12-29T18:20:09Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23729,7 +23446,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T03:58:10Z",
+   "wave_at": "2026-12-30T04:08:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24307,18 +24024,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T00:42:05Z",
-   "story": "0516e2a511",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় 'সাবেক এমপি মাশরাফি' উল্লেখ আছে, যা সূত্রে নেই; খসড়ায় রিমান্ডের সময়সীমা 'ছয় দিনের' উল্লেখ আছে, যা সূত্রে উল্লেখ নেই; খসড়ায় অতিরিক্ত তথ্য (মাশরাফি ও বাবার পদবী, রিমান্ডের নির্দিষ্ট সময়) সূত্রের সঙ্গে মেলে না"
-  },
-  {
-   "t": "2026-12-30T00:44:10Z",
-   "story": "0516e2a511",
-   "what": "ছবি-যাচাই",
-   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
-  },
   {
    "t": "2026-12-30T00:44:10Z",
    "story": "0516e2a511",
@@ -25806,13 +25511,21 @@
    "story": "7eac9f584c",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-30T04:00:34Z",
+   "story": "61a43bc269",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-30T04:08:23Z",
+   "story": "32bbbf3575",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-30T01:22:38Z",
-   "m": "AI: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
-  },
   {
    "t": "2026-12-30T01:48:31Z",
    "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
@@ -25867,6 +25580,10 @@
   },
   {
    "t": "2026-12-30T03:58:11Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T04:08:24Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26277,7 +25994,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T04:08:11Z",
+ "main_next_at": "2026-12-30T04:18:24Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
