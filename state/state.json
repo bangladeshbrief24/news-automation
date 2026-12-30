@@ -8270,241 +8270,6 @@
   }
  },
  "stories": {
-  "dd6b8c3170": {
-   "id": "dd6b8c3170",
-   "event": "বিএনপির বিক্ষোভ মিছিল ও সংঘর্ষ",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/satkhira/510355/",
-     "title": "ভোমরা সীমান্তে গভীর রাতে বিএনপি’র বিক্ষোভ মিছিল",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/y2d5hryp7p",
-     "title": "বেনাপোলের জিরো পয়েন্টে সকাল থেকে সমাবেশ করছে বিএনপি, আইনশৃঙ্খলা বাহিনীর টহল",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-28/ipfnzmpm/khulnadh063020261228khulna-benapol-28-1.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/country/508556",
-     "title": "চবির রেলক্রসিংয়ে আ.লীগ-বিএনপি সংঘর্ষ, নিহত ২",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/কিশোরগঞ্জে-আলীগ-বিএনপির-সংঘর্ষ-জেলা-ছাত্রদল-নেতা-গুলিবিদ্ধ",
-     "title": "কিশোরগঞ্জে আ.লীগ-বিএনপির সংঘর্ষ, জেলা ছাত্রদল নেতা গুলিবিদ্ধ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f40fe7d8-cedd-4c78-b0b1-a1a935585494-qeo7Tf.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T05:06:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 4
-  },
-  "dae7b63b14": {
-   "id": "dae7b63b14",
-   "event": "সোনার দাম কমেছে",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/bjyw1l5nul",
-     "title": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের সড়ক অবরোধের সময় গুলিতে নিহত ২: পুলিশ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-08-05/a3qupf92/prothomalo-bangla2026-01-23v0i11hbq%E0%A7%A7.avif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T05:06:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d1b1843afd": {
-   "id": "d1b1843afd",
-   "event": "হাটহাজারীতে সংঘর্ষ",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/0bi8ub4wg0",
-     "title": "পানির সংকট থেকে আম–পেয়ারা–কমলা বাগান, দুই উপজেলায় উৎপাদন ৪০০ কোটি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T05:06:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "805469bd2e": {
-   "id": "805469bd2e",
-   "event": "পানির সংকট থেকে আম-পেয়ারা-কমলা বাগান",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3994001",
-     "title": "হতাশায় ব্যাট ছুড়ে দর্শককে আঘাত, শাস্তির মুখে মার্করাম",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T05:06:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "1097cf09dd": {
-   "id": "1097cf09dd",
-   "event": "ক্রিকেটার মার্করামের শাস্তি",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/other-sports/news-3994006",
-     "title": "আজ টিভিতে যা যা দেখবেন (২৮ ডিসেম্বর, ২০২৬)",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T05:06:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "8d1f6be158": {
-   "id": "8d1f6be158",
-   "event": "টিভি সময়সূচি",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 2,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/opinion/508582",
-     "title": "পরিবেশ উন্নয়নে আমাদের করণীয় : ব্যয় নয়, ভবিষ্যতের বিনিয়োগ অধ্যাপক ড. মো. নূরুল ইসলাম",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T05:06:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "117b7a787c",
-   "event_link": "related"
-  },
-  "33bc9c7690": {
-   "id": "33bc9c7690",
-   "event": "পাকিস্তানে ভূমিকম্প",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/পাকিস্তানে-ভয়াবহ-ভূমিকম্প-আতঙ্কে-ঘরবাড়ি-ছেড়ে-রাস্তায়-বাসিন্দারা",
-     "title": "পাকিস্তানে ভয়াবহ ভূমিকম্প, আতঙ্কে ঘরবাড়ি ছেড়ে রাস্তায় বাসিন্দারা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/3cc9abaa-5ca0-4cae-a3f9-940dc136bac8-zKQc1k.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T05:06:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "9dce78a0df": {
-   "id": "9dce78a0df",
-   "event": "পেট্রাপোল সীমান্তে হেলিকপ্টার অবতরণ",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/পেট্রাপোল-সীমান্তে-‘শেখ-হাসিনার-হেলিকপ্টার’-অবতরণ",
-     "title": "পেট্রাপোল সীমান্তে ‘শেখ হাসিনার হেলিকপ্টার’ অবতরণ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/03bed1c1-478b-4ab9-92d7-fb46d4129a4b-7d4cNi.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-28T05:06:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
   "4aac554798": {
    "id": "4aac554798",
    "event": "বেনাপোল সীমান্তে আইনশৃঙ্খলা বাহিনীর মহড়া",
@@ -23297,7 +23062,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T04:59:11Z",
+   "wave_at": "2026-12-30T05:09:20Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24197,12 +23962,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:00:28Z",
-   "story": "61a43bc269",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "সূত্রের লেখা পড়া যায়নি"
-  },
   {
    "t": "2026-12-30T01:01:32Z",
    "story": "46412cfbdc",
@@ -25696,67 +25455,73 @@
    "story": "32bbbf3575",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T05:09:20Z",
+   "story": "32bbbf3575",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় চাঁদার দাবিতে দুই মাসে ১১ স্থানে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T04:57:52Z",
+   "t": "2026-12-30T05:08:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T04:58:08Z",
+   "t": "2026-12-30T05:08:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T04:58:24Z",
+   "t": "2026-12-30T05:08:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T04:58:40Z",
+   "t": "2026-12-30T05:08:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T04:58:56Z",
+   "t": "2026-12-30T05:09:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T04:59:11Z",
+   "t": "2026-12-30T05:09:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T04:59:12Z",
+   "t": "2026-12-30T05:09:20Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T04:59:28Z",
+   "t": "2026-12-30T05:09:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T04:59:44Z",
+   "t": "2026-12-30T05:09:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:00:00Z",
+   "t": "2026-12-30T05:10:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:00:16Z",
+   "t": "2026-12-30T05:10:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:00:32Z",
+   "t": "2026-12-30T05:10:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:00:48Z",
+   "t": "2026-12-30T05:10:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:01:03Z",
+   "t": "2026-12-30T05:11:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T05:01:19Z",
+   "t": "2026-12-30T05:11:32Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26167,7 +25932,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T05:09:12Z",
+ "main_next_at": "2026-12-30T05:19:20Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
