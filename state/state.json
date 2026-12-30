@@ -17700,7 +17700,7 @@
     }
    ],
    "created": "2026-12-29T15:20:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17793,7 +17793,7 @@
     }
    ],
    "created": "2026-12-29T15:20:03Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23211,7 +23211,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-30T07:11:08Z",
+   "wave_at": "2026-12-30T07:21:18Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23659,12 +23659,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T01:32:30Z",
-   "story": "46412cfbdc",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2026-12-30T01:32:40Z",
    "story": "46412cfbdc",
@@ -25158,67 +25152,73 @@
    "story": "5dec44d376",
    "what": "মেইন পেজের পালা",
    "why": "সুন্দরবনে ১৮০ কেজি কাঁকড়া ও ৩শ’ কেজি মাছ জব্দ, আটক ২ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T07:21:18Z",
+   "story": "5dec44d376",
+   "what": "মেইন পেজের পালা",
+   "why": "সুন্দরবনে ১৮০ কেজি কাঁকড়া ও ৩শ’ কেজি মাছ জব্দ, আটক ২ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T07:08:15Z",
+   "t": "2026-12-30T07:19:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:08:30Z",
+   "t": "2026-12-30T07:19:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:08:46Z",
+   "t": "2026-12-30T07:19:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:09:02Z",
+   "t": "2026-12-30T07:19:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:09:18Z",
+   "t": "2026-12-30T07:20:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:09:33Z",
+   "t": "2026-12-30T07:20:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:09:49Z",
+   "t": "2026-12-30T07:20:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:10:05Z",
+   "t": "2026-12-30T07:21:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:10:21Z",
+   "t": "2026-12-30T07:21:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:10:36Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T07:10:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T07:11:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T07:11:09Z",
+   "t": "2026-12-30T07:21:19Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:11:25Z",
+   "t": "2026-12-30T07:21:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T07:11:40Z",
+   "t": "2026-12-30T07:21:50Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T07:22:06Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T07:22:22Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T07:22:38Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25629,7 +25629,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T07:21:09Z",
+ "main_next_at": "2026-12-30T07:31:19Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
