@@ -3164,7 +3164,9 @@
   "https://timestodaybd.com/details/মুক্তাগাছা-থানায়-হামলা-ভাঙচুর-আলীগের-৯-নেতাকর্মী-গ্রেফতার": "2026-12-30T19:29:43Z",
   "https://timestodaybd.com/details/চট্টগ্রাম-জেলা-পুলিশের-ছয়-পরিদর্শককে-বদলি-চার-থানায়-নতুন-ওসি": "2026-12-30T19:29:43Z",
   "https://bangla.thedailystar.net/news/bangladesh/news-3994886": "2026-12-30T19:58:50Z",
-  "https://timestodaybd.com/details/নতুন-মুদ্রানীতি-ঘোষণা-করবে-বাংলাদেশ-ব্যাংক-গুরুত্ব-পাবে-বিনিয়োগ-ও-মূল্যস্ফীতি": "2026-12-30T19:58:56Z"
+  "https://timestodaybd.com/details/নতুন-মুদ্রানীতি-ঘোষণা-করবে-বাংলাদেশ-ব্যাংক-গুরুত্ব-পাবে-বিনিয়োগ-ও-মূল্যস্ফীতি": "2026-12-30T19:58:56Z",
+  "https://www.prothomalo.com/bangladesh/gry7p3kcsv": "2026-12-30T20:29:10Z",
+  "https://timestodaybd.com/details/বরিশালে-নিজ-ঘর-থেকে-মা-ছেলের-রক্তাক্ত-লাশ-উদ্ধার": "2026-12-30T20:29:19Z"
  },
  "candidates": {
   "90ea793f09": {
@@ -21148,7 +21150,7 @@
    "event_ref": "005d28b296",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-30T20:18:21Z",
+   "wave_at": "2026-12-30T20:28:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21289,6 +21291,62 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "43b0262502": {
+   "id": "43b0262502",
+   "event": "ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/gry7p3kcsv",
+     "title": "ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২, ঘটনার শুরু যেভাবে",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/kepkxryz/DU-Clash-04jpeg.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T20:29:39Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "ef055e1619",
+   "event_link": "related"
+  },
+  "89a346b97c": {
+   "id": "89a346b97c",
+   "event": "বরিশালে নিজ ঘর থেকে মা-ছেলের রক্তাক্ত লাশ উদ্ধার",
+   "region": "বরিশাল বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/বরিশালে-নিজ-ঘর-থেকে-মা-ছেলের-রক্তাক্ত-লাশ-উদ্ধার",
+     "title": "বরিশালে নিজ ঘর থেকে মা-ছেলের রক্তাক্ত লাশ উদ্ধার",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/d6f85fae-d35e-4d9c-a2c7-5b97613b049c-82bLFK.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-30T20:29:39Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "32bdb90fad",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -21407,8 +21465,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-30",
-   "req": 35,
-   "tok": 159991,
+   "req": 36,
+   "tok": 163433,
    "cool_until": null
   },
   "groq-qwen": {
@@ -21467,7 +21525,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-30T19:58:43Z",
+ "last_scan": "2026-12-30T20:28:43Z",
  "last_global_post": "2026-12-30T01:57:24Z",
  "pending_msgs": {
   "151": {
@@ -21565,36 +21623,6 @@
   "n": 1
  },
  "decisions": [
-  {
-   "t": "2026-12-30T08:16:51Z",
-   "story": "39774eee8d",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম সূত্রের সঙ্গে মেলে না এবং শিরোনাম নীতিমালা (৭‑১১ শব্দ, ‘স্থান + কে/কী + ঘটনা + ফলাফল’ ফরম্যাট) অনুসরণ করছে না।"
-  },
-  {
-   "t": "2026-12-30T08:24:11Z",
-   "story": "5d633cc24d",
-   "what": "মেইন পেজের পালা",
-   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-30T08:26:22Z",
-   "story": "11d3ee9a84",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
-  {
-   "t": "2026-12-30T08:34:15Z",
-   "story": "5d633cc24d",
-   "what": "মেইন পেজের পালা",
-   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-30T08:44:17Z",
-   "story": "5d633cc24d",
-   "what": "মেইন পেজের পালা",
-   "why": "মারমুশ গোল করেই সমালোচনার জবাব দিলেন → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2026-12-30T08:54:31Z",
    "story": "5d633cc24d",
@@ -23064,67 +23092,97 @@
    "story": "80f4dc77eb",
    "what": "মেইন পেজের পালা",
    "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T20:28:26Z",
+   "story": "80f4dc77eb",
+   "what": "মেইন পেজের পালা",
+   "why": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-30T20:29:39Z",
+   "story": "43b0262502",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা ef055e1619, মিল 0.56): ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২"
+  },
+  {
+   "t": "2026-12-30T20:29:39Z",
+   "story": "43b0262502",
+   "what": "queued",
+   "why": "ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২ | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2026-12-30T20:29:39Z",
+   "story": "89a346b97c",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 32bdb90fad, মিল 0.59): বরিশালে নিজ ঘর থেকে মা-ছেলের রক্তাক্ত লাশ উদ্ধার"
+  },
+  {
+   "t": "2026-12-30T20:29:39Z",
+   "story": "89a346b97c",
+   "what": "queued",
+   "why": "বরিশালে নিজ ঘর থেকে মা-ছেলের রক্তাক্ত লাশ উদ্ধার | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-30T20:18:21Z",
+   "t": "2026-12-30T20:27:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:18:22Z",
+   "t": "2026-12-30T20:27:54Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T20:28:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T20:28:26Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-30T20:28:27Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:18:39Z",
+   "t": "2026-12-30T20:28:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:18:55Z",
+   "t": "2026-12-30T20:29:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:19:11Z",
+   "t": "2026-12-30T20:30:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:19:29Z",
+   "t": "2026-12-30T20:30:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:19:45Z",
+   "t": "2026-12-30T20:30:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:20:01Z",
+   "t": "2026-12-30T20:31:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:20:18Z",
+   "t": "2026-12-30T20:31:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:20:34Z",
+   "t": "2026-12-30T20:31:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:20:50Z",
+   "t": "2026-12-30T20:31:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-30T20:21:06Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T20:21:22Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T20:21:39Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-30T20:21:55Z",
+   "t": "2026-12-30T20:32:05Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23150,14 +23208,13 @@
   },
   "npbnews": {
    "homepage": true,
-   "retry_at": "2026-12-30T20:21:46Z"
+   "retry_at": "2026-12-31T20:29:34Z"
   },
   "rumorscanner": {
    "homepage": true,
    "retry_at": "2026-12-31T00:24:00Z"
   },
   "prothomalo": "https://www.prothomalo.com/feed/",
-  "khulnagazette": "https://www.khulnagazette.com/feed/",
   "purbanchal": "https://purbanchal.com/feed/"
  },
  "alerts": {
@@ -23535,7 +23592,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-30T20:28:22Z",
+ "main_next_at": "2026-12-30T20:38:27Z",
  "main_last_at": "2026-12-30T01:02:07Z",
  "regional": [],
  "regional_next_at": "2026-12-30T02:06:33Z",
@@ -23545,38 +23602,6 @@
   "expired": 1
  },
  "events": {
-  "8b6e5f4fc0": {
-   "tokens": [
-    "আহ",
-    "ঠক",
-    "নমন",
-    "বদল",
-    "মব",
-    "রধ",
-    "রহম",
-    "সর"
-   ],
-   "headline": "প্রধানমন্ত্রী তারেক রহমানের সোমবার সর্বদলীয় বৈঠক আহ্বান",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-27T20:02:21Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/news-3993961",
-    "https://timestodaybd.com/details/সোমবার-সর্বদলীয়-বৈঠক-ডেকেছেন-প্রধানমন্ত্রী-তারেক-রহমান",
-    "https://khulnagazette.com/bangladesh/510343/",
-    "https://www.prothomalo.com/politics/srbdliiyy-baitthk-ddekechen-prdhaanmntrii",
-    "https://www.dhakapost.com/national/508580",
-    "https://timestodaybd.com/details/সর্বদলীয়-বৈঠকে-যোগ-দিতে-যমুনায়-প্রধানমন্ত্রী",
-    "https://bangla.thedailystar.net/news/bangladesh/news-3994016",
-    "https://www.npbnews.com/political-news/67930",
-    "https://www.dhakapost.com/national/508596",
-    "https://khulnagazette.com/bangladesh/510373/",
-    "https://timestodaybd.com/details/সর্বদলীয়-বৈঠকে-বেনাপোলে-হাসিনার-ফাঁসি-কার্যকরের-সিদ্ধান্ত-হয়েছে-দাবি-হাসনাতের",
-    "https://www.dhakapost.com/national/508615"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "1862ed4f08": {
    "tokens": [
     "কশন",
@@ -33201,6 +33226,43 @@
    "created": "2026-12-30T19:59:01Z",
    "urls": [
     "https://timestodaybd.com/details/নতুন-মুদ্রানীতি-ঘোষণা-করবে-বাংলাদেশ-ব্যাংক-গুরুত্ব-পাবে-বিনিয়োগ-ও-মূল্যস্ফীতি"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "43b0262502": {
+   "tokens": [
+    "12",
+    "আহত",
+    "গঠন",
+    "বব",
+    "মপন",
+    "রশক",
+    "লয়"
+   ],
+   "headline": "ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-30T20:29:39Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/gry7p3kcsv"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "89a346b97c": {
+   "tokens": [
+    "উদ",
+    "ঘর",
+    "বর",
+    "রক"
+   ],
+   "headline": "বরিশালে নিজ ঘর থেকে মা-ছেলের রক্তাক্ত লাশ উদ্ধার",
+   "region": "বরিশাল বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2026-12-30T20:29:39Z",
+   "urls": [
+    "https://timestodaybd.com/details/বরিশালে-নিজ-ঘর-থেকে-মা-ছেলের-রক্তাক্ত-লাশ-উদ্ধার"
    ],
    "updates": [],
    "status": "seen"
