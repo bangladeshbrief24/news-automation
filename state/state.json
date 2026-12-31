@@ -22991,7 +22991,7 @@
    "event_ref": "b867159f8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-31T12:26:54Z",
+   "wave_at": "2026-12-31T12:37:09Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23327,12 +23327,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T03:36:48Z",
-   "story": "401c2f1e7a",
-   "what": "বাদ",
-   "why": "রাজনৈতিক সংঘর্ষ/অভিযোগ"
-  },
   {
    "t": "2026-12-31T03:36:48Z",
    "story": "d7de4010ef",
@@ -24826,67 +24820,73 @@
    "story": "a2a8119868",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T12:37:09Z",
+   "story": "a2a8119868",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T12:29:48Z",
+   "t": "2026-12-31T12:40:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:30:04Z",
+   "t": "2026-12-31T12:40:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:30:20Z",
+   "t": "2026-12-31T12:40:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:30:35Z",
+   "t": "2026-12-31T12:40:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:30:51Z",
+   "t": "2026-12-31T12:41:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:31:07Z",
+   "t": "2026-12-31T12:41:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:31:22Z",
+   "t": "2026-12-31T12:41:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:31:38Z",
+   "t": "2026-12-31T12:41:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:31:54Z",
+   "t": "2026-12-31T12:42:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:32:09Z",
+   "t": "2026-12-31T12:42:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:32:25Z",
+   "t": "2026-12-31T12:42:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:32:41Z",
+   "t": "2026-12-31T12:42:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:32:56Z",
+   "t": "2026-12-31T12:43:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:33:12Z",
+   "t": "2026-12-31T12:43:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:33:28Z",
+   "t": "2026-12-31T12:43:41Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25304,7 +25304,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T12:36:55Z",
+ "main_next_at": "2026-12-31T12:47:10Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
