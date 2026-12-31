@@ -22941,7 +22941,7 @@
    "event_ref": "b867159f8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-31T13:47:39Z",
+   "wave_at": "2026-12-31T13:58:02Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23661,12 +23661,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T03:44:06Z",
-   "story": "229be507c1",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: সংবেদনশীল বিষয় (ব্যাংকের গুজব ও সাইবার হামলাসংক্রান্ত তথ্য); খসড়ার শিরোনাম ৭-১১ শব্দের নিয়মে গঠিত নয় ও সূত্রের বিষয়ের সাথে পুরোপুরি মিল নেই"
-  },
   {
    "t": "2026-12-31T03:45:09Z",
    "story": "e50e0f4228",
@@ -25160,67 +25154,73 @@
    "story": "e68bf72e01",
    "what": "queued",
    "why": "বাংলাদেশ আ.লীগ ভারতীয় আ.লীগে পরিণত | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-31T13:58:02Z",
+   "story": "a2a8119868",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T13:49:46Z",
+   "t": "2026-12-31T14:00:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:50:01Z",
+   "t": "2026-12-31T14:00:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:50:17Z",
+   "t": "2026-12-31T14:00:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:50:33Z",
+   "t": "2026-12-31T14:00:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:50:49Z",
+   "t": "2026-12-31T14:01:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:51:20Z",
+   "t": "2026-12-31T14:01:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:51:36Z",
+   "t": "2026-12-31T14:01:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:51:52Z",
+   "t": "2026-12-31T14:01:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:52:08Z",
+   "t": "2026-12-31T14:02:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:52:23Z",
+   "t": "2026-12-31T14:02:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:52:39Z",
+   "t": "2026-12-31T14:02:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:52:55Z",
-   "m": "review-draft: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
-  },
-  {
-   "t": "2026-12-31T13:53:11Z",
+   "t": "2026-12-31T14:03:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:53:27Z",
+   "t": "2026-12-31T14:03:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T13:53:43Z",
+   "t": "2026-12-31T14:03:34Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T14:03:49Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25638,7 +25638,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T13:57:40Z",
+ "main_next_at": "2026-12-31T14:08:03Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
