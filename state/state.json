@@ -6592,32 +6592,6 @@
   }
  },
  "stories": {
-  "5b4290a37b": {
-   "id": "5b4290a37b",
-   "event": "পাঁচ বিভাগে গুঁড়ি গুঁড়ি বৃষ্টির আভাস",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/পাঁচ-বিভাগে-গুঁড়ি-গুঁড়ি-বৃষ্টির-আভাস",
-     "title": "পাঁচ বিভাগে গুঁড়ি গুঁড়ি বৃষ্টির আভাস",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/2ad40903-64f2-4d56-a53f-d14cf109e4ff-e8ZyAr.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-29T01:15:30Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "b444cab71c": {
    "id": "b444cab71c",
    "event": "মণিপুরে সশস্ত্র গোষ্ঠীর গুলিতে ৭ জন নিহত",
@@ -18826,7 +18800,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/sports/509262",
      "title": "ক্রীড়া পরিদপ্তরের ৫০ বছর: বাজেট সংকট ও সমন্বয়হীনতায় ধুঁকছে তৃণমূল",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/poridoptor-20261230204443.jpg?cid=509262",
      "kind": "news"
     }
    ],
@@ -18834,7 +18808,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-31T01:13:11Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "17e2b7de74": {
    "id": "17e2b7de74",
@@ -20897,7 +20877,8 @@
     "dhaka",
     "rajshahi",
     "sylhet",
-    "barisal"
+    "barisal",
+    "chattogram"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_834.html",
    "n_sources": 1,
@@ -20961,7 +20942,8 @@
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122143063742772872",
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153726834737459",
     "sylhet": "https://www.facebook.com/122135171912812234/posts/122137978898812234",
-    "barisal": "https://www.facebook.com/122140620662736288/posts/122143909682736288"
+    "barisal": "https://www.facebook.com/122140620662736288/posts/122143909682736288",
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122144003516789099"
    },
    "ig": {
     "main": "ok"
@@ -21583,8 +21565,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2026-12-31",
-   "req": 49,
-   "tok": 163569,
+   "req": 50,
+   "tok": 166894,
    "cool_until": null
   },
   "mistral-small": {
@@ -21609,7 +21591,7 @@
    "day": "2026-12-31",
    "req": 0,
    "tok": 0,
-   "cool_until": "2026-12-31T01:17:32Z"
+   "cool_until": "2026-12-31T01:26:52Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -21643,8 +21625,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-31",
-   "req": 7,
-   "tok": 9497,
+   "req": 8,
+   "tok": 10855,
    "cool_until": "2026-12-31T00:30:08Z"
   },
   "cohere-command": {
@@ -21655,7 +21637,7 @@
   }
  },
  "last_scan": "2026-12-31T01:03:58Z",
- "last_global_post": "2026-12-31T01:12:53Z",
+ "last_global_post": "2026-12-31T01:22:06Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -21752,24 +21734,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-30T13:27:30Z",
-   "story": "352e6d5036",
-   "what": "queued",
-   "why": "চট্টগ্রাম কাস্টম হাউসে বড় নিয়োগ, আবেদন করবেন যেভাবে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-30T13:27:30Z",
-   "story": "281c7d49ea",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d1efec8639, মিল 0.54): ঢাকা-বরিশাল মহাসড়কে যান চলাচল শুরু"
-  },
-  {
-   "t": "2026-12-30T13:27:30Z",
-   "story": "281c7d49ea",
-   "what": "queued",
-   "why": "ঢাকা-বরিশাল মহাসড়কে যান চলাচল শুরু | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-30T13:27:30Z",
    "story": "e8c77ab626",
@@ -23251,13 +23215,27 @@
    "story": "f4b8ed372e",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_834.html"
+  },
+  {
+   "t": "2026-12-31T01:13:11Z",
+   "story": "43b333fe4c",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরের এসপি সাময়িক বরখাস্ত → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T01:21:56Z",
+   "story": "f4b8ed372e",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-31T01:22:05Z",
+   "story": "f4b8ed372e",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_834.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-30T23:55:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-30T23:56:13Z",
    "m": "review-draft: no provider with a key is configured"
@@ -23313,6 +23291,10 @@
   {
    "t": "2026-12-30T23:59:44Z",
    "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T01:13:12Z",
+   "m": "AI: write: empty draft"
   }
  ],
  "source_feeds": {
@@ -23641,7 +23623,8 @@
    "দেশে প্রথম ইমোশনাল ডোনারের মাধ্যমে কিডনি প্রতিস্থাপন সম্পন্ন",
    "ঢাকায় আ.লীগের ছদ্মবেশে পরিকল্পনা ফাঁস করে ২০০ চেকপোস্ট স্থাপন করেছে",
    "কিউবায় যুক্তরাষ্ট্রের হামলা রাশিয়া-চীন নিরাপত্তা পরিষদের জরুরি বৈঠক আহ্বান",
-   "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক"
+   "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক",
+   "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর"
   ],
   "bangladeshbrief": [
    "যশোরে বিএনপি ঘোষণা করেছে সাতটি নতুন ইউনিয়ন পরিষদ প্রার্থী",
@@ -23725,7 +23708,7 @@
    "ওয়ান ব্যাংকে অফিসার পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ"
   ]
  },
- "main_next_at": "2026-12-31T01:12:43Z",
+ "main_next_at": "2026-12-31T01:23:12Z",
  "main_last_at": "2026-12-31T00:35:13Z",
  "regional": [
   {
@@ -23734,10 +23717,6 @@
    "headline": "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_834.html",
    "pending": [
-    {
-     "page": "chattogram",
-     "kind": "national"
-    },
     {
      "page": "bangladeshbrief",
      "kind": "any"
@@ -23748,17 +23727,18 @@
     "dhaka",
     "rajshahi",
     "sylhet",
-    "barisal"
+    "barisal",
+    "chattogram"
    ],
    "failed": [],
    "tries": {},
    "created": "2026-12-31T00:35:13Z",
-   "last_at": "2026-12-31T01:12:53Z",
+   "last_at": "2026-12-31T01:22:06Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-31T01:21:44Z",
+ "regional_next_at": "2026-12-31T01:30:52Z",
  "regional_stats": {
   "done": 95,
   "failed": 3,
