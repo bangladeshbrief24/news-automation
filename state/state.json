@@ -22754,11 +22754,12 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-31T08:56:08Z",
+   "wave_at": "2026-12-31T09:10:51Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
-   "planned_pages": []
+   "planned_pages": [],
+   "main_tries": 2
   },
   "e5c33f5ecb": {
    "id": "e5c33f5ecb",
@@ -23141,8 +23142,8 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2026-12-31",
-   "req": 13,
-   "tok": 57321,
+   "req": 27,
+   "tok": 105380,
    "cool_until": "2026-12-31T09:05:47Z"
   },
   "cloudflare-llama70b": {
@@ -23268,30 +23269,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T02:15:15Z",
-   "story": "93c39f5825",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার দ্বিতীয় অনুচ্ছেদে বলা হয়েছে নিহত ব্যক্তির পরিচয় পাওয়া যায়নি, যা সূত্র থেকে নেওয়া বা যাচাই করা হয়নি। এছাড়া খসড়ার অষ্টম, নবম ও দশম অনুচ্ছেদে এমন কিছু পটভূমি ও পরবর্তী পদক্ষেপের কথা যুক্ত করা হয়েছে যা মূল সূত্রের মধ্যে একেবারেই ছিল না।"
-  },
-  {
-   "t": "2026-12-31T02:15:26Z",
-   "story": "93c39f5825",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে 'লালমনিরহাটের পাটগ্রাম সীমান্তে' ও 'বিএসএফের গুলিতে' উল্লেখ আছে, যা সূত্রে নেই; খসড়ায় বাংলাদেশি নাগরিকের মৃত্যু, গুলির বিবরণ ও দায়িত্বশীল সংস্থা (বিএসএফ) যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই; সূত্রে শুধুমাত্র কর্মকর্তার দুঃখজনক মন্তব্য ও সতর্কতা আছে; স্থান, মৃত্যু সংখ্যা, বা গুলির তথ্য য"
-  },
-  {
-   "t": "2026-12-31T02:15:26Z",
-   "story": "93c39f5825",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনামে 'লালমনিরহাটের পাটগ্রাম সীমান্তে' ও 'বিএসএফের গুলিতে' উল্লেখ আছে, যা সূত্রে নেই; খসড়ায় বাংলাদেশি নাগরিকের মৃত্যু, গুলির বিবরণ ও দায়িত্বশীল সংস্থা (বিএসএফ) যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই; সূত্রে শুধুমাত্র কর্মকর্তার দুঃখজনক মন্তব্য ও সতর্কতা আছে; স্থান, মৃত্যু "
-  },
-  {
-   "t": "2026-12-31T02:16:31Z",
-   "story": "fef0634718",
-   "what": "মেইন পেজের পালা",
-   "why": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে বাফুফের দোয়া ও খাবার বিতরণ → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-31T02:27:21Z",
    "story": "b63d5ed393",
@@ -24767,68 +24744,92 @@
    "story": "2be9884f78",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T09:07:01Z",
+   "story": "9fe6232afe",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনাম ৭-১১ শব্দের নিয়ম মেনে না, কাঠামো ও ক্রিয়াপদ অনুপযুক্ত; শিরোনামে সূত্রে উল্লেখিত কোনো শিরোনাম নেই; 'সরগম যথেষ্ট হয়েছে' সূত্রে নেই; খসড়ায় বহু ব্যাখ্যামূলক ও বিশ্লেষণমূলক তথ্য আছে যা সূত্রে উপস্থিত নয়; সূত্রে উল্লেখিত কবিতার শিরোনাম ও প্রকাশের তথ্য খসড়ায় যোগ করা হয়েছে, যা অনুমানমূলক"
+  },
+  {
+   "t": "2026-12-31T09:07:07Z",
+   "story": "2be9884f78",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T09:10:47Z",
+   "story": "9fe6232afe",
+   "what": "সম্পাদক আপত্তি",
+   "why": "শিরোনাম সূত্রের সঙ্গে মেলে না; সূত্রে ইসরায়েল বা অভ্যন্তরীণ সংঘাতের কোনো উল্লেখ নেই; খসড়ায় সূত্রে না থাকা তথ্য (ইসরায়েল, অভ্যন্তরীণ সংঘাত) অন্তর্ভুক্ত করা হয়েছে; সূত্রে কোনো সংবাদযোগ্য তথ্য, সংখ্যা, নাম, স্থান বা সময় নেই, ফলে সংবাদ শিরোনাম ও বিষয়বস্তু তৈরি করা সম্ভব নয়"
+  },
+  {
+   "t": "2026-12-31T09:10:51Z",
+   "story": "2be9884f78",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T08:56:24Z",
+   "t": "2026-12-31T09:04:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T08:56:40Z",
+   "t": "2026-12-31T09:04:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T08:56:56Z",
+   "t": "2026-12-31T09:05:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T08:57:11Z",
+   "t": "2026-12-31T09:05:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T08:57:27Z",
+   "t": "2026-12-31T09:05:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T08:57:43Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:06:05Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-31T08:57:59Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:07:07Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-31T08:58:14Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:07:51Z",
+   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
   },
   {
-   "t": "2026-12-31T08:58:30Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:08:17Z",
+   "m": "review-draft: write: empty draft"
   },
   {
-   "t": "2026-12-31T08:58:46Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:08:38Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-31T08:59:01Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:09:13Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-31T08:59:17Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:09:35Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-31T08:59:33Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:09:59Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-31T08:59:49Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:10:51Z",
+   "m": "review-draft: cloudflare-gptoss-120b: JSON parse failed"
   },
   {
-   "t": "2026-12-31T09:00:07Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2026-12-31T09:11:30Z",
+   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
   }
  ],
  "source_feeds": {
@@ -25245,7 +25246,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T09:06:08Z",
+ "main_next_at": "2026-12-31T09:14:30Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
