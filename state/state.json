@@ -21844,7 +21844,7 @@
     }
    ],
    "created": "2026-12-31T05:36:25Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22593,7 +22593,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-31T09:24:35Z",
+   "wave_at": "2026-12-31T09:34:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23428,18 +23428,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T02:36:16Z",
-   "story": "3f4a2a01b6",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): জীবনবিজ্ঞান"
-  },
-  {
-   "t": "2026-12-31T02:36:16Z",
-   "story": "541e02b07f",
-   "what": "queued",
-   "why": "চীনে মৃত্যু | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2026-12-31T02:41:00Z",
    "story": "508ca38c47",
@@ -24927,67 +24915,79 @@
    "story": "2be9884f78",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T09:33:36Z",
+   "story": "6f7820a4f6",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-31T09:34:40Z",
+   "story": "2be9884f78",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T09:25:54Z",
+   "t": "2026-12-31T09:36:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:26:10Z",
+   "t": "2026-12-31T09:36:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:26:25Z",
+   "t": "2026-12-31T09:37:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:26:41Z",
+   "t": "2026-12-31T09:37:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:26:57Z",
+   "t": "2026-12-31T09:37:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:27:13Z",
+   "t": "2026-12-31T09:37:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:27:28Z",
+   "t": "2026-12-31T09:38:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:27:44Z",
+   "t": "2026-12-31T09:38:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:28:00Z",
+   "t": "2026-12-31T09:38:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:28:15Z",
+   "t": "2026-12-31T09:38:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:28:31Z",
+   "t": "2026-12-31T09:39:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:28:47Z",
+   "t": "2026-12-31T09:39:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:29:02Z",
+   "t": "2026-12-31T09:39:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:29:18Z",
+   "t": "2026-12-31T09:39:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T09:29:34Z",
+   "t": "2026-12-31T09:40:10Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25405,7 +25405,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T09:34:35Z",
+ "main_next_at": "2026-12-31T09:44:40Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
