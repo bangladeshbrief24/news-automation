@@ -22624,7 +22624,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/bangladesh/510779/",
      "title": "প্রতিশোধ নয়, ভালোবাসা দিয়ে দেশ গড়তে বলেছিলেন খালেদা জিয়া : রাষ্ট্রপতি",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/21.11.26-2026-12-31T051853.630.jpg",
      "kind": "news"
     },
     {
@@ -22632,7 +22632,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/national/509452",
      "title": "প্রতিশোধ নয়, ভালোবাসা দিয়ে দেশ গড়তে বলেছিলেন খালেদা জিয়া : রাষ্ট্রপতি বাংলাদেশ ও সাবেক প্রধানমন্ত্রী বেগম খালেদা জিয়া একে অপরের সমান্তরাল—একটিকে বাদ দিয়ে অন্যটিকে কল্পনা করা যায় না বলে মন্তব্য করেছেন...",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/fakhrul-20261231170534.JPG?cid=509452",
      "kind": "news"
     }
    ],
@@ -22642,7 +22642,13 @@
    "blog": null,
    "n_sources": 2,
    "event_ref": "9252386443",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-31T11:25:41Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "ff33e83acc": {
    "id": "ff33e83acc",
@@ -23107,12 +23113,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T03:05:49Z",
-   "story": "74da6da4ca",
-   "what": "queued",
-   "why": "কনসার্টে জনসমুদ্র, নাটকে শতকোটি ভিউ, সিনেমার কী হাল | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-31T03:05:49Z",
    "story": "44c628c6c3",
@@ -24606,67 +24606,73 @@
    "story": "38d65db349",
    "what": "বাদ",
    "why": "ধর্মীয় প্রচার"
+  },
+  {
+   "t": "2026-12-31T11:25:41Z",
+   "story": "9bed075f93",
+   "what": "মেইন পেজের পালা",
+   "why": "রাষ্ট্রপতির মন্তব্য: খালেদা জিয়ার ভালোবাসা দিয়ে দেশ গড়ার ডাক → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T11:18:16Z",
+   "t": "2026-12-31T11:29:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:18:31Z",
+   "t": "2026-12-31T11:29:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:18:47Z",
+   "t": "2026-12-31T11:29:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:19:03Z",
+   "t": "2026-12-31T11:29:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:19:19Z",
+   "t": "2026-12-31T11:30:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:19:34Z",
+   "t": "2026-12-31T11:30:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:19:50Z",
+   "t": "2026-12-31T11:30:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:20:06Z",
+   "t": "2026-12-31T11:30:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:20:56Z",
+   "t": "2026-12-31T11:31:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:21:12Z",
+   "t": "2026-12-31T11:31:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:21:27Z",
+   "t": "2026-12-31T11:31:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:21:43Z",
+   "t": "2026-12-31T11:32:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:21:59Z",
+   "t": "2026-12-31T11:32:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:22:15Z",
+   "t": "2026-12-31T11:32:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T11:22:30Z",
+   "t": "2026-12-31T11:32:47Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25084,7 +25090,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T11:25:38Z",
+ "main_next_at": "2026-12-31T11:35:43Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
