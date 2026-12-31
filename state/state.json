@@ -22427,7 +22427,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-31T10:25:08Z",
+   "wave_at": "2026-12-31T10:35:10Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23262,12 +23262,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T02:50:49Z",
-   "story": "541e02b07f",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: শিরোনামে সংখ্যা বা মূল ফলাফল অনুপস্থিত এবং ব্যাকরণগত গঠন অসম্পূর্ণ। খসড়ায় অপ্রয়োজনীয় ও কাল্পনিক বাক্য যুক্ত করা হয়েছে যা সূত্রে নেই।"
-  },
   {
    "t": "2026-12-31T02:51:51Z",
    "story": "1110cbfb0f",
@@ -24761,67 +24755,73 @@
    "story": "2be9884f78",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T10:35:10Z",
+   "story": "2be9884f78",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T10:28:18Z",
+   "t": "2026-12-31T10:38:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:28:34Z",
+   "t": "2026-12-31T10:38:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:28:49Z",
+   "t": "2026-12-31T10:38:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:29:05Z",
+   "t": "2026-12-31T10:39:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:29:21Z",
+   "t": "2026-12-31T10:39:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:29:37Z",
+   "t": "2026-12-31T10:39:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:29:52Z",
+   "t": "2026-12-31T10:39:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:30:08Z",
+   "t": "2026-12-31T10:40:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:30:24Z",
+   "t": "2026-12-31T10:40:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:30:40Z",
+   "t": "2026-12-31T10:40:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:30:56Z",
+   "t": "2026-12-31T10:40:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:31:11Z",
+   "t": "2026-12-31T10:41:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:31:27Z",
+   "t": "2026-12-31T10:41:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:31:43Z",
+   "t": "2026-12-31T10:41:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:31:59Z",
+   "t": "2026-12-31T10:42:03Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25239,7 +25239,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T10:35:08Z",
+ "main_next_at": "2026-12-31T10:45:10Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
