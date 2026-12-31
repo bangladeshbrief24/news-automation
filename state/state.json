@@ -18031,7 +18031,7 @@
     }
    ],
    "created": "2026-12-30T18:28:40Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18057,7 +18057,7 @@
     }
    ],
    "created": "2026-12-30T18:28:40Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18153,7 +18153,7 @@
     }
    ],
    "created": "2026-12-30T18:28:40Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18181,7 +18181,7 @@
     }
    ],
    "created": "2026-12-30T18:28:40Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22427,7 +22427,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2026-12-31T10:14:56Z",
+   "wave_at": "2026-12-31T10:25:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -23262,12 +23262,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T02:50:49Z",
-   "story": "541e02b07f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে সংখ্যা বা মূল ফলাফল অনুপস্থিত এবং ব্যাকরণগত গঠন অসম্পূর্ণ। খসড়ায় অপ্রয়োজনীয় ও কাল্পনিক বাক্য যুক্ত করা হয়েছে যা সূত্রে নেই।"
-  },
   {
    "t": "2026-12-31T02:50:49Z",
    "story": "541e02b07f",
@@ -24761,67 +24755,73 @@
    "story": "2be9884f78",
    "what": "মেইন পেজের পালা",
    "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T10:25:08Z",
+   "story": "2be9884f78",
+   "what": "মেইন পেজের পালা",
+   "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T10:16:14Z",
+   "t": "2026-12-31T10:28:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:16:30Z",
+   "t": "2026-12-31T10:28:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:16:46Z",
+   "t": "2026-12-31T10:28:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:17:02Z",
+   "t": "2026-12-31T10:29:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:17:17Z",
+   "t": "2026-12-31T10:29:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:17:33Z",
+   "t": "2026-12-31T10:29:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:17:49Z",
+   "t": "2026-12-31T10:29:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:18:05Z",
+   "t": "2026-12-31T10:30:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:18:20Z",
+   "t": "2026-12-31T10:30:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:18:36Z",
+   "t": "2026-12-31T10:30:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:18:52Z",
+   "t": "2026-12-31T10:30:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:19:07Z",
+   "t": "2026-12-31T10:31:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:19:23Z",
+   "t": "2026-12-31T10:31:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:19:39Z",
+   "t": "2026-12-31T10:31:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T10:19:55Z",
+   "t": "2026-12-31T10:31:59Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25239,7 +25239,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T10:24:56Z",
+ "main_next_at": "2026-12-31T10:35:08Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
