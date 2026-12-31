@@ -6490,42 +6490,6 @@
   }
  },
  "stories": {
-  "bae854f640": {
-   "id": "bae854f640",
-   "event": "ভিটামিন ‘এ’ প্লাস ক্যাম্পেইনের উদ্বোধন",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/satkhira/510508/",
-     "title": "সাতক্ষীরায় জাতীয় ভিটামিন ‘এ’ প্লাস ক্যাম্পেইনের উদ্বোধন",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/গাজীপুরে-ট্রাকের-ধাক্কায়-২-মোটরসাইকেল-আরোহী-নিহত",
-     "title": "গাজীপুরে ট্রাকের ধাক্কায় ২ মোটরসাইকেল আরোহী নিহত",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/b973403d-d41f-455c-b375-71a80945cb5e-Oz52NL.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-29T06:47:07Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "d1a566aaf6",
-   "event_link": "related"
-  },
   "4757e929f5": {
    "id": "4757e929f5",
    "event": "আ. লীগের সন্ত্রাসী কার্যক্রম প্রচার করলে ব্যবস্থা নেবে সরকার",
@@ -21060,7 +21024,7 @@
     }
    ],
    "created": "2026-12-31T03:05:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21215,7 +21179,7 @@
     }
    ],
    "created": "2026-12-31T03:05:49Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21331,7 +21295,7 @@
     }
    ],
    "created": "2026-12-31T03:36:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21392,7 +21356,7 @@
     }
    ],
    "created": "2026-12-31T03:36:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21875,7 +21839,7 @@
     }
    ],
    "created": "2026-12-31T03:36:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23044,7 +23008,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-31T06:44:30Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "2c72d8eb41": {
    "id": "2c72d8eb41",
@@ -23400,42 +23370,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T01:42:55Z",
-   "story": "8034a4a2a3",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শেষ অনুচ্ছেদে এমন পটভূমির কথা বলা হয়েছে যা মূল সূত্রে নেই।"
-  },
-  {
-   "t": "2026-12-31T01:43:03Z",
-   "story": "8034a4a2a3",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শেষ অনুচ্ছেদে বলা হয়েছে জয়দেব আদালতে ১৬৪ ধারায় জবানবন্দি দিয়েছেন, কিন্তু মূল সূত্রে বলা হয়েছে তাকে আদালতে হাজির করা হয় এবং ১৬৪ ধারায় জবানবন্দি দেওয়ার কথা বলা হয়েছে অসম্পূর্ণভাবে।"
-  },
-  {
-   "t": "2026-12-31T01:43:04Z",
-   "story": "8034a4a2a3",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শেষ অনুচ্ছেদে বলা হয়েছে জয়দেব আদালতে ১৬৪ ধারায় জবানবন্দি দিয়েছেন, কিন্তু মূল সূত্রে বলা হয়েছে তাকে আদালতে হাজির করা হয় এবং ১৬৪ ধারায় জবানবন্দি দেওয়ার কথা বলা হয়েছে অসম্পূর্ণভাবে।"
-  },
-  {
-   "t": "2026-12-31T01:44:07Z",
-   "story": "80482281d6",
-   "what": "মেইন পেজের পালা",
-   "why": "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-31T01:44:20Z",
-   "story": "80482281d6",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শিরোনামটি ৭-১১ শব্দের নিয়ম ও সাংবাদিকতার মানদণ্ড মেনে লেখা হয়নি (তৌহিদুজ্জামান রিমান্ডে) এবং সূত্রে রিমান্ডের কোনো তথ্য নেই।"
-  },
-  {
-   "t": "2026-12-31T01:44:26Z",
-   "story": "80482281d6",
-   "what": "সম্পাদক আপত্তি",
-   "why": "সংবাদটি রাজনৈতিক সংঘর্ষ বা রাজনৈতিক বিতর্ক সংক্রান্ত, যা নির্দেশিকা অনুযায়ী সংবেদনশীল (sensitive=true) হওয়ায় স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয়। এছাড়া খসড়ার শিরোনামে 'কারাগারে প্রেরণ' ব্যবহার করা হয়েছে, যা নির্ধারিত ব্যাকরণসম্মত শেষ-পদ ('কারাগারে পাঠানো' বা অনুরূপ) নয়।"
-  },
   {
    "t": "2026-12-31T01:44:27Z",
    "story": "80482281d6",
@@ -24899,68 +24833,104 @@
    "story": "a7d8cfb87b",
    "what": "queued",
    "why": "মা হয়েছেন বুদ্ধিপ্রতিবন্ধী কিশোরী, ডিএনএ পরীক্ষায় খোঁজা হবে সন্তানের বাবা | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2026-12-31T06:41:50Z",
+   "story": "c73081359e",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-31T06:42:54Z",
+   "story": "aae0eff959",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-31T06:44:13Z",
+   "story": "229be507c1",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-31T06:44:30Z",
+   "story": "069c1255c1",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনা এখন কোথায় আছেন? জানা গেল সর্বশেষ অবস্থান → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T06:45:34Z",
+   "story": "e50e0f4228",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2026-12-31T06:47:09Z",
+   "story": "c05ebacddc",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T06:29:48Z",
+   "t": "2026-12-31T06:44:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T06:30:03Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:30:19Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:30:35Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:30:51Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:31:06Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:31:22Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:31:38Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:31:54Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:32:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:32:25Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:32:41Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:32:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:33:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2026-12-31T06:34:26Z",
+   "t": "2026-12-31T06:44:30Z",
    "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:44:46Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:45:02Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:45:17Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:45:35Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:45:50Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:46:06Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:46:22Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:46:37Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:46:53Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:47:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:47:25Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:47:41Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T06:47:57Z",
+   "m": "review-draft: no provider with a key is configured"
   }
  ],
  "source_feeds": {
@@ -25377,7 +25347,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T06:44:26Z",
+ "main_next_at": "2026-12-31T06:54:30Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
