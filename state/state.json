@@ -16580,7 +16580,7 @@
     }
    ],
    "created": "2026-12-31T02:08:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16634,7 +16634,7 @@
     }
    ],
    "created": "2026-12-31T02:08:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20255,7 +20255,7 @@
    "event_ref": "b867159f8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-31T18:00:53Z",
+   "wave_at": "2026-12-31T18:11:03Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22690,12 +22690,6 @@
  "decisions": [
   {
    "t": "2026-12-31T06:36:52Z",
-   "story": "297fccc74a",
-   "what": "queued",
-   "why": "শরীয়তপুরে বিএনপির অনুষ্ঠানে হট্টগোল, কিছু সময়ের জন্য দুই এমপি অবরুদ্ধ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2026-12-31T06:36:52Z",
    "story": "90350dc373",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 167c15c87d, মিল 0.59): বয়স্ক ১০ জনের ৮ জন অন্তত একটি রোগে ভুগছেন, অর্ধেকের বেশি আক্রান্ত বিষণ্নতায়"
@@ -24187,67 +24181,73 @@
    "story": "a2a8119868",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T18:11:03Z",
+   "story": "a2a8119868",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T18:01:58Z",
+   "t": "2026-12-31T18:12:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:02:14Z",
+   "t": "2026-12-31T18:12:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:02:31Z",
+   "t": "2026-12-31T18:12:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:02:47Z",
+   "t": "2026-12-31T18:12:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:03:03Z",
+   "t": "2026-12-31T18:13:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:03:19Z",
+   "t": "2026-12-31T18:13:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:03:35Z",
+   "t": "2026-12-31T18:13:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:03:51Z",
+   "t": "2026-12-31T18:13:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:04:07Z",
+   "t": "2026-12-31T18:14:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:04:23Z",
+   "t": "2026-12-31T18:14:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:04:39Z",
+   "t": "2026-12-31T18:14:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:04:55Z",
+   "t": "2026-12-31T18:15:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:05:11Z",
+   "t": "2026-12-31T18:15:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:05:26Z",
+   "t": "2026-12-31T18:15:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:05:43Z",
+   "t": "2026-12-31T18:15:50Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24665,7 +24665,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T18:10:54Z",
+ "main_next_at": "2026-12-31T18:21:03Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
