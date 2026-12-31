@@ -16367,7 +16367,7 @@
     }
    ],
    "created": "2026-12-31T02:36:16Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19884,7 +19884,7 @@
    "event_ref": "b867159f8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-31T18:31:16Z",
+   "wave_at": "2026-12-31T18:41:27Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21209,7 +21209,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/politics/n9wz1x90ik",
      "title": "সার্বভৌমত্বের প্রশ্নে আপস করতে শেখাননি খালেদা জিয়া: রাষ্ট্রপতি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/lrig5oqp/mirja-fokrul.jpg",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Flrig5oqp%2Fmirja-fokrul.jpg?rect=0%2C0%2C1284%2C674&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     },
     {
@@ -21217,7 +21217,7 @@
      "name": "দ্য ডেইলি স্টার বাংলা",
      "url": "https://bangla.thedailystar.net/news/bangladesh/news-3995111",
      "title": "দ্য ডেইলি স্টারের ভারপ্রাপ্ত সম্পাদক হলেন কামাল আহমেদ",
-     "image": null,
+     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2.jpeg",
      "kind": "news"
     },
     {
@@ -22477,12 +22477,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T06:42:54Z",
-   "story": "aae0eff959",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2026-12-31T06:44:13Z",
    "story": "229be507c1",
@@ -23976,67 +23970,73 @@
    "story": "a2a8119868",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T18:41:27Z",
+   "story": "a2a8119868",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T18:32:20Z",
+   "t": "2026-12-31T18:41:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:32:36Z",
+   "t": "2026-12-31T18:42:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:32:52Z",
+   "t": "2026-12-31T18:42:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:33:08Z",
+   "t": "2026-12-31T18:42:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:33:24Z",
+   "t": "2026-12-31T18:42:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:33:40Z",
+   "t": "2026-12-31T18:43:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:33:56Z",
+   "t": "2026-12-31T18:43:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:34:12Z",
+   "t": "2026-12-31T18:43:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:34:28Z",
+   "t": "2026-12-31T18:43:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:34:44Z",
+   "t": "2026-12-31T18:44:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:35:00Z",
+   "t": "2026-12-31T18:44:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:35:16Z",
+   "t": "2026-12-31T18:44:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:35:32Z",
+   "t": "2026-12-31T18:44:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:35:48Z",
+   "t": "2026-12-31T18:45:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:36:04Z",
+   "t": "2026-12-31T18:45:29Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24454,7 +24454,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T18:41:16Z",
+ "main_next_at": "2026-12-31T18:51:28Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
