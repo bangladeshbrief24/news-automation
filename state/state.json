@@ -16342,7 +16342,7 @@
     }
    ],
    "created": "2026-12-30T10:26:47Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22860,7 +22860,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2026-12-31T05:12:21Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "2ecc1914e6": {
    "id": "2ecc1914e6",
@@ -23164,18 +23170,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T01:06:41Z",
-   "story": "b27b3bd7f9",
-   "what": "queued",
-   "why": "রাজধানীর কিছু এলাকার মার্কেট বন্ধ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-31T01:06:41Z",
-   "story": "c32926db15",
-   "what": "মেইন পেজের পালা",
-   "why": "সন্ত্রাস ও বিশৃঙ্খলার বিরুদ্ধে ঐক্যবদ্ধ হওয়ার আহ্বান → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-31T01:07:07Z",
    "story": "c32926db15",
@@ -24663,13 +24657,21 @@
    "story": "2ecc1914e6",
    "what": "বাদ",
    "why": "স্কোর কম (2): নতুন বছরে সৌভাগ্য বয়ে আনতে বিশ্বজুড়ে যা যা করে মানুষ"
+  },
+  {
+   "t": "2026-12-31T05:12:21Z",
+   "story": "2f81229ca8",
+   "what": "মেইন পেজের পালা",
+   "why": "মহিউদ্দিন রনির গ্রামের বাড়িতে হামলা → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T05:15:29Z",
+   "story": "93c39f5825",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-31T01:52:51Z",
-   "m": "AI: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
-  },
   {
    "t": "2026-12-31T02:04:54Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
@@ -24724,6 +24726,10 @@
   },
   {
    "t": "2026-12-31T05:02:12Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2026-12-31T05:12:22Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -25141,7 +25147,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T05:12:12Z",
+ "main_next_at": "2026-12-31T05:22:22Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
