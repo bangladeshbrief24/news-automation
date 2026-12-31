@@ -17012,7 +17012,7 @@
     }
    ],
    "created": "2026-12-31T05:06:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17066,7 +17066,7 @@
     }
    ],
    "created": "2026-12-31T05:06:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17092,7 +17092,7 @@
     }
    ],
    "created": "2026-12-31T05:06:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17120,7 +17120,7 @@
     }
    ],
    "created": "2026-12-31T05:06:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17198,7 +17198,7 @@
     }
    ],
    "created": "2026-12-31T05:06:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19151,7 +19151,7 @@
    "event_ref": "b867159f8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-31T20:58:56Z",
+   "wave_at": "2026-12-31T21:09:04Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22278,12 +22278,6 @@
   {
    "t": "2026-12-31T09:20:22Z",
    "story": "b0a9c76c78",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 187a7331e6, মিল 0.60): বড় সাজ্জাদ বাহিনী"
-  },
-  {
-   "t": "2026-12-31T09:20:22Z",
-   "story": "b0a9c76c78",
    "what": "queued",
    "why": "বড় সাজ্জাদ বাহিনী | সূত্র 1 | স্কোর 6"
   },
@@ -23774,67 +23768,73 @@
    "story": "a2a8119868",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T21:09:04Z",
+   "story": "a2a8119868",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T20:56:01Z",
+   "t": "2026-12-31T21:06:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:56:17Z",
+   "t": "2026-12-31T21:06:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:56:33Z",
+   "t": "2026-12-31T21:06:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:56:49Z",
+   "t": "2026-12-31T21:06:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:57:05Z",
+   "t": "2026-12-31T21:07:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:57:21Z",
+   "t": "2026-12-31T21:07:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:57:37Z",
+   "t": "2026-12-31T21:07:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:57:52Z",
+   "t": "2026-12-31T21:08:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:58:08Z",
+   "t": "2026-12-31T21:08:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:58:24Z",
+   "t": "2026-12-31T21:08:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:58:40Z",
+   "t": "2026-12-31T21:08:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:58:56Z",
+   "t": "2026-12-31T21:09:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:58:57Z",
+   "t": "2026-12-31T21:09:05Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:59:12Z",
+   "t": "2026-12-31T21:09:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T20:59:30Z",
+   "t": "2026-12-31T21:09:38Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24252,7 +24252,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T21:08:57Z",
+ "main_next_at": "2026-12-31T21:19:05Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
