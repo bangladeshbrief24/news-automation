@@ -22989,7 +22989,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "b867159f8c",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2026-12-31T12:26:54Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "603affa65a": {
    "id": "603affa65a",
@@ -23321,12 +23327,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T03:36:48Z",
-   "story": "4d032fb974",
-   "what": "বাদ",
-   "why": "ফিচার"
-  },
   {
    "t": "2026-12-31T03:36:48Z",
    "story": "401c2f1e7a",
@@ -24820,67 +24820,73 @@
    "story": "b5543d497a",
    "what": "queued",
    "why": "ওয়াশিং মেশিন বিক্রিতে ওয়ালটনের ৪৬ শতাংশ প্রবৃদ্ধি | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2026-12-31T12:26:54Z",
+   "story": "a2a8119868",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T12:19:17Z",
+   "t": "2026-12-31T12:29:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:19:33Z",
+   "t": "2026-12-31T12:30:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:19:49Z",
+   "t": "2026-12-31T12:30:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:20:06Z",
+   "t": "2026-12-31T12:30:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:20:21Z",
+   "t": "2026-12-31T12:30:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:20:53Z",
+   "t": "2026-12-31T12:31:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:21:08Z",
+   "t": "2026-12-31T12:31:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:21:24Z",
+   "t": "2026-12-31T12:31:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:21:40Z",
+   "t": "2026-12-31T12:31:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:21:55Z",
+   "t": "2026-12-31T12:32:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:22:11Z",
+   "t": "2026-12-31T12:32:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:22:26Z",
+   "t": "2026-12-31T12:32:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:22:42Z",
+   "t": "2026-12-31T12:32:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:22:58Z",
+   "t": "2026-12-31T12:33:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T12:23:13Z",
+   "t": "2026-12-31T12:33:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -25298,7 +25304,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T12:26:41Z",
+ "main_next_at": "2026-12-31T12:36:55Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
