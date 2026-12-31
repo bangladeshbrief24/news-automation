@@ -20661,7 +20661,7 @@
     }
    ],
    "created": "2026-12-30T19:29:48Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main"
    ],
@@ -20836,7 +20836,8 @@
    "created": "2026-12-30T19:29:48Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_834.html",
    "n_sources": 1,
@@ -20895,7 +20896,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798677287/bb24/card-1798677286.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154614901085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154614901085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122134174442692424"
    },
    "ig": {
     "main": "ok"
@@ -21322,8 +21324,8 @@
   "dhaka": {
    "day": "2026-12-31",
    "posted": {
-    "total": 2,
-    "regional": 1,
+    "total": 1,
+    "regional": 0,
     "national": 1,
     "business": 0,
     "any": 0
@@ -21377,11 +21379,11 @@
   "bangladeshbrief": {
    "day": "2026-12-31",
    "posted": {
-    "total": 2,
+    "total": 1,
     "regional": 0,
     "national": 0,
     "business": 0,
-    "any": 2
+    "any": 1
    },
    "next_at": "2026-12-02T23:11:03Z"
   },
@@ -21460,8 +21462,8 @@
   },
   "gemini-vision": {
    "day": "2026-12-31",
-   "req": 1,
-   "tok": 1358,
+   "req": 3,
+   "tok": 4085,
    "cool_until": "2026-12-31T00:30:08Z"
   },
   "cohere-command": {
@@ -21472,7 +21474,7 @@
   }
  },
  "last_scan": "2026-12-31T00:29:44Z",
- "last_global_post": "2026-12-31T00:35:13Z",
+ "last_global_post": "2026-12-31T00:36:04Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -21569,24 +21571,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-30T11:57:33Z",
-   "story": "692471aa95",
-   "what": "queued",
-   "why": "খুলনা বিভাগে বিভিন্ন ঘটনা | সূত্র 1 | স্কোর 8"
-  },
-  {
-   "t": "2026-12-30T11:57:33Z",
-   "story": "9d046ab9a6",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা a3f4c96673, মিল 0.56): বিভিন্ন বিষয়ে খবর"
-  },
-  {
-   "t": "2026-12-30T11:57:33Z",
-   "story": "9d046ab9a6",
-   "what": "queued",
-   "why": "বিভিন্ন বিষয়ে খবর | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-30T11:57:33Z",
    "story": "bd7b4d865e",
@@ -23068,6 +23052,24 @@
    "story": "f4b8ed372e",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_834.html"
+  },
+  {
+   "t": "2026-12-31T00:35:32Z",
+   "story": "054b78fbc9",
+   "what": "ছবি-যাচাই",
+   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
+  },
+  {
+   "t": "2026-12-31T00:35:51Z",
+   "story": "f4b8ed372e",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2026-12-31T00:36:03Z",
+   "story": "f4b8ed372e",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2026/12/blog-post_834.html"
   }
  ],
  "errors": [
@@ -23169,7 +23171,8 @@
   "llm": "2026-12-30T23:54:19Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z",
-  "job:j94": "2026-12-28T01:28:01Z"
+  "job:j94": "2026-12-28T01:28:01Z",
+  "job:j99": "2026-12-31T00:35:32Z"
  },
  "waves": [],
  "next_wave_at": "2026-12-05T17:00:00Z",
@@ -23237,7 +23240,6 @@
    "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর"
   ],
   "khulna": [
-   "নেতানিয়াহুর প্রস্তাব প্রত্যাখ্যান করে আগামী সপ্তাহে সরকার গঠনের ঘোষণা আইজেনকট",
    "খুলনা বিভাগে ১০ জেলায় মোট ১৩১ প্লাটুন বিজিবি মোতায়েন",
    "খুলনা শিক্ষক বাড়িতে ডাকাতি ও প্রাণনাশের হুমকি",
    "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই",
@@ -23296,7 +23298,8 @@
    "ঢাকায় আ.লীগের ছদ্মবেশে পরিকল্পনা ফাঁস করে ২০০ চেকপোস্ট স্থাপন করেছে",
    "নির্বাচন কমিশনের সার্ভার রক্ষণাবেক্ষণে এনআইডি সেবা বন্ধ",
    "কিউবায় যুক্তরাষ্ট্রের হামলা রাশিয়া-চীন নিরাপত্তা পরিষদের জরুরি বৈঠক আহ্বান",
-   "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক"
+   "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক",
+   "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -23542,38 +23545,11 @@
  "main_last_at": "2026-12-31T00:35:13Z",
  "regional": [
   {
-   "id": "j99",
-   "sid": "054b78fbc9",
-   "headline": "ঢাকায় দুদক গঠন করবে পাচার অর্থ ফেরাতে টাস্কফোর্স",
-   "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_31.html",
-   "pending": [
-    {
-     "page": "dhaka",
-     "kind": "regional"
-    },
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
-   "done": [],
-   "failed": [],
-   "tries": {},
-   "created": "2026-12-31T00:25:46Z",
-   "last_at": null,
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j100",
    "sid": "f4b8ed372e",
    "headline": "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর",
    "blog": "https://bangladeshbrief24.blogspot.com/2026/12/blog-post_834.html",
    "pending": [
-    {
-     "page": "khulna",
-     "kind": "national"
-    },
     {
      "page": "dhaka",
      "kind": "national"
@@ -23599,19 +23575,21 @@
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2026-12-31T00:35:13Z",
-   "last_at": null,
+   "last_at": "2026-12-31T00:36:04Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2026-12-31T00:35:17Z",
+ "regional_next_at": "2026-12-31T00:45:11Z",
  "regional_stats": {
   "done": 95,
-  "failed": 2,
+  "failed": 3,
   "expired": 1
  },
  "events": {
@@ -33637,16 +33615,6 @@
  "seq_job": 100,
  "regional_recent": [
   {
-   "id": "j84",
-   "sid": "8fba0f7c95",
-   "status": "complete",
-   "done": [
-    "business"
-   ],
-   "failed": [],
-   "t": "2026-12-23T01:14:23Z"
-  },
-  {
    "id": "j85",
    "sid": "83c720d2f5",
    "status": "complete",
@@ -33834,6 +33802,14 @@
    ],
    "failed": [],
    "t": "2026-12-30T02:06:38Z"
+  },
+  {
+   "id": "j99",
+   "sid": "054b78fbc9",
+   "status": "failed",
+   "done": [],
+   "failed": [],
+   "t": "2026-12-31T00:35:32Z"
   }
  ]
 }
