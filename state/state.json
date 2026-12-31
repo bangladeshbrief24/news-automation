@@ -16463,7 +16463,7 @@
     }
    ],
    "created": "2026-12-31T03:05:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16491,7 +16491,7 @@
     }
    ],
    "created": "2026-12-31T03:05:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16517,7 +16517,7 @@
     }
    ],
    "created": "2026-12-31T03:05:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16543,7 +16543,7 @@
     }
    ],
    "created": "2026-12-31T03:05:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16722,7 +16722,7 @@
     }
    ],
    "created": "2026-12-31T03:05:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16814,7 +16814,7 @@
     }
    ],
    "created": "2026-12-31T03:05:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16840,7 +16840,7 @@
     }
    ],
    "created": "2026-12-31T03:05:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19838,7 +19838,7 @@
    "event_ref": "b867159f8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-31T18:51:33Z",
+   "wave_at": "2026-12-31T19:01:36Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -22575,12 +22575,6 @@
  },
  "decisions": [
   {
-   "t": "2026-12-31T08:25:39Z",
-   "story": "069c1255c1",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনা এখন কোথায় আছেন? জানা গেল সর্বশেষ অবস্থান → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
    "t": "2026-12-31T08:35:52Z",
    "story": "069c1255c1",
    "what": "মেইন পেজের পালা",
@@ -24073,67 +24067,73 @@
    "story": "a47f3ec5b7",
    "what": "needs_review",
    "why": "তামাবিল সীমান্তে অস্ত্রসহ বিএসএফ সদস্য আটক | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2026-12-31T19:01:36Z",
+   "story": "a2a8119868",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T18:51:49Z",
+   "t": "2026-12-31T19:02:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:52:05Z",
+   "t": "2026-12-31T19:02:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:52:21Z",
+   "t": "2026-12-31T19:02:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:53:05Z",
+   "t": "2026-12-31T19:03:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:53:20Z",
+   "t": "2026-12-31T19:03:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:53:36Z",
+   "t": "2026-12-31T19:03:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:53:52Z",
+   "t": "2026-12-31T19:04:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:54:08Z",
+   "t": "2026-12-31T19:04:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:54:24Z",
+   "t": "2026-12-31T19:04:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:54:40Z",
+   "t": "2026-12-31T19:04:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:54:56Z",
+   "t": "2026-12-31T19:05:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:55:11Z",
+   "t": "2026-12-31T19:05:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:55:27Z",
+   "t": "2026-12-31T19:05:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:55:43Z",
+   "t": "2026-12-31T19:05:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T18:55:59Z",
+   "t": "2026-12-31T19:06:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -24551,7 +24551,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T19:01:33Z",
+ "main_next_at": "2026-12-31T19:11:36Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
