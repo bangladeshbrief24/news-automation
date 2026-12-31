@@ -3754,7 +3754,8 @@
   "https://www.prothomalo.com/bangladesh/capital/88310quw9k": "2026-12-31T21:22:58Z",
   "https://www.prothomalo.com/bangladesh/m5zs22efci": "2026-12-31T21:22:58Z",
   "https://timestodaybd.com/details/মিশরে-এক-সপ্তাহে-তিন-ভবন-ধস-নবদম্পতিসহ-নিহত-১০": "2026-12-31T21:23:06Z",
-  "https://www.dhakapost.com/campus/509563": "2026-12-31T21:53:19Z"
+  "https://www.dhakapost.com/campus/509563": "2026-12-31T21:53:19Z",
+  "https://www.dhakapost.com/national/509564": "2026-12-31T22:24:14Z"
  },
  "candidates": {
   "6ebc946d32": {
@@ -7059,32 +7060,6 @@
   }
  },
  "stories": {
-  "a298a2e722": {
-   "id": "a298a2e722",
-   "event": "কিউবার প্রেসিডেন্ট বললেন, যুক্তরাষ্ট্র তাঁর দেশকে 'নিশ্চিহ্ন' করতে চায়",
-   "region": "আন্তর্জাতিক",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/world/azwwsu528m",
-     "title": "সম্পর্ক ছিন্নের পর কিউবার প্রেসিডেন্ট বললেন, যুক্তরাষ্ট্র তাঁর দেশকে ‘নিশ্চিহ্ন’ করতে চায়",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/e9txxxck/DIAZ.avif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-29T22:23:23Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "dfabaf0846": {
    "id": "dfabaf0846",
    "event": "ঠাকুরগাঁওয়ে জাপা কার্যালয়ে ভাঙচুর",
@@ -18988,7 +18963,7 @@
    "event_ref": "b867159f8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2026-12-31T22:10:09Z",
+   "wave_at": "2026-12-31T22:20:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -21917,6 +21892,32 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "338751bfcf": {
+   "id": "338751bfcf",
+   "event": "শিক্ষার্থীদের জন্য সুখবর, আবারও শুরু হচ্ছে উপবৃত্তির আবেদন",
+   "region": "জাতীয়",
+   "category": "শিক্ষা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/national/509564",
+     "title": "শিক্ষার্থীদের জন্য সুখবর, আবারও শুরু হচ্ছে উপবৃত্তির আবেদন উপবৃত্তির আওতার বাইরে থাকা যোগ্য শিক্ষার্থীদের জন্য আবারও তথ্য জমা দেওয়ার সুযোগ দিয়েছে প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্ট। ১ জানুয়ারি...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2026-12-31T22:24:20Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22035,8 +22036,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2026-12-31",
-   "req": 28,
-   "tok": 129928,
+   "req": 29,
+   "tok": 133292,
    "cool_until": null
   },
   "groq-qwen": {
@@ -22094,7 +22095,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2026-12-31T21:53:09Z",
+ "last_scan": "2026-12-31T22:23:19Z",
  "last_global_post": "2026-12-31T02:41:14Z",
  "pending_msgs": {
   "151": {
@@ -22192,18 +22193,6 @@
   "n": 3
  },
  "decisions": [
-  {
-   "t": "2026-12-31T10:04:54Z",
-   "story": "2be9884f78",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-31T10:14:56Z",
-   "story": "2be9884f78",
-   "what": "মেইন পেজের পালা",
-   "why": "গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু → মেইন: any | আঞ্চলিক সারি: dhaka, bangladeshbrief"
-  },
   {
    "t": "2026-12-31T10:25:08Z",
    "story": "2be9884f78",
@@ -23691,67 +23680,79 @@
    "story": "a2a8119868",
    "what": "মেইন পেজের পালা",
    "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T22:20:24Z",
+   "story": "a2a8119868",
+   "what": "মেইন পেজের পালা",
+   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2026-12-31T22:24:20Z",
+   "story": "338751bfcf",
+   "what": "queued",
+   "why": "শিক্ষার্থীদের জন্য সুখবর, আবারও শুরু হচ্ছে উপবৃত্তির আবেদন | সূত্র 1 | স্কোর 6"
   }
  ],
  "errors": [
   {
-   "t": "2026-12-31T22:16:27Z",
+   "t": "2026-12-31T22:26:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:16:43Z",
+   "t": "2026-12-31T22:26:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:16:59Z",
+   "t": "2026-12-31T22:27:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:17:14Z",
+   "t": "2026-12-31T22:27:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:17:30Z",
+   "t": "2026-12-31T22:27:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:17:46Z",
+   "t": "2026-12-31T22:28:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:18:01Z",
+   "t": "2026-12-31T22:28:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:18:17Z",
+   "t": "2026-12-31T22:28:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:18:33Z",
+   "t": "2026-12-31T22:28:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:18:48Z",
+   "t": "2026-12-31T22:29:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:19:04Z",
+   "t": "2026-12-31T22:29:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:19:20Z",
+   "t": "2026-12-31T22:29:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:19:35Z",
+   "t": "2026-12-31T22:29:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:19:51Z",
+   "t": "2026-12-31T22:30:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2026-12-31T22:20:07Z",
+   "t": "2026-12-31T22:30:22Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -23784,8 +23785,7 @@
    "retry_at": "2027-01-01T00:31:53Z"
   },
   "prothomalo": "https://www.prothomalo.com/feed/",
-  "khulnagazette": "https://khulnagazette.com/feed/",
-  "purbanchal": "https://purbanchal.com/feed/"
+  "khulnagazette": "https://khulnagazette.com/feed/"
  },
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
@@ -24169,7 +24169,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2026-12-31T22:20:10Z",
+ "main_next_at": "2026-12-31T22:30:25Z",
  "main_last_at": "2026-12-31T02:32:07Z",
  "regional": [],
  "regional_next_at": "2026-12-31T02:49:32Z",
@@ -24179,24 +24179,6 @@
   "expired": 1
  },
  "events": {
-  "5e0c9561ca": {
-   "tokens": [
-    "ঙচ",
-    "টওয়",
-    "লয়",
-    "ষণ",
-    "সপ"
-   ],
-   "headline": "হাসপাতাল থেকে ফিরেই জাপা কার্যালয়ে পাটওয়ারী, ফের ভাঙচুরের ঘোষণা",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-28T22:10:56Z",
-   "urls": [
-    "https://timestodaybd.com/details/হাসপাতাল-থেকে-ফিরেই-জাপা-কার্যালয়ে-পাটওয়ারী-ফের-ভাঙচুরের-ঘোষণা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "f28ec9159a": {
    "tokens": [
     "উব",
@@ -34054,6 +34036,25 @@
    "created": "2026-12-31T21:23:12Z",
    "urls": [
     "https://timestodaybd.com/details/মিশরে-এক-সপ্তাহে-তিন-ভবন-ধস-নবদম্পতিসহ-নিহত-১০"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "338751bfcf": {
+   "tokens": [
+    "আব",
+    "উপব",
+    "জন",
+    "দন",
+    "রও",
+    "হচ"
+   ],
+   "headline": "শিক্ষার্থীদের জন্য সুখবর, আবারও শুরু হচ্ছে উপবৃত্তির আবেদন",
+   "region": "জাতীয়",
+   "category": "শিক্ষা",
+   "created": "2026-12-31T22:24:20Z",
+   "urls": [
+    "https://www.dhakapost.com/national/509564"
    ],
    "updates": [],
    "status": "seen"
