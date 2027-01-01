@@ -3313,7 +3313,9 @@
   "https://timestodaybd.com/details/এরদোগানকে-নতুন-বছরের-শুভেচ্ছা-জানিয়ে-সম্পর্ক-জোরদারের-প্রত্যাশা-তারেক-রহমানের": "2027-01-01T21:04:02Z",
   "https://timestodaybd.com/details/ঝালকাঠিতে-স্কুলছাত্র-মুসা-হত্যা-মামলায়-স্বেচ্ছাসেবক-দল-নেতাসহ-গ্রেফতার-২": "2027-01-01T21:04:02Z",
   "https://www.dhakapost.com/international/509745": "2027-01-01T22:34:33Z",
-  "https://www.dhakapost.com/international/509747": "2027-01-01T23:04:31Z"
+  "https://www.dhakapost.com/international/509747": "2027-01-01T23:04:31Z",
+  "https://timestodaybd.com/details/মোজতবা-খামেনিকে-লক্ষ্য-করে-হামলা-শারীরিক-অবস্থা-নিয়ে-অনিশ্চয়তা": "2027-01-01T23:34:28Z",
+  "https://timestodaybd.com/details/ক্যারিয়ারে-সফল-হতে-যে-দুই-গুণের-কথা-বলেছে-পবিত্র": "2027-01-01T23:34:28Z"
  },
  "candidates": {
   "586edaf4bd": {
@@ -22200,7 +22202,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T23:33:08Z",
+   "wave_at": "2027-01-01T23:43:13Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24144,6 +24146,60 @@
    "n_sources": 1,
    "event_ref": "9fe6232afe",
    "event_link": "related"
+  },
+  "c1ca7fc7b0": {
+   "id": "c1ca7fc7b0",
+   "event": "মোজতবা খামেনিকে লক্ষ্য করে হামলা, শারীরিক অবস্থা অনিশ্চিত",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/মোজতবা-খামেনিকে-লক্ষ্য-করে-হামলা-শারীরিক-অবস্থা-নিয়ে-অনিশ্চয়তা",
+     "title": "মোজতবা খামেনিকে লক্ষ্য করে হামলা, শারীরিক অবস্থা নিয়ে অনিশ্চয়তা",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2027/01/d10bbd8d-a5c9-4d8d-94dd-d3c30e35b0d6-SLeHBB.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T23:34:34Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "4d0089e33a",
+   "event_link": "related"
+  },
+  "014ddda7a4": {
+   "id": "014ddda7a4",
+   "event": "পবিত্র কোরআন সফল ক্যারিয়ারের দুই গুণের কথা বলেছে",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ক্যারিয়ারে-সফল-হতে-যে-দুই-গুণের-কথা-বলেছে-পবিত্র",
+     "title": "ক্যারিয়ারে সফল হতে যে দুই গুণের কথা বলেছে পবিত্র কোরআন",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2027/01/454ecd73-a7f4-4426-b0a0-f68ea29ff690-UarwBO.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T23:34:34Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -24262,8 +24318,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2027-01-01",
-   "req": 33,
-   "tok": 145934,
+   "req": 34,
+   "tok": 149428,
    "cool_until": null
   },
   "groq-qwen": {
@@ -24321,7 +24377,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2027-01-01T23:04:17Z",
+ "last_scan": "2027-01-01T23:34:17Z",
  "last_global_post": "2027-01-01T04:23:57Z",
  "pending_msgs": {
   "151": {
@@ -24435,30 +24491,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T11:31:42Z",
-   "story": "1a0d3e4707",
-   "what": "queued",
-   "why": "খুলনা বিভাগে যোগ্যতায় টিকতে হবে বলে তারেক রহমানের বক্তব্য | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T11:31:42Z",
-   "story": "1c1644995d",
-   "what": "queued",
-   "why": "সমুদ্রসৈকতে অন্য রকম অপু, রইল নতুন ছবি | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2027-01-01T11:31:42Z",
-   "story": "836136f0b2",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 8415156ca7, মিল 0.53): নিশ্চিত হতে চাই, সরকার আন্তরিক"
-  },
-  {
-   "t": "2027-01-01T11:31:42Z",
-   "story": "836136f0b2",
-   "what": "queued",
-   "why": "নিশ্চিত হতে চাই, সরকার আন্তরিক | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2027-01-01T11:31:42Z",
    "story": "09c11b4580",
@@ -25934,67 +25966,91 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T23:34:34Z",
+   "story": "c1ca7fc7b0",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 4d0089e33a, মিল 0.48): মোজতবা খামেনিকে লক্ষ্য করে হামলা, শারীরিক অবস্থা অনিশ্চিত"
+  },
+  {
+   "t": "2027-01-01T23:34:34Z",
+   "story": "c1ca7fc7b0",
+   "what": "queued",
+   "why": "মোজতবা খামেনিকে লক্ষ্য করে হামলা, শারীরিক অবস্থা অনিশ্চিত | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2027-01-01T23:34:34Z",
+   "story": "014ddda7a4",
+   "what": "queued",
+   "why": "পবিত্র কোরআন সফল ক্যারিয়ারের দুই গুণের কথা বলেছে | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2027-01-01T23:43:13Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T23:30:10Z",
+   "t": "2027-01-01T23:40:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:30:26Z",
+   "t": "2027-01-01T23:40:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:30:42Z",
+   "t": "2027-01-01T23:40:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:30:58Z",
+   "t": "2027-01-01T23:41:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:31:14Z",
+   "t": "2027-01-01T23:41:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:31:31Z",
+   "t": "2027-01-01T23:41:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:31:47Z",
+   "t": "2027-01-01T23:41:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:32:03Z",
+   "t": "2027-01-01T23:42:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:32:20Z",
+   "t": "2027-01-01T23:42:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:32:36Z",
+   "t": "2027-01-01T23:42:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:32:52Z",
+   "t": "2027-01-01T23:42:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:33:08Z",
+   "t": "2027-01-01T23:43:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:33:10Z",
+   "t": "2027-01-01T23:43:14Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:33:26Z",
+   "t": "2027-01-01T23:43:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:33:42Z",
+   "t": "2027-01-01T23:43:46Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26423,7 +26479,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T23:43:10Z",
+ "main_next_at": "2027-01-01T23:53:14Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
@@ -37616,6 +37672,43 @@
    "created": "2027-01-01T23:04:38Z",
    "urls": [
     "https://www.dhakapost.com/international/509747"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c1ca7fc7b0": {
+   "tokens": [
+    "অন",
+    "অবস",
+    "কর",
+    "জতব",
+    "মল",
+    "লক"
+   ],
+   "headline": "মোজতবা খামেনিকে লক্ষ্য করে হামলা, শারীরিক অবস্থা অনিশ্চিত",
+   "region": "জাতীয়",
+   "category": "অপরাধ-আদালত",
+   "created": "2027-01-01T23:34:34Z",
+   "urls": [
+    "https://timestodaybd.com/details/মোজতবা-খামেনিকে-লক্ষ্য-করে-হামলা-শারীরিক-অবস্থা-নিয়ে-অনিশ্চয়তা"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "014ddda7a4": {
+   "tokens": [
+    "কথ",
+    "পব",
+    "বল",
+    "রআন",
+    "সফল"
+   ],
+   "headline": "পবিত্র কোরআন সফল ক্যারিয়ারের দুই গুণের কথা বলেছে",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "created": "2027-01-01T23:34:34Z",
+   "urls": [
+    "https://timestodaybd.com/details/ক্যারিয়ারে-সফল-হতে-যে-দুই-গুণের-কথা-বলেছে-পবিত্র"
    ],
    "updates": [],
    "status": "seen"
