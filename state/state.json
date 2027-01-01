@@ -6068,524 +6068,6 @@
   }
  },
  "stories": {
-  "f33b23e768": {
-   "id": "f33b23e768",
-   "event": "খুলনা বিভাগের এসপি সাময়িক বরখাস্ত",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/jashore/510687/",
-     "title": "সেই এসপি রফিকুল এবার সাময়িক বরখাস্ত",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b63d5ed393": {
-   "id": "b63d5ed393",
-   "event": "খুলনা বিভাগের নারী বিশ্বকাপ নিরাপত্তা শঙ্কা নেই",
-   "region": "খুলনা বিভাগ",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khela/510684/",
-     "title": "অনূর্ধ্ব-১৯ নারী বিশ্বকাপে নিরাপত্তা শঙ্কা নেই, জানাল বিসিবি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-31T02:27:21Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-31T02:27:46Z",
-   "review_msg": 3188,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "fec1dea70f": {
-   "id": "fec1dea70f",
-   "event": "কেসিসি ইজারা ৯ লাখ ২০ হাজার টাকায়",
-   "region": "খুলনা বিভাগ",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "purbanchal",
-     "name": "দৈনিক পূর্বাঞ্চল",
-     "url": "https://purbanchal.com/%e0%a6%95%e0%a7%87%e0%a6%b8%e0%a6%bf%e0%a6%b8%e0%a6%bf-%e0%a6%a6%e0%a7%87%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%87%e0%a6%89%e0%a6%a8%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%a8-%e0%a6%ae/",
-     "title": "কেসিসি “দেয়ানা ইউনিয়ন মৌজার এ্যাজাক্স খেয়াঘাট” ৯ লাখ ২০ হাজার টাকায় ইজারা প্রদান",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "c0356aa6ff",
-   "event_link": "related"
-  },
-  "ad7824f6be": {
-   "id": "ad7824f6be",
-   "event": "রামপালে ১০ ইউপিতে চেয়ারম্যান পদে লড়বেন অর্ধ-শতাধিক প্রার্থী",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "purbanchal",
-     "name": "দৈনিক পূর্বাঞ্চল",
-     "url": "https://purbanchal.com/%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a6%be%e0%a6%b2%e0%a7%87-%e0%a7%a7%e0%a7%a6-%e0%a6%87%e0%a6%89%e0%a6%aa%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%9a%e0%a7%87%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0/",
-     "title": "রামপালে ১০ ইউপিতে চেয়ারম্যান পদে লড়বেন অর্ধ-শতাধিক প্রার্থী",
-     "image": "https://purbanchal.com/wp-content/uploads/2026/12/images-2.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-31T02:28:49Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "রামপালে ১০ ইউপিতে চেয়ারম্যান পদে লড়বেন অর্ধশতাধিক প্রার্থী",
-    "highlights": [
-     "রামপালে",
-     "অর্ধশতাধিক প্রার্থী"
-    ],
-    "paragraphs": [
-     "আসন্ন স্থানীয় সরকার ইউনিয়ন পরিষদ নির্বাচনে বাগেরহাটের রামপাল উপজেলার ১০টি ইউনিয়নে চেয়ারম্যান পদে প্রতিদ্বন্দ্বিতা করার জন্য অর্ধশতাধিক প্রার্থী চূড়ান্ত হয়েছেন। উপজেলা নির্বাচন কর্মকর্তার কার্যালয় সূত্রে জানা যায়, মনোনয়নপত্র যাচাই-বাছাই শেষে বৈধ প্রার্থীদের তালিকা প্রকাশের পর এই তথ্য সামনে এসেছে।",
-     "উপজেলার গৌরম্ভা ইউনিয়নে চেয়ারম্যান পদে লড়বেন মো. মুজিবুর রহমান জোয়ারদার, সহকারী অধ্যাপক মো. ইকবাল হোসেন, মো. সারাফাত হোসেন শেখ, মো. আশরাফ আলী ও সাগর সরদার। উজলকুড় ইউনিয়নে প্রতিদ্বন্দ্বিতা করবেন আলহাজ মো. নুরুল ইসলাম, আলহাজ মোস্তফা কামাল পাটোয়ারী হালিম, মো. জাহিদুল ইসলাম বাবলা, মো. আলতাফ হোসেন বাবু, খালেদুর রহমান ও আ. ওয়াদুদ।",
-     "বাইনতলা ইউনিয়নে প্রতিদ্বন্দ্বিতা করবেন খান আসাদুজ্জামান, এস এম মাহফুজুর রহমান চিক, গাজী রাসেল, মো. কুদরত আলী, তরিকুল ইসলাম সোভন, খান রিয়াজুল করিম ও মো. জিল্লুর রহমান। রামপাল সদর ইউনিয়নে লড়াই করবেন সেরোয়ান সেখ, মো. আছাদ শেখ, মাসুদুর রহমান পিয়াল, মো. কামাল উদ্দিন, কাজী জাহিদুল ইসলাম ও শেখ সোহেল হোসেন শোয়াইব।",
-     "রাজনগর ইউনিয়নে প্রতিদ্বন্দ্বিতা করবেন মো. জাফল ইকবাল, মনজুরুল ইসলাম ও হাফেজ মো. ওমর ফারুক। হুড়কা ইউনিয়নে প্রতিদ্বন্দ্বিতা করবেন আকাশী মন্ডল, নোমান আহমেদ, হাওলাদার মুজিবুর রহমান বাবুল, মো. রুহুল আমিন গোলদার, হুমায়ূন গাজী, সেখ ফারুক আহমেদ ও প্রবীর কুমার বিশ্বাস।",
-     "পেড়িখালি ইউনিয়নে প্রতিদ্বন্দ্বিতা করবেন মো. আল আমিন হাওলাদার, শেখ মোতাহার আলী ও ইসাদুল ফকির। ভোজপাতিয়া ইউনিয়নে লড়বেন মো. এনামুল হক তরফদার, মো. আব্দুল ওয়াহেদ ও আলামিন সেখ। মল্লিকেরবেড় ইউনিয়নে প্রতিদ্বন্দ্বিতা করবেন মো. জাহিদুল ইসলাম হাওলাদার, হুমায়ুন কবির খান ও তালুকদার জাহিদুল ইসলাম।",
-     "বাঁশতলী ইউনিয়নে প্রতিদ্বন্দ্বিতা করবেন এস এম আব্দুল্লাহ, মো. রেজাউল করিম, মো. শাহাদাৎ হোসেন, সেখ আবুবকর ও হাওলাদার সাজ্জাত হোসেন। নির্ধারিত সময়ের মধ্যে অনেকেই মনোনয়নপত্র প্রত্যাহার করে নিতে পারেন বলে জানিয়েছে স্থানীয় রাজনৈতিক মহল।",
-     "মনোনয়নপত্র প্রত্যাহারের সময়সীমার মধ্যে প্রার্থীরা সরে দাঁড়াতে পারেন বলে তথ্য দিয়েছেন ক্ষমতাশীল দল বিএনপির একজন দায়িত্বশীল নেতা। তিনি জানান, প্রতিটি ইউনিয়নে বিএনপির একাধিক প্রার্থী রয়েছে এবং শেষ পর্যন্ত দল একক প্রার্থী বিজয়ী করে আনতে চেষ্টা অব্যাহত রাখবে।",
-     "অন্যদিকে বাংলাদেশ জামায়াতে ইসলামী এই উপজেলার ১০ ইউনিয়নের মধ্যে ৯টিতে প্রার্থী দিয়েছে এবং প্রার্থী মনোনয়ন নিয়ে তাদের কোনো মতবিরোধ নেই। মনোনয়ন ফরম জমা দিয়েই দলটির প্রার্থীরা গণসংযোগ চালিয়ে যাচ্ছেন বলে জানা গেছে।",
-     "নির্বাচনী মাঠে অংশ নেওয়া বিভিন্ন দলের প্রার্থীরা ইতিমধ্যে নিজেদের মতো করে জনসংযোগ ও প্রচার কার্যক্রম চালিয়ে যাচ্ছেন।"
-    ],
-    "topic_labels": [
-     "রাজনীতি",
-     "বাংলাদেশ"
-    ],
-    "hashtags": [
-     "#রামপাল",
-     "#ইউপিনির্বাচন"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-31T02:29:02Z",
-   "review_msg": 3189,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় এমন কিছু তথ্য ও রাজনৈতিক দলের বক্তব্য (যেমন জামায়াতে ইসলামীর প্রার্থী দেওয়ার তথ্য ও বিএনপির কৌশল) যোগ করা হয়েছে, যা প্রদত্ত মূল সূত্রে পুরোপুরি বা আংশিকভাবে অনুপস্থিত রয়েছে।",
-   "reminded": true
-  },
-  "afea678c57": {
-   "id": "afea678c57",
-   "event": "আজহারউদ্দিন আমাকে অনেক দিয়েছেন",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 3,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/sports/08ivs340li",
-     "title": "আজহারউদ্দিন আমাকে অনেক দিয়েছেন",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/1htqz22o/Utpal-Shuvro-Untold.jpeg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "6ccf3ad0f5": {
-   "id": "6ccf3ad0f5",
-   "event": "চিনি, তেল ও ডাল কেনার প্রস্তাব অনুমোদন করেনি ক্রয় কমিটি",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/economics/vx2zzyrqxf",
-     "title": "চিনি, তেল ও ডাল কেনার প্রস্তাব অনুমোদন করেনি ক্রয় কমিটি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/jgxq9gjj/Untitled-2.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "4dad307fd2": {
-   "id": "4dad307fd2",
-   "event": "চব্বিশে পরিবর্তন এসেছিল, সরকার–প্রশাসনের গতিপথ বদলাল না",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/lfgt6hem94",
-     "title": "চব্বিশে পরিবর্তন এসেছিল, সরকার–প্রশাসনের গতিপথ বদলাল না: জামায়াত আমির",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/qdfnlstk/bagerhatdh069420261230bagerhat-124-1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "2be35526d3",
-   "event_link": "related"
-  },
-  "87234e68ef": {
-   "id": "87234e68ef",
-   "event": "এক ওভারে ৭ ছক্কা ৪ চার, রান উঠল ৬৬",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/sports/cricket/erxrt9iao2",
-     "title": "এক ওভারে ৭ ছক্কা ৪ চার, রান উঠল ৬৬",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/pikr85zq/namhey-mittal-304413111-16x90.avif",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "4dd1f70ae2": {
-   "id": "4dd1f70ae2",
-   "event": "বিদেশি নম্বর থেকে চাঁদাবাজি, হুন্ডিতে কোটি টাকা—অবশেষে ধরা পড়লেন সন্ত্রাসী বোরহান",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/dte36859yk",
-     "title": "বিদেশি নম্বর থেকে চাঁদাবাজি, হুন্ডিতে কোটি টাকা—অবশেষে ধরা পড়লেন সন্ত্রাসী বোরহান",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/qakub13q/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "e66e7a43e0": {
-   "id": "e66e7a43e0",
-   "event": "যশোরের পুলিশ সুপার বরখাস্ত",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3994831",
-     "title": "প্রত্যাহারের পর যশোরের পুলিশ সুপার বরখাস্ত",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "1dce7bfc0c": {
-   "id": "1dce7bfc0c",
-   "event": "প্রধানমন্ত্রী স্বাধীনতা-সার্বভৌমত্বে আঘাতের চেষ্টা করলে বিষদাঁত ভেঙে দেওয়া হবে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994826",
-     "title": "স্বাধীনতা-সার্বভৌমত্বে আঘাতের চেষ্টা করলে বিষদাঁত ভেঙে দেওয়া হবে: প্রধানমন্ত্রী",
-     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80_2.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "25d0af2f9a",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-31T00:58:40Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "নয়াপল্টনে প্রধানমন্ত্রী তারেক রহমান দোয়া মাহফিলের প্রধান অতিথি",
-    "highlights": [
-     "নয়াপল্টনে",
-     "স্বাধীনতা-সার্বভৌমত্বে"
-    ],
-    "paragraphs": [
-     "প্রধানমন্ত্রী তারেক রহমান বুধবার বিকেলে রাজধানীর নয়াপল্টনে বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী দোয়া মাহফিল ও শীতবস্ত্র বিতরণ অনুষ্ঠানে প্রধান অতিথি হিসেবে উপস্থিত হন।",
-     "অনুষ্ঠানটি জাতীয়তাবাদী যুবদল, স্বেচ্ছাসেবক দল ও ছাত্রদল সমন্বয়ে আয়োজন করা হয় এবং এতে বিভিন্ন রাজনৈতিক সংগঠনের প্রতিনিধিরা অংশগ্রহণ করেন।",
-     "মহানবীকে হুঁশিয়ারি দিয়ে প্রধানমন্ত্রী উল্লেখ করেন, ‘দেশের স্বাধীনতা ও সার্বভৌমত্বে আঘাতের চেষ্টা করলে জাতীয়তাবাদী দলের নেতাকর্মীরা বিষদাঁত ভেঙে দেবে’।",
-     "তিনি পল্টনের সড়ককে বাংলাদেশের ইতিহাসে গুরুত্বপূর্ণ ঘটনার সাক্ষী হিসেবে উল্লেখ করে বলেন, বেগম খালেদা জিয়া এখানে বহু রাজনৈতিক সমাবেশে স্বাধীনতা ও সার্বভৌমত্বের বার্তা প্রদান করেছেন।",
-     "প্রধানমন্ত্রী বেগম খালেদা জিয়ার দেশ ও মানুষের কল্যাণের জন্য আজীবন কাজের প্রশংসা করে বলেন, তিনি রাষ্ট্র পরিচালনার দায়িত্বে বিভিন্ন শ্রেণি-পেশার মানুষের ভাগ্য পরিবর্তনে নীতি ও কর্মসূচি গ্রহণ করেছেন।",
-     "বক্তব্যের শেষে প্রধানমন্ত্রী আবেগপূর্ণ স্বরে বেগম খালেদা জিয়ার জন্য দেশবাসীর কাছে দোয়া চান এবং শীতবস্ত্র বিতরণ শেষে বিশেষ দোয়া অনুষ্ঠিত হয়।",
-     "তিনি আরও জোর দিয়ে বলেন, দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় রাজনৈতিক নেতাদের ঐক্যবদ্ধ থাকতে হবে এবং যেকোনো মূল্যে শপথ নিতে হবে।",
-     "অনুষ্ঠানটি স্থানীয় জনগণের উপস্থিতিতে সমাপ্ত হয়; শীতবস্ত্র বিতরণে অংশগ্রহণকারী দরিদ্র পরিবারগুলোকে সহায়তা প্রদান করা হয়।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি"
-    ],
-    "hashtags": [
-     "#নয়াপল্টন",
-     "#প্রধানমন্ত্রী"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-31T01:02:51Z",
-   "review_msg": 3159,
-   "hold_reason": "স্বয়ংক্রিয় যাচাই: সূত্রে হুবহু নেই এমন উদ্ধৃতি: দেশের স্বাধীনতা ও সার্বভৌমত্বে আঘাতের চেষ্টা করলে ",
-   "reminded": true
-  },
-  "85522519c8": {
-   "id": "85522519c8",
-   "event": "বিএসটিআই রাইস কুকার ও লিথিয়াম ব্যাটারির মান যাচাই বাধ্যতামূলক",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994836",
-     "title": "রাইস কুকার ও লিথিয়াম ব্যাটারির মান যাচাই বাধ্যতামূলক: বিএসটিআই",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "fb5b89e02b": {
-   "id": "fb5b89e02b",
-   "event": "ইয়েমেনে সৌদি আরবের বিমান হামলা, নিহত ১২",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "সামরিক সংঘর্ষ",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ইয়েমেনে-সৌদি-আরবের-বিমান-হামলা-নিহত-১২",
-     "title": "ইয়েমেনে সৌদি আরবের বিমান হামলা, নিহত ১২",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/a817754c-321d-446d-809d-697e26e41798-i28amp.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "0011197df4",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: সামরিক সংঘর্ষ",
-   "draft": {
-    "headline": "আল দালেয়া প্রদেশে গাড়িতে চালিত সৌদি বিমান হামলায় ১২জন নিহত",
-    "highlights": [
-     "আল দালেয়া",
-     "১২জন নিহত"
-    ],
-    "paragraphs": [
-     "সৌদি আরবের বিমান ৩০ ডিসেম্বর ইয়েমেনের আল দালেয়া প্রদেশে গাড়িতে চালিত হামলায় অন্তত ১২ জন নিহত হয়েছেন, হুথি-নেতৃত্বাধীন স্বাস্থ্য মন্ত্রণালয়ের মুখপাত্রের মতে।",
-     "হুথি কর্তৃপক্ষের তথ্য অনুযায়ী, হামলাটি আল দালেয়া জেলার একটি গাড়িকে লক্ষ্য করে পরিচালিত হয় এবং এতে গৃহস্থালির সদস্য ও শিশুরা সহ বহু নাগরিক প্রাণ হারিয়েছেন।",
-     "সৌদি পক্ষ থেকে এই ঘটনার বিষয়ে কোনো তাৎক্ষণিক মন্তব্য পাওয়া যায়নি, তবে হুথি কর্তৃপক্ষের দাবি অনুযায়ী ক্ষতিগ্রস্তদের সংখ্যা বাড়তে পারে।",
-     "গতকাল লোহিত সাগরের মোচা বন্দরে একই ধরনের সৌদি বিমান হামলায় নিহতের সংখ্যা ৩৭-এ বৃদ্ধি পেয়েছে, যেখানে শিশুসহ অন্তত ১২ জন আহত হয়েছে, হুথি কর্তৃপক্ষের দাবি অনুসারে।",
-     "জুলাই মাসে গৃহযুদ্ধের পুনরুত্থান পর থেকে সৌদি আরব ও হুথি গোষ্ঠীর মধ্যে পাল্টাপাল্টি হামলা তীব্রতর হয়েছে, বিশেষ করে সেপ্টেম্বর মাসে লোহিত সাগরের কৌশলগত নৌপথের নিয়ন্ত্রণের জন্য সংঘাত বেড়েছে।",
-     "সৌদি আরবের জাজান শোধনাগারে নোঙর করা তেলবাহী ট্যাংকারে দুটি ড্রোন আঘাত হেনেছে, এবং তিনটি জ্বালানি স্থাপনা ও আভা আন্তর্জাতিক বিমানবন্দরে হামলার দায় স্বীকার করেছে হুথি গোষ্ঠী।",
-     "বিশ্লেষকরা উল্লেখ করেন, উভয় পক্ষের ধারাবাহিক পাল্টাপাল্টি হামলা লোহিত সাগর অঞ্চলের নিরাপত্তা ও বৈশ্বিক জ্বালানি সরবরাহের জন্য নতুন ঝুঁকি তৈরি করছে।",
-     "বর্তমানে কোনো আন্তর্জাতিক মধ্যস্থতা বা শান্তি উদ্যোগের স্পষ্ট সূচনা দেখা যায়নি, এবং পরিস্থিতি আরও উত্তেজনাপূর্ণ রূপ নিতে পারে বলে সতর্কতা প্রকাশ করা হয়েছে।"
-    ],
-    "topic_labels": [
-     "আন্তর্জাতিক"
-    ],
-    "hashtags": [
-     "#Yemen",
-     "#SaudiAirstrike"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-31T00:06:13Z",
-   "review_msg": 3143,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় গৃহস্থালির সদস্য ও শিশুরা সহ বহু নাগরিকের উল্লেখ আছে, যা সূত্রে নেই; ‘ক্ষতিগ্রস্তদের সংখ্যা বাড়তে পারে’ মত অনুমানমূলক বক্তব্য যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই",
-   "reminded": true
-  },
-  "9606c97b0c": {
-   "id": "9606c97b0c",
-   "event": "থার্টি ফার্স্ট নাইটে মেট্রোরেলের নিরাপত্তায় বিশেষ সতর্কতা",
-   "region": "জাতীয়",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/থার্টি-ফার্স্ট-নাইটে-মেট্রোরেলের-নিরাপত্তায়-বিশেষ-সতর্কতা",
-     "title": "থার্টি ফার্স্ট নাইটে মেট্রোরেলের নিরাপত্তায় বিশেষ সতর্কতা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/6d9e0592-8289-41ea-ad94-929a868a8a33-w2EvNj.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "a0c31e85b6",
-   "event_link": "related"
-  },
-  "a382f5e956": {
-   "id": "a382f5e956",
-   "event": "মাশরাফি ইস্যুতে ক্ষমা চাইলেন অভিনেত্রী শবনম ফারিয়া",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/মাশরাফি-ইস্যুতে-ক্ষমা-চাইলেন-অভিনেত্রী-শবনম-ফারিয়া",
-     "title": "মাশরাফি ইস্যুতে ক্ষমা চাইলেন অভিনেত্রী শবনম ফারিয়া",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/fe6ad797-d131-4b12-9fe9-8c99233b18a0-qGP89a.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:58:15Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "40b2ae612a",
-   "event_link": "related"
-  },
   "d24b4ba3d2": {
    "id": "d24b4ba3d2",
    "event": "ভারতের প্রতিমন্ত্রীর বাংলাদেশ সফর",
@@ -17498,7 +16980,7 @@
     }
    ],
    "created": "2026-12-31T23:54:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24764,7 +24246,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T15:46:48Z",
+   "wave_at": "2027-01-01T15:57:05Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26136,12 +25618,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T08:31:03Z",
-   "story": "3e726b1b17",
-   "what": "queued",
-   "why": "শ্রীমঙ্গলে গত বছর উদ্ধার ৩০০ বন্যপ্রাণী | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2027-01-01T08:31:03Z",
    "story": "767b8c9d0c",
@@ -27635,67 +27111,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T15:57:05Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T15:45:43Z",
+   "t": "2027-01-01T15:56:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:45:59Z",
+   "t": "2027-01-01T15:56:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:46:15Z",
+   "t": "2027-01-01T15:56:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:46:32Z",
+   "t": "2027-01-01T15:57:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:46:48Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T15:46:50Z",
+   "t": "2027-01-01T15:57:06Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:47:07Z",
+   "t": "2027-01-01T15:57:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:47:23Z",
+   "t": "2027-01-01T15:57:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:47:39Z",
+   "t": "2027-01-01T15:57:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:47:55Z",
+   "t": "2027-01-01T15:58:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:48:12Z",
+   "t": "2027-01-01T15:58:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:48:28Z",
+   "t": "2027-01-01T15:58:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:48:44Z",
+   "t": "2027-01-01T15:58:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:49:00Z",
+   "t": "2027-01-01T15:59:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:49:17Z",
+   "t": "2027-01-01T15:59:32Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T15:59:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28124,7 +27606,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T15:56:50Z",
+ "main_next_at": "2027-01-01T16:07:06Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
