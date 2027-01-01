@@ -18424,7 +18424,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18484,7 +18484,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18510,7 +18510,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18536,7 +18536,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18564,7 +18564,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18590,7 +18590,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18618,7 +18618,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18644,7 +18644,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18700,7 +18700,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18726,7 +18726,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18778,7 +18778,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18804,7 +18804,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18832,7 +18832,7 @@
     }
    ],
    "created": "2027-01-01T07:00:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22227,7 +22227,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T22:52:33Z",
+   "wave_at": "2027-01-01T23:02:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24436,12 +24436,6 @@
  "decisions": [
   {
    "t": "2027-01-01T11:01:35Z",
-   "story": "8831d5ba5b",
-   "what": "queued",
-   "why": "নববর্ষে বালেন্দ্র শাহকে কি উপহার পাঠালেন প্রধানমন্ত্রী তারেক রহমান? | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T11:01:35Z",
    "story": "e1414d4305",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা d191c16fb9, মিল 0.51): রাজস্ব আয় ও পণ্য হ্যান্ডলিংয়ে চট্টগ্রাম বন্দরের নতুন রেকর্ড"
@@ -25933,67 +25927,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T23:02:37Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T22:49:50Z",
+   "t": "2027-01-01T22:59:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:50:06Z",
+   "t": "2027-01-01T23:00:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:50:22Z",
+   "t": "2027-01-01T23:00:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:50:38Z",
+   "t": "2027-01-01T23:00:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:50:54Z",
+   "t": "2027-01-01T23:00:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:51:11Z",
+   "t": "2027-01-01T23:01:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:51:27Z",
+   "t": "2027-01-01T23:01:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:51:43Z",
+   "t": "2027-01-01T23:01:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:51:59Z",
+   "t": "2027-01-01T23:02:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:52:15Z",
+   "t": "2027-01-01T23:02:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:52:33Z",
+   "t": "2027-01-01T23:02:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:52:34Z",
+   "t": "2027-01-01T23:02:37Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:52:51Z",
+   "t": "2027-01-01T23:02:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:53:07Z",
+   "t": "2027-01-01T23:03:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:53:24Z",
+   "t": "2027-01-01T23:03:26Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26422,7 +26422,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T23:02:34Z",
+ "main_next_at": "2027-01-01T23:12:37Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
