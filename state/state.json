@@ -18150,7 +18150,7 @@
     }
    ],
    "created": "2026-12-31T15:51:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18318,7 +18318,7 @@
     }
    ],
    "created": "2026-12-31T15:51:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24551,7 +24551,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2027-01-01T07:40:54Z",
+   "wave_at": "2027-01-01T07:50:56Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25117,12 +25117,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T03:26:55Z",
-   "story": "16ef54702f",
-   "what": "ছবি-যাচাই",
-   "why": "প্রথম আলো: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com)"
-  },
   {
    "t": "2027-01-01T03:26:55Z",
    "story": "16ef54702f",
@@ -26616,67 +26610,73 @@
    "story": "6957419f2f",
    "what": "মেইন পেজের পালা",
    "why": "ফ্যাসিবাদের বিরুদ্ধে লড়াই করে গণতন্ত্র পুনরুদ্ধার করেছে ছাত্রদল → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T07:50:56Z",
+   "story": "6957419f2f",
+   "what": "মেইন পেজের পালা",
+   "why": "ফ্যাসিবাদের বিরুদ্ধে লড়াই করে গণতন্ত্র পুনরুদ্ধার করেছে ছাত্রদল → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T07:41:43Z",
+   "t": "2027-01-01T07:51:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:42:00Z",
+   "t": "2027-01-01T07:52:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:42:16Z",
+   "t": "2027-01-01T07:52:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:42:32Z",
+   "t": "2027-01-01T07:52:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:42:48Z",
+   "t": "2027-01-01T07:52:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:43:04Z",
+   "t": "2027-01-01T07:53:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:43:20Z",
+   "t": "2027-01-01T07:53:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:43:37Z",
+   "t": "2027-01-01T07:53:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:43:53Z",
+   "t": "2027-01-01T07:53:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:44:09Z",
+   "t": "2027-01-01T07:54:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:44:25Z",
+   "t": "2027-01-01T07:54:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:44:42Z",
+   "t": "2027-01-01T07:54:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:44:58Z",
+   "t": "2027-01-01T07:55:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:45:14Z",
+   "t": "2027-01-01T07:55:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:45:30Z",
+   "t": "2027-01-01T07:55:32Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27105,7 +27105,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T07:50:55Z",
+ "main_next_at": "2027-01-01T08:00:57Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
