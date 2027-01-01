@@ -16788,7 +16788,7 @@
     }
    ],
    "created": "2026-12-31T11:20:40Z",
-   "status": "held_photo",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -21524,7 +21524,7 @@
     }
    ],
    "created": "2026-12-31T20:53:21Z",
-   "status": "held_photo",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21620,7 +21620,7 @@
     }
    ],
    "created": "2026-12-31T21:23:12Z",
-   "status": "held_photo",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24362,7 +24362,7 @@
      "name": "প্রথম আলো",
      "url": "https://www.prothomalo.com/world/india/0hidz6fzqd",
      "title": "ভারত–নিয়ন্ত্রিত কাশ্মীরে তুষারধসে চাপা পড়ে অন্তত ৬৫ জনের মৃত্যু",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2027-01-01/37j4f85a/Kashmir-village.webp",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2F37j4f85a%2FKashmir-village.webp?rect=0%2C0%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
      "kind": "news"
     }
    ],
@@ -24372,7 +24372,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "0401002bea",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2027-01-01T04:38:29Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "405b346d61": {
    "id": "405b346d61",
@@ -24800,30 +24806,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T01:58:45Z",
-   "story": "72bd8931da",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 0c0cf35d39, মিল 0.46): প্রত্যাশা পূরণ ও ভবিষ্যতের ভিত্তি গড়ার বছর হোক ২০২৭"
-  },
-  {
-   "t": "2027-01-01T01:58:45Z",
-   "story": "72bd8931da",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): প্রত্যাশা পূরণ ও ভবিষ্যতের ভিত্তি গড়ার বছর হোক ২০২৭"
-  },
-  {
-   "t": "2027-01-01T01:58:45Z",
-   "story": "535c28c399",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 846a8dc197, মিল 0.59): নতুন বছরে চমক হবে বাংলাদেশে তৈরি বৈদ্যুতিক গাড়ি"
-  },
-  {
-   "t": "2027-01-01T01:58:45Z",
-   "story": "535c28c399",
-   "what": "queued",
-   "why": "নতুন বছরে চমক হবে বাংলাদেশে তৈরি বৈদ্যুতিক গাড়ি | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2027-01-01T01:58:45Z",
    "story": "429d1377e0",
@@ -26299,13 +26281,33 @@
    "story": "1d757c308f",
    "what": "queued",
    "why": "কঠিন সময়ের ইঙ্গিত দিয়ে মাশরাফির স্ত্রীর ফেসবুক পোস্ট | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2027-01-01T04:38:29Z",
+   "story": "a53ad52d03",
+   "what": "মেইন পেজের পালা",
+   "why": "ভারত–নিয়ন্ত্রিত কাশ্মীরে তুষারধসে চাপা পড়ে অন্তত ৬৫ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2027-01-01T04:39:00Z",
+   "story": "9bed075f93",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T04:40:04Z",
+   "story": "0fa03b9140",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T04:41:07Z",
+   "story": "af814e841f",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-31T23:57:16Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-31T23:57:32Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26360,6 +26362,10 @@
   },
   {
    "t": "2027-01-01T04:28:27Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T04:38:29Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26787,7 +26793,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T04:38:27Z",
+ "main_next_at": "2027-01-01T04:48:29Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
