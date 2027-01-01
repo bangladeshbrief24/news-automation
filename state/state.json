@@ -3760,7 +3760,9 @@
   "https://timestodaybd.com/details/উপবৃত্তি-থেকে-বাদ-পড়া-শিক্ষার্থীদের-জন্য-সুখবর": "2026-12-31T23:53:59Z",
   "https://www.prothomalo.com/opinion/column/v1os4inqda": "2027-01-01T00:23:56Z",
   "https://www.dhakapost.com/national/509568": "2027-01-01T00:24:08Z",
-  "https://timestodaybd.com/details/কানাডার-গাড়ি-ও-যন্ত্রাংশে-৩৫-শতাংশ-শুল্ক-আরোপ-করলেন-ট্রাম্প": "2027-01-01T00:24:09Z"
+  "https://timestodaybd.com/details/কানাডার-গাড়ি-ও-যন্ত্রাংশে-৩৫-শতাংশ-শুল্ক-আরোপ-করলেন-ট্রাম্প": "2027-01-01T00:24:09Z",
+  "https://timestodaybd.com/details/নতুন-বছরের-প্রথম-দিনের-শীত-নিয়ে-যে-বার্তা-দিল-আবহাওয়া-অফিস": "2027-01-01T00:58:21Z",
+  "https://timestodaybd.com/details/৪৯৮-ইরানপন্থী-যোদ্ধাকে-নিষ্ক্রিয়-করার-দাবি-ইয়েমেনের-সেনাবাহিনীর": "2027-01-01T00:58:21Z"
  },
  "candidates": {
   "6ebc946d32": {
@@ -20175,7 +20177,8 @@
    "posted_pages": [
     "main",
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/raw.html",
    "n_sources": 1,
@@ -20234,7 +20237,8 @@
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122154720339085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122134268660692424",
-    "dhaka": "https://www.facebook.com/122140110062772872/posts/122143177046772872"
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122143177046772872",
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153861276737459"
    },
    "ig": {
     "main": "ok"
@@ -22351,6 +22355,32 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "e9c5a2710f": {
+   "id": "e9c5a2710f",
+   "event": "ইরানপন্থী যোদ্ধাকে নিষ্ক্রিয় করার দাবি ইয়েমেনের সেনাবাহিনী",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/৪৯৮-ইরানপন্থী-যোদ্ধাকে-নিষ্ক্রিয়-করার-দাবি-ইয়েমেনের-সেনাবাহিনীর",
+     "title": "৪৯৮ ইরানপন্থী যোদ্ধাকে নিষ্ক্রিয় করার দাবি ইয়েমেনের সেনাবাহিনীর",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2027/01/3e484994-c08a-440b-a36b-b335cae6f8e0-F3zRDt.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T00:58:31Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
   }
  },
  "pages": {
@@ -22457,8 +22487,8 @@
  "usage": {
   "groq-gptoss-120b": {
    "day": "2027-01-01",
-   "req": 54,
-   "tok": 176837,
+   "req": 55,
+   "tok": 180268,
    "cool_until": null
   },
   "mistral-small": {
@@ -22483,7 +22513,7 @@
    "day": "2027-01-01",
    "req": 0,
    "tok": 0,
-   "cool_until": "2027-01-01T01:02:02Z"
+   "cool_until": "2027-01-01T01:08:14Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -22517,8 +22547,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-01",
-   "req": 5,
-   "tok": 6796,
+   "req": 6,
+   "tok": 8151,
    "cool_until": null
   },
   "cohere-command": {
@@ -22528,8 +22558,8 @@
    "cool_until": null
   }
  },
- "last_scan": "2027-01-01T00:23:54Z",
- "last_global_post": "2027-01-01T00:57:53Z",
+ "last_scan": "2027-01-01T00:58:11Z",
+ "last_global_post": "2027-01-01T01:03:27Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -22626,24 +22656,6 @@
   "n": 2
  },
  "decisions": [
-  {
-   "t": "2026-12-31T13:51:05Z",
-   "story": "cd0330b55a",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 46283b0c16, মিল 0.50): যুক্তরাষ্ট্র প্রধানমন্ত্রী তারেক রহমানের প্রশংসা"
-  },
-  {
-   "t": "2026-12-31T13:51:05Z",
-   "story": "cd0330b55a",
-   "what": "queued",
-   "why": "যুক্তরাষ্ট্র প্রধানমন্ত্রী তারেক রহমানের প্রশংসা | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2026-12-31T13:51:05Z",
-   "story": "d569e7267b",
-   "what": "বাদ",
-   "why": "আগেই প্রকাশিত"
-  },
   {
    "t": "2026-12-31T13:51:05Z",
    "story": "858d154213",
@@ -24125,6 +24137,24 @@
    "story": "2580cbb44a",
    "what": "পোস্ট",
    "why": "Dhaka Brief 24 (national) https://bangladeshbrief24.blogspot.com/2027/01/raw.html"
+  },
+  {
+   "t": "2027-01-01T00:58:31Z",
+   "story": "e9c5a2710f",
+   "what": "queued",
+   "why": "ইরানপন্থী যোদ্ধাকে নিষ্ক্রিয় করার দাবি ইয়েমেনের সেনাবাহিনী | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2027-01-01T01:03:15Z",
+   "story": "2580cbb44a",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-01T01:03:26Z",
+   "story": "2580cbb44a",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Rajshahi (national) https://bangladeshbrief24.blogspot.com/2027/01/raw.html"
   }
  ],
  "errors": [
@@ -24215,7 +24245,7 @@
   },
   "rumorscanner": {
    "homepage": true,
-   "retry_at": "2027-01-01T00:31:53Z"
+   "retry_at": "2027-01-02T00:58:29Z"
   },
   "prothomalo": "https://www.prothomalo.com/feed/",
   "khulnagazette": "https://khulnagazette.com/feed/",
@@ -24424,7 +24454,8 @@
    "ঢাকায় আ.লীগের ছদ্মবেশে পরিকল্পনা ফাঁস করে ২০০ চেকপোস্ট স্থাপন করেছে",
    "কিউবায় যুক্তরাষ্ট্রের হামলা রাশিয়া-চীন নিরাপত্তা পরিষদের জরুরি বৈঠক আহ্বান",
    "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক",
-   "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর"
+   "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর",
+   "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ"
   ],
   "sylhet": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -24614,10 +24645,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/raw.html",
    "pending": [
     {
-     "page": "rajshahi",
-     "kind": "national"
-    },
-    {
      "page": "sylhet",
      "kind": "national"
     },
@@ -24636,12 +24663,13 @@
    ],
    "done": [
     "khulna",
-    "dhaka"
+    "dhaka",
+    "rajshahi"
    ],
    "failed": [],
    "tries": {},
    "created": "2027-01-01T00:41:02Z",
-   "last_at": "2027-01-01T00:57:53Z",
+   "last_at": "2027-01-01T01:03:27Z",
    "status": "queued",
    "error": ""
   },
@@ -24689,31 +24717,13 @@
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-01T01:03:01Z",
+ "regional_next_at": "2027-01-01T01:09:34Z",
  "regional_stats": {
   "done": 97,
   "failed": 3,
   "expired": 1
  },
  "events": {
-  "39de1ed3ed": {
-   "tokens": [
-    "অগ",
-    "আবদ",
-    "ঙচ",
-    "বর",
-    "হর"
-   ],
-   "headline": "বরিশালে হাসানাত আবদুল্লাহর বাড়িতে ভাঙচুর-অগ্নিসংযোগ",
-   "region": "বরিশাল বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-29T00:45:45Z",
-   "urls": [
-    "https://timestodaybd.com/details/বরিশালে-হাসানাত-আবদুল্লাহর-বাড়িতে-ভাঙচুর-অগ্নিসংযোগ"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "5b4290a37b": {
    "tokens": [
     "আভ"
@@ -29074,7 +29084,8 @@
    "category": "স্বাস্থ্য",
    "created": "2026-12-30T04:54:57Z",
    "urls": [
-    "https://www.npbnews.com/weather-news/67721"
+    "https://www.npbnews.com/weather-news/67721",
+    "https://timestodaybd.com/details/নতুন-বছরের-প্রথম-দিনের-শীত-নিয়ে-যে-বার্তা-দিল-আবহাওয়া-অফিস"
    ],
    "updates": [],
    "status": "seen"
@@ -34545,6 +34556,23 @@
    "created": "2027-01-01T00:24:15Z",
    "urls": [
     "https://timestodaybd.com/details/কানাডার-গাড়ি-ও-যন্ত্রাংশে-৩৫-শতাংশ-শুল্ক-আরোপ-করলেন-ট্রাম্প"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "e9c5a2710f": {
+   "tokens": [
+    "ইয",
+    "ইর",
+    "কর",
+    "নপন"
+   ],
+   "headline": "ইরানপন্থী যোদ্ধাকে নিষ্ক্রিয় করার দাবি ইয়েমেনের সেনাবাহিনী",
+   "region": "আন্তর্জাতিক",
+   "category": "রাজনীতি",
+   "created": "2027-01-01T00:58:31Z",
+   "urls": [
+    "https://timestodaybd.com/details/৪৯৮-ইরানপন্থী-যোদ্ধাকে-নিষ্ক্রিয়-করার-দাবি-ইয়েমেনের-সেনাবাহিনীর"
    ],
    "updates": [],
    "status": "seen"
