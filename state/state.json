@@ -6134,34 +6134,6 @@
   }
  },
  "stories": {
-  "0311258607": {
-   "id": "0311258607",
-   "event": "বিমানবন্দর থেকে বাড়ি ফেরা হলো না, পথেই প্রাণ গেল প্রবাসীর",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বিমানবন্দর-থেকে-বাড়ি-ফেরা-হলো-না-পথেই-প্রাণ-গেল-প্রবাসীর",
-     "title": "বিমানবন্দর থেকে বাড়ি ফেরা হলো না, পথেই প্রাণ গেল প্রবাসীর",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/dac79d9d-d64f-4e86-99f9-363c16e79bd1-MGsYh4.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T23:30:23Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "ee281e5a7f",
-   "event_link": "related"
-  },
   "6c9b450e4d": {
    "id": "6c9b450e4d",
    "event": "বিএনপি বিদ্রোহী প্রার্থীদের সময় বাড়িয়ে ২ জানুয়ারি পর্যন্ত দিল",
@@ -18859,7 +18831,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18891,7 +18863,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18919,7 +18891,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18947,7 +18919,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19001,7 +18973,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19029,7 +19001,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19055,7 +19027,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19081,7 +19053,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19109,7 +19081,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19135,7 +19107,7 @@
     }
    ],
    "created": "2027-01-01T07:30:36Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22228,7 +22200,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T23:22:52Z",
+   "wave_at": "2027-01-01T23:33:08Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24464,12 +24436,6 @@
  },
  "decisions": [
   {
-   "t": "2027-01-01T11:24:24Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
    "t": "2027-01-01T11:31:42Z",
    "story": "1a0d3e4707",
    "what": "queued",
@@ -25962,67 +25928,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T23:33:08Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T23:19:38Z",
+   "t": "2027-01-01T23:30:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:19:54Z",
+   "t": "2027-01-01T23:30:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:20:10Z",
+   "t": "2027-01-01T23:30:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:20:26Z",
+   "t": "2027-01-01T23:30:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:20:42Z",
+   "t": "2027-01-01T23:31:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:20:59Z",
+   "t": "2027-01-01T23:31:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:21:15Z",
+   "t": "2027-01-01T23:31:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:21:31Z",
+   "t": "2027-01-01T23:32:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:21:47Z",
+   "t": "2027-01-01T23:32:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:22:03Z",
+   "t": "2027-01-01T23:32:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:22:19Z",
+   "t": "2027-01-01T23:32:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:22:36Z",
+   "t": "2027-01-01T23:33:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:22:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T23:22:54Z",
+   "t": "2027-01-01T23:33:10Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:23:10Z",
+   "t": "2027-01-01T23:33:26Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T23:33:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26451,7 +26423,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T23:32:54Z",
+ "main_next_at": "2027-01-01T23:43:10Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
