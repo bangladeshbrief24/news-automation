@@ -3257,7 +3257,20 @@
   "https://www.dhakapost.com/national/509725": "2027-01-01T16:02:47Z",
   "https://www.dhakapost.com/country/509726": "2027-01-01T16:02:47Z",
   "https://timestodaybd.com/details/তদবিরে-নয়-যোগ্যতার-ভিত্তিতেই-চাকরি-পেতে-হবে-প্রধানমন্ত্রী": "2027-01-01T16:02:48Z",
-  "https://timestodaybd.com/details/bangladesh-defence-modernization-strategic-analysis": "2027-01-01T16:02:48Z"
+  "https://timestodaybd.com/details/bangladesh-defence-modernization-strategic-analysis": "2027-01-01T16:02:48Z",
+  "https://khulnagazette.com/bangladesh/510956/": "2027-01-01T16:32:41Z",
+  "https://khulnagazette.com/bangladesh/510953/": "2027-01-01T16:32:41Z",
+  "https://www.prothomalo.com/video/bangladesh/rvs80j288d": "2027-01-01T16:32:43Z",
+  "https://www.prothomalo.com/politics/ttunggipaarraayy-aainshrngkhlaa-baahiniir-sngge-snghrss-niht-1": "2027-01-01T16:32:43Z",
+  "https://www.prothomalo.com/bangladesh/caalu-hlo-ttrener-ttikitt-kaattaar-ntun-niyym": "2027-01-01T16:32:43Z",
+  "https://www.bondhushava.com/feature/xp3fvgdmau": "2027-01-01T16:32:43Z",
+  "https://www.prothomalo.com/technology/gadget/3yhq94s0os": "2027-01-01T16:32:43Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3995376": "2027-01-01T16:32:46Z",
+  "https://bangla.thedailystar.net/sports/cricket/news-3995381": "2027-01-01T16:32:46Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3995371": "2027-01-01T16:32:46Z",
+  "https://www.dhakapost.com/country/509728": "2027-01-01T16:32:54Z",
+  "https://timestodaybd.com/details/আলোয়-আঁকা-বাংলাদেশ-‘ঢাকা-আই’-ফেরিস-হুইলে-নববর্ষের-নান্দনিক-ইতিহাস-কাব্য": "2027-01-01T16:32:55Z",
+  "https://timestodaybd.com/details/বাংলাদেশের-মানুষ-আর-কোনো-স্বৈরাচারী-শাসন-মেনে-নেবে-না": "2027-01-01T16:32:55Z"
  },
  "candidates": {
   "586edaf4bd": {
@@ -24060,7 +24073,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T16:27:25Z",
+   "wave_at": "2027-01-01T16:37:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25223,6 +25236,220 @@
    "n_sources": 1,
    "event_ref": "85a50c2481",
    "event_link": "related"
+  },
+  "1e7075a135": {
+   "id": "1e7075a135",
+   "event": "পররাষ্ট্রমন্ত্রী দেশে ফিরেছেন",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/bangladesh/510956/",
+     "title": "দেশে ফিরেছেন পররাষ্ট্রমন্ত্রী",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T16:33:01Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "0928dfd411": {
+   "id": "0928dfd411",
+   "event": "টুঙ্গিপাড়ায় আ.লীগের সঙ্গে সংঘর্ষে নিহত ১, আহত ২০",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 7,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/bangladesh/510953/",
+     "title": "টুঙ্গিপাড়ায় যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T16:33:01Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "ef055e1619",
+   "event_link": "related"
+  },
+  "8600847743": {
+   "id": "8600847743",
+   "event": "গোপালগঞ্জে আ.লীগের সঙ্গে সংঘর্ষে নিহত ১, আহত ৬",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/country/509728",
+     "title": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে সংঘর্ষে নিহত ১, আহত ৬ সন্ত্রাস দমন ও অবৈধ অস্ত্র উদ্ধারে ‘অলআউট অপারেশন’ চলাকালে গোপালগঞ্জের টুঙ্গিপাড়ায় যৌথ বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সমর্থকদের সংঘর্ষের ঘটনা...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T16:33:01Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "0928dfd411",
+   "event_link": "related"
+  },
+  "9db241ad18": {
+   "id": "9db241ad18",
+   "event": "গণতন্ত্র প্রতিষ্ঠার যুদ্ধ এখনো চলমান",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/video/bangladesh/rvs80j288d",
+     "title": "গণতন্ত্র প্রতিষ্ঠার যুদ্ধ এখনো চলমান রয়েছে: তারেক রহমান ও অন্যান্য খবর",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2027-01-01/odrzyy0j/AUDIO-NEWS-THUMB-UP.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T16:33:01Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "beab780725": {
+   "id": "beab780725",
+   "event": "ট্রেনের টিকিট কাটার নতুন নিয়ম চালু",
+   "region": "জাতীয়",
+   "category": "প্রযুক্তি",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/caalu-hlo-ttrener-ttikitt-kaattaar-ntun-niyym",
+     "title": "চালু হলো ট্রেনের টিকিট কাটার নতুন নিয়ম",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2027-01-01/afd7ytto/WhatsApp_Image_2026_12_02_at_4_38_46_PM.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T16:33:01Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "f9e02fc570": {
+   "id": "f9e02fc570",
+   "event": "গ্রামে দোতলা বাড়ি না বানানোর কারণ",
+   "region": "জাতীয়",
+   "category": "অন্যান্য",
+   "business": false,
+   "score": 3,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.bondhushava.com/feature/xp3fvgdmau",
+     "title": "কেন ২০০ বছরেও গ্রামটিতে কেউ দোতলা বাড়ি বানায়নি",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/k4l4869d/Village-panjab-india.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T16:33:01Z",
+   "status": "dropped",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "425c620c90": {
+   "id": "425c620c90",
+   "event": "বিপিএল আয়োজনের ইচ্ছা",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/sports/cricket/news-3995381",
+     "title": "ডিসেম্বরে বিপিএল আয়োজন করতে চায় বিসিবি",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T16:33:01Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "66c8cf2688": {
+   "id": "66c8cf2688",
+   "event": "‘ঢাকা আই’ ফেরিস হুইলে নববর্ষের ইতিহাস",
+   "region": "ঢাকা বিভাগ",
+   "category": "বিনোদন",
+   "business": false,
+   "score": 4,
+   "routine": true,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/আলোয়-আঁকা-বাংলাদেশ-‘ঢাকা-আই’-ফেরিস-হুইলে-নববর্ষের-নান্দনিক-ইতিহাস-কাব্য",
+     "title": "আলোয় আঁকা বাংলাদেশ: ‘ঢাকা আই’ ফেরিস হুইলে নববর্ষের নান্দনিক ইতিহাস-কাব্য",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2027/01/696434d0-b448-47b6-8276-41cfe18fd866-vPhrKN.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T16:33:01Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "b4d0d790f0",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -25341,8 +25568,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2027-01-01",
-   "req": 29,
-   "tok": 131574,
+   "req": 30,
+   "tok": 136271,
    "cool_until": null
   },
   "groq-qwen": {
@@ -25400,7 +25627,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2027-01-01T16:02:33Z",
+ "last_scan": "2027-01-01T16:32:38Z",
  "last_global_post": "2027-01-01T04:23:57Z",
  "pending_msgs": {
   "151": {
@@ -25514,78 +25741,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T09:11:32Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2027-01-01T09:21:38Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2027-01-01T09:31:57Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2027-01-01T09:42:01Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2027-01-01T09:52:06Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2027-01-01T10:01:21Z",
-   "story": "e85c93bcd4",
-   "what": "queued",
-   "why": "অতি চঞ্চল মোচাটুনির গল্প | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T10:01:21Z",
-   "story": "06785768ba",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 607662d751, মিল 0.58): বছরজুড়ে দাপট সাজ্জাদ বাহিনীর, শেষ দিকে এসে ধরা দলের শীর্ষ সন্ত্রাসীরা"
-  },
-  {
-   "t": "2027-01-01T10:01:21Z",
-   "story": "06785768ba",
-   "what": "queued",
-   "why": "বছরজুড়ে দাপট সাজ্জাদ বাহিনীর, শেষ দিকে এসে ধরা দলের শীর্ষ সন্ত্রাসীরা | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T10:01:21Z",
-   "story": "f54cb418b4",
-   "what": "queued",
-   "why": "বিলুপ্ত মানবপ্রজাতি হোমো নালেডির নতুন তথ্য | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T10:01:21Z",
-   "story": "a70dc44725",
-   "what": "queued",
-   "why": "সম্ভাবনার দুয়ারে ওষুধশিল্প, দরকার পাঁচ পদক্ষেপ | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T10:01:21Z",
-   "story": "acbd96cc63",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 73d1332ffa, মিল 0.50): ২০২৬ সালে আলোচিত ১০ ওটিটি কনটেন্ট"
-  },
-  {
-   "t": "2027-01-01T10:01:21Z",
-   "story": "acbd96cc63",
-   "what": "queued",
-   "why": "২০২৬ সালে আলোচিত ১০ ওটিটি কনটেন্ট | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2027-01-01T10:01:21Z",
    "story": "9eeceaf3c3",
@@ -27013,67 +27168,139 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "1e7075a135",
+   "what": "queued",
+   "why": "পররাষ্ট্রমন্ত্রী দেশে ফিরেছেন | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "0928dfd411",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা ef055e1619, মিল 0.39): টুঙ্গিপাড়ায় আ.লীগের সঙ্গে সংঘর্ষে নিহত ১, আহত ২০"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "0928dfd411",
+   "what": "queued",
+   "why": "টুঙ্গিপাড়ায় আ.লীগের সঙ্গে সংঘর্ষে নিহত ১, আহত ২০ | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "8600847743",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 0928dfd411, মিল 0.51): গোপালগঞ্জে আ.লীগের সঙ্গে সংঘর্ষে নিহত ১, আহত ৬"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "8600847743",
+   "what": "queued",
+   "why": "গোপালগঞ্জে আ.লীগের সঙ্গে সংঘর্ষে নিহত ১, আহত ৬ | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "9db241ad18",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 65fe1e9bed, মিল 0.62): গণতন্ত্র প্রতিষ্ঠার যুদ্ধ এখনো চলমান"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "beab780725",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 4552070e7a, মিল 0.75): ট্রেনের টিকিট কাটার নতুন নিয়ম চালু"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "f9e02fc570",
+   "what": "বাদ",
+   "why": "একই ঘটনা আগেই আছে (ঘটনা 4b88265f80, মিল 0.67): গ্রামে দোতলা বাড়ি না বানানোর কারণ"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "425c620c90",
+   "what": "queued",
+   "why": "বিপিএল আয়োজনের ইচ্ছা | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "66c8cf2688",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা b4d0d790f0, মিল 0.44): ‘ঢাকা আই’ ফেরিস হুইলে নববর্ষের ইতিহাস"
+  },
+  {
+   "t": "2027-01-01T16:33:01Z",
+   "story": "66c8cf2688",
+   "what": "queued",
+   "why": "‘ঢাকা আই’ ফেরিস হুইলে নববর্ষের ইতিহাস | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2027-01-01T16:37:37Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T16:26:36Z",
+   "t": "2027-01-01T16:36:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:26:53Z",
+   "t": "2027-01-01T16:36:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:27:09Z",
+   "t": "2027-01-01T16:36:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:27:25Z",
+   "t": "2027-01-01T16:36:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:27:28Z",
+   "t": "2027-01-01T16:37:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T16:37:21Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T16:37:37Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T16:37:39Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:27:44Z",
+   "t": "2027-01-01T16:37:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:28:01Z",
+   "t": "2027-01-01T16:38:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:28:17Z",
+   "t": "2027-01-01T16:38:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:28:33Z",
+   "t": "2027-01-01T16:38:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:28:50Z",
+   "t": "2027-01-01T16:39:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:29:06Z",
+   "t": "2027-01-01T16:39:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:29:22Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T16:29:38Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T16:29:54Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T16:30:11Z",
+   "t": "2027-01-01T16:39:33Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27502,7 +27729,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T16:37:28Z",
+ "main_next_at": "2027-01-01T16:47:39Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
@@ -27512,46 +27739,6 @@
   "expired": 1
  },
  "events": {
-  "3fcdc9ab46": {
-   "tokens": [
-    "10",
-    "85",
-    "অন",
-    "আহত",
-    "এল",
-    "ঘর",
-    "তত",
-    "লন",
-    "হত"
-   ],
-   "headline": "কালনা সেতু এলাকায় সংঘর্ষে নিহত ১০, আহত অন্তত ৮৫",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-29T16:20:19Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/news-3994516"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "a00abdf8d3": {
-   "tokens": [
-    "ইক",
-    "গনস",
-    "ঙচ",
-    "টরস",
-    "মল"
-   ],
-   "headline": "চাঁদার টাকা-মোটরসাইকেল না পেয়ে ডায়াগনস্টিক সেন্টারে হামলা-ভাঙচুর",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-29T16:20:19Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3994511"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "f049173606": {
    "tokens": [
     "channel",
@@ -30435,7 +30622,8 @@
    "category": "দুর্ঘটনা",
    "created": "2026-12-30T12:27:23Z",
    "urls": [
-    "https://khulnagazette.com/international/510650/"
+    "https://khulnagazette.com/international/510650/",
+    "https://www.bondhushava.com/feature/xp3fvgdmau"
    ],
    "updates": [],
    "status": "seen"
@@ -34715,7 +34903,8 @@
    "urls": [
     "https://www.prothomalo.com/bangladesh/i2tllx6xts",
     "https://www.prothomalo.com/bangladesh/jjk72ulrnk",
-    "https://www.bondhushava.com/feature/21y4bu16qp"
+    "https://www.bondhushava.com/feature/21y4bu16qp",
+    "https://timestodaybd.com/details/বাংলাদেশের-মানুষ-আর-কোনো-স্বৈরাচারী-শাসন-মেনে-নেবে-না"
    ],
    "updates": [],
    "status": "seen"
@@ -35676,7 +35865,9 @@
    "category": "খেলাধুলা",
    "created": "2027-01-01T03:30:45Z",
    "urls": [
-    "https://www.prothomalo.com/sports/f6uzwk60v0"
+    "https://www.prothomalo.com/sports/f6uzwk60v0",
+    "https://www.prothomalo.com/technology/gadget/3yhq94s0os",
+    "https://www.prothomalo.com/video/bangladesh/rvs80j288d"
    ],
    "updates": [],
    "status": "seen"
@@ -38077,7 +38268,8 @@
    "category": "অর্থনীতি",
    "created": "2027-01-01T11:31:42Z",
    "urls": [
-    "https://timestodaybd.com/details/ব্যাংকের-লকার-ব্যবহারের-নতুন-নিয়ম-চালু"
+    "https://timestodaybd.com/details/ব্যাংকের-লকার-ব্যবহারের-নতুন-নিয়ম-চালু",
+    "https://www.prothomalo.com/bangladesh/caalu-hlo-ttrener-ttikitt-kaattaar-ntun-niyym"
    ],
    "updates": [],
    "status": "seen"
@@ -38838,7 +39030,8 @@
    "category": "রাজনীতি",
    "created": "2027-01-01T14:02:28Z",
    "urls": [
-    "https://www.dhakapost.com/international/509709"
+    "https://www.dhakapost.com/international/509709",
+    "https://bangla.thedailystar.net/news/bangladesh/news-3995371"
    ],
    "updates": [],
    "status": "seen"
@@ -39384,7 +39577,9 @@
    "category": "অপরাধ-আদালত",
    "created": "2027-01-01T16:02:54Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/w2i5uxlz5b"
+    "https://www.prothomalo.com/bangladesh/district/w2i5uxlz5b",
+    "https://www.prothomalo.com/politics/ttunggipaarraayy-aainshrngkhlaa-baahiniir-sngge-snghrss-niht-1",
+    "https://bangla.thedailystar.net/news/bangladesh/news-3995376"
    ],
    "updates": [],
    "status": "seen"
@@ -39401,6 +39596,91 @@
    "created": "2027-01-01T16:02:54Z",
    "urls": [
     "https://www.prothomalo.com/bangladesh/modike-taarek-rhmaaner-uphaar-kuuttnaitik-shissttaacaar-jyysoyyaal"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "1e7075a135": {
+   "tokens": [
+    "পর",
+    "রমন"
+   ],
+   "headline": "পররাষ্ট্রমন্ত্রী দেশে ফিরেছেন",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2027-01-01T16:33:01Z",
+   "urls": [
+    "https://khulnagazette.com/bangladesh/510956/"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "0928dfd411": {
+   "tokens": [
+    "20",
+    "আহত",
+    "ঘর",
+    "সঙ",
+    "হত"
+   ],
+   "headline": "টুঙ্গিপাড়ায় আ.লীগের সঙ্গে সংঘর্ষে নিহত ১, আহত ২০",
+   "region": "খুলনা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2027-01-01T16:33:01Z",
+   "urls": [
+    "https://khulnagazette.com/bangladesh/510953/"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "8600847743": {
+   "tokens": [
+    "আহত",
+    "ঘর",
+    "লগঞ",
+    "সঙ",
+    "হত"
+   ],
+   "headline": "গোপালগঞ্জে আ.লীগের সঙ্গে সংঘর্ষে নিহত ১, আহত ৬",
+   "region": "ঢাকা বিভাগ",
+   "category": "অপরাধ-আদালত",
+   "created": "2027-01-01T16:33:01Z",
+   "urls": [
+    "https://www.dhakapost.com/country/509728"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "425c620c90": {
+   "tokens": [
+    "আয়",
+    "ইচ",
+    "এল",
+    "জন"
+   ],
+   "headline": "বিপিএল আয়োজনের ইচ্ছা",
+   "region": "জাতীয়",
+   "category": "বিনোদন",
+   "created": "2027-01-01T16:33:01Z",
+   "urls": [
+    "https://bangla.thedailystar.net/sports/cricket/news-3995381"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "66c8cf2688": {
+   "tokens": [
+    "আই",
+    "ইত",
+    "ইল",
+    "নবব"
+   ],
+   "headline": "‘ঢাকা আই’ ফেরিস হুইলে নববর্ষের ইতিহাস",
+   "region": "ঢাকা বিভাগ",
+   "category": "বিনোদন",
+   "created": "2027-01-01T16:33:01Z",
+   "urls": [
+    "https://timestodaybd.com/details/আলোয়-আঁকা-বাংলাদেশ-‘ঢাকা-আই’-ফেরিস-হুইলে-নববর্ষের-নান্দনিক-ইতিহাস-কাব্য"
    ],
    "updates": [],
    "status": "seen"
