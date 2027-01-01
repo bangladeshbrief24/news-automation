@@ -20392,7 +20392,8 @@
     "rajshahi",
     "sylhet",
     "barisal",
-    "chattogram"
+    "chattogram",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/raw.html",
    "n_sources": 1,
@@ -20455,7 +20456,8 @@
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153861276737459",
     "sylhet": "https://www.facebook.com/122135171912812234/posts/122138098352812234",
     "barisal": "https://www.facebook.com/122140620662736288/posts/122144020592736288",
-    "chattogram": "https://www.facebook.com/122140608776789099/posts/122144132288789099"
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122144132288789099",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122140683470883930"
    },
    "ig": {
     "main": "ok"
@@ -23258,7 +23260,7 @@
    "day": "2027-01-01",
    "req": 0,
    "tok": 0,
-   "cool_until": "2027-01-01T01:33:37Z"
+   "cool_until": "2027-01-01T01:40:23Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -23292,8 +23294,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-01",
-   "req": 13,
-   "tok": 17642,
+   "req": 14,
+   "tok": 18997,
    "cool_until": null
   },
   "cohere-command": {
@@ -23304,7 +23306,7 @@
   }
  },
  "last_scan": "2027-01-01T01:28:16Z",
- "last_global_post": "2027-01-01T01:28:50Z",
+ "last_global_post": "2027-01-01T01:35:35Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -23405,18 +23407,6 @@
   "n": 4
  },
  "decisions": [
-  {
-   "t": "2026-12-31T16:22:03Z",
-   "story": "758defecb9",
-   "what": "queued",
-   "why": "মাহমুদউল্লাহদের জয় | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2026-12-31T16:22:03Z",
-   "story": "23dbabb8f4",
-   "what": "needs_review",
-   "why": "জামায়াতের মিছিল | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2026-12-31T16:29:47Z",
    "story": "a2a8119868",
@@ -24904,6 +24894,18 @@
    "story": "2580cbb44a",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2027/01/raw.html"
+  },
+  {
+   "t": "2027-01-01T01:35:23Z",
+   "story": "2580cbb44a",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-01T01:35:34Z",
+   "story": "2580cbb44a",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2027/01/raw.html"
   }
  ],
  "errors": [
@@ -25305,7 +25307,6 @@
    "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ"
   ],
   "bangladeshbrief": [
-   "খুলনায় মীর শাহে আলমকে বর্জ্য-বিদ্যুৎ কমিটির আহ্বান",
    "চট্টগ্রামে আউটার স্টেডিয়াম প্রধানমন্ত্রীর সফরের জন্য প্রস্তুত",
    "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার",
    "চট্টগ্রামে গণমাধ্যমের নিবন্ধন ও ওয়েজ বোর্ড নিয়ে তথ্য প্রতিমন্ত্রীর বক্তব্য",
@@ -25364,7 +25365,8 @@
    "বরিশালের শিশু পার্কে রাইড উল্টে এক শিশুর মৃত্যু",
    "কিউবায় যুক্তরাষ্ট্রের হামলা রাশিয়া-চীন নিরাপত্তা পরিষদের জরুরি বৈঠক আহ্বান",
    "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক",
-   "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর"
+   "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর",
+   "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -25395,24 +25397,20 @@
    "sid": "2580cbb44a",
    "headline": "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ",
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/raw.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
     "khulna",
     "dhaka",
     "rajshahi",
     "sylhet",
     "barisal",
-    "chattogram"
+    "chattogram",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2027-01-01T00:41:02Z",
-   "last_at": "2027-01-01T01:28:50Z",
+   "last_at": "2027-01-01T01:35:35Z",
    "status": "queued",
    "error": ""
   },
@@ -25506,7 +25504,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-01T01:35:19Z",
+ "regional_next_at": "2027-01-01T01:43:28Z",
  "regional_stats": {
   "done": 97,
   "failed": 3,
