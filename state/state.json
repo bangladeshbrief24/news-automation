@@ -6126,158 +6126,6 @@
   }
  },
  "stories": {
-  "692471aa95": {
-   "id": "692471aa95",
-   "event": "খুলনা বিভাগে বিভিন্ন ঘটনা",
-   "region": "খুলনা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510645/",
-     "title": "ভিয়েতনামের জেলে ১৮৩ বাংলাদেশি, দেশে ফেরাতে ‘অনির্বাণ’-এর চিঠি",
-     "image": "https://khulnagazette.com/wp-content/uploads/2026/12/বন্দি.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T11:57:33Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-30T20:16:51Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-30T20:17:17Z",
-   "review_msg": 3139,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "9d046ab9a6": {
-   "id": "9d046ab9a6",
-   "event": "বিভিন্ন বিষয়ে খবর",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/international/ovbzis77j8",
-     "title": "১১ বছরেই মঙ্গোলিয়ার বৌদ্ধধর্মগুরু যুক্তরাষ্ট্রে জন্ম নেওয়া কিশোর",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/sm5pj70v/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T11:57:33Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "a3f4c96673",
-   "event_link": "related"
-  },
-  "bd7b4d865e": {
-   "id": "bd7b4d865e",
-   "event": "খেলাধুলা ও রাজনৈতিক বিষয়",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3994741",
-     "title": "স্মিথকে আরও ১০ বছর টেস্ট খেলতে দেখতে চান কামিন্স",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/economy/509208",
-     "title": "ফ্যাসিবাদকে অর্থায়ন করা ব্যবসায়ীদের জবাবদিহির আওতায় আনতে হবে : নাহিদ ইসলাম",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T11:57:33Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "9c3c843bca": {
-   "id": "9c3c843bca",
-   "event": "আন্তর্জাতিক ও জাতীয় ঘটনা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": true,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/সরকারি-বাসা-ছাড়তে-নারাজ-নেতানিয়াহু-হোটেলে-নতুন-প্রধানমন্ত্রী",
-     "title": "সরকারি বাসা ছাড়তে নারাজ নেতানিয়াহু, হোটেলে নতুন প্রধানমন্ত্রী",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/57f0aab6-3853-4788-8e74-cb074732a44c-ks1ypI.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T11:57:33Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "b472a6209f": {
-   "id": "b472a6209f",
-   "event": "ইসলামিক ফাউন্ডেশনের কর্মসূচি ঘোষণা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/religion-news/68319",
-     "title": "শবে মেরাজ উপলক্ষে ইসলামিক ফাউন্ডেশনের কর্মসূচি ঘোষণা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T11:57:33Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "94c33f25b3",
-   "event_link": "related"
-  },
   "24b99ba985": {
    "id": "24b99ba985",
    "event": "যশোর এমএম কলেজে মাস্টার্স চালুর উদ্যোগ",
@@ -18131,7 +17979,7 @@
     }
    ],
    "created": "2026-12-31T19:53:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18296,7 +18144,7 @@
     }
    ],
    "created": "2026-12-31T19:53:27Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23464,7 +23312,7 @@
    "event_ref": "545fc28a8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T11:44:44Z",
+   "wave_at": "2027-01-01T11:54:48Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25288,12 +25136,6 @@
  "decisions": [
   {
    "t": "2027-01-01T04:30:51Z",
-   "story": "a7d27d0dbd",
-   "what": "queued",
-   "why": "২০২৭ সালে বক্স অফিস মাতাতে আসছে যে ১০ ভারতীয় সিনেমা | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T04:30:51Z",
    "story": "83cae1fa06",
    "what": "queued",
    "why": "এইচএসসির সাপ্লিমেন্টারিতে অকৃতকার্যদের জন্য নতুন সিদ্ধান্ত | সূত্র 1 | স্কোর 5"
@@ -26785,67 +26627,73 @@
    "story": "8a2eba9a1d",
    "what": "মেইন পেজের পালা",
    "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T11:54:48Z",
+   "story": "8a2eba9a1d",
+   "what": "মেইন পেজের পালা",
+   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T11:44:28Z",
+   "t": "2027-01-01T11:54:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:44:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T11:44:46Z",
+   "t": "2027-01-01T11:54:48Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:45:03Z",
+   "t": "2027-01-01T11:55:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:45:19Z",
+   "t": "2027-01-01T11:55:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:45:35Z",
+   "t": "2027-01-01T11:55:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:45:51Z",
+   "t": "2027-01-01T11:55:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:46:07Z",
+   "t": "2027-01-01T11:56:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:46:23Z",
+   "t": "2027-01-01T11:56:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:46:40Z",
+   "t": "2027-01-01T11:56:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:46:56Z",
+   "t": "2027-01-01T11:56:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:47:12Z",
+   "t": "2027-01-01T11:57:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:47:29Z",
+   "t": "2027-01-01T11:57:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:47:45Z",
+   "t": "2027-01-01T11:57:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:48:01Z",
+   "t": "2027-01-01T11:58:02Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T11:58:18Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27274,7 +27122,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T11:54:46Z",
+ "main_next_at": "2027-01-01T12:04:48Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
