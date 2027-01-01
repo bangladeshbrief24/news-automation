@@ -6132,32 +6132,6 @@
   }
  },
  "stories": {
-  "32791dc9e2": {
-   "id": "32791dc9e2",
-   "event": "চৈত্রের আম মিলছে পৌষে, কেজি ৬০০ টাকা",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/tv1n4w4lah",
-     "title": "চৈত্রের আম মিলছে পৌষে, কেজি ৬০০ টাকা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/pwzjrjxj/Capture.PNG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T22:31:18Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "0311258607": {
    "id": "0311258607",
    "event": "বিমানবন্দর থেকে বাড়ি ফেরা হলো না, পথেই প্রাণ গেল প্রবাসীর",
@@ -18283,7 +18257,7 @@
     }
    ],
    "created": "2027-01-01T06:30:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18309,7 +18283,7 @@
     }
    ],
    "created": "2027-01-01T06:30:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18337,7 +18311,7 @@
     }
    ],
    "created": "2027-01-01T06:30:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18369,7 +18343,7 @@
     }
    ],
    "created": "2027-01-01T06:30:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18395,7 +18369,7 @@
     }
    ],
    "created": "2027-01-01T06:30:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18423,7 +18397,7 @@
     }
    ],
    "created": "2027-01-01T06:30:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -22252,7 +22226,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T22:22:19Z",
+   "wave_at": "2027-01-01T22:32:23Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24433,12 +24407,6 @@
  "decisions": [
   {
    "t": "2027-01-01T11:01:35Z",
-   "story": "9f1198ec03",
-   "what": "queued",
-   "why": "দুই বছরের রেকর্ড ভেঙে সৌদিতে কমল মৃত্যুদণ্ড কার্যকরের হার বিশ্বের সবচেয়ে বেশি মৃত্যুদণ্ড কার্যকর করা দেশগুলোর অন্যতম সৌদি আরবে ২০২৬ সালে অন্তত ২৪৮ জনের মৃত্যুদণ্ড কার্যকর করা হয়েছে | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2027-01-01T11:01:35Z",
    "story": "adea828f8a",
    "what": "queued",
    "why": "ব্যস্ততার মধ্যেও সন্তানের সাথে সম্পর্ক মজবুত করার ৮ উপায় | সূত্র 1 | স্কোর 4"
@@ -25930,67 +25898,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T22:32:23Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T22:19:34Z",
+   "t": "2027-01-01T22:29:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:19:51Z",
+   "t": "2027-01-01T22:29:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:20:07Z",
+   "t": "2027-01-01T22:29:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:20:23Z",
+   "t": "2027-01-01T22:29:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:20:39Z",
+   "t": "2027-01-01T22:30:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:20:58Z",
+   "t": "2027-01-01T22:30:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:21:14Z",
+   "t": "2027-01-01T22:30:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:21:30Z",
+   "t": "2027-01-01T22:31:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:21:46Z",
+   "t": "2027-01-01T22:31:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:22:03Z",
+   "t": "2027-01-01T22:31:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:22:19Z",
+   "t": "2027-01-01T22:31:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:22:20Z",
+   "t": "2027-01-01T22:32:07Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T22:32:23Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T22:32:24Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:22:36Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T22:22:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T22:23:08Z",
+   "t": "2027-01-01T22:32:40Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26418,7 +26392,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T22:32:20Z",
+ "main_next_at": "2027-01-01T22:42:24Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
