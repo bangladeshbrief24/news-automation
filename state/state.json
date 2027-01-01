@@ -23464,7 +23464,7 @@
    "event_ref": "545fc28a8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T11:34:41Z",
+   "wave_at": "2027-01-01T11:44:44Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25289,12 +25289,6 @@
   {
    "t": "2027-01-01T04:30:51Z",
    "story": "a7d27d0dbd",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d6d75bd618, মিল 0.58): ২০২৭ সালে বক্স অফিস মাতাতে আসছে যে ১০ ভারতীয় সিনেমা"
-  },
-  {
-   "t": "2027-01-01T04:30:51Z",
-   "story": "a7d27d0dbd",
    "what": "queued",
    "why": "২০২৭ সালে বক্স অফিস মাতাতে আসছে যে ১০ ভারতীয় সিনেমা | সূত্র 1 | স্কোর 5"
   },
@@ -26785,67 +26779,73 @@
    "story": "8a2eba9a1d",
    "what": "মেইন পেজের পালা",
    "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T11:44:44Z",
+   "story": "8a2eba9a1d",
+   "what": "মেইন পেজের পালা",
+   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T11:33:52Z",
+   "t": "2027-01-01T11:44:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:34:08Z",
+   "t": "2027-01-01T11:44:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:34:24Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T11:34:41Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T11:34:41Z",
+   "t": "2027-01-01T11:44:46Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:34:57Z",
+   "t": "2027-01-01T11:45:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:35:13Z",
+   "t": "2027-01-01T11:45:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:35:30Z",
+   "t": "2027-01-01T11:45:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:35:46Z",
+   "t": "2027-01-01T11:45:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:36:02Z",
+   "t": "2027-01-01T11:46:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:36:18Z",
+   "t": "2027-01-01T11:46:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:36:34Z",
+   "t": "2027-01-01T11:46:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:36:51Z",
+   "t": "2027-01-01T11:46:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:37:07Z",
+   "t": "2027-01-01T11:47:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:37:23Z",
+   "t": "2027-01-01T11:47:29Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T11:47:45Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T11:48:01Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27274,7 +27274,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T11:44:41Z",
+ "main_next_at": "2027-01-01T11:54:46Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
