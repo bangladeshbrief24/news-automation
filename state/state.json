@@ -23029,7 +23029,7 @@
    "event_ref": "545fc28a8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T13:35:51Z",
+   "wave_at": "2027-01-01T13:45:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25891,12 +25891,6 @@
  "decisions": [
   {
    "t": "2027-01-01T07:00:21Z",
-   "story": "db1f639b42",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): আলোর উৎসবে নতুন বছরকে বরণ"
-  },
-  {
-   "t": "2027-01-01T07:00:21Z",
    "story": "8841307e64",
    "what": "queued",
    "why": "বিমায় আস্থা ফেরাতে দ্রুত দাবি নিষ্পত্তি জরুরি | সূত্র 1 | স্কোর 5"
@@ -27388,67 +27382,73 @@
    "story": "8a2eba9a1d",
    "what": "মেইন পেজের পালা",
    "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T13:45:54Z",
+   "story": "8a2eba9a1d",
+   "what": "মেইন পেজের পালা",
+   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T13:35:18Z",
+   "t": "2027-01-01T13:45:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:35:35Z",
+   "t": "2027-01-01T13:45:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:35:51Z",
+   "t": "2027-01-01T13:45:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:35:52Z",
+   "t": "2027-01-01T13:45:54Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:36:08Z",
+   "t": "2027-01-01T13:46:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:36:24Z",
+   "t": "2027-01-01T13:46:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:36:40Z",
+   "t": "2027-01-01T13:46:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:36:57Z",
+   "t": "2027-01-01T13:46:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:37:13Z",
+   "t": "2027-01-01T13:47:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:37:29Z",
+   "t": "2027-01-01T13:47:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:37:45Z",
+   "t": "2027-01-01T13:47:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:38:01Z",
+   "t": "2027-01-01T13:48:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:38:18Z",
+   "t": "2027-01-01T13:48:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:38:34Z",
+   "t": "2027-01-01T13:48:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T13:38:50Z",
+   "t": "2027-01-01T13:48:52Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27877,7 +27877,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T13:45:52Z",
+ "main_next_at": "2027-01-01T13:55:54Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
