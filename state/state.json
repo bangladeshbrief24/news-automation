@@ -18516,7 +18516,7 @@
     }
    ],
    "created": "2026-12-31T16:52:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18677,7 +18677,7 @@
     }
    ],
    "created": "2026-12-31T16:52:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18705,7 +18705,7 @@
     }
    ],
    "created": "2026-12-31T16:52:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18731,7 +18731,7 @@
     }
    ],
    "created": "2026-12-31T16:52:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18757,7 +18757,7 @@
     }
    ],
    "created": "2026-12-31T16:52:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25037,7 +25037,7 @@
    "event_ref": "545fc28a8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T08:41:23Z",
+   "wave_at": "2027-01-01T08:51:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25465,12 +25465,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T03:39:31Z",
-   "story": "173b8ebea0",
-   "what": "সম্পাদক আপত্তি",
-   "why": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক বা রাজনৈতিক সংবাদ সংবেদনশীল ক্যাটাগরির অন্তর্ভুক্ত বিধay স্বয়ংক্রিয়ভাবে ছাপা যাবে না।"
-  },
   {
    "t": "2027-01-01T03:43:18Z",
    "story": "46bc90760b",
@@ -26964,67 +26958,73 @@
    "story": "8a2eba9a1d",
    "what": "মেইন পেজের পালা",
    "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T08:51:26Z",
+   "story": "8a2eba9a1d",
+   "what": "মেইন পেজের পালা",
+   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T08:42:12Z",
+   "t": "2027-01-01T08:52:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:42:28Z",
+   "t": "2027-01-01T08:52:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:42:45Z",
+   "t": "2027-01-01T08:52:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:43:01Z",
+   "t": "2027-01-01T08:53:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:43:17Z",
+   "t": "2027-01-01T08:53:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:43:34Z",
+   "t": "2027-01-01T08:53:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:43:50Z",
+   "t": "2027-01-01T08:53:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:44:06Z",
+   "t": "2027-01-01T08:54:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:44:22Z",
+   "t": "2027-01-01T08:54:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:44:39Z",
+   "t": "2027-01-01T08:54:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:44:55Z",
+   "t": "2027-01-01T08:54:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:45:11Z",
+   "t": "2027-01-01T08:55:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:45:27Z",
+   "t": "2027-01-01T08:55:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:45:44Z",
+   "t": "2027-01-01T08:55:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T08:46:00Z",
+   "t": "2027-01-01T08:56:03Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27453,7 +27453,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T08:51:24Z",
+ "main_next_at": "2027-01-01T09:01:27Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
