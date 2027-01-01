@@ -25436,7 +25436,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T14:05:59Z",
+   "wave_at": "2027-01-01T14:16:06Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26002,12 +26002,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T07:00:39Z",
-   "story": "ccdabf7db4",
-   "what": "মেইন পেজের পালা",
-   "why": "যশোরকে<|channel|>আওয়ামী লীগের হাতে তুলে দিতে চেয়েছিলেন এসপি রফিকুল → মেইন: any | আঞ্চলিক সারি: "
-  },
   {
    "t": "2027-01-01T07:01:28Z",
    "story": "7ec1b2a39e",
@@ -27501,67 +27495,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T14:16:06Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T14:04:54Z",
+   "t": "2027-01-01T14:15:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:05:10Z",
+   "t": "2027-01-01T14:15:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:05:27Z",
+   "t": "2027-01-01T14:16:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:05:43Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T14:05:59Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T14:06:00Z",
+   "t": "2027-01-01T14:16:07Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:06:16Z",
+   "t": "2027-01-01T14:16:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:06:32Z",
+   "t": "2027-01-01T14:16:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:06:48Z",
+   "t": "2027-01-01T14:16:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:07:05Z",
+   "t": "2027-01-01T14:17:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:07:21Z",
+   "t": "2027-01-01T14:17:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:07:37Z",
+   "t": "2027-01-01T14:17:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:07:53Z",
+   "t": "2027-01-01T14:18:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:08:10Z",
+   "t": "2027-01-01T14:18:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:08:26Z",
+   "t": "2027-01-01T14:18:35Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T14:18:51Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T14:19:07Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27990,7 +27990,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T14:16:00Z",
+ "main_next_at": "2027-01-01T14:26:07Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
