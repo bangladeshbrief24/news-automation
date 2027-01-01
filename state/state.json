@@ -3276,7 +3276,13 @@
   "https://www.prothomalo.com/sports/cricket/hrncd73zhs": "2027-01-01T17:02:42Z",
   "https://bangla.thedailystar.net/news/bangladesh/news-3995386": "2027-01-01T17:02:45Z",
   "https://timestodaybd.com/details/গ্রাহকদের-দুঃসংবাদ-দিল-ইসলামী-ব্যাংক": "2027-01-01T17:02:52Z",
-  "https://timestodaybd.com/details/নববর্ষের-রাতে-আতশবাজি-ও-শব্দদূষণ-নিয়ে-৯৯৯-এ-৬৮৯-কল": "2027-01-01T17:02:52Z"
+  "https://timestodaybd.com/details/নববর্ষের-রাতে-আতশবাজি-ও-শব্দদূষণ-নিয়ে-৯৯৯-এ-৬৮৯-কল": "2027-01-01T17:02:52Z",
+  "https://www.prothomalo.com/entertainment/song/6oh1uft20z": "2027-01-01T17:32:57Z",
+  "https://www.prothomalo.com/bangladesh/district/6pf0ruhsbm": "2027-01-01T17:32:57Z",
+  "https://www.prothomalo.com/bangladesh/gfqjpehycr": "2027-01-01T17:32:57Z",
+  "https://bangla.thedailystar.net/news/bangladesh/news-3995391": "2027-01-01T17:33:00Z",
+  "https://www.dhakapost.com/country/509736": "2027-01-01T17:33:05Z",
+  "https://www.dhakapost.com/national/509738": "2027-01-01T17:33:05Z"
  },
  "candidates": {
   "586edaf4bd": {
@@ -23507,7 +23513,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T17:28:14Z",
+   "wave_at": "2027-01-01T17:38:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25016,6 +25022,67 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
+  },
+  "6022fa446b": {
+   "id": "6022fa446b",
+   "event": "খালেদা জিয়াকে উৎসর্গ করে ‘মা’ গাইল",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/entertainment/song/6oh1uft20z",
+     "title": "খালেদা জিয়াকে উৎসর্গ করে ‘মা’ গাইল শিরোনামহীন, চোখ ভিজল প্রধানমন্ত্রীর",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2027-01-01/onjed0aw/WhatsApp-Image-2027-01-01-at-10.52.51-PM.jpeg",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T17:33:21Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1
+  },
+  "c60599e2d2": {
+   "id": "c60599e2d2",
+   "event": "গোপালগঞ্জ-ফরিদপুরে যৌথ বাহিনীর অভিযান",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/gfqjpehycr",
+     "title": "পুলিশের অভিযানে ৬১০, গোপালগঞ্জ-ফরিদপুরে যৌথ বাহিনীর অভিযানে গ্রেপ্তার ২৯",
+     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-04-21%2Fip86dsgz%2Frumorscanne_2.jpg?rect=0%2C42%2C664%2C349&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+     "kind": "news"
+    },
+    {
+     "id": "dailystar",
+     "name": "দ্য ডেইলি স্টার বাংলা",
+     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3995391",
+     "title": "গোপালগঞ্জে ১৪৪ ধারা",
+     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-07/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%20%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA.jpg",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T17:33:21Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2,
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ"
   }
  },
  "pages": {
@@ -25170,8 +25237,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2027-01-01",
-   "req": 7,
-   "tok": 66964,
+   "req": 8,
+   "tok": 76033,
    "cool_until": "2027-01-01T17:01:33Z"
   },
   "zai-glm-flash": {
@@ -25193,7 +25260,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2027-01-01T17:02:40Z",
+ "last_scan": "2027-01-01T17:32:55Z",
  "last_global_post": "2027-01-01T04:23:57Z",
  "pending_msgs": {
   "151": {
@@ -25307,24 +25374,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T10:12:14Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2027-01-01T10:19:08Z",
-   "story": "cb3871df2a",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে 'জাতীয়' শব্দটি অস্বাভাবিক ও অস্পষ্ট; সূত্রে 'দেশে' বা 'বাংলাদেশে' বলা হয়েছে, 'জাতীয় রাজনৈতিক সহিংসতা' বলা হয় না।; শিরোনামে 'মব সহিংসতায় ১১৩ মৃত্যু' বাক্যগঠন ভাঙা; শুদ্ধ রূপ 'মব সহিংসতায় ১১৩ জন নিহত'।; খসড়ার শেষ অনুচ্ছেদে 'এই পরিসংখ্যানগুলো দেশের নিরাপত্তা ও মানবাধিকার পরিস্থিতির গুরু"
-  },
-  {
-   "t": "2027-01-01T10:22:30Z",
-   "story": "cb3871df2a",
-   "what": "সম্পাদক আপত্তি",
-   "why": "ড্রাফ্টে ৩০টি জেলায় ৩০০টিরও বেশি সহিংস ঘটনা, ৮০০েরও বেশি আহত, এবং নিহতদের (ডিবির সদস্য, কারাবন্দি, পরিবহন শ্রমিক ইত্যাদি) বিশদ বিবরণ সূত্রে নেই; ড্রাফ্টে মানবাধিকার সংস্থা ও সংশ্লিষ্ট কর্তৃপক্ষের আহ্বান সম্পর্কিত অংশও সূত্রে উল্লেখ নেই; ড্রাফ্টে অতিরিক্ত তথ্য (যেমন ৩০ জেলায় ঘটনার সংখ্যা, নির্দিষ্ট আ"
-  },
   {
    "t": "2027-01-01T10:23:17Z",
    "story": "cb3871df2a",
@@ -26806,67 +26855,85 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T17:33:21Z",
+   "story": "6022fa446b",
+   "what": "queued",
+   "why": "খালেদা জিয়াকে উৎসর্গ করে ‘মা’ গাইল | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2027-01-01T17:33:21Z",
+   "story": "c60599e2d2",
+   "what": "needs_review",
+   "why": "গোপালগঞ্জ-ফরিদপুরে যৌথ বাহিনীর অভিযান | সূত্র 2 | স্কোর 8"
+  },
+  {
+   "t": "2027-01-01T17:38:26Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T17:26:20Z",
+   "t": "2027-01-01T17:37:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:26:36Z",
+   "t": "2027-01-01T17:37:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:26:53Z",
+   "t": "2027-01-01T17:37:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:27:09Z",
+   "t": "2027-01-01T17:37:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:27:25Z",
+   "t": "2027-01-01T17:38:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:27:41Z",
+   "t": "2027-01-01T17:38:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:27:57Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T17:28:14Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T17:28:18Z",
+   "t": "2027-01-01T17:38:30Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:28:34Z",
+   "t": "2027-01-01T17:38:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:28:51Z",
+   "t": "2027-01-01T17:39:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:29:07Z",
+   "t": "2027-01-01T17:39:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:29:23Z",
+   "t": "2027-01-01T17:39:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:29:39Z",
+   "t": "2027-01-01T17:39:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:29:55Z",
+   "t": "2027-01-01T17:40:05Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T17:40:21Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T17:40:37Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27295,7 +27362,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T17:38:18Z",
+ "main_next_at": "2027-01-01T17:48:30Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
@@ -27305,193 +27372,6 @@
   "expired": 1
  },
  "events": {
-  "8d6300fd85": {
-   "tokens": [
-    "কব",
-    "ঠচক",
-    "নজ",
-    "বন",
-    "সভ"
-   ],
-   "headline": "নাটোর বন্ধুসভার পাঠচক্রে কবি নজরুলের ‘বিদ্রোহী’",
-   "region": "খুলনা বিভাগ",
-   "category": "শিক্ষা",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://www.bondhushava.com/activities/iwek9bchfg"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "9cbcf0990e": {
-   "tokens": [
-    "10",
-    "আহত",
-    "এনপ",
-    "মশ",
-    "লম",
-    "হত"
-   ],
-   "headline": "বিএনপির মশালমিছিলে ট্রাক ঢুকে নিহত ১, আহত ১০",
-   "region": "জাতীয়",
-   "category": "দুর্ঘটনা",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/trk4o6f6n9"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "61c14dae1b": {
-   "tokens": [
-    "আহ",
-    "জন",
-    "দলগ",
-    "বন",
-    "সত",
-    "সহ"
-   ],
-   "headline": "রাজনৈতিক দলগুলোকে সহিংসতা বন্ধের আহ্বান সুজনের",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/xvpppkipzo"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "545f5b46f7": {
-   "tokens": [
-    "1500",
-    "আসছ",
-    "এব",
-    "জন",
-    "তহব"
-   ],
-   "headline": "এবার চা–শিল্পের জন্য ১৫০০ কোটি টাকার তহবিল আসছে",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://www.prothomalo.com/business/industry/3q0igkg3pq"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "eaa7931157": {
-   "tokens": [
-    "channel",
-    "অব",
-    "আওয",
-    "উপস",
-    "কম",
-    "কর",
-    "যক",
-    "রম",
-    "লগঞ"
-   ],
-   "headline": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ<|channel|>আওয়ামী লীগের অবরোধে নেতা-কর্মীদের উপস্থিতি কমেছে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/district/ycjqzyf2lh"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "74f91cf75d": {
-   "tokens": [
-    "আব",
-    "এনস",
-    "কর",
-    "চট",
-    "টগ",
-    "বন"
-   ],
-   "headline": "চট্টগ্রামে আ. লীগ নেতার আবাসিক হোটেল বন্ধ করে দিলেন এনসিপির নেতাকর্মীরা",
-   "region": "চট্টগ্রাম বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://bangla.thedailystar.net/news/bangladesh/politics/news-3994531"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "5fc7ef809f": {
-   "tokens": [
-    "36",
-    "উট",
-    "কব",
-    "ণব",
-    "বর",
-    "মক",
-    "রস",
-    "হয়"
-   ],
-   "headline": "৩৬ জুলাই ‘স্ট্যাটাস’ নামক বর্ণবাদিতার কবর হয়েছে: সাবেক চিফ প্রসিকিউটর",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://timestodaybd.com/details/৩৬-জুলাই-‘স্ট্যাটাস’-নামক-বর্ণবাদিতার-কবর-হয়েছে-সাবেক-চিফ-প্রসিকিউটর"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "4600b1caa4": {
-   "tokens": [
-    "অফ",
-    "তক"
-   ],
-   "headline": "স্নাতক পাসে অফিসার নিয়োগ দেবে ব্র্যাক ব্যাংক",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://timestodaybd.com/details/স্নাতক-পাসে-অফিসার-নিয়োগ-দেবে-ব্র্যাক-ব্যাংক"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "ebdccb5871": {
-   "tokens": [
-    "অব",
-    "আম",
-    "মজ",
-    "ষড়যন",
-    "হত"
-   ],
-   "headline": "দেশের বিরুদ্ধে হাসিনার ষড়যন্ত্র অব্যাহত: আমির হামজা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://timestodaybd.com/details/দেশের-বিরুদ্ধে-হাসিনার-ষড়যন্ত্র-অব্যাহত-আমির-হামজা"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "8094efd7c7": {
-   "tokens": [
-    "অস",
-    "আঘ",
-    "দপ",
-    "ফর",
-    "হত"
-   ],
-   "headline": "ফরিদপুরের ভাঙ্গায় চাচার ধারালো অস্ত্রের আঘাতে ভাতিজা নিহত",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-29T17:20:03Z",
-   "urls": [
-    "https://timestodaybd.com/details/ফরিদপুরের-ভাঙ্গায়-চাচার-ধারালো-অস্ত্রের-আঘাতে-ভাতিজা-নিহত"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "2ab4917dcf": {
    "tokens": [
     "আব",
@@ -33282,7 +33162,8 @@
    "category": "আন্তর্জাতিক",
    "created": "2026-12-31T13:51:05Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/0gmaxwni76"
+    "https://www.prothomalo.com/bangladesh/0gmaxwni76",
+    "https://www.dhakapost.com/national/509738"
    ],
    "updates": [],
    "status": "seen"
@@ -37913,7 +37794,8 @@
    "created": "2027-01-01T13:02:08Z",
    "urls": [
     "https://khulnagazette.com/khulnanchal/chuadanga/510937/",
-    "https://timestodaybd.com/details/প্রবাসীর-স্ত্রীর-ঘর-থেকে-যুবকের-লাশ-উদ্ধার-1"
+    "https://timestodaybd.com/details/প্রবাসীর-স্ত্রীর-ঘর-থেকে-যুবকের-লাশ-উদ্ধার-1",
+    "https://www.prothomalo.com/bangladesh/district/6pf0ruhsbm"
    ],
    "updates": [],
    "status": "seen"
@@ -38459,7 +38341,8 @@
    "category": "রাজনীতি",
    "created": "2027-01-01T14:02:28Z",
    "urls": [
-    "https://timestodaybd.com/details/গোপালগঞ্জে-যৌথ-বাহিনীর-সাথে-কার্যক্রম-নিষিদ্ধ-আলীগের-সংঘর্ষ"
+    "https://timestodaybd.com/details/গোপালগঞ্জে-যৌথ-বাহিনীর-সাথে-কার্যক্রম-নিষিদ্ধ-আলীগের-সংঘর্ষ",
+    "https://www.dhakapost.com/country/509736"
    ],
    "updates": [],
    "status": "seen"
@@ -39135,6 +39018,40 @@
    "created": "2027-01-01T17:03:07Z",
    "urls": [
     "https://timestodaybd.com/details/গ্রাহকদের-দুঃসংবাদ-দিল-ইসলামী-ব্যাংক"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "6022fa446b": {
+   "tokens": [
+    "ইল",
+    "উৎস",
+    "কর"
+   ],
+   "headline": "খালেদা জিয়াকে উৎসর্গ করে ‘মা’ গাইল",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2027-01-01T17:33:21Z",
+   "urls": [
+    "https://www.prothomalo.com/entertainment/song/6oh1uft20z"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "c60599e2d2": {
+   "tokens": [
+    "অভ",
+    "দপ",
+    "ফর",
+    "লগঞ"
+   ],
+   "headline": "গোপালগঞ্জ-ফরিদপুরে যৌথ বাহিনীর অভিযান",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2027-01-01T17:33:21Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/gfqjpehycr",
+    "https://bangla.thedailystar.net/news/bangladesh/news-3995391"
    ],
    "updates": [],
    "status": "seen"
