@@ -24551,7 +24551,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2027-01-01T07:30:52Z",
+   "wave_at": "2027-01-01T07:40:54Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25117,12 +25117,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T03:25:57Z",
-   "story": "16ef54702f",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় এমন অনেক তথ্য, বিশ্লেষণ ও বাক্য রয়েছে যা মূল সূত্রে ছিল না (যেমন: রাজনৈতিক ও একাডেমিক অঙ্গনে আলোচনার জন্ম, তরুণ প্রজন্মের সঙ্গে ক্লাসরুমে বসা, উচ্চশিক্ষার প্রতি আগ্রহের দৃষ্টান্ত, শিক্ষা ব্যবস্থার বয়সসীমা নেই, ইত্যাদি অতিরিক্ত মনগড়া বর্ণনা)।; সংবাদের দৈর্ঘ্য ও অনুচ্ছেদ সংখ্যা উৎসের তথ্যের "
-  },
   {
    "t": "2027-01-01T03:26:55Z",
    "story": "16ef54702f",
@@ -26616,67 +26610,73 @@
    "story": "6957419f2f",
    "what": "মেইন পেজের পালা",
    "why": "ফ্যাসিবাদের বিরুদ্ধে লড়াই করে গণতন্ত্র পুনরুদ্ধার করেছে ছাত্রদল → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T07:40:54Z",
+   "story": "6957419f2f",
+   "what": "মেইন পেজের পালা",
+   "why": "ফ্যাসিবাদের বিরুদ্ধে লড়াই করে গণতন্ত্র পুনরুদ্ধার করেছে ছাত্রদল → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T07:31:41Z",
+   "t": "2027-01-01T07:41:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:31:57Z",
+   "t": "2027-01-01T07:42:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:32:13Z",
+   "t": "2027-01-01T07:42:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:32:30Z",
+   "t": "2027-01-01T07:42:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:32:46Z",
+   "t": "2027-01-01T07:42:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:33:02Z",
+   "t": "2027-01-01T07:43:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:33:19Z",
+   "t": "2027-01-01T07:43:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:33:35Z",
+   "t": "2027-01-01T07:43:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:33:51Z",
+   "t": "2027-01-01T07:43:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:34:07Z",
+   "t": "2027-01-01T07:44:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:34:23Z",
+   "t": "2027-01-01T07:44:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:34:39Z",
+   "t": "2027-01-01T07:44:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:34:56Z",
+   "t": "2027-01-01T07:44:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:35:12Z",
+   "t": "2027-01-01T07:45:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:35:28Z",
+   "t": "2027-01-01T07:45:30Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27105,7 +27105,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T07:40:53Z",
+ "main_next_at": "2027-01-01T07:50:55Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
