@@ -24408,7 +24408,7 @@
      "name": "প্রতিদিনের খুলনা",
      "url": "https://pratidinkhulna.com/news/13828",
      "title": "ফের ভারতের অরুণাচল রাজ্যকে নিজেদের ভূখণ্ড বলে দাবি করল চীন",
-     "image": null,
+     "image": "https://pratidinkhulna.com/wp-content/uploads/2027/01/untitled-1-1798779850-1.jpg",
      "kind": "news"
     }
    ],
@@ -24416,7 +24416,13 @@
    "status": "queued",
    "posted_pages": [],
    "blog": null,
-   "n_sources": 1
+   "n_sources": 1,
+   "wave": false,
+   "wave_at": "2027-01-01T06:09:56Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   }
  },
  "pages": {
@@ -24708,12 +24714,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T02:32:39Z",
-   "story": "2d87beb79d",
-   "what": "ছবি-যাচাই",
-   "why": "ঢাকা পোস্ট: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: DHAKA POST)"
-  },
   {
    "t": "2027-01-01T02:32:39Z",
    "story": "2d87beb79d",
@@ -26207,13 +26207,15 @@
    "story": "eeb32b0175",
    "what": "queued",
    "why": "চীন অরুণাচল রাজ্যকে নিজেদের ভূখণ্ড বলে দাবি করেছে | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2027-01-01T06:09:56Z",
+   "story": "eeb32b0175",
+   "what": "মেইন পেজের পালা",
+   "why": "চীন অরুণাচল রাজ্যকে নিজেদের ভূখণ্ড বলে দাবি করেছে → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-31T23:59:38Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-31T23:59:54Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26268,6 +26270,10 @@
   },
   {
    "t": "2027-01-01T05:59:45Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T06:09:57Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26696,7 +26702,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T06:09:45Z",
+ "main_next_at": "2027-01-01T06:19:57Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
