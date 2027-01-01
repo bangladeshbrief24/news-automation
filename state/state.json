@@ -17760,7 +17760,7 @@
     }
    ],
    "created": "2026-12-31T14:21:11Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17786,7 +17786,7 @@
     }
    ],
    "created": "2026-12-31T14:21:11Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17814,7 +17814,7 @@
     }
    ],
    "created": "2026-12-31T14:21:11Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20880,7 +20880,7 @@
     }
    ],
    "created": "2026-12-31T20:28:23Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21699,7 +21699,7 @@
     }
    ],
    "created": "2027-01-01T02:29:31Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22335,7 +22335,7 @@
     }
    ],
    "created": "2027-01-01T02:59:01Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24418,7 +24418,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2027-01-01T06:09:56Z",
+   "wave_at": "2027-01-01T06:20:06Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24714,30 +24714,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T02:32:39Z",
-   "story": "2d87beb79d",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: ঢাকা পোস্ট: অন্য সংস্থার লোগো/ওয়াটারমার্ক: DHAKA POST"
-  },
-  {
-   "t": "2027-01-01T02:33:41Z",
-   "story": "46bc90760b",
-   "what": "মেইন পেজের পালা",
-   "why": "আওয়ামী লীগের শতাধিক নেতাকর্মীর বিরুদ্ধে মামলা → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2027-01-01T02:33:42Z",
-   "story": "46bc90760b",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: ঠিক (checked)"
-  },
-  {
-   "t": "2027-01-01T02:34:07Z",
-   "story": "46bc90760b",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_987.html"
-  },
   {
    "t": "2027-01-01T02:40:12Z",
    "story": "29d94c3563",
@@ -26213,13 +26189,33 @@
    "story": "eeb32b0175",
    "what": "মেইন পেজের পালা",
    "why": "চীন অরুণাচল রাজ্যকে নিজেদের ভূখণ্ড বলে দাবি করেছে → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2027-01-01T06:20:06Z",
+   "story": "eeb32b0175",
+   "what": "মেইন পেজের পালা",
+   "why": "চীন অরুণাচল রাজ্যকে নিজেদের ভূখণ্ড বলে দাবি করেছে → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2027-01-01T06:22:43Z",
+   "story": "153613f51a",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T06:23:46Z",
+   "story": "3fe7f8f9ce",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T06:25:04Z",
+   "story": "96f2fa04d6",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-31T23:59:54Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2027-01-01T03:29:23Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
@@ -26274,6 +26270,10 @@
   },
   {
    "t": "2027-01-01T06:09:57Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T06:20:07Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26702,7 +26702,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T06:19:57Z",
+ "main_next_at": "2027-01-01T06:30:07Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
