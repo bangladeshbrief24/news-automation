@@ -17337,7 +17337,8 @@
     "রাজনীতি",
     "বাংলাদেশ",
     "শিরোনাম"
-   ]
+   ],
+   "reminded": true
   },
   "ff33e83acc": {
    "id": "ff33e83acc",
@@ -18193,7 +18194,7 @@
     }
    ],
    "created": "2026-12-31T12:20:37Z",
-   "status": "approved",
+   "status": "published",
    "posted_pages": [
     "main",
     "bangladeshbrief"
@@ -19821,7 +19822,8 @@
    "created": "2026-12-31T16:22:03Z",
    "status": "approved",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_987.html",
    "n_sources": 1,
@@ -19882,7 +19884,8 @@
    "photo_source": "খুলনা গেজেট",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798770827/bb24/card-1798770827.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154729231085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154729231085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122134279328692424"
    },
    "ig": {
     "main": "ok"
@@ -21840,7 +21843,8 @@
     "জাতীয়",
     "বাংলাদেশ",
     "শিরোনাম"
-   ]
+   ],
+   "reminded": true
   },
   "07f56c6a02": {
    "id": "07f56c6a02",
@@ -21937,7 +21941,8 @@
     "ঢাকা বিভাগ",
     "বাংলাদেশ",
     "শিরোনাম"
-   ]
+   ],
+   "reminded": true
   },
   "29d94c3563": {
    "id": "29d94c3563",
@@ -23714,7 +23719,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "63231c5171",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2027-01-01T03:39:26Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "bdf43770b6": {
    "id": "bdf43770b6",
@@ -23955,7 +23966,7 @@
    "day": "2027-01-01",
    "req": 0,
    "tok": 0,
-   "cool_until": "2027-01-01T03:41:18Z"
+   "cool_until": "2027-01-01T03:48:17Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -23965,14 +23976,14 @@
   },
   "gemini-flash": {
    "day": "2027-01-01",
-   "req": 60,
-   "tok": 147074,
-   "cool_until": "2027-01-01T03:30:58Z"
+   "req": 62,
+   "tok": 152503,
+   "cool_until": "2027-01-01T03:44:31Z"
   },
   "cloudflare-gptoss-120b": {
    "day": "2027-01-01",
-   "req": 8,
-   "tok": 33250,
+   "req": 9,
+   "tok": 36454,
    "cool_until": null
   },
   "cloudflare-llama70b": {
@@ -23989,8 +24000,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-01",
-   "req": 44,
-   "tok": 59616,
+   "req": 45,
+   "tok": 60972,
    "cool_until": null
   },
   "cohere-command": {
@@ -24001,7 +24012,7 @@
   }
  },
  "last_scan": "2027-01-01T03:29:39Z",
- "last_global_post": "2027-01-01T03:36:33Z",
+ "last_global_post": "2027-01-01T03:43:32Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24114,30 +24125,6 @@
   "n": 11
  },
  "decisions": [
-  {
-   "t": "2027-01-01T01:09:46Z",
-   "story": "603affa65a",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ার শেষ অনুচ্ছেদে এমন কিছু তথ্য যুক্ত করা হয়েছে যা মূল সূত্রে নেই যেমন প্রধানমন্ত্রীর সফর শেষ হওয়ার পর নিরাপত্তা দলগুলোর অবস্থান এবং সম্ভাব্য অশান্তি বা নিরাপত্তা হুমকি মোকাবিলার প্রস্তুতি।"
-  },
-  {
-   "t": "2027-01-01T01:09:47Z",
-   "story": "603affa65a",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: খসড়ার শেষ অনুচ্ছেদে এমন কিছু তথ্য যুক্ত করা হয়েছে যা মূল সূত্রে নেই যেমন প্রধানমন্ত্রীর সফর শেষ হওয়ার পর নিরাপত্তা দলগুলোর অবস্থান এবং সম্ভাব্য অশান্তি বা নিরাপত্তা হুমকি মোকাবিলার প্রস্তুতি।"
-  },
-  {
-   "t": "2027-01-01T01:09:50Z",
-   "story": "2580cbb44a",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2027-01-01T01:10:02Z",
-   "story": "2580cbb44a",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2027/01/raw.html"
-  },
   {
    "t": "2027-01-01T01:10:52Z",
    "story": "2d87beb79d",
@@ -25613,13 +25600,33 @@
    "story": "603affa65a",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_322.html"
+  },
+  {
+   "t": "2027-01-01T03:39:26Z",
+   "story": "173b8ebea0",
+   "what": "মেইন পেজের পালা",
+   "why": "শহীদ মিনারে ছাত্রদলের সমাবেশ আজ, যোগ দেবেন প্রধানমন্ত্রী → মেইন: any | আঞ্চলিক সারি: dhaka"
+  },
+  {
+   "t": "2027-01-01T03:39:31Z",
+   "story": "173b8ebea0",
+   "what": "সম্পাদক আপত্তি",
+   "why": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক বা রাজনৈতিক সংবাদ সংবেদনশীল ক্যাটাগরির অন্তর্ভুক্ত বিধay স্বয়ংক্রিয়ভাবে ছাপা যাবে না।"
+  },
+  {
+   "t": "2027-01-01T03:43:18Z",
+   "story": "46bc90760b",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-01T03:43:31Z",
+   "story": "46bc90760b",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_987.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-31T23:56:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-31T23:56:44Z",
    "m": "review-draft: no provider with a key is configured"
@@ -25674,6 +25681,10 @@
   },
   {
    "t": "2027-01-01T03:29:23Z",
+   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2027-01-01T03:39:37Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
   }
  ],
@@ -25784,7 +25795,6 @@
    "আন্তর্জাতিক সংবাদে শেখ হাসিনার নাগরিকত্ব বাতিল নিয়ে নতুন দাবি"
   ],
   "khulna": [
-   "শেরেবাংলা নগরে ববি হাজ্জাজের ঐক্যবদ্ধ থাকার আহ্বান",
    "গোবিন্দগঞ্জে সমাবেশে ফ্যামিলি কার্ড দেওয়ার কথা বললেন তারেক রহমান",
    "খুলনা রেলস্টেশনে গালিগালাজের পর দোকান পুনরায় খোলা",
    "যুক্তরাষ্ট্রে পেরিজোভ দ্রুত ছড়িয়ে এশিয়ায় ঝুঁকি বৃদ্ধি",
@@ -25843,7 +25853,8 @@
    "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ",
    "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার",
    "মিশরের আসিউতে ভবন ধসে নবদম্পতিসহ ১০ জনের মৃত্যু",
-   "ভারতে মাহ্দী আমিনের মন্তব্যে শেখ হাসিনার আসার চেষ্টায় ব্যর্থ"
+   "ভারতে মাহ্দী আমিনের মন্তব্যে শেখ হাসিনার আসার চেষ্টায় ব্যর্থ",
+   "যশোরে পুলিশ সদস্য হত্যায় আওয়ামী লীগের শতাধিক নেতাকর্মীর বিরুদ্ধে মামলা"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26101,25 +26112,9 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T03:39:23Z",
+ "main_next_at": "2027-01-01T03:49:37Z",
  "main_last_at": "2027-01-01T03:04:01Z",
  "regional": [
-  {
-   "id": "j108",
-   "sid": "603affa65a",
-   "headline": "পটুয়াখালীতে প্রধানমন্ত্রীর সফর ঘিরে চার স্তরের নিরাপত্তা বলয় গঠন",
-   "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_322.html",
-   "pending": [],
-   "done": [
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2027-01-01T02:12:39Z",
-   "last_at": "2027-01-01T03:36:33Z",
-   "status": "queued",
-   "error": ""
-  },
   {
    "id": "j109",
    "sid": "46bc90760b",
@@ -26127,19 +26122,17 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_987.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "regional"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2027-01-01T02:34:08Z",
-   "last_at": null,
+   "last_at": "2027-01-01T03:43:32Z",
    "status": "queued",
    "error": ""
   },
@@ -26186,9 +26179,9 @@
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-01T03:42:59Z",
+ "regional_next_at": "2027-01-01T03:52:16Z",
  "regional_stats": {
-  "done": 103,
+  "done": 104,
   "failed": 3,
   "expired": 1
  },
@@ -37237,16 +37230,6 @@
  "seq_job": 111,
  "regional_recent": [
   {
-   "id": "j93",
-   "sid": "e62e18cb47",
-   "status": "complete",
-   "done": [
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-27T02:20:06Z"
-  },
-  {
    "id": "j94",
    "sid": "b24178ef3f",
    "status": "failed",
@@ -37421,6 +37404,16 @@
    ],
    "failed": [],
    "t": "2027-01-01T03:36:01Z"
+  },
+  {
+   "id": "j108",
+   "sid": "603affa65a",
+   "status": "complete",
+   "done": [
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2027-01-01T03:43:01Z"
   }
  ]
 }
