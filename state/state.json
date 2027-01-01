@@ -18011,7 +18011,7 @@
     }
    ],
    "created": "2026-12-31T15:21:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18039,7 +18039,7 @@
     }
    ],
    "created": "2026-12-31T15:21:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18065,7 +18065,7 @@
     }
    ],
    "created": "2026-12-31T15:21:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18091,7 +18091,7 @@
     }
    ],
    "created": "2026-12-31T15:21:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18117,7 +18117,7 @@
     }
    ],
    "created": "2026-12-31T15:21:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18245,7 +18245,7 @@
     }
    ],
    "created": "2026-12-31T15:21:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18273,7 +18273,7 @@
     }
    ],
    "created": "2026-12-31T15:21:30Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24268,7 +24268,7 @@
    "event_ref": "7ec1b2a39e",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T07:10:45Z",
+   "wave_at": "2027-01-01T07:20:49Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24964,12 +24964,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T03:03:59Z",
-   "story": "24e1da281a",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_146.html"
-  },
   {
    "t": "2027-01-01T03:09:32Z",
    "story": "a2a8119868",
@@ -26463,67 +26457,73 @@
    "story": "ccdabf7db4",
    "what": "মেইন পেজের পালা",
    "why": "যশোরকে<|channel|>আওয়ামী লীগের হাতে তুলে দিতে চেয়েছিলেন এসপি রফিকুল → মেইন: any | আঞ্চলিক সারি: "
+  },
+  {
+   "t": "2027-01-01T07:20:49Z",
+   "story": "ccdabf7db4",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরকে<|channel|>আওয়ামী লীগের হাতে তুলে দিতে চেয়েছিলেন এসপি রফিকুল → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T07:11:34Z",
+   "t": "2027-01-01T07:21:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:11:51Z",
+   "t": "2027-01-01T07:21:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:12:07Z",
+   "t": "2027-01-01T07:21:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:12:23Z",
+   "t": "2027-01-01T07:21:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:12:39Z",
+   "t": "2027-01-01T07:22:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:12:56Z",
+   "t": "2027-01-01T07:22:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:13:12Z",
+   "t": "2027-01-01T07:22:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:13:28Z",
+   "t": "2027-01-01T07:23:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:13:44Z",
+   "t": "2027-01-01T07:23:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:14:00Z",
+   "t": "2027-01-01T07:23:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:14:17Z",
+   "t": "2027-01-01T07:23:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:14:33Z",
+   "t": "2027-01-01T07:24:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:14:49Z",
+   "t": "2027-01-01T07:24:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:15:05Z",
+   "t": "2027-01-01T07:24:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:15:21Z",
+   "t": "2027-01-01T07:24:54Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26952,7 +26952,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T07:20:46Z",
+ "main_next_at": "2027-01-01T07:30:51Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
