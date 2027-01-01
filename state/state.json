@@ -3295,7 +3295,12 @@
   "https://bangla.thedailystar.net/sports/cricket/news-3995396": "2027-01-01T18:33:25Z",
   "https://www.dhakapost.com/national/509741": "2027-01-01T18:33:30Z",
   "https://www.dhakapost.com/national/509737": "2027-01-01T18:33:30Z",
-  "https://timestodaybd.com/details/গোপালগঞ্জবাসীকে-‘আওয়ামী-ধর্ম’-ত্যাগ-করে-দেশকে-ভালোবাসার-আহ্বান-নুরের": "2027-01-01T18:33:30Z"
+  "https://timestodaybd.com/details/গোপালগঞ্জবাসীকে-‘আওয়ামী-ধর্ম’-ত্যাগ-করে-দেশকে-ভালোবাসার-আহ্বান-নুরের": "2027-01-01T18:33:30Z",
+  "https://khulnagazette.com/bangladesh/510978/": "2027-01-01T19:03:22Z",
+  "https://khulnagazette.com/khulnanchal/kustia/510971/": "2027-01-01T19:03:22Z",
+  "https://www.prothomalo.com/sports/football/ogxex8j9g2": "2027-01-01T19:03:23Z",
+  "https://www.dhakapost.com/country/509742": "2027-01-01T19:03:31Z",
+  "https://timestodaybd.com/details/গোপালগঞ্জে-যৌথবাহিনীর-সাথে-সংঘর্ষে-জড়িয়ে-প্রাণ-গেল-৬-জনের": "2027-01-01T19:03:32Z"
  },
  "candidates": {
   "586edaf4bd": {
@@ -23020,7 +23025,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T18:59:58Z",
+   "wave_at": "2027-01-01T19:10:14Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24733,6 +24738,59 @@
    "event_ref": "b801a41521",
    "event_link": "related",
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+  },
+  "d7b8250108": {
+   "id": "d7b8250108",
+   "event": "গোপালগঞ্জে যৌথ বাহিনীর অভিযানে নিহতের সংখ্যা বেড়ে ৬",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": true,
+   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
+   "sources": [
+    {
+     "id": "khulnagazette",
+     "name": "খুলনা গেজেট",
+     "url": "https://khulnagazette.com/bangladesh/510978/",
+     "title": "গোপালগঞ্জ যৌথ বাহিনীর অভিযানে নিহতের সংখ্যা বেড়ে ৬",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/sports/football/ogxex8j9g2",
+     "title": "অনুশীলনে মাথায় গুরুতর চোট, মারা গেলেন ব্রাজিলিয়ান ফুটবলার",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2027-01-01/bfz7tadx/i.jpg",
+     "kind": "news"
+    },
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/country/509742",
+     "title": "গোপালগঞ্জে যৌথ বাহিনীর অভিযানে নিহতের সংখ্যা বেড়ে ৬ গোপালগঞ্জে সন্ত্রাস দমন ও অস্ত্র উদ্ধারে অলআউট অপারেশনর অংশ হিসেবে জেলার বিভিন্ন উপজেলায় অভিযান চালাচ্ছে যৌথ বাহিনী। এ সময় সদর...",
+     "image": null,
+     "kind": "news"
+    },
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/গোপালগঞ্জে-যৌথবাহিনীর-সাথে-সংঘর্ষে-জড়িয়ে-প্রাণ-গেল-৬-জনের",
+     "title": "গোপালগঞ্জে যৌথবাহিনীর সাথে সংঘর্ষে জড়িয়ে প্রাণ গেল ৬ জনের",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2027/01/4cf6f88f-e844-4696-b18b-8413934a12b2-4zbGst.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T19:03:43Z",
+   "status": "needs_review",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 4,
+   "event_ref": "c60599e2d2",
+   "event_link": "update",
+   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
   }
  },
  "pages": {
@@ -24887,8 +24945,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2027-01-01",
-   "req": 10,
-   "tok": 94652,
+   "req": 11,
+   "tok": 103792,
    "cool_until": "2027-01-01T17:01:33Z"
   },
   "zai-glm-flash": {
@@ -24910,7 +24968,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2027-01-01T18:33:17Z",
+ "last_scan": "2027-01-01T19:03:21Z",
  "last_global_post": "2027-01-01T04:23:57Z",
  "pending_msgs": {
   "151": {
@@ -25024,24 +25082,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T10:31:31Z",
-   "story": "91379129e5",
-   "what": "queued",
-   "why": "শর্ষে ফুলের হলুদে সেজেছে প্রকৃতি | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T10:31:31Z",
-   "story": "0d6358b1ad",
-   "what": "queued",
-   "why": "শিক্ষায় মাঝপথে পিছিয়ে পড়ছে মেয়েরা | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2027-01-01T10:31:31Z",
-   "story": "9d2b29157e",
-   "what": "বাদ",
-   "why": "একই ঘটনা আগেই আছে (ঘটনা d6d75bd618, মিল 0.62): ২০২৭-কে যেভাবে বরণ করলেন তারকারা"
-  },
   {
    "t": "2027-01-01T10:31:31Z",
    "story": "6537e4c080",
@@ -26523,67 +26563,85 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T19:03:43Z",
+   "story": "d7b8250108",
+   "what": "ঘটনা-মিল",
+   "why": "update (ঘটনা c60599e2d2, মিল 0.53): গোপালগঞ্জে যৌথ বাহিনীর অভিযানে নিহতের সংখ্যা বেড়ে ৬"
+  },
+  {
+   "t": "2027-01-01T19:03:43Z",
+   "story": "d7b8250108",
+   "what": "needs_review",
+   "why": "গোপালগঞ্জে যৌথ বাহিনীর অভিযানে নিহতের সংখ্যা বেড়ে ৬ | সূত্র 4 | স্কোর 8"
+  },
+  {
+   "t": "2027-01-01T19:10:14Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T18:57:45Z",
+   "t": "2027-01-01T19:07:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:58:01Z",
+   "t": "2027-01-01T19:07:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:58:18Z",
+   "t": "2027-01-01T19:07:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:58:36Z",
+   "t": "2027-01-01T19:08:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:58:52Z",
+   "t": "2027-01-01T19:08:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:59:09Z",
+   "t": "2027-01-01T19:08:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:59:25Z",
+   "t": "2027-01-01T19:08:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:59:42Z",
+   "t": "2027-01-01T19:09:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:59:58Z",
+   "t": "2027-01-01T19:09:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:00:02Z",
+   "t": "2027-01-01T19:09:42Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T19:09:58Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T19:10:14Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T19:10:16Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:00:18Z",
+   "t": "2027-01-01T19:10:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:00:34Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T19:00:50Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T19:01:07Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T19:01:23Z",
+   "t": "2027-01-01T19:10:49Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27012,7 +27070,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T19:10:02Z",
+ "main_next_at": "2027-01-01T19:20:16Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
@@ -27022,25 +27080,6 @@
   "expired": 1
  },
  "events": {
-  "56804fe530": {
-   "tokens": [
-    "এসআই",
-    "খব",
-    "তব",
-    "বল",
-    "রক",
-    "সরক"
-   ],
-   "headline": "এসআই বাবলাকে ফেরানো যাবে না, তবে পরিবারকে দেখবে সরকার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-29T18:50:12Z",
-   "urls": [
-    "https://timestodaybd.com/details/নিহত-এসআই-বাবলাকে-ফেরানো-যাবে-না-তবে-পরিবারকে-দেখবে-সরকার"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "de7e603128": {
    "tokens": [
     "বলল",
@@ -37896,7 +37935,8 @@
    "category": "অপরাধ-আদালত",
    "created": "2027-01-01T15:02:44Z",
    "urls": [
-    "https://www.prothomalo.com/bangladesh/district/dmmngeocc3"
+    "https://www.prothomalo.com/bangladesh/district/dmmngeocc3",
+    "https://khulnagazette.com/khulnanchal/kustia/510971/"
    ],
    "updates": [],
    "status": "seen"
@@ -38375,6 +38415,25 @@
    "created": "2027-01-01T18:33:49Z",
    "urls": [
     "https://timestodaybd.com/details/গোপালগঞ্জবাসীকে-‘আওয়ামী-ধর্ম’-ত্যাগ-করে-দেশকে-ভালোবাসার-আহ্বান-নুরের"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "d7b8250108": {
+   "tokens": [
+    "অভ",
+    "লগঞ",
+    "হত"
+   ],
+   "headline": "গোপালগঞ্জে যৌথ বাহিনীর অভিযানে নিহতের সংখ্যা বেড়ে ৬",
+   "region": "ঢাকা বিভাগ",
+   "category": "রাজনীতি",
+   "created": "2027-01-01T19:03:43Z",
+   "urls": [
+    "https://khulnagazette.com/bangladesh/510978/",
+    "https://www.prothomalo.com/sports/football/ogxex8j9g2",
+    "https://www.dhakapost.com/country/509742",
+    "https://timestodaybd.com/details/গোপালগঞ্জে-যৌথবাহিনীর-সাথে-সংঘর্ষে-জড়িয়ে-প্রাণ-গেল-৬-জনের"
    ],
    "updates": [],
    "status": "seen"
