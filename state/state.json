@@ -24268,7 +24268,7 @@
    "event_ref": "7ec1b2a39e",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T07:00:39Z",
+   "wave_at": "2027-01-01T07:10:45Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24964,12 +24964,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T03:03:34Z",
-   "story": "24e1da281a",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2027-01-01T03:03:59Z",
    "story": "24e1da281a",
@@ -26463,67 +26457,73 @@
    "story": "f19918366d",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T07:10:45Z",
+   "story": "ccdabf7db4",
+   "what": "মেইন পেজের পালা",
+   "why": "যশোরকে<|channel|>আওয়ামী লীগের হাতে তুলে দিতে চেয়েছিলেন এসপি রফিকুল → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T07:01:29Z",
+   "t": "2027-01-01T07:11:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:01:45Z",
+   "t": "2027-01-01T07:11:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:02:02Z",
+   "t": "2027-01-01T07:12:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:02:18Z",
+   "t": "2027-01-01T07:12:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:02:34Z",
+   "t": "2027-01-01T07:12:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:02:51Z",
+   "t": "2027-01-01T07:12:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:03:07Z",
+   "t": "2027-01-01T07:13:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:03:23Z",
+   "t": "2027-01-01T07:13:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:03:40Z",
+   "t": "2027-01-01T07:13:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:03:56Z",
+   "t": "2027-01-01T07:14:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:04:12Z",
+   "t": "2027-01-01T07:14:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:04:28Z",
+   "t": "2027-01-01T07:14:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:04:44Z",
+   "t": "2027-01-01T07:14:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:05:01Z",
+   "t": "2027-01-01T07:15:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T07:05:17Z",
+   "t": "2027-01-01T07:15:21Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26952,7 +26952,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T07:10:40Z",
+ "main_next_at": "2027-01-01T07:20:46Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
