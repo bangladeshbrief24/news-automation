@@ -18880,7 +18880,8 @@
     "dhaka",
     "rajshahi",
     "sylhet",
-    "barisal"
+    "barisal",
+    "chattogram"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post.html",
    "n_sources": 1,
@@ -18943,7 +18944,8 @@
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122143180472772872",
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153865776737459",
     "sylhet": "https://www.facebook.com/122135171912812234/posts/122138102360812234",
-    "barisal": "https://www.facebook.com/122140620662736288/posts/122144024432736288"
+    "barisal": "https://www.facebook.com/122140620662736288/posts/122144024432736288",
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122144135408789099"
    },
    "ig": {
     "main": "ok"
@@ -23377,7 +23379,7 @@
    "day": "2027-01-01",
    "req": 0,
    "tok": 0,
-   "cool_until": "2027-01-01T02:18:38Z"
+   "cool_until": "2027-01-01T02:28:41Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -23411,8 +23413,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-01",
-   "req": 28,
-   "tok": 37982,
+   "req": 29,
+   "tok": 39328,
    "cool_until": null
   },
   "cohere-command": {
@@ -23423,7 +23425,7 @@
   }
  },
  "last_scan": "2027-01-01T01:58:27Z",
- "last_global_post": "2027-01-01T02:13:52Z",
+ "last_global_post": "2027-01-01T02:23:53Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -23536,18 +23538,6 @@
   "n": 7
  },
  "decisions": [
-  {
-   "t": "2026-12-31T18:41:27Z",
-   "story": "a2a8119868",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
-  {
-   "t": "2026-12-31T18:51:33Z",
-   "story": "a2a8119868",
-   "what": "মেইন পেজের পালা",
-   "why": "শেখ হাসিনা দেশে আসার কোনো চেষ্টাই করেননি: মাহ্দী আমিন → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
-  },
   {
    "t": "2026-12-31T18:52:48Z",
    "story": "c5fca3fcf7",
@@ -25035,6 +25025,18 @@
    "story": "b32e877f04",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2027/01/blog-post.html"
+  },
+  {
+   "t": "2027-01-01T02:23:42Z",
+   "story": "b32e877f04",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-01T02:23:52Z",
+   "story": "b32e877f04",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2027/01/blog-post.html"
   }
  ],
  "errors": [
@@ -25437,7 +25439,8 @@
    "কিউবায় যুক্তরাষ্ট্রের হামলা রাশিয়া-চীন নিরাপত্তা পরিষদের জরুরি বৈঠক আহ্বান",
    "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক",
    "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর",
-   "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ"
+   "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ",
+   "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার"
   ],
   "bangladeshbrief": [
    "চট্টগ্রামে আউটার স্টেডিয়াম প্রধানমন্ত্রীর সফরের জন্য প্রস্তুত",
@@ -25532,10 +25535,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post.html",
    "pending": [
     {
-     "page": "chattogram",
-     "kind": "national"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
@@ -25545,12 +25544,13 @@
     "dhaka",
     "rajshahi",
     "sylhet",
-    "barisal"
+    "barisal",
+    "chattogram"
    ],
    "failed": [],
    "tries": {},
    "created": "2027-01-01T00:57:35Z",
-   "last_at": "2027-01-01T02:13:52Z",
+   "last_at": "2027-01-01T02:23:53Z",
    "status": "queued",
    "error": ""
   },
@@ -25658,7 +25658,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-01T02:23:29Z",
+ "regional_next_at": "2027-01-01T02:30:49Z",
  "regional_stats": {
   "done": 98,
   "failed": 3,
