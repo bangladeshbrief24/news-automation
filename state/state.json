@@ -3312,7 +3312,8 @@
   "https://www.prothomalo.com/bangladesh/crime/whnutf6l1i": "2027-01-01T21:03:53Z",
   "https://timestodaybd.com/details/এরদোগানকে-নতুন-বছরের-শুভেচ্ছা-জানিয়ে-সম্পর্ক-জোরদারের-প্রত্যাশা-তারেক-রহমানের": "2027-01-01T21:04:02Z",
   "https://timestodaybd.com/details/ঝালকাঠিতে-স্কুলছাত্র-মুসা-হত্যা-মামলায়-স্বেচ্ছাসেবক-দল-নেতাসহ-গ্রেফতার-২": "2027-01-01T21:04:02Z",
-  "https://www.dhakapost.com/international/509745": "2027-01-01T22:34:33Z"
+  "https://www.dhakapost.com/international/509745": "2027-01-01T22:34:33Z",
+  "https://www.dhakapost.com/international/509747": "2027-01-01T23:04:31Z"
  },
  "candidates": {
   "586edaf4bd": {
@@ -22227,7 +22228,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T23:02:37Z",
+   "wave_at": "2027-01-01T23:12:46Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24143,6 +24144,34 @@
    "n_sources": 1,
    "event_ref": "0d5570c1a2",
    "event_link": "related"
+  },
+  "8593fa70ea": {
+   "id": "8593fa70ea",
+   "event": "ইরানজুড়ে যুক্তরাষ্ট্র-ইসরায়েলের যৌথ হামলা",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "business": false,
+   "score": 8,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "dhakapost",
+     "name": "ঢাকা পোস্ট",
+     "url": "https://www.dhakapost.com/international/509747",
+     "title": "ইরানজুড়ে যুক্তরাষ্ট্র-ইসরায়েলের যৌথ হামলা রাজধানী তেহরানসহ ইরানের বিভিন্ন জায়গায় প্রায় একযোগে হামলা চালিয়েছে যুক্তরাষ্ট্র ও দখলদার ইসরায়েল। আজ শনিবার (২ জানুয়ারি) মধ্যরাতে হামলা...",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T23:04:38Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 1,
+   "event_ref": "9fe6232afe",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -24261,8 +24290,8 @@
   },
   "groq-gptoss-20b": {
    "day": "2027-01-01",
-   "req": 32,
-   "tok": 142633,
+   "req": 33,
+   "tok": 145934,
    "cool_until": null
   },
   "groq-qwen": {
@@ -24320,7 +24349,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2027-01-01T22:34:17Z",
+ "last_scan": "2027-01-01T23:04:17Z",
  "last_global_post": "2027-01-01T04:23:57Z",
  "pending_msgs": {
   "151": {
@@ -24434,24 +24463,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T11:01:35Z",
-   "story": "e1414d4305",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা d191c16fb9, মিল 0.51): রাজস্ব আয় ও পণ্য হ্যান্ডলিংয়ে চট্টগ্রাম বন্দরের নতুন রেকর্ড"
-  },
-  {
-   "t": "2027-01-01T11:01:35Z",
-   "story": "e1414d4305",
-   "what": "queued",
-   "why": "রাজস্ব আয় ও পণ্য হ্যান্ডলিংয়ে চট্টগ্রাম বন্দরের নতুন রেকর্ড | সূত্র 1 | স্কোর 6"
-  },
-  {
-   "t": "2027-01-01T11:04:18Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
   {
    "t": "2027-01-01T11:14:20Z",
    "story": "8a2eba9a1d",
@@ -25933,67 +25944,85 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T23:04:38Z",
+   "story": "8593fa70ea",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা 9fe6232afe, মিল 0.39): ইরানজুড়ে যুক্তরাষ্ট্র-ইসরায়েলের যৌথ হামলা"
+  },
+  {
+   "t": "2027-01-01T23:04:38Z",
+   "story": "8593fa70ea",
+   "what": "queued",
+   "why": "ইরানজুড়ে যুক্তরাষ্ট্র-ইসরায়েলের যৌথ হামলা | সূত্র 1 | স্কোর 8"
+  },
+  {
+   "t": "2027-01-01T23:12:46Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T22:59:54Z",
+   "t": "2027-01-01T23:10:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:00:11Z",
+   "t": "2027-01-01T23:10:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:00:27Z",
+   "t": "2027-01-01T23:10:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:00:43Z",
+   "t": "2027-01-01T23:10:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:00:59Z",
+   "t": "2027-01-01T23:11:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:01:15Z",
+   "t": "2027-01-01T23:11:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:01:32Z",
+   "t": "2027-01-01T23:11:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:01:48Z",
+   "t": "2027-01-01T23:11:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:02:04Z",
+   "t": "2027-01-01T23:12:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:02:20Z",
+   "t": "2027-01-01T23:12:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:02:37Z",
+   "t": "2027-01-01T23:12:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:02:37Z",
+   "t": "2027-01-01T23:12:50Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:02:54Z",
+   "t": "2027-01-01T23:13:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:03:10Z",
+   "t": "2027-01-01T23:13:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:03:26Z",
+   "t": "2027-01-01T23:13:38Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26422,7 +26451,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T23:12:37Z",
+ "main_next_at": "2027-01-01T23:22:50Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
@@ -26432,23 +26461,6 @@
   "expired": 1
  },
  "events": {
-  "dfabaf0846": {
-   "tokens": [
-    "ওয",
-    "ঙচ",
-    "রগ",
-    "লয"
-   ],
-   "headline": "ঠাকুরগাঁওয়ে জাপা কার্যালয়ে ভাঙচুর",
-   "region": "রংপুর বিভাগ",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T22:53:06Z",
-   "urls": [
-    "https://timestodaybd.com/details/ঠাকুরগাঁওয়ে-জাপা-কার্যালয়ে-ভাঙচুর-কার্যক্রম-নিষিদ্ধ-আলীগের-অফিস-সরাতে-আল্টিমেটাম"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "e2937be577": {
    "tokens": [
     "ঘন",
@@ -37614,6 +37626,24 @@
    "created": "2027-01-01T22:34:39Z",
    "urls": [
     "https://www.dhakapost.com/international/509745"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "8593fa70ea": {
+   "tokens": [
+    "ইর",
+    "ইস",
+    "তর",
+    "নজ",
+    "মল"
+   ],
+   "headline": "ইরানজুড়ে যুক্তরাষ্ট্র-ইসরায়েলের যৌথ হামলা",
+   "region": "আন্তর্জাতিক",
+   "category": "আন্তর্জাতিক",
+   "created": "2027-01-01T23:04:38Z",
+   "urls": [
+    "https://www.dhakapost.com/international/509747"
    ],
    "updates": [],
    "status": "seen"
