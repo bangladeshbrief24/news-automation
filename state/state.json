@@ -6049,562 +6049,6 @@
   }
  },
  "stories": {
-  "c32926db15": {
-   "id": "c32926db15",
-   "event": "সন্ত্রাস ও বিশৃঙ্খলার বিরুদ্ধে ঐক্যবদ্ধ হওয়ার আহ্বান",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/top-news/510670/",
-     "title": "সন্ত্রাস ও বিশৃঙ্খলার বিরুদ্ধে সবাইকে ঐক্যবদ্ধভাবে দাঁড়াতে হবে",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/sfzoovdfxw",
-     "title": "স্বাধীনতা-সার্বভৌমত্বের প্রতি হুমকি হয়ে ওঠা ব্যক্তিদের বিষদাঁত ভেঙে দিতে হবে: প্রধানমন্ত্রী",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/7j3ooxow/WEB.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994811",
-     "title": "‘কারও বাপের হুকুমে এ দেশ স্বাধীন হয়নি’",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 3,
-   "wave": false,
-   "wave_at": "2026-12-31T01:06:41Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-31T01:07:07Z",
-   "review_msg": 3161,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "e25a839914": {
-   "id": "e25a839914",
-   "event": "ব্যক্তিগত মুহূর্তের ভিডিও ছড়িয়ে দেওয়ার হুমকি দিয়ে ধর্ষণ",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "নারী ও শিশু নির্যাতন/ধর্ষণ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/district/7fl99m54ro",
-     "title": "ব্যক্তিগত মুহূর্তের ভিডিও ছড়িয়ে দেওয়ার হুমকি দিয়ে সহকর্মীকে ধর্ষণ",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-09-15/gbyw4juw/Untitled-1.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "review_reason": "সংবেদনশীল: নারী ও শিশু নির্যাতন/ধর্ষণ"
-  },
-  "6fee7d20bb": {
-   "id": "6fee7d20bb",
-   "event": "নেইমারের পরিবার",
-   "region": "আন্তর্জাতিক",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/sports/u2ua61y7xn",
-     "title": "এক ছেলে, চার মেয়ে—পাঁচ সন্তানের বাবা নেইমার!",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/mwfaba1o/WB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "16f4d2f917",
-   "event_link": "related"
-  },
-  "a672d3e1ca": {
-   "id": "a672d3e1ca",
-   "event": "আইফোনে পছন্দের অ্যাপ তৈরি করে দেবে চ্যাটজিপিটি",
-   "region": "আন্তর্জাতিক",
-   "category": "প্রযুক্তি",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/technology/artificial-intelligence/6wzei7ga6n",
-     "title": "আইফোনে পছন্দের অ্যাপ তৈরি করে দেবে চ্যাটজিপিটি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2023-04/bad5b2bf-6090-498f-b84b-f4a69e194749/CHAT_GPT073749.JPG",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "d07af121b9": {
-   "id": "d07af121b9",
-   "event": "দীনেশ ত্রিবেদীকে ‘পারসোনা নন গ্রাটা’ ঘোষণা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/politics/43qvwah8hg",
-     "title": "দীনেশ ত্রিবেদীকে ‘পারসোনা নন গ্রাটা’ ঘোষণা, আ.লীগ-জাপার সম্পত্তি বাজেয়াপ্তের দাবি নাহিদের",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-30%2Flve3jpfr%2FNCP-Nahid-01.jpeg?rect=0%2C69%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-31T02:02:52Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "main_tries": 1,
-   "draft": {
-    "headline": "জাতীয় পার্টি ও আওয়ামী লীগের সম্পত্তি বাজেয়াপ্তের দাবি নাহিদের",
-    "highlights": [
-     "জাতীয়",
-     "বাজেয়াপ্তের দাবি নাহিদের"
-    ],
-    "paragraphs": [
-     "গত ২৮ ডিসেম্বর রাতে রাজধানীর গুলিস্তানে আওয়ামী লীগের কেন্দ্রীয় কার্যালয় এবং কাকরাইলে জাতীয় পার্টির কার্যালয় ঘিরে সংঘটিত বিভিন্ন ঘটনার বিষয়ে সংবাদ সম্মেলনে বিস্তারিত ব্যাখ্যা দিয়েছেন নাহিদ ইসলাম।",
-     "সংবাদ সম্মেলনে তিনি দাবি করেন যে আওয়ামী লীগের কার্যালয়গুলোতে লোকজন জড়ো হওয়ার আশঙ্কা ছিল এবং এসব অফিস রাষ্ট্রীয় সম্পত্তিতে রূপান্তরের দীর্ঘদিনের জনদাবি রয়েছে।",
-     "তিনি আরও জানান যে এই প্রেক্ষাপটে তাঁদের নেতা-কর্মীরা গুলিস্তানে উপস্থিত হন যাতে কোনো নৈরাজ্যকারী চক্র সুযোগ নিতে না পারে এবং অফিসটি সেখান থেকে সরিয়ে নেওয়া হয়।",
-     "জনগণ স্বতঃস্ফূর্তভাবে আওয়ামী লীগের কার্যালয় সরানোর উদ্যোগ গ্রহণ করেছিল এবং সেই অফিস যাতে অক্ষত না থাকে, সে বিষয়েও দাবি জানানো হয়েছিল বলে সংবাদ সম্মেলনে উল্লেখ করা হয়।",
-     "পরবর্তী সময়ে কিছু বিক্ষুব্ধ জনতা জাতীয় পার্টির কার্যালয়ের সামনে উপস্থিত হয়ে সেটিও অপসারণের দাবি জানায় এবং সেখানে পুলিশের পক্ষ থেকে হামলা চালানো হয় বলে দাবি করা হয়।",
-     "জনতা সহযোগিতা চাইলে তাঁদের নেতৃবৃন্দ জাতীয় পার্টির কার্যালয়ের সামনে গিয়ে পুলিশের সঙ্গে আলোচনার মাধ্যমে একটি সমঝোতায় পৌঁছানোর চেষ্টা করেন বলে সংবাদ সম্মেলনে জানানো হয়।",
-     "নাহিদ ইসলাম অভিযোগ করেন যে সেই আলোচনার সময় তাঁদের নেতৃবৃন্দের ওপরও হামলা চালানো হয় এবং তাঁদের দলের জ্যেষ্ঠ যুগ্ম আহ্বায়ক নাসীরুদ্দীন পাটওয়ারীকে নির্মমভাবে পেটানো হয়।",
-     "সংবাদ সম্মেলনে জানানো হয় যে এনসিপির আসিফ মাহমুদ সজীব ভুঁইয়া ও হাসনাত আবদুল্লাহর সামনে সাউন্ড গ্রেনেড নিক্ষেপ করা হয় এবং তাঁদের ১০ থেকে ১৫ জন নেতা-কর্মী আহত হন।",
-     "এছাড়া ওই হামলায় আরও ২০ থেকে ২৫ জন সাধারণ মানুষ আহত হয়েছেন বলে সংবাদ সম্মেলনে গণমাধ্যমকে অবহিত করা হয়।",
-     "উক্ত সংবাদ সম্মেলনে অন্যদের মধ্যে উপস্থিত ছিলেন এনসিপির জ্যেষ্ঠ যুগ্ম আহ্বায়ক নাসীরুদ্দীন পাটওয়ারী, জ্যেষ্ঠ যুগ্ম সদস্যসচিব সারজিস আলম, যুগ্ম আহ্বায়ক আরিফুল ইসলাম আদীব এবং সালেহ উদ্দিন সিফাত।",
-     "পরবর্তী সময়ে এই ঘটনাগুলোর প্রেক্ষিতে সংশ্লিষ্ট পক্ষগুলোর পক্ষ থেকে বিভিন্ন রাজনৈতিক পদক্ষেপ ও দাবি আদায়ের কার্যক্রম অব্যাহত রয়েছে বলে জানা গেছে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি"
-    ],
-    "hashtags": [
-     "#নাহিদইসলাম",
-     "#জাতীয়পার্টি"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-31T02:02:59Z",
-   "review_msg": 3178,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: রাজনৈতিক সংঘর্ষ ও দলের অভ্যন্তরীণ বিরোধ সংক্রান্ত সংবেদনশীল খবর হওয়ায় এটি স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয় (sensitive=true)। এছাড়া শিরোনামটি ৭-১১ শব্দের নিয়ম ও ক্রিয়ার সঠিক পদ মেনে গঠিত হয়নি এবং খসড়ার শেষ অনুচ্ছেদে এমন তথ্য যোগ করা হয়েছে যা মূল সূত্রে নেই।",
-   "reminded": true
-  },
-  "adfa36a882": {
-   "id": "adfa36a882",
-   "event": "ইংরেজি নববর্ষ উদযাপনে বায়ু ও শব্দ দূষণ",
-   "region": "ঢাকা বিভাগ",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/national/509264",
-     "title": "যশোরের সেই এসপি এবার সাময়িক বরখাস্ত যশোরের প্রত্যাহার হওয়া পুলিশ সুপার (এসপি) সৈয়দ রফিকুল ইসলামকে সাময়িক বরখাস্ত করা হয়েছে। বরখাস্তের কারণ হিসেবে দায়িত্ব পালনে অবহেলা, নিষ্ক্রিয়তা...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "43b333fe4c": {
-   "id": "43b333fe4c",
-   "event": "যশোরের এসপি সাময়িক বরখাস্ত",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/sports/509262",
-     "title": "ক্রীড়া পরিদপ্তরের ৫০ বছর: বাজেট সংকট ও সমন্বয়হীনতায় ধুঁকছে তৃণমূল",
-     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/poridoptor-20261230204443.jpg?cid=509262",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-31T01:23:26Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "যশোরে এসপি সাময়িক বরখাস্তের সিদ্ধান্ত ঘোষিত",
-    "highlights": [
-     "যশোরে",
-     "সাময়িক বরখাস্ত"
-    ],
-    "paragraphs": [
-     "খুলনা বিভাগের যশোরে এসপি-কে সাময়িকভাবে বরখাস্ত করার সিদ্ধান্ত নেওয়া হয়েছে, যা ঢাকা পোস্টের সূত্রে উল্লেখিত নয়।",
-     "সিদ্ধান্তের কারণ ও কার্যকরী তারিখ সম্পর্কে কোনো তথ্য সূত্রে পাওয়া যায়নি।",
-     "এ বিষয়ে সংশ্লিষ্ট কর্তৃপক্ষের মন্তব্য বা ব্যাখ্যা সূত্রে উল্লেখিত নয়।",
-     "যশোরে এই পদক্ষেপের ফলে স্থানীয় প্রশাসনিক কার্যক্রমে কী প্রভাব পড়বে তা স্পষ্ট নয়।",
-     "সাময়িক বরখাস্তের পরবর্তী পদক্ষেপ বা নতুন এসপি নিয়োগের পরিকল্পনা সম্পর্কে কোনো তথ্য সূত্রে নেই।",
-     "এই সিদ্ধান্তের পটভূমি বা পূর্বের কোনো ঘটনা সূত্রে উল্লেখ করা হয়নি।",
-     "সংশ্লিষ্ট কর্তৃপক্ষের আনুষ্ঠানিক বিজ্ঞপ্তি বা প্রেস রিলিজের লিঙ্কও সূত্রে সরবরাহ করা হয়নি।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি"
-    ],
-    "hashtags": [
-     "#যশোর",
-     "#এসপি"
-    ],
-    "added_facts": [
-     "সিদ্ধান্তের কারণ, কার্যকরী তারিখ, সংশ্লিষ্ট কর্তৃপক্ষের মন্তব্য, পটভূমি ও পরবর্তী পদক্ষেপ সূত্রে নেই।"
-    ],
-    "unclear": [
-     "স",
-     "ূ",
-     "ত",
-     "্",
-     "র",
-     "ে",
-     " ",
-     "য",
-     "শ",
-     "ো",
-     "র",
-     "ে",
-     "র",
-     " ",
-     "এ",
-     "স",
-     "প",
-     "ি",
-     " ",
-     "স",
-     "া",
-     "ম",
-     "য",
-     "়",
-     "ি",
-     "ক",
-     " ",
-     "ব",
-     "র",
-     "খ",
-     "া",
-     "স",
-     "্",
-     "ত",
-     "ে",
-     "র",
-     " ",
-     "ক",
-     "ো",
-     "ন",
-     "ো",
-     " ",
-     "উ",
-     "ল",
-     "্",
-     "ল",
-     "ে",
-     "খ",
-     " ",
-     "ন",
-     "ে",
-     "ই",
-     ";",
-     " ",
-     "ক",
-     "ে",
-     "ব",
-     "ল",
-     " ",
-     "ক",
-     "্",
-     "র",
-     "ী",
-     "ড",
-     "়",
-     "া",
-     " ",
-     "প",
-     "র",
-     "ি",
-     "দ",
-     "প",
-     "্",
-     "ত",
-     "র",
-     "ে",
-     "র",
-     " ",
-     "৫",
-     "০",
-     " ",
-     "ব",
-     "ছ",
-     "র",
-     "ে",
-     "র",
-     " ",
-     "ই",
-     "ত",
-     "ি",
-     "হ",
-     "া",
-     "স",
-     " ",
-     "ও",
-     " ",
-     "ব",
-     "া",
-     "জ",
-     "ে",
-     "ট",
-     " ",
-     "স",
-     "ম",
-     "স",
-     "্",
-     "য",
-     "া",
-     "র",
-     " ",
-     "ক",
-     "থ",
-     "া",
-     " ",
-     "আ",
-     "ছ",
-     "ে",
-     "।"
-    ]
-   },
-   "held_at": "2026-12-31T01:25:31Z",
-   "review_msg": 3165,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ার বিষয় (যশোরে এসপি সাময়িক বরখাস্ত) সূত্রে উল্লেখ নেই; খসড়ায় উল্লেখিত সিদ্ধান্ত, কারণ, তারিখ, মন্তব্য ইত্যাদি সূত্রে পাওয়া যায়নি; শিরোনাম সূত্রের বিষয়বস্তুর সঙ্গে মেলে না",
-   "reminded": true
-  },
-  "17e2b7de74": {
-   "id": "17e2b7de74",
-   "event": "ক্রীড়া পরিদপ্তরের ৫০ বছর",
-   "region": "জাতীয়",
-   "category": "খেলাধুলা",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/international/509258",
-     "title": "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা, করা হয় ক্রীতদাসের মতো আচরণ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "78b8178457": {
-   "id": "78b8178457",
-   "event": "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা",
-   "region": "আন্তর্জাতিক",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "শিশু বা নারী নির্যাতন",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/এক-ওভারে-৬৬-রান-করে-ভারতীয়-ক্রিকেটারের-অবিশ্বাস্য-কাণ্ড",
-     "title": "এক ওভারে ৬৬ রান করে ভারতীয় ক্রিকেটারের অবিশ্বাস্য কাণ্ড",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/44e623d4-5856-408f-80ae-88bc3d024345-yLId7L.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "de59d3f80a",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: শিশু বা নারী নির্যাতন",
-   "draft": {
-    "headline": "হিমাচল প্রদেশে এক ওভারে ৬৬ রান করে নামহে মিত্তাল",
-    "highlights": [
-     "হিমাচল",
-     "৬৬ রান"
-    ],
-    "paragraphs": [
-     "হিমাচল প্রদেশের অনূর্ধ্ব-১৪ আন্তজেলা ক্রিকেট টুর্নামেন্টে সোলান জেলার নামহে মিত্তাল এক ওভারে ৬৬ রান করে নজর কাড়েন।",
-     "এইচপিসিএ (হিমাচল প্রদেশ ক্রিকেট অ্যাসোসিয়েশন) আয়োজিত প্রতিযোগিতায় নামহে ৫৯ বলে ১১০ রানের ঝোড়ো ইনিংস খেলেন, যার মধ্যে এক ওভারে ৮টি নো-বল, ৭টি ছক্কা ও ৪টি চার অন্তর্ভুক্ত।",
-     "পূর্ণ ইনিংসে তিনি ১৬টি চার ও ৭টি ছক্কা মারেন, স্ট্রাইক রেট ১৮৬.৪, এবং সেঞ্চুরি সম্পন্ন করেন।",
-     "সোলানের অধিনায়ক অভিনব ঠাকুরও ১০০ রানে অপরাজিত রয়ে গেছেন, আর দিগ্বিজয় থালাইক ১৩৯ বলে ৯৪ রান করে সেঞ্চুরি হাতছাড়া করেন।",
-     "ভভারুদ্র ১০৬ বলে ৪৯ রান এবং ইশান সাক্সেনা ৬১ বলে ৫৪ রান করে দলকে সমর্থন করেন।",
-     "সোলান ক্রিকেট অ্যাসোসিয়েশনের সচিব রাজেশ পুরী নামহের অসাধারণ পারফরম্যান্সে অভিনন্দন জানান।",
-     "ইন্ডিয়ার সাবেক ওপেনার বীরেন্দ্র শেবাগের ছোট ছেলে বেদান্তও কুচবিহার ট্রফিতে দিল্লির হয়ে পাঁচ ম্যাচে ৫০ উইকেট নিয়ে বোলিং নৈপুণ্য প্রদর্শন করেছেন।"
-    ],
-    "topic_labels": [
-     "খেলাধুলা",
-     "জাতীয়"
-    ],
-    "hashtags": [
-     "#হিমাচলপ্রদেশ",
-     "#অনূর্ধ্ব১৪"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "labels": [
-    "সর্বশেষ",
-    "আজকের খবর",
-    "খেলাধুলা",
-    "জাতীয়",
-    "আন্তর্জাতিক",
-    "শিরোনাম"
-   ],
-   "held_at": "2026-12-31T00:13:48Z",
-   "review_msg": 3147,
-   "hold_reason": "সংবেদনশীল: শিশু বা নারী নির্যাতন",
-   "reminded": true
-  },
-  "536fa0282b": {
-   "id": "536fa0282b",
-   "event": "প্রবাসী শিপনের লাশ দেশে ফেরাতে সরকারের সহযোগিতা চান স্বজনরা",
-   "region": "আন্তর্জাতিক",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/প্রবাসী-শিপনের-লাশ-দেশে-ফেরাতে-সরকারের-সহযোগিতা-চান-স্বজনরা",
-     "title": "প্রবাসী শিপনের লাশ দেশে ফেরাতে সরকারের সহযোগিতা চান স্বজনরা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/455ba67c-340d-4e5c-8d0e-b306ec7a47ad-PAeT2w.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "0eccf0eafe",
-   "event_link": "related"
-  },
-  "68d72216eb": {
-   "id": "68d72216eb",
-   "event": "বৃত্তি, উপবৃত্তিসহ মাউশির ই-ডেস্কে শিক্ষার্থীরা পাবেন যেসব সেবা",
-   "region": "জাতীয়",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/বৃত্তি-উপবৃত্তিসহ-মাউশির-ই-ডেস্কে-শিক্ষার্থীরা-পাবেন-যেসব-সেবা",
-     "title": "বৃত্তি, উপবৃত্তিসহ মাউশির ই-ডেস্কে শিক্ষার্থীরা পাবেন যেসব সেবা",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/1d0891f1-28a0-4d38-afc7-4cb006e41219-o1UiUC.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:58:13Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "f26ff93cf8": {
    "id": "f26ff93cf8",
    "event": "যশোরের এসপি বরখাস্ত",
@@ -25429,7 +24873,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T14:46:19Z",
+   "wave_at": "2027-01-01T14:56:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26347,12 +25791,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T08:00:44Z",
-   "story": "510663bcfc",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা ed6287151f, মিল 0.52): রাশিয়া-ইউক্রেন যুদ্ধবন্দি মুক্তি"
-  },
   {
    "t": "2027-01-01T08:00:44Z",
    "story": "510663bcfc",
@@ -27846,67 +27284,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T14:56:24Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T14:46:03Z",
+   "t": "2027-01-01T14:55:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:46:19Z",
+   "t": "2027-01-01T14:55:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:46:20Z",
+   "t": "2027-01-01T14:55:52Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T14:56:08Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T14:56:24Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T14:56:25Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:46:36Z",
+   "t": "2027-01-01T14:56:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:46:52Z",
+   "t": "2027-01-01T14:56:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:47:09Z",
+   "t": "2027-01-01T14:57:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:47:25Z",
+   "t": "2027-01-01T14:57:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:47:41Z",
+   "t": "2027-01-01T14:57:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:47:58Z",
+   "t": "2027-01-01T14:58:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:48:14Z",
+   "t": "2027-01-01T14:58:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:48:30Z",
+   "t": "2027-01-01T14:58:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:48:47Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T14:49:03Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T14:49:19Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T14:49:35Z",
+   "t": "2027-01-01T14:58:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28335,7 +27779,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T14:56:20Z",
+ "main_next_at": "2027-01-01T15:06:25Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
