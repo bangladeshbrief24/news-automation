@@ -17847,7 +17847,7 @@
     }
    ],
    "created": "2026-12-31T14:51:18Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17875,7 +17875,7 @@
     }
    ],
    "created": "2026-12-31T14:51:18Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17929,7 +17929,7 @@
     }
    ],
    "created": "2026-12-31T14:51:18Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18009,7 +18009,7 @@
     }
    ],
    "created": "2026-12-31T14:51:18Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18037,7 +18037,7 @@
     }
    ],
    "created": "2026-12-31T14:51:18Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18063,7 +18063,7 @@
     }
    ],
    "created": "2026-12-31T14:51:18Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18091,7 +18091,7 @@
     }
    ],
    "created": "2026-12-31T14:51:18Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18119,7 +18119,7 @@
     }
    ],
    "created": "2026-12-31T14:51:18Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20038,7 +20038,7 @@
     }
    ],
    "created": "2026-12-31T18:52:48Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20280,7 +20280,7 @@
     }
    ],
    "created": "2026-12-31T19:22:38Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22636,7 +22636,7 @@
     }
    ],
    "created": "2027-01-01T03:30:45Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22752,7 +22752,7 @@
     }
    ],
    "created": "2027-01-01T03:30:45Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24324,7 +24324,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2027-01-01T06:40:34Z",
+   "wave_at": "2027-01-01T06:50:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24700,36 +24700,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T02:53:13Z",
-   "story": "2db545d17b",
-   "what": "মেইন পেজের পালা",
-   "why": "২০২৬ সালে ৬৩৮ ধর্ষণ, ১০৩৬ শিশু নির্যাতন → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2027-01-01T02:53:13Z",
-   "story": "2db545d17b",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: দ্য ডেইলি স্টার বাংলা: ছবি ছোট (754x425)"
-  },
-  {
-   "t": "2027-01-01T02:54:16Z",
-   "story": "23dbabb8f4",
-   "what": "মেইন পেজের পালা",
-   "why": "জামায়াতের মিছিল → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2027-01-01T02:54:19Z",
-   "story": "23dbabb8f4",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
-  {
-   "t": "2027-01-01T02:54:47Z",
-   "story": "23dbabb8f4",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_493.html"
-  },
   {
    "t": "2027-01-01T02:59:01Z",
    "story": "7fc876617f",
@@ -26199,13 +26169,39 @@
    "story": "271a25c456",
    "what": "মেইন পেজের পালা",
    "why": "রাজধানীতে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৯ জনসহ গ্রেফতার ৩৯২ → মেইন: any | আঞ্চলিক সারি: dhaka"
+  },
+  {
+   "t": "2027-01-01T06:50:01Z",
+   "story": "173b8ebea0",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T06:50:34Z",
+   "story": "271a25c456",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজধানীতে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৯ জনসহ গ্রেফতার ৩৯২ → মেইন: any | আঞ্চলিক সারি: dhaka"
+  },
+  {
+   "t": "2027-01-01T06:52:24Z",
+   "story": "6ba7e024b4",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T06:53:27Z",
+   "story": "576d7eea44",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T06:54:31Z",
+   "story": "2ba7f498ca",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
-  {
-   "t": "2027-01-01T04:18:15Z",
-   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
-  },
   {
    "t": "2027-01-01T04:28:27Z",
    "m": "AI: no provider with a key is configured"
@@ -26260,6 +26256,10 @@
   },
   {
    "t": "2027-01-01T06:40:34Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T06:50:34Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26688,7 +26688,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T06:50:34Z",
+ "main_next_at": "2027-01-01T07:00:34Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
