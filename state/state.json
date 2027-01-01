@@ -17354,7 +17354,7 @@
     }
    ],
    "created": "2026-12-31T12:20:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17380,7 +17380,7 @@
     }
    ],
    "created": "2026-12-31T12:20:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17408,7 +17408,7 @@
     }
    ],
    "created": "2026-12-31T12:20:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17504,7 +17504,7 @@
     }
    ],
    "created": "2026-12-31T12:20:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17601,7 +17601,7 @@
     }
    ],
    "created": "2026-12-31T12:20:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17683,7 +17683,8 @@
    "created": "2026-12-31T12:20:37Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "dhaka"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_203.html",
    "n_sources": 1,
@@ -17736,7 +17737,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798776270/bb24/card-1798776270.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154734163085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154734163085510",
+    "dhaka": "https://www.facebook.com/122140110062772872/posts/122143190750772872"
    },
    "ig": {
     "main": "ok"
@@ -18043,7 +18045,7 @@
     }
    ],
    "created": "2026-12-31T12:20:37Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19489,7 +19491,7 @@
     }
    ],
    "created": "2026-12-31T15:51:49Z",
-   "status": "held_photo",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 5,
@@ -19911,7 +19913,7 @@
     }
    ],
    "created": "2026-12-31T16:22:03Z",
-   "status": "approved",
+   "status": "published",
    "posted_pages": [
     "main",
     "bangladeshbrief"
@@ -20307,7 +20309,7 @@
     }
    ],
    "created": "2026-12-31T17:22:17Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23836,7 +23838,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/free-thinking/510860/",
      "title": "নতুন বছরে খুলনার প্রত্যাশা : আতঙ্ক নয়, চাই নিরাপদ ও বাসযোগ্য নগরী",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2027/01/Gemini_Generated_Image_fea35d56236041d3-.jpg",
      "kind": "news"
     }
    ],
@@ -23846,7 +23848,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "9cdb9b9ebf",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2027-01-01T04:18:14Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "45a9004250": {
    "id": "45a9004250",
@@ -24441,7 +24449,7 @@
    "day": "2027-01-01",
    "req": 0,
    "tok": 0,
-   "cool_until": "2027-01-01T04:19:46Z"
+   "cool_until": "2027-01-01T04:28:34Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -24459,7 +24467,7 @@
    "day": "2027-01-01",
    "req": 11,
    "tok": 42909,
-   "cool_until": null
+   "cool_until": "2027-01-01T10:18:15Z"
   },
   "cloudflare-llama70b": {
    "day": "2027-01-01",
@@ -24475,8 +24483,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-01",
-   "req": 51,
-   "tok": 69111,
+   "req": 52,
+   "tok": 70470,
    "cool_until": null
   },
   "cohere-command": {
@@ -24487,7 +24495,7 @@
   }
  },
  "last_scan": "2027-01-01T03:59:41Z",
- "last_global_post": "2027-01-01T04:15:01Z",
+ "last_global_post": "2027-01-01T04:23:57Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24600,36 +24608,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T01:35:34Z",
-   "story": "2580cbb44a",
-   "what": "পোস্ট",
-   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2027/01/raw.html"
-  },
-  {
-   "t": "2027-01-01T01:38:43Z",
-   "story": "9bed075f93",
-   "what": "মেইন পেজের পালা",
-   "why": "রাষ্ট্রপতির মন্তব্য: খালেদা জিয়ার ভালোবাসা দিয়ে দেশ গড়ার ডাক → মেইন: any | আঞ্চলিক সারি: bangladeshbrief"
-  },
-  {
-   "t": "2027-01-01T01:38:45Z",
-   "story": "9bed075f93",
-   "what": "ছবি-যাচাই",
-   "why": "খুলনা গেজেট: বাদ (ছবি খবরের সঙ্গে সম্পর্কিত নয়)"
-  },
-  {
-   "t": "2027-01-01T01:38:48Z",
-   "story": "9bed075f93",
-   "what": "ছবি-যাচাই",
-   "why": "ঢাকা পোস্ট: বাদ (অন্য সংস্থার লোগো/ওয়াটারমার্ক: DHAKA POST)"
-  },
-  {
-   "t": "2027-01-01T01:38:48Z",
-   "story": "9bed075f93",
-   "what": "ছবির জন্য আটকানো",
-   "why": "খুলনা গেজেট: ছবি খবরের সঙ্গে সম্পর্কিত নয়; ঢাকা পোস্ট: অন্য সংস্থার লোগো/ওয়াটারমার্ক: DHAKA POST"
-  },
   {
    "t": "2027-01-01T01:39:50Z",
    "story": "0fa03b9140",
@@ -26099,13 +26077,39 @@
    "story": "23dbabb8f4",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_493.html"
+  },
+  {
+   "t": "2027-01-01T04:18:14Z",
+   "story": "8e88892ed3",
+   "what": "মেইন পেজের পালা",
+   "why": "নতুন বছরে খুলনার প্রত্যাশা আতঙ্ক নয় চাই নিরাপদ ও বাসযোগ্য নগরী → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T04:18:31Z",
+   "story": "22d6956bc6",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T04:21:57Z",
+   "story": "15026ce89d",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T04:23:36Z",
+   "story": "47292cb1c0",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-01T04:23:50Z",
+   "story": "47292cb1c0",
+   "what": "পোস্ট",
+   "why": "Dhaka Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_203.html"
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-31T23:56:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-31T23:57:00Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26161,6 +26165,10 @@
   {
    "t": "2027-01-01T03:39:37Z",
    "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
+  },
+  {
+   "t": "2027-01-01T04:18:15Z",
+   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
   }
  ],
  "source_feeds": {
@@ -26366,7 +26374,8 @@
    "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক",
    "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর",
    "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ",
-   "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার"
+   "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার",
+   "ময়মনসিংহে ট্রাক ও ইজিবাইকের মুখোমুখি সংঘর্ষে নিহত ২"
   ],
   "rajshahi": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -26587,48 +26596,29 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T04:18:14Z",
+ "main_next_at": "2027-01-01T04:28:15Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [
-  {
-   "id": "j111",
-   "sid": "23dbabb8f4",
-   "headline": "রংপুরে আধিপত্যবাদবিরোধী সমাবেশের প্রস্তুতিতে জামায়াতের মিছিল অনুষ্ঠিত",
-   "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_493.html",
-   "pending": [],
-   "done": [
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2027-01-01T02:54:49Z",
-   "last_at": "2027-01-01T04:15:01Z",
-   "status": "queued",
-   "error": ""
-  },
   {
    "id": "j112",
    "sid": "47292cb1c0",
    "headline": "ময়মনসিংহে ট্রাক ও ইজিবাইকের মুখোমুখি সংঘর্ষে নিহত ২",
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_203.html",
-   "pending": [
-    {
-     "page": "dhaka",
-     "kind": "regional"
-    }
+   "pending": [],
+   "done": [
+    "dhaka"
    ],
-   "done": [],
    "failed": [],
    "tries": {},
    "created": "2027-01-01T04:04:56Z",
-   "last_at": null,
+   "last_at": "2027-01-01T04:23:57Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-01T04:23:10Z",
+ "regional_next_at": "2027-01-01T04:33:49Z",
  "regional_stats": {
-  "done": 106,
+  "done": 107,
   "failed": 3,
   "expired": 1
  },
@@ -37698,22 +37688,6 @@
  "seq_job": 112,
  "regional_recent": [
   {
-   "id": "j96",
-   "sid": "f28ec9159a",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-29T01:41:37Z"
-  },
-  {
    "id": "j97",
    "sid": "92da3212d3",
    "status": "complete",
@@ -37878,6 +37852,16 @@
    ],
    "failed": [],
    "t": "2027-01-01T04:14:29Z"
+  },
+  {
+   "id": "j111",
+   "sid": "23dbabb8f4",
+   "status": "complete",
+   "done": [
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2027-01-01T04:23:17Z"
   }
  ]
 }
