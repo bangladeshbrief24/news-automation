@@ -6030,32 +6030,6 @@
   }
  },
  "stories": {
-  "60d6250e51": {
-   "id": "60d6250e51",
-   "event": "মক্কা-মদিনায় পবিত্র জুমার নামাজের খুতবা",
-   "region": "আন্তর্জাতিক",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/religion-news/islam/67448",
-     "title": "আজ মক্কা-মদিনায় পবিত্র জুমার নামাজের খুতবা দেবেন যারা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T14:27:39Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "c32926db15": {
    "id": "c32926db15",
    "event": "সন্ত্রাস ও বিশৃঙ্খলার বিরুদ্ধে ঐক্যবদ্ধ হওয়ার আহ্বান",
@@ -18144,7 +18118,7 @@
     }
    ],
    "created": "2026-12-31T22:24:20Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -25436,7 +25410,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T14:16:06Z",
+   "wave_at": "2027-01-01T14:26:12Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25825,7 +25799,7 @@
    "day": "2027-01-01",
    "req": 0,
    "tok": 0,
-   "cool_until": "2027-01-01T14:29:09Z"
+   "cool_until": "2027-01-02T02:29:11Z"
   },
   "groq-gptoss-20b": {
    "day": "2027-01-01",
@@ -26002,12 +25976,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T07:01:28Z",
-   "story": "7ec1b2a39e",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2027-01-01T07:02:50Z",
    "story": "f19918366d",
@@ -27501,68 +27469,74 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T14:26:12Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T14:15:33Z",
+   "t": "2027-01-01T14:25:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:15:50Z",
+   "t": "2027-01-01T14:25:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:16:06Z",
+   "t": "2027-01-01T14:26:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:16:07Z",
+   "t": "2027-01-01T14:26:12Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:16:24Z",
+   "t": "2027-01-01T14:26:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:16:40Z",
+   "t": "2027-01-01T14:26:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:16:56Z",
+   "t": "2027-01-01T14:27:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:17:13Z",
+   "t": "2027-01-01T14:27:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:17:30Z",
+   "t": "2027-01-01T14:27:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:17:46Z",
+   "t": "2027-01-01T14:27:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:18:02Z",
+   "t": "2027-01-01T14:28:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:18:19Z",
+   "t": "2027-01-01T14:28:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:18:35Z",
+   "t": "2027-01-01T14:28:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:18:51Z",
+   "t": "2027-01-01T14:28:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T14:19:07Z",
-   "m": "review-draft: no provider with a key is configured"
+   "t": "2027-01-01T14:29:11Z",
+   "m": "review-draft: mistral-small: HTTP 402 {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}"
   }
  ],
  "source_feeds": {
@@ -27990,7 +27964,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T14:26:07Z",
+ "main_next_at": "2027-01-01T14:36:12Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
