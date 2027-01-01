@@ -24224,7 +24224,7 @@
      "name": "খুলনা গেজেট",
      "url": "https://khulnagazette.com/international/510866/",
      "title": "পাকিস্তানে ভয়াবহ সংঘর্ষে ২৩ সেনা ও ৪৫ সন্ত্রাসী নিহত",
-     "image": null,
+     "image": "https://khulnagazette.com/wp-content/uploads/2027/01/pakistan-2.jpg",
      "kind": "news"
     }
    ],
@@ -24234,7 +24234,13 @@
    "blog": null,
    "n_sources": 1,
    "event_ref": "4b88265f80",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2027-01-01T05:08:54Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "41c277d405": {
    "id": "41c277d405",
@@ -24780,12 +24786,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T02:29:31Z",
-   "story": "b4d0d790f0",
-   "what": "queued",
-   "why": "খ্রিষ্টীয় নববর্ষ | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2027-01-01T02:29:31Z",
    "story": "f6d85cd098",
@@ -26279,13 +26279,15 @@
    "story": "2264e22ab1",
    "what": "queued",
    "why": "আজ শুরু হচ্ছে আন্তর্জাতিক বাণিজ্য মেলা, উদ্বোধন করবেন রাষ্ট্রপতি | সূত্র 1 | স্কোর 7"
+  },
+  {
+   "t": "2027-01-01T05:08:54Z",
+   "story": "22d0863763",
+   "what": "মেইন পেজের পালা",
+   "why": "পাকিস্তানে ভয়াবহ সংঘর্ষে ২৩ সেনা ও ৪৫ সন্ত্রাসী নিহত → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-31T23:58:03Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-31T23:58:19Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26340,6 +26342,10 @@
   },
   {
    "t": "2027-01-01T04:58:43Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T05:08:55Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26768,7 +26774,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T05:08:43Z",
+ "main_next_at": "2027-01-01T05:18:55Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
