@@ -24073,7 +24073,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T16:37:37Z",
+   "wave_at": "2027-01-01T16:47:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25743,12 +25743,6 @@
  "decisions": [
   {
    "t": "2027-01-01T10:01:21Z",
-   "story": "9eeceaf3c3",
-   "what": "queued",
-   "why": "প্যারেন্টিং / নতুন স্কুলের জন্য সন্তানকে প্রস্তুত করবেন যেভাবে | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T10:01:21Z",
    "story": "a445c3bbac",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা c6d7fe953a, মিল 0.56): নিটল-নিলয় গ্রুপে চাকরির সুযোগ, আবেদন অনলাইনে"
@@ -27240,67 +27234,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T16:47:39Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T16:36:00Z",
+   "t": "2027-01-01T16:46:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:36:16Z",
+   "t": "2027-01-01T16:46:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:36:32Z",
+   "t": "2027-01-01T16:47:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:36:48Z",
+   "t": "2027-01-01T16:47:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:37:05Z",
+   "t": "2027-01-01T16:47:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:37:21Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T16:37:37Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T16:37:39Z",
+   "t": "2027-01-01T16:47:40Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:37:56Z",
+   "t": "2027-01-01T16:47:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:38:12Z",
+   "t": "2027-01-01T16:48:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:38:28Z",
+   "t": "2027-01-01T16:48:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:38:44Z",
+   "t": "2027-01-01T16:48:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:39:00Z",
+   "t": "2027-01-01T16:49:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:39:17Z",
+   "t": "2027-01-01T16:49:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:39:33Z",
+   "t": "2027-01-01T16:49:33Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T16:49:49Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T16:50:06Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27729,7 +27729,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T16:47:39Z",
+ "main_next_at": "2027-01-01T16:57:40Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
