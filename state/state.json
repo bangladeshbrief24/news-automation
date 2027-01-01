@@ -23979,7 +23979,7 @@
    "event_ref": "4b88265f80",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T05:29:15Z",
+   "wave_at": "2027-01-01T05:39:25Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24693,12 +24693,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T02:29:31Z",
-   "story": "02994e5b70",
-   "what": "queued",
-   "why": "পল্লীকবি জসীমউদ্‌দীনের জন্মবার্ষিকী | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2027-01-01T02:30:51Z",
    "story": "b32e877f04",
@@ -26192,13 +26186,15 @@
    "story": "48e184424a",
    "what": "queued",
    "why": "হাইস্কুল ডিপ্লোমার জন্য ৪৮ বছর বয়সে দিনে ছয়–সাত ঘণ্টা পড়াশোনা করছেন বুফন | সূত্র 1 | স্কোর 4"
+  },
+  {
+   "t": "2027-01-01T05:39:25Z",
+   "story": "22d0863763",
+   "what": "মেইন পেজের পালা",
+   "why": "পাকিস্তানে ভয়াবহ সংঘর্ষে ২৩ সেনা ও ৪৫ সন্ত্রাসী নিহত → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-31T23:58:51Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-31T23:59:07Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26253,6 +26249,10 @@
   },
   {
    "t": "2027-01-01T05:29:16Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T05:39:25Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26681,7 +26681,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T05:39:16Z",
+ "main_next_at": "2027-01-01T05:49:25Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
