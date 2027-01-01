@@ -22227,7 +22227,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T22:42:30Z",
+   "wave_at": "2027-01-01T22:52:33Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24437,12 +24437,6 @@
   {
    "t": "2027-01-01T11:01:35Z",
    "story": "8831d5ba5b",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা b4d0d790f0, মিল 0.58): নববর্ষে বালেন্দ্র শাহকে কি উপহার পাঠালেন প্রধানমন্ত্রী তারেক রহমান?"
-  },
-  {
-   "t": "2027-01-01T11:01:35Z",
-   "story": "8831d5ba5b",
    "what": "queued",
    "why": "নববর্ষে বালেন্দ্র শাহকে কি উপহার পাঠালেন প্রধানমন্ত্রী তারেক রহমান? | সূত্র 1 | স্কোর 5"
   },
@@ -25933,67 +25927,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T22:52:33Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T22:39:48Z",
+   "t": "2027-01-01T22:49:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:40:04Z",
+   "t": "2027-01-01T22:50:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:40:21Z",
+   "t": "2027-01-01T22:50:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:40:37Z",
+   "t": "2027-01-01T22:50:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:40:53Z",
+   "t": "2027-01-01T22:50:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:41:09Z",
+   "t": "2027-01-01T22:51:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:41:25Z",
+   "t": "2027-01-01T22:51:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:41:41Z",
+   "t": "2027-01-01T22:51:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:41:58Z",
+   "t": "2027-01-01T22:51:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:42:14Z",
+   "t": "2027-01-01T22:52:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:42:30Z",
+   "t": "2027-01-01T22:52:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:42:31Z",
+   "t": "2027-01-01T22:52:34Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:42:47Z",
+   "t": "2027-01-01T22:52:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:43:04Z",
+   "t": "2027-01-01T22:53:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T22:43:20Z",
+   "t": "2027-01-01T22:53:24Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26422,7 +26422,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T22:52:31Z",
+ "main_next_at": "2027-01-01T23:02:34Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
