@@ -3304,7 +3304,11 @@
   "https://timestodaybd.com/details/বিশ্ব-ইজতেমার-আখেরি-মোনাজাতে-অংশ-নেবেন-রাষ্ট্রপতি-ও-প্রধানমন্ত্রী": "2027-01-01T19:33:41Z",
   "https://timestodaybd.com/details/ট্রাম্পকে-ইংরেজি-নববর্ষের-শুভেচ্ছা-জানালেন-প্রধানমন্ত্রী": "2027-01-01T19:33:41Z",
   "https://www.npbnews.com/religion-news/islam/68621": "2027-01-01T19:33:42Z",
-  "https://www.prothomalo.com/bangladesh/district/y63r22mgit": "2027-01-01T20:03:35Z"
+  "https://www.prothomalo.com/bangladesh/district/y63r22mgit": "2027-01-01T20:03:35Z",
+  "https://www.prothomalo.com/bangladesh/capital/n0mqi2a9n8": "2027-01-01T20:33:51Z",
+  "https://www.prothomalo.com/bangladesh/capital/8whrlcfy87": "2027-01-01T20:33:51Z",
+  "https://www.prothomalo.com/bangladesh/capital/u9dapvyr7c": "2027-01-01T20:33:51Z",
+  "https://timestodaybd.com/details/ডেমরায়-অজ্ঞাত-গাড়ির-ধাক্কায়-প্রাণ-গেল-দুই-মোটরসাইকেল-আরোহীর": "2027-01-01T20:34:01Z"
  },
  "candidates": {
   "586edaf4bd": {
@@ -22334,7 +22338,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T20:31:03Z",
+   "wave_at": "2027-01-01T20:41:11Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24134,6 +24138,42 @@
    "posted_pages": [],
    "blog": null,
    "n_sources": 2
+  },
+  "4829d4bb29": {
+   "id": "4829d4bb29",
+   "event": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "business": false,
+   "score": 6,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "prothomalo",
+     "name": "প্রথম আলো",
+     "url": "https://www.prothomalo.com/bangladesh/capital/8whrlcfy87",
+     "title": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা, দুই যুবক নিহত",
+     "image": "https://media.prothomalo.com/prothomalo-bangla/2025-06-11/i3ca133o/ChatGPT-Image-Jun-11-2025-121956-PM.png",
+     "kind": "news"
+    },
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/ডেমরায়-অজ্ঞাত-গাড়ির-ধাক্কায়-প্রাণ-গেল-দুই-মোটরসাইকেল-আরোহীর",
+     "title": "ডেমরায় অজ্ঞাত গাড়ির ধাক্কায় প্রাণ গেল দুই মোটরসাইকেল আরোহীর",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2027/01/fc4db78a-b62f-45a1-9fe8-1b0051384817-NjWoy1.webp",
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T20:34:10Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2,
+   "event_ref": "c9f036653d",
+   "event_link": "related"
   }
  },
  "pages": {
@@ -24288,8 +24328,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2027-01-01",
-   "req": 12,
-   "tok": 112474,
+   "req": 13,
+   "tok": 121236,
    "cool_until": "2027-01-01T17:01:33Z"
   },
   "zai-glm-flash": {
@@ -24311,7 +24351,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2027-01-01T20:03:33Z",
+ "last_scan": "2027-01-01T20:33:48Z",
  "last_global_post": "2027-01-01T04:23:57Z",
  "pending_msgs": {
   "151": {
@@ -24425,24 +24465,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T11:01:35Z",
-   "story": "dbcf32190e",
-   "what": "queued",
-   "why": "অনূর্ধ্ব-১৯ নারী দলের ব্যাটিং কোচের দায়িত্বে আশরাফুল | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T11:01:35Z",
-   "story": "ef20514cc3",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 08b15f5d9e, মিল 0.50): ২০ বছর পর নিউইয়র্কে মিথিলার নতুন ইনিংস"
-  },
-  {
-   "t": "2027-01-01T11:01:35Z",
-   "story": "ef20514cc3",
-   "what": "queued",
-   "why": "২০ বছর পর নিউইয়র্কে মিথিলার নতুন ইনিংস | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2027-01-01T11:01:35Z",
    "story": "28e4544823",
@@ -25924,67 +25946,85 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T20:34:10Z",
+   "story": "4829d4bb29",
+   "what": "ঘটনা-মিল",
+   "why": "related (ঘটনা c9f036653d, মিল 0.43): ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা"
+  },
+  {
+   "t": "2027-01-01T20:34:10Z",
+   "story": "4829d4bb29",
+   "what": "queued",
+   "why": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা | সূত্র 2 | স্কোর 6"
+  },
+  {
+   "t": "2027-01-01T20:41:11Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T20:28:22Z",
+   "t": "2027-01-01T20:38:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:28:38Z",
+   "t": "2027-01-01T20:38:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:28:54Z",
+   "t": "2027-01-01T20:39:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:29:10Z",
+   "t": "2027-01-01T20:39:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:29:26Z",
+   "t": "2027-01-01T20:39:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:29:42Z",
+   "t": "2027-01-01T20:39:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:29:58Z",
+   "t": "2027-01-01T20:40:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:30:15Z",
+   "t": "2027-01-01T20:40:23Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:30:31Z",
+   "t": "2027-01-01T20:40:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:30:47Z",
+   "t": "2027-01-01T20:40:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:31:03Z",
+   "t": "2027-01-01T20:41:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:31:04Z",
+   "t": "2027-01-01T20:41:12Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:31:20Z",
+   "t": "2027-01-01T20:41:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:31:36Z",
+   "t": "2027-01-01T20:41:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:31:53Z",
+   "t": "2027-01-01T20:42:01Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26413,7 +26453,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T20:41:04Z",
+ "main_next_at": "2027-01-01T20:51:12Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
@@ -26423,58 +26463,6 @@
   "expired": 1
  },
  "events": {
-  "3cef7bffd3": {
-   "tokens": [
-    "কর",
-    "মন",
-    "রক",
-    "রত"
-   ],
-   "headline": "শেখ হাসিনার স্বেচ্ছায় ফেরার প্রক্রিয়াকে যৌক্তিক মনে করে ভারত",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T19:50:25Z",
-   "urls": [
-    "https://www.dhakapost.com/national/509041",
-    "https://timestodaybd.com/details/সাপ্লিমেন্টারিতে-ফেল-করা-শিক্ষার্থীদের-যে-বার্তা-দিলেন-শিক্ষামন্ত্রী"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "6d405df8ce": {
-   "tokens": [
-    "অত",
-    "এনস",
-    "ওয়",
-    "কর"
-   ],
-   "headline": "অতিথিদের বের করে ওয়েল পার্ক হোটেলে এনসিপির তালা",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T19:50:25Z",
-   "urls": [
-    "https://timestodaybd.com/details/অতিথিদের-বের-করে-ওয়েল-পার্ক-হোটেলে-এনসিপির-তালা",
-    "https://www.prothomalo.com/bangladesh/district/kx338s7y9t"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "3f421c28a7": {
-   "tokens": [
-    "ইত",
-    "জন",
-    "মলগ"
-   ],
-   "headline": "খালেদা জিয়ার ত্যাগের ইতিহাস বাংলাদেশের জন্মলগ্ন থেকেই সূচিত",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T20:21:49Z",
-   "urls": [
-    "https://timestodaybd.com/details/খালেদা-জিয়ার-ত্যাগের-ইতিহাস-বাংলাদেশের-জন্মলগ্ন-থেকেই-সূচিত-স্পিকার"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "2bb90fbaf8": {
    "tokens": [
     "কর",
@@ -33368,7 +33356,8 @@
    "category": "অন্যান্য",
    "created": "2027-01-01T02:29:31Z",
    "urls": [
-    "https://timestodaybd.com/details/শুক্রবার-রাজধানীর-র্কেট-ও-দর্শনীয়-স্থান-বন্ধ"
+    "https://timestodaybd.com/details/শুক্রবার-রাজধানীর-র্কেট-ও-দর্শনীয়-স্থান-বন্ধ",
+    "https://www.prothomalo.com/bangladesh/capital/n0mqi2a9n8"
    ],
    "updates": [],
    "status": "seen"
@@ -37719,6 +37708,23 @@
    "urls": [
     "https://timestodaybd.com/details/বিশ্ব-ইজতেমার-আখেরি-মোনাজাতে-অংশ-নেবেন-রাষ্ট্রপতি-ও-প্রধানমন্ত্রী",
     "https://www.npbnews.com/religion-news/islam/68621"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "4829d4bb29": {
+   "tokens": [
+    "ইক",
+    "টরস",
+    "মর"
+   ],
+   "headline": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা",
+   "region": "ঢাকা বিভাগ",
+   "category": "দুর্ঘটনা",
+   "created": "2027-01-01T20:34:10Z",
+   "urls": [
+    "https://www.prothomalo.com/bangladesh/capital/8whrlcfy87",
+    "https://timestodaybd.com/details/ডেমরায়-অজ্ঞাত-গাড়ির-ধাক্কায়-প্রাণ-গেল-দুই-মোটরসাইকেল-আরোহীর"
    ],
    "updates": [],
    "status": "seen"
