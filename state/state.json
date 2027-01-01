@@ -24324,7 +24324,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2027-01-01T06:30:28Z",
+   "wave_at": "2027-01-01T06:40:34Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24700,12 +24700,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T02:52:10Z",
-   "story": "e4dd89f426",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: প্রথম আলো: অন্য সংস্থার লোগো/ওয়াটারমার্ক: prothomalo.com; দ্য ডেইলি স্টার বাংলা: ছবি ছোট (754x425)"
-  },
   {
    "t": "2027-01-01T02:53:13Z",
    "story": "2db545d17b",
@@ -26199,13 +26193,15 @@
    "story": "271a25c456",
    "what": "মেইন পেজের পালা",
    "why": "রাজধানীতে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৯ জনসহ গ্রেফতার ৩৯২ → মেইন: any | আঞ্চলিক সারি: dhaka"
+  },
+  {
+   "t": "2027-01-01T06:40:34Z",
+   "story": "271a25c456",
+   "what": "মেইন পেজের পালা",
+   "why": "রাজধানীতে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৯ জনসহ গ্রেফতার ৩৯২ → মেইন: any | আঞ্চলিক সারি: dhaka"
   }
  ],
  "errors": [
-  {
-   "t": "2027-01-01T03:39:37Z",
-   "m": "AI: cloudflare-gptoss-120b: JSON parse failed"
-  },
   {
    "t": "2027-01-01T04:18:15Z",
    "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
@@ -26260,6 +26256,10 @@
   },
   {
    "t": "2027-01-01T06:30:29Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T06:40:34Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26688,7 +26688,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T06:40:29Z",
+ "main_next_at": "2027-01-01T06:50:34Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
