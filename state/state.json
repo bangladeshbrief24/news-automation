@@ -6103,124 +6103,6 @@
   }
  },
  "stories": {
-  "9a9029d764": {
-   "id": "9a9029d764",
-   "event": "সুন্দরবনে জোড়া খুন, প্রধান আসামি গ্রেফতার",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/khulna/510698/",
-     "title": "সুন্দরবনে জোড়া খুন, প্রধান আসামি গ্রেফতার",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T17:58:28Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-31T00:12:02Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-31T00:12:28Z",
-   "review_msg": 3146,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "e4249a2638": {
-   "id": "e4249a2638",
-   "event": "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি",
-   "region": "আন্তর্জাতিক",
-   "category": "বিনোদন",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/wp8i3yqhm5",
-     "title": "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/m78bu05i/SN.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T17:58:28Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "aff6592a15",
-   "event_link": "related"
-  },
-  "45cc66409e": {
-   "id": "45cc66409e",
-   "event": "নিক্সন চৌধুরীর এপিএস গ্রেফতার",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নিক্সন-চৌধুরীর-এপিএস-গ্রেফতার",
-     "title": "নিক্সন চৌধুরীর এপিএস গ্রেফতার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/163f370b-e711-495e-b9ab-00d0faf048cb-gvAKku.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T17:58:28Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "6c272fc7a2",
-   "event_link": "related"
-  },
-  "ef055e1619": {
-   "id": "ef055e1619",
-   "event": "ঢাবিতে ছাত্রশক্তি ও বাম সংগঠনের সংঘর্ষ, আহত ৭",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ঢাবিতে-ছাত্রশক্তি-ও-বাম-সংগঠনের-সংঘর্ষ-আহত-৭",
-     "title": "ঢাবিতে ছাত্রশক্তি ও বাম সংগঠনের সংঘর্ষ, আহত ৭",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/8c338f9a-b20c-4131-a12b-4d972d50075c-rhEIHF.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T17:58:28Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "449896a0b6": {
    "id": "449896a0b6",
    "event": "দেশের দর্শক নেটফ্লিক্সের শীর্ষ ১০ সিনেমা",
@@ -16619,7 +16501,7 @@
     }
    ],
    "created": "2027-01-01T01:58:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -16673,7 +16555,7 @@
     }
    ],
    "created": "2027-01-01T01:58:45Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -16701,7 +16583,7 @@
     }
    ],
    "created": "2027-01-01T01:58:45Z",
-   "status": "needs_review",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23513,7 +23395,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T17:48:43Z",
+   "wave_at": "2027-01-01T17:58:59Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25376,12 +25258,6 @@
  "decisions": [
   {
    "t": "2027-01-01T10:23:18Z",
-   "story": "cb3871df2a",
-   "what": "অনুমতির জন্য আটকানো",
-   "why": "কড়া সম্পাদকের আপত্তি: Draft contains information about \"হাসিনার দেশে ফেরার ঘোষণা ঘিরে সহিংসতায় নিহত ৫৪\" which is not present in the source."
-  },
-  {
-   "t": "2027-01-01T10:23:18Z",
    "story": "8a2eba9a1d",
    "what": "মেইন পেজের পালা",
    "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
@@ -26873,67 +26749,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T17:58:59Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T17:47:23Z",
+   "t": "2027-01-01T17:57:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:47:39Z",
+   "t": "2027-01-01T17:57:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:47:55Z",
+   "t": "2027-01-01T17:58:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:48:11Z",
+   "t": "2027-01-01T17:58:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:48:27Z",
+   "t": "2027-01-01T17:58:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:48:43Z",
+   "t": "2027-01-01T17:58:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:48:44Z",
+   "t": "2027-01-01T17:59:00Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:49:00Z",
+   "t": "2027-01-01T17:59:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:49:16Z",
+   "t": "2027-01-01T17:59:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:49:32Z",
+   "t": "2027-01-01T17:59:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:49:48Z",
+   "t": "2027-01-01T18:00:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:50:04Z",
+   "t": "2027-01-01T18:00:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:50:20Z",
+   "t": "2027-01-01T18:00:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:50:36Z",
+   "t": "2027-01-01T18:00:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T17:50:52Z",
+   "t": "2027-01-01T18:01:08Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27362,7 +27244,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T17:58:44Z",
+ "main_next_at": "2027-01-01T18:09:00Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
