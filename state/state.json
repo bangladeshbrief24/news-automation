@@ -24374,7 +24374,7 @@
    "event_ref": "0401002bea",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T04:38:29Z",
+   "wave_at": "2027-01-01T04:48:30Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24806,12 +24806,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T01:58:45Z",
-   "story": "429d1377e0",
-   "what": "needs_review",
-   "why": "হবিগঞ্জে মাইке ঘোষণা দিয়ে টর্চলাইট জ্বালিয়ে দুই পক্ষের সংঘর্ষ আহত ৫০ | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2027-01-01T02:01:23Z",
    "story": "b32e877f04",
@@ -26305,13 +26299,15 @@
    "story": "af814e841f",
    "what": "মেয়াদ শেষ",
    "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-01T04:48:30Z",
+   "story": "a53ad52d03",
+   "what": "মেইন পেজের পালা",
+   "why": "ভারত–নিয়ন্ত্রিত কাশ্মীরে তুষারধসে চাপা পড়ে অন্তত ৬৫ জনের মৃত্যু → মেইন: any | আঞ্চলিক সারি: "
   }
  ],
  "errors": [
-  {
-   "t": "2026-12-31T23:57:32Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2026-12-31T23:57:47Z",
    "m": "review-draft: no provider with a key is configured"
@@ -26366,6 +26362,10 @@
   },
   {
    "t": "2027-01-01T04:38:29Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T04:48:30Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -26793,7 +26793,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T04:48:29Z",
+ "main_next_at": "2027-01-01T04:58:30Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
