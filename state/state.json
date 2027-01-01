@@ -6058,134 +6058,6 @@
   }
  },
  "stories": {
-  "f26ff93cf8": {
-   "id": "f26ff93cf8",
-   "event": "যশোরের এসপি বরখাস্ত",
-   "region": "খুলনা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/bangladesh/u2y0uljew2",
-     "title": "নিষ্ক্রিয়তার অভিযোগ: ঢাকায় ডেকে আনার পরদিন যশোরের সেই এসপি সাময়িক বরখাস্ত, সংযুক্তি রাঙামাটিতে",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/vnze6hs0/SP-1.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নতুন-বছরকে-সবার-আগে-স্বাগত-জানায়-যে-দেশ",
-     "title": "নতুন বছরকে সবার আগে স্বাগত জানায় যে দেশ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/999541ef-2743-4487-8cde-90401be8827f-6WNvuW.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:27:51Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "ad260f1e91": {
-   "id": "ad260f1e91",
-   "event": "খুলনা বিভাগের বিভিন্ন ঘটনা",
-   "region": "খুলনা বিভাগ",
-   "category": "আঞ্চলিক",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/entertainment/510681/",
-     "title": "দেড় দশক পর ফের পাহাড়পুর বৌদ্ধবিহারের সেই ‘ইত্যাদি’",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:27:51Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "2f1a696deb": {
-   "id": "2f1a696deb",
-   "event": "বৈঠকের আদব ও স্বাস্থ্য",
-   "region": "জাতীয়",
-   "category": "স্বাস্থ্য",
-   "business": false,
-   "score": 5,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/religion/islam/46bjtqm1bc",
-     "title": "বৈঠকে যে ৬ আদব মেনে চলতে হয়",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/o1ep1pfx/pexels-eslames1-31462418.jpg",
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ডিএসসিসিতে-বড়-নিয়োগ-আবেদন-শুরু-আজ",
-     "title": "ডিএসসিসিতে বড় নিয়োগ, আবেদন শুরু আজ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/ac2dfe3d-a5ab-41a4-9f5e-915d514ba55b-5hN2if.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:27:51Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
-  "854bfcbc1b": {
-   "id": "854bfcbc1b",
-   "event": "প্রযুক্তি ও খেলাধুলা",
-   "region": "জাতীয়",
-   "category": "অন্যান্য",
-   "business": false,
-   "score": 4,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/আইবিএর-৬০-বছর-এআই-যুগে-প্রয়োজন-আমূল-সংস্কার",
-     "title": "আইবিএর ৬০ বছর: এআই যুগে প্রয়োজন আমূল সংস্কার",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/430d461e-65ea-4470-b025-3df60787bb85-vXlzBU.webp",
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/opinion/68358",
-     "title": "কর্মজীবন, সামরিক শৃঙ্খলা, রাজনৈতিক সম্পৃক্ততা—এক বর্ণাঢ্য ব্যক্তিত্ব",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T15:27:51Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2
-  },
   "f33b23e768": {
    "id": "f33b23e768",
    "event": "খুলনা বিভাগের এসপি সাময়িক বরখাস্ত",
@@ -24882,7 +24754,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T15:16:36Z",
+   "wave_at": "2027-01-01T15:26:40Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -26042,12 +25914,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T08:00:44Z",
-   "story": "2ba606f140",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 08b15f5d9e, মিল 0.50): নতুন বছরে ভিন্ন কনসেপ্টের কিছু কাজ করতে চাই : ইরফান সাজ্জাদ"
-  },
   {
    "t": "2027-01-01T08:00:44Z",
    "story": "2ba606f140",
@@ -27541,67 +27407,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T15:26:40Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T15:16:04Z",
+   "t": "2027-01-01T15:26:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:16:20Z",
+   "t": "2027-01-01T15:26:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:16:36Z",
+   "t": "2027-01-01T15:26:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:16:37Z",
+   "t": "2027-01-01T15:26:43Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:16:54Z",
+   "t": "2027-01-01T15:26:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:17:10Z",
+   "t": "2027-01-01T15:27:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:17:26Z",
+   "t": "2027-01-01T15:27:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:17:42Z",
+   "t": "2027-01-01T15:27:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:17:58Z",
+   "t": "2027-01-01T15:28:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:18:15Z",
+   "t": "2027-01-01T15:28:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:18:31Z",
+   "t": "2027-01-01T15:28:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:18:47Z",
+   "t": "2027-01-01T15:28:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:19:03Z",
+   "t": "2027-01-01T15:29:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:19:19Z",
+   "t": "2027-01-01T15:29:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T15:19:36Z",
+   "t": "2027-01-01T15:29:41Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -28030,7 +27902,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T15:26:37Z",
+ "main_next_at": "2027-01-01T15:36:43Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
