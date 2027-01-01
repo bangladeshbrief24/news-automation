@@ -6129,34 +6129,6 @@
   }
  },
  "stories": {
-  "650bebc414": {
-   "id": "650bebc414",
-   "event": "জিয়া পরিবার বাংলাদেশকে গৌরবান্বিত করেছে",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/জিয়া-পরিবার-বাংলাদেশকে-গৌরবান্বিত-করেছে-পানিসম্পদ-মন্ত্রী",
-     "title": "জিয়া পরিবার বাংলাদেশকে গৌরবান্বিত করেছে: পানিসম্পদ মন্ত্রী",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/4482c4ad-d8c5-41f8-a70a-22bd0397b2d8-CoBdxD.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T21:01:53Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "077b50093f",
-   "event_link": "related"
-  },
   "029a1afdc0": {
    "id": "029a1afdc0",
    "event": "আয়কর রিটার্নে জরিমানা",
@@ -17885,7 +17857,7 @@
     }
    ],
    "created": "2027-01-01T05:00:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17953,7 +17925,7 @@
     }
    ],
    "created": "2027-01-01T05:00:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -17981,7 +17953,7 @@
     }
    ],
    "created": "2027-01-01T05:00:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18009,7 +17981,7 @@
     }
    ],
    "created": "2027-01-01T05:00:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18065,7 +18037,7 @@
     }
    ],
    "created": "2027-01-01T05:00:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18091,7 +18063,7 @@
     }
    ],
    "created": "2027-01-01T05:00:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18117,7 +18089,7 @@
     }
    ],
    "created": "2027-01-01T05:00:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18145,7 +18117,7 @@
     }
    ],
    "created": "2027-01-01T05:00:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22338,7 +22310,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T20:51:12Z",
+   "wave_at": "2027-01-01T21:01:21Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24467,12 +24439,6 @@
  "decisions": [
   {
    "t": "2027-01-01T11:01:35Z",
-   "story": "28e4544823",
-   "what": "queued",
-   "why": "তেঁতুলিয়ায় বাংলাদেশে অনুপ্রবেশ করা বিএসএফ সদস্য স্থানীয়দের হাতে আটক | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2027-01-01T11:01:35Z",
    "story": "c49b39fb98",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 60ff19ab15, মিল 0.39): কম্বোডিয়ায় আটকে পড়া বাংলাদেশি কর্মীদের ফেরার আকুতি"
@@ -25964,67 +25930,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T21:01:21Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T20:47:59Z",
+   "t": "2027-01-01T20:58:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:48:15Z",
+   "t": "2027-01-01T20:58:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:48:31Z",
+   "t": "2027-01-01T20:59:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:48:47Z",
+   "t": "2027-01-01T20:59:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:49:03Z",
+   "t": "2027-01-01T20:59:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:49:20Z",
+   "t": "2027-01-01T20:59:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:49:36Z",
+   "t": "2027-01-01T21:00:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:49:52Z",
+   "t": "2027-01-01T21:00:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:50:08Z",
+   "t": "2027-01-01T21:00:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:50:24Z",
+   "t": "2027-01-01T21:01:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:50:40Z",
+   "t": "2027-01-01T21:01:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:50:56Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T20:51:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T20:51:13Z",
+   "t": "2027-01-01T21:01:22Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:51:29Z",
+   "t": "2027-01-01T21:01:38Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T21:01:55Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T21:02:11Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26453,7 +26425,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T21:01:13Z",
+ "main_next_at": "2027-01-01T21:11:22Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
