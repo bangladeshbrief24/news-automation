@@ -3300,7 +3300,10 @@
   "https://khulnagazette.com/khulnanchal/kustia/510971/": "2027-01-01T19:03:22Z",
   "https://www.prothomalo.com/sports/football/ogxex8j9g2": "2027-01-01T19:03:23Z",
   "https://www.dhakapost.com/country/509742": "2027-01-01T19:03:31Z",
-  "https://timestodaybd.com/details/গোপালগঞ্জে-যৌথবাহিনীর-সাথে-সংঘর্ষে-জড়িয়ে-প্রাণ-গেল-৬-জনের": "2027-01-01T19:03:32Z"
+  "https://timestodaybd.com/details/গোপালগঞ্জে-যৌথবাহিনীর-সাথে-সংঘর্ষে-জড়িয়ে-প্রাণ-গেল-৬-জনের": "2027-01-01T19:03:32Z",
+  "https://timestodaybd.com/details/বিশ্ব-ইজতেমার-আখেরি-মোনাজাতে-অংশ-নেবেন-রাষ্ট্রপতি-ও-প্রধানমন্ত্রী": "2027-01-01T19:33:41Z",
+  "https://timestodaybd.com/details/ট্রাম্পকে-ইংরেজি-নববর্ষের-শুভেচ্ছা-জানালেন-প্রধানমন্ত্রী": "2027-01-01T19:33:41Z",
+  "https://www.npbnews.com/religion-news/islam/68621": "2027-01-01T19:33:42Z"
  },
  "candidates": {
   "586edaf4bd": {
@@ -22583,7 +22586,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T19:30:31Z",
+   "wave_at": "2027-01-01T19:40:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24349,6 +24352,40 @@
    "event_ref": "c60599e2d2",
    "event_link": "update",
    "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক"
+  },
+  "ed0718b14d": {
+   "id": "ed0718b14d",
+   "event": "বিশ্ব ইজতেমার আখেরি মোনাজাত ও শবে মেরাজ",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "business": false,
+   "score": 5,
+   "routine": false,
+   "sensitive": false,
+   "sensitive_reason": "",
+   "sources": [
+    {
+     "id": "timestoday",
+     "name": "টাইমস টুডে",
+     "url": "https://timestodaybd.com/details/বিশ্ব-ইজতেমার-আখেরি-মোনাজাতে-অংশ-নেবেন-রাষ্ট্রপতি-ও-প্রধানমন্ত্রী",
+     "title": "বিশ্ব ইজতেমার আখেরি মোনাজাতে অংশ নেবেন রাষ্ট্রপতি ও প্রধানমন্ত্রী",
+     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2027/01/c83a63c3-4431-4167-a7c5-ce2ccc910368-orvgyC.webp",
+     "kind": "news"
+    },
+    {
+     "id": "npbnews",
+     "name": "এনপিবি নিউজ",
+     "url": "https://www.npbnews.com/religion-news/islam/68621",
+     "title": "পবিত্র শবে মেরাজের তারিখ ঘোষণা",
+     "image": null,
+     "kind": "news"
+    }
+   ],
+   "created": "2027-01-01T19:33:49Z",
+   "status": "queued",
+   "posted_pages": [],
+   "blog": null,
+   "n_sources": 2
   }
  },
  "pages": {
@@ -24503,8 +24540,8 @@
   },
   "cloudflare-llama70b": {
    "day": "2027-01-01",
-   "req": 11,
-   "tok": 103792,
+   "req": 12,
+   "tok": 112474,
    "cool_until": "2027-01-01T17:01:33Z"
   },
   "zai-glm-flash": {
@@ -24526,7 +24563,7 @@
    "cool_until": null
   }
  },
- "last_scan": "2027-01-01T19:03:21Z",
+ "last_scan": "2027-01-01T19:33:31Z",
  "last_global_post": "2027-01-01T04:23:57Z",
  "pending_msgs": {
   "151": {
@@ -24640,18 +24677,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T10:34:13Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
-  {
-   "t": "2027-01-01T10:44:16Z",
-   "story": "8a2eba9a1d",
-   "what": "মেইন পেজের পালা",
-   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
-  },
   {
    "t": "2027-01-01T10:54:16Z",
    "story": "8a2eba9a1d",
@@ -26139,67 +26164,79 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T19:33:49Z",
+   "story": "ed0718b14d",
+   "what": "queued",
+   "why": "বিশ্ব ইজতেমার আখেরি মোনাজাত ও শবে মেরাজ | সূত্র 2 | স্কোর 5"
+  },
+  {
+   "t": "2027-01-01T19:40:39Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T19:28:06Z",
+   "t": "2027-01-01T19:38:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:28:22Z",
+   "t": "2027-01-01T19:38:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:28:38Z",
+   "t": "2027-01-01T19:38:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:28:54Z",
+   "t": "2027-01-01T19:38:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:29:10Z",
+   "t": "2027-01-01T19:39:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:29:27Z",
+   "t": "2027-01-01T19:39:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:29:43Z",
+   "t": "2027-01-01T19:39:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:29:59Z",
+   "t": "2027-01-01T19:40:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:30:15Z",
+   "t": "2027-01-01T19:40:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:30:31Z",
+   "t": "2027-01-01T19:40:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:30:32Z",
+   "t": "2027-01-01T19:40:40Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:30:49Z",
+   "t": "2027-01-01T19:40:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:31:05Z",
+   "t": "2027-01-01T19:41:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:31:21Z",
+   "t": "2027-01-01T19:41:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T19:31:38Z",
+   "t": "2027-01-01T19:41:45Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26628,7 +26665,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T19:40:32Z",
+ "main_next_at": "2027-01-01T19:50:40Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
@@ -26638,83 +26675,6 @@
   "expired": 1
  },
  "events": {
-  "de7e603128": {
-   "tokens": [
-    "বলল",
-    "রত"
-   ],
-   "headline": "বাংলাদেশের তীব্র নিন্দা ও প্রতিবাদ, ভারত যা বলল",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "created": "2026-12-29T19:20:25Z",
-   "urls": [
-    "https://www.prothomalo.com/bangladesh/lt9ymgb054",
-    "https://timestodaybd.com/details/হাসিনার-পেট্রাপোল-কাণ্ডে-ভারতের-ভূমিকা-নিয়ে-যা-বলল-পাকিস্তান",
-    "https://bangla.thedailystar.net/sports/cricket/news-3995221",
-    "https://www.dhakapost.com/international/509690",
-    "https://timestodaybd.com/details/চীন-তুরস্ক-থেকে-বাংলাদেশের-অস্ত্র-কেনার-বিষয়ে-যা-বলল-ভারত"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "7615d5dfc9": {
-   "tokens": [
-    "ইত",
-    "একট",
-    "গম",
-    "শন"
-   ],
-   "headline": "দেশনেত্রী বেগম খালেদা জিয়া একটি নাম, একটি ইতিহাস",
-   "region": "জাতীয়",
-   "category": "বিনোদন",
-   "created": "2026-12-29T19:20:25Z",
-   "urls": [
-    "https://bangla.thedailystar.net/opinion/news-3994546",
-    "https://www.prothomalo.com/opinion/memoir/2wml8ohrh0",
-    "https://www.prothomalo.com/video/bangladesh/u91qfwgokm"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "0f64ef927e": {
-   "tokens": [
-    "কর",
-    "বড়",
-    "মচ",
-    "রত",
-    "ষক",
-    "ষয়"
-   ],
-   "headline": "৯ শিক্ষাপ্রতিষ্ঠানের শিক্ষক-কর্মচারীদের বিষয়ে ঢাকা বোর্ডের বড় সিদ্ধান্ত",
-   "region": "ঢাকা বিভাগ",
-   "category": "শিক্ষা",
-   "created": "2026-12-29T19:20:25Z",
-   "urls": [
-    "https://www.dhakapost.com/national/509040"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
-  "bfb0556425": {
-   "tokens": [
-    "24",
-    "কর",
-    "ঘণ",
-    "মক",
-    "যশ",
-    "সর",
-    "হল"
-   ],
-   "headline": "যশোরে ২৪ ঘণ্টায় সরানো হলো ৩ পুলিশ কর্মকর্তাকে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "created": "2026-12-29T19:20:25Z",
-   "urls": [
-    "https://timestodaybd.com/details/যশোরে-২৪-ঘণ্টায়-সরানো-হলো-৩-পুলিশ-কর্মকর্তাকে"
-   ],
-   "updates": [],
-   "status": "seen"
-  },
   "3cef7bffd3": {
    "tokens": [
     "কর",
@@ -33590,7 +33550,8 @@
     "https://timestodaybd.com/details/নববর্ষের-বার্তায়-যা-বললেন-শেখ-হাসিনা",
     "https://www.dhakapost.com/national/509695",
     "https://timestodaybd.com/details/মোদিসহ-ছয়-রাষ্ট্রপ্রধানকে-তারেক-রহমানের-নববর্ষের-শুভেচ্ছা",
-    "https://www.prothomalo.com/fun/33e3lsp6ia"
+    "https://www.prothomalo.com/fun/33e3lsp6ia",
+    "https://timestodaybd.com/details/ট্রাম্পকে-ইংরেজি-নববর্ষের-শুভেচ্ছা-জানালেন-প্রধানমন্ত্রী"
    ],
    "updates": [],
    "status": "seen"
@@ -37992,6 +37953,23 @@
     "https://www.prothomalo.com/sports/football/ogxex8j9g2",
     "https://www.dhakapost.com/country/509742",
     "https://timestodaybd.com/details/গোপালগঞ্জে-যৌথবাহিনীর-সাথে-সংঘর্ষে-জড়িয়ে-প্রাণ-গেল-৬-জনের"
+   ],
+   "updates": [],
+   "status": "seen"
+  },
+  "ed0718b14d": {
+   "tokens": [
+    "আখ",
+    "ইজত",
+    "শব"
+   ],
+   "headline": "বিশ্ব ইজতেমার আখেরি মোনাজাত ও শবে মেরাজ",
+   "region": "জাতীয়",
+   "category": "রাজনীতি",
+   "created": "2027-01-01T19:33:49Z",
+   "urls": [
+    "https://timestodaybd.com/details/বিশ্ব-ইজতেমার-আখেরি-মোনাজাতে-অংশ-নেবেন-রাষ্ট্রপতি-ও-প্রধানমন্ত্রী",
+    "https://www.npbnews.com/religion-news/islam/68621"
    ],
    "updates": [],
    "status": "seen"
