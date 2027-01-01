@@ -23493,7 +23493,7 @@
    "event_ref": "545fc28a8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T10:34:13Z",
+   "wave_at": "2027-01-01T10:44:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24513,12 +24513,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T04:00:00Z",
-   "story": "8545ac407e",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 63231c5171, মিল 0.40): থম্পসন লাইব্রেরি যেভাবে শহরের অংশ হয়ে ওঠে একটি লাইব্রেরি"
-  },
   {
    "t": "2027-01-01T04:00:00Z",
    "story": "8545ac407e",
@@ -26012,67 +26006,73 @@
    "story": "8a2eba9a1d",
    "what": "মেইন পেজের পালা",
    "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T10:44:16Z",
+   "story": "8a2eba9a1d",
+   "what": "মেইন পেজের পালা",
+   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T10:34:13Z",
+   "t": "2027-01-01T10:43:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:34:13Z",
+   "t": "2027-01-01T10:43:27Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T10:43:43Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T10:43:59Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T10:44:16Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T10:44:16Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:34:30Z",
+   "t": "2027-01-01T10:44:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:34:46Z",
+   "t": "2027-01-01T10:44:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:35:02Z",
+   "t": "2027-01-01T10:45:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:35:18Z",
+   "t": "2027-01-01T10:45:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:35:34Z",
+   "t": "2027-01-01T10:45:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:35:51Z",
+   "t": "2027-01-01T10:45:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:36:07Z",
+   "t": "2027-01-01T10:46:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:36:23Z",
+   "t": "2027-01-01T10:46:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:36:39Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T10:36:55Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T10:37:12Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T10:37:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T10:37:44Z",
+   "t": "2027-01-01T10:46:42Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26501,7 +26501,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T10:44:13Z",
+ "main_next_at": "2027-01-01T10:54:16Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
