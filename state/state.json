@@ -22338,7 +22338,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T20:41:11Z",
+   "wave_at": "2027-01-01T20:51:12Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24468,12 +24468,6 @@
   {
    "t": "2027-01-01T11:01:35Z",
    "story": "28e4544823",
-   "what": "ঘটনা-মিল",
-   "why": "update (ঘটনা e4dd89f426, মিল 0.79): তেঁতুলিয়ায় বাংলাদেশে অনুপ্রবেশ করা বিএসএফ সদস্য স্থানীয়দের হাতে আটক"
-  },
-  {
-   "t": "2027-01-01T11:01:35Z",
-   "story": "28e4544823",
    "what": "queued",
    "why": "তেঁতুলিয়ায় বাংলাদেশে অনুপ্রবেশ করা বিএসএফ সদস্য স্থানীয়দের হাতে আটক | সূত্র 1 | স্কোর 7"
   },
@@ -25964,67 +25958,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T20:51:12Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T20:38:29Z",
+   "t": "2027-01-01T20:47:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:38:46Z",
+   "t": "2027-01-01T20:48:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:39:02Z",
+   "t": "2027-01-01T20:48:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:39:18Z",
+   "t": "2027-01-01T20:48:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:39:34Z",
+   "t": "2027-01-01T20:49:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:39:50Z",
+   "t": "2027-01-01T20:49:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:40:06Z",
+   "t": "2027-01-01T20:49:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:40:23Z",
+   "t": "2027-01-01T20:49:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:40:39Z",
+   "t": "2027-01-01T20:50:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:40:55Z",
+   "t": "2027-01-01T20:50:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:41:11Z",
+   "t": "2027-01-01T20:50:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:41:12Z",
+   "t": "2027-01-01T20:50:56Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T20:51:12Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T20:51:13Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T20:41:28Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T20:41:44Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T20:42:01Z",
+   "t": "2027-01-01T20:51:29Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26453,7 +26453,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T20:51:12Z",
+ "main_next_at": "2027-01-01T21:01:13Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
