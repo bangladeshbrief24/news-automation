@@ -22202,7 +22202,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T23:43:13Z",
+   "wave_at": "2027-01-01T23:53:15Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24493,12 +24493,6 @@
  "decisions": [
   {
    "t": "2027-01-01T11:31:42Z",
-   "story": "09c11b4580",
-   "what": "queued",
-   "why": "মেডিকেল কলেজে ভর্তির সুযোগ পেলেন অদম্য মেধাবী আবু সাঈম | সূত্র 1 | স্কোর 5"
-  },
-  {
-   "t": "2027-01-01T11:31:42Z",
    "story": "568abe34ef",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা d6d75bd618, মিল 0.55): ২০২৭ হোক বাংলাদেশ-ভারত সম্পর্কের নতুন দিগন্ত উন্মোচনের বছর, নরেন্দ্র মোদিকে তারেক রহমান"
@@ -25990,67 +25984,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T23:53:15Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T23:40:14Z",
+   "t": "2027-01-01T23:50:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:40:30Z",
+   "t": "2027-01-01T23:50:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:40:47Z",
+   "t": "2027-01-01T23:50:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:41:03Z",
+   "t": "2027-01-01T23:51:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:41:19Z",
+   "t": "2027-01-01T23:51:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:41:35Z",
+   "t": "2027-01-01T23:51:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:41:51Z",
+   "t": "2027-01-01T23:51:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:42:07Z",
+   "t": "2027-01-01T23:52:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:42:24Z",
+   "t": "2027-01-01T23:52:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:42:40Z",
+   "t": "2027-01-01T23:52:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:42:57Z",
+   "t": "2027-01-01T23:52:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:43:13Z",
+   "t": "2027-01-01T23:53:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:43:14Z",
+   "t": "2027-01-01T23:53:16Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:43:30Z",
+   "t": "2027-01-01T23:53:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T23:43:46Z",
+   "t": "2027-01-01T23:53:48Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26479,7 +26479,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T23:53:14Z",
+ "main_next_at": "2027-01-02T00:03:16Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
