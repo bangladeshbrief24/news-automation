@@ -6091,278 +6091,6 @@
   }
  },
  "stories": {
-  "1135614dbe": {
-   "id": "1135614dbe",
-   "event": "ঢাকা বিশ্ববিদ্যালয়ে ছাত্রদলের সংঘর্ষ",
-   "region": "ঢাকা বিভাগ",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/education/510693/",
-     "title": "ঢাবিতে ছাত্রশক্তি-বামপন্থিদের সংঘর্ষ, আহত অন্তত ৭",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/ঢাকাসহ-৫-জেলায়-চাকরি-দেবে-পল্লী-বিকাশ-কেন্দ্র",
-     "title": "ঢাকাসহ ৫ জেলায় চাকরি দেবে পল্লী বিকাশ কেন্দ্র",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/8904615a-8fb0-443d-a53f-691777f5d467-pdR7KN.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T16:58:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "73a1c60dff",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ"
-  },
-  "7cc4d6ba49": {
-   "id": "7cc4d6ba49",
-   "event": "খালেদা জিয়ার পরবর্তী বিএনপি",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 9,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://nagorik.prothomalo.com/durporobash/src7hztbzc",
-     "title": "কান্নার সময় ছিল না",
-     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-30%2F60w3nf42%2F%E0%A7%A7.PNG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=&overlay_position=bottom&overlay_width_pct=1",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T16:58:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "2db6f84c65",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ/নির্বাচন-বিতর্ক",
-   "draft": {
-    "headline": "ঢাকায় শোকের পর পরিবারিক স্বাবলম্বিতা বৃদ্ধি উদ্যোগ",
-    "highlights": [
-     "ঢাকায়",
-     "স্বাবলম্বিতা বৃদ্ধি"
-    ],
-    "paragraphs": [
-     "ঢাকায় পরিবারিক শোকের পরপরই আত্মনির্ভরতা ও জীবিকা চালিয়ে যাওয়ার প্রয়োজনীয়তা বাড়ছে। শোকের সময়ে দৈনন্দিন চাহিদা থেমে না থাকায় পরিবারগুলোকে নতুনভাবে পরিকল্পনা করতে হচ্ছে।",
-     "প্রিয়জনের মৃত্যুতে শোকের পাশাপাশি আর্থিক দায়িত্ব ও জীবনের বাস্তবতা ত্বরান্বিত হয়ে উঠে। পরিবারগুলোকে আত্মমর্যাদা বজায় রেখে জীবিকা নিশ্চিত করার উপায় খুঁজতে হচ্ছে।",
-     "শোকের পরপরই পরিবারগুলোকে আত্মনির্ভরতা গড়ে তোলার জন্য পরিকল্পনা তৈরি করতে হচ্ছে, যাতে অন্যের অনুগ্রহের ওপর নির্ভর না করে স্বয়ংসম্পূর্ণভাবে চলতে পারে।",
-     "বেঁচে থাকা ও টিকে থাকার জন্য প্রয়োজনীয় পদক্ষেপগুলোতে পরিবারিক কাঠামো শক্তিশালী করা, দায়িত্ব ভাগাভাগি করা এবং দীর্ঘমেয়াদি কৌশল নির্ধারণ করা অন্তর্ভুক্ত।",
-     "এই প্রক্রিয়ায় পরিবারগুলোকে শোকের সঙ্গে মানিয়ে নিতে এবং ভবিষ্যতের চ্যালেঞ্জ মোকাবিলায় ঐক্যবদ্ধভাবে কাজ করতে উৎসাহিত করা হচ্ছে।",
-     "সামগ্রিকভাবে, শোকের পরপরই আত্মনির্ভরতা ও স্বাবলম্বিতা বাড়ানোর উদ্যোগগুলো পরিবারকে স্থিতিশীলতা ও আত্মবিশ্বাস প্রদান করবে।"
-    ],
-    "topic_labels": [
-     "জাতীয়",
-     "রাজনীতি"
-    ],
-    "hashtags": [
-     "#শোক",
-     "#স্বাবলম্বিতা"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-31T00:12:02Z",
-   "review_msg": 3145,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় সূত্রে না থাকা তথ্য ও বিশদ যোগ করা হয়েছে (যেমন আত্মনির্ভরতা, পরিকল্পনা, দীর্ঘমেয়াদি কৌশল ইত্যাদি)।; শিরোনাম সূত্রের সঙ্গে সঠিকভাবে মেলে না; শিরোনামে ফলাফল বা সমাপ্তি শব্দ (যেমন “বৃদ্ধি”, “উদ্যোগ”) ব্যবহার করা হয়েছে, যা নিয়ম অনুযায়ী শেষ‑পদ নয়।; শিরোনাম ৭-১১ শব্দের নিয়ম মেনে হলেও, শেষ‑পদ হিসেবে “উদ্যোগ” ব্যবহার করা হয়েছে, যা স্বাভাবিক সংবাদ শেষ‑পদ নয় (যেমন “বৃদ্ধি” বা “উদ্যোগ” অনুমোদিত নয়)।",
-   "reminded": true
-  },
-  "9cdb9b9ebf": {
-   "id": "9cdb9b9ebf",
-   "event": "পুলিশের পদোন্নতি",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/business/economics/nmhem5xdnx",
-     "title": "রিটার্ন জমা পড়েছে সাড়ে ৪১ লাখ, জানুয়ারি থেকে রিটার্ন জমায় জরিমানা",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-05/uiar36nm/fjthqf7z.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T16:58:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "f9cac11c64",
-   "event_link": "related"
-  },
-  "e522c1f242": {
-   "id": "e522c1f242",
-   "event": "আয়কর রিটার্ন জমা",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 7,
-   "routine": true,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994841",
-     "title": "‘৪ ঘণ্টা ফোন ধরেননি যশোরের এসপি’, পুলিশ সদর দপ্তরের রুদ্ধদ্বার বৈঠকে আলোচনা",
-     "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/IGP.png",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T16:58:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "e0c5a92d68",
-   "event_link": "related",
-   "wave": false,
-   "wave_at": "2026-12-31T01:46:59Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "পুলিশ সদর দপ্তরে রুদ্ধদ্বার বৈঠকে রাজনৈতিক সংবেদনশীল বিষয় আলোচিত",
-    "highlights": [
-     "পুলিশ",
-     "আলোচিত"
-    ],
-    "paragraphs": [
-     "যেহেতু রাজনৈতিক সংঘর্ষ এবং সংবেদনশীল রাজনৈতিক বিষয় সংশ্লিষ্ট হওয়ায় এই সংবাদটি স্বয়ংক্রিয়ভাবে প্রকাশযোগ্য নয়, তাই বাংলাদেশ ব্রিফ ২৪-এর নীতিমালার আলোকে এটি প্রকাশ করা সম্ভব হচ্ছে না।",
-     "সংবাদ মাধ্যমটির নির্দেশনা অনুযায়ী সংবেদনশীল বা রাজনৈতিক বিতর্কিত বিষয়সমূহ সরাসরি সংবাদ হিসেবে প্রচার করা থেকে বিরত থাকা হয়।",
-     "উক্ত খসড়ায় উল্লিখিত বিষয়গুলো রাজনৈতিক প্রেক্ষাপট ও সংশ্লিষ্ট কর্তৃপক্ষের সঙ্গে জড়িত থাকায় তা নীতিমালার আওতায় বাতিল করা হয়েছে।",
-     "দায়িত্বশীল সাংবাদিকতার অংশ হিসেবে এই ধরনের সংবাদ প্রকাশ থেকে বিরত থাকার নিয়ম কঠোরভাবে মেনে চলা হয়।"
-    ],
-    "topic_labels": [
-     "জাতীয়"
-    ],
-    "hashtags": [
-     "#বাংলাদেশব্রিফ২৪",
-     "#সংবাদ"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-31T01:47:22Z",
-   "review_msg": 3177,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবাদটি নীতিমালার ৮ নম্বর ধারা অনুযায়ী রাজনৈতিক সংঘর্ষ বা সংবেদনশীল রাজনৈতিক বিষয় হিসেবে স্বয়ংক্রিয়ভাবে অপ্রকাশযোগ্য (sensitive=true), ফলে খসড়াটি বাতিল করা হয়েছে।",
-   "reminded": true
-  },
-  "7cc7042868": {
-   "id": "7cc7042868",
-   "event": "মিরপুরের পুরোনো ফ্লাডলাইট",
-   "region": "ঢাকা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/sports/cricket/news-3994846",
-     "title": "মিরপুরের পুরোনো ফ্লাডলাইট নিয়ে বাড়ছে উদ্বেগ",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T16:58:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "a711ecab20": {
-   "id": "a711ecab20",
-   "event": "শাহীন আহমেদ কারাগারে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "বিচারাধীন মামলা",
-   "sources": [
-    {
-     "id": "dhakapost",
-     "name": "ঢাকা পোস্ট",
-     "url": "https://www.dhakapost.com/campus/509288",
-     "title": "ঢাবিতে ছাত্রশক্তি-বামপন্থিদের সংঘর্ষ, আহত অন্তত ৭ ঢাকা বিশ্ববিদ্যালয় কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ভবনের নিচতলায় প্রগতির পরিব্রাজক দলের (প্রপদ) কার্যালয়ের নিয়ন্ত্রণকে কেন্দ্র করে জাতীয় ছাত্রশক্তি ও...",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T16:58:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
-  "637ac641e3": {
-   "id": "637ac641e3",
-   "event": "পাকিস্তানে বন্দুকধারীদের হামলা",
-   "region": "আন্তর্জাতিক",
-   "category": "আন্তর্জাতিক",
-   "business": false,
-   "score": 4,
-   "routine": false,
-   "sensitive": true,
-   "sensitive_reason": "সহিংসতা",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/পাকিস্তানে-বন্দুকধারীদের-হামলায়-৪-পুলিশ-নিহত",
-     "title": "পাকিস্তানে বন্দুকধারীদের হামলায় ৪ পুলিশ নিহত",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/36dec34a-4e01-4719-aaad-f9007e25ba45-H8WNxK.webp",
-     "kind": "news"
-    },
-    {
-     "id": "npbnews",
-     "name": "এনপিবি নিউজ",
-     "url": "https://www.npbnews.com/sports-news/cricket/68268",
-     "title": "রাজনীতিতে যোগ দিয়ে মোদিকে ‘মাই ক্যাপ্টেন’ বললেন শামি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T16:58:21Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "e406b3974e",
-   "event_link": "related",
-   "review_reason": "সংবেদনশীল: সহিংসতা"
-  },
   "005d28b296": {
    "id": "005d28b296",
    "event": "নিখোঁজ বাংলাদেশি যুবকের মরদেহ ভারতে পাওয়া",
@@ -16887,7 +16615,7 @@
     }
    ],
    "created": "2027-01-01T00:58:31Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24073,7 +23801,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T16:47:39Z",
+   "wave_at": "2027-01-01T16:57:43Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25744,12 +25472,6 @@
   {
    "t": "2027-01-01T10:01:21Z",
    "story": "a445c3bbac",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা c6d7fe953a, মিল 0.56): নিটল-নিলয় গ্রুপে চাকরির সুযোগ, আবেদন অনলাইনে"
-  },
-  {
-   "t": "2027-01-01T10:01:21Z",
-   "story": "a445c3bbac",
    "what": "queued",
    "why": "নিটল-নিলয় গ্রুপে চাকরির সুযোগ, আবেদন অনলাইনে | সূত্র 1 | স্কোর 5"
   },
@@ -27240,67 +26962,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T16:57:43Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T16:46:34Z",
+   "t": "2027-01-01T16:56:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:46:51Z",
+   "t": "2027-01-01T16:56:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:47:07Z",
+   "t": "2027-01-01T16:57:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:47:23Z",
+   "t": "2027-01-01T16:57:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:47:39Z",
+   "t": "2027-01-01T16:57:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:47:40Z",
+   "t": "2027-01-01T16:57:44Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:47:56Z",
+   "t": "2027-01-01T16:58:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:48:12Z",
+   "t": "2027-01-01T16:58:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:48:28Z",
+   "t": "2027-01-01T16:58:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:48:45Z",
+   "t": "2027-01-01T16:58:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:49:01Z",
+   "t": "2027-01-01T16:59:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:49:17Z",
+   "t": "2027-01-01T16:59:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:49:33Z",
+   "t": "2027-01-01T16:59:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:49:49Z",
+   "t": "2027-01-01T16:59:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T16:50:06Z",
+   "t": "2027-01-01T17:00:10Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27729,7 +27457,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T16:57:40Z",
+ "main_next_at": "2027-01-01T17:07:44Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
