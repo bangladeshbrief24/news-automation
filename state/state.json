@@ -18637,7 +18637,7 @@
     }
    ],
    "created": "2026-12-31T12:20:37Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -20286,7 +20286,8 @@
    "planned_pages": [],
    "held_at": "2027-01-01T00:35:18Z",
    "review_msg": 3251,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি"
+   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
+   "reminded": true
   },
   "15026ce89d": {
    "id": "15026ce89d",
@@ -22472,7 +22473,8 @@
    "created": "2026-12-31T21:23:12Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_01.html",
    "n_sources": 1,
@@ -22522,7 +22524,8 @@
    "photo_source": "টাইমস টুডে",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798766009/bb24/card-1798766009.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154722607085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154722607085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122134275602692424"
    },
    "ig": {
     "main": "ok"
@@ -23462,7 +23465,7 @@
    "day": "2027-01-01",
    "req": 0,
    "tok": 0,
-   "cool_until": "2027-01-01T02:35:50Z"
+   "cool_until": "2027-01-01T02:45:11Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -23496,8 +23499,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-01",
-   "req": 32,
-   "tok": 43391,
+   "req": 33,
+   "tok": 44750,
    "cool_until": null
   },
   "cohere-command": {
@@ -23508,7 +23511,7 @@
   }
  },
  "last_scan": "2027-01-01T02:28:36Z",
- "last_global_post": "2027-01-01T02:34:08Z",
+ "last_global_post": "2027-01-01T02:40:26Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -23621,18 +23624,6 @@
   "n": 8
  },
  "decisions": [
-  {
-   "t": "2026-12-31T19:53:27Z",
-   "story": "d444da6899",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 3fcdc9ab46, মিল 0.44): বিপর্যস্ত কাশ্মীর, এক গ্রামেই নিহত অন্তত ৩১"
-  },
-  {
-   "t": "2026-12-31T19:53:27Z",
-   "story": "d444da6899",
-   "what": "queued",
-   "why": "বিপর্যস্ত কাশ্মীর, এক গ্রামেই নিহত অন্তত ৩১ | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2026-12-31T19:53:27Z",
    "story": "a2a8119868",
@@ -25120,6 +25111,18 @@
    "story": "46bc90760b",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_987.html"
+  },
+  {
+   "t": "2027-01-01T02:40:12Z",
+   "story": "29d94c3563",
+   "what": "ছবি-যাচাই",
+   "why": "টাইমস টুডে: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-01T02:40:25Z",
+   "story": "29d94c3563",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (national) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_01.html"
   }
  ],
  "errors": [
@@ -25291,7 +25294,6 @@
    "যশোরে পুলিশ সদস্য হত্যায় আওয়ামী লীগের শতাধিক নেতাকর্মীর বিরুদ্ধে মামলা"
   ],
   "khulna": [
-   "ফকিরহাটে ইজিবাইক চালকের বসতবাড়ি আগুনে পুড়ে ছাই",
    "মাগুরা পারনান্দুয়ালীতে রাত স্বামী-স্ত্রীর মৃত্যু, শিশুর আহত",
    "শেরেবাংলা নগরে ববি হাজ্জাজের ঐক্যবদ্ধ থাকার আহ্বান",
    "গোবিন্দগঞ্জে সমাবেশে ফ্যামিলি কার্ড দেওয়ার কথা বললেন তারেক রহমান",
@@ -25350,7 +25352,8 @@
    "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক",
    "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর",
    "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ",
-   "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার"
+   "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার",
+   "মিশরের আসিউতে ভবন ধসে নবদম্পতিসহ ১০ জনের মৃত্যু"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -25612,47 +25615,23 @@
  "main_last_at": "2027-01-01T02:34:08Z",
  "regional": [
   {
-   "id": "j103",
-   "sid": "b32e877f04",
-   "headline": "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার",
-   "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2027-01-01T00:57:35Z",
-   "last_at": "2027-01-01T02:31:02Z",
-   "status": "queued",
-   "error": ""
-  },
-  {
    "id": "j104",
    "sid": "29d94c3563",
    "headline": "মিশরের আসিউতে ভবন ধসে নবদম্পতিসহ ১০ জনের মৃত্যু",
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_01.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "national"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2027-01-01T01:13:53Z",
-   "last_at": null,
+   "last_at": "2027-01-01T02:40:26Z",
    "status": "queued",
    "error": ""
   },
@@ -25760,9 +25739,9 @@
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-01T02:39:48Z",
+ "regional_next_at": "2027-01-01T02:48:36Z",
  "regional_stats": {
-  "done": 98,
+  "done": 99,
   "failed": 3,
   "expired": 1
  },
@@ -36525,22 +36504,6 @@
  "seq_job": 109,
  "regional_recent": [
   {
-   "id": "j88",
-   "sid": "3bd38b134e",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2026-12-25T01:55:31Z"
-  },
-  {
    "id": "j89",
    "sid": "edc5720a6f",
    "status": "complete",
@@ -36725,6 +36688,22 @@
    ],
    "failed": [],
    "t": "2027-01-01T01:43:39Z"
+  },
+  {
+   "id": "j103",
+   "sid": "b32e877f04",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "dhaka",
+    "rajshahi",
+    "sylhet",
+    "barisal",
+    "chattogram",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2027-01-01T02:39:53Z"
   }
  ]
 }
