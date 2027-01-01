@@ -6111,32 +6111,6 @@
   }
  },
  "stories": {
-  "8cfadea03e": {
-   "id": "8cfadea03e",
-   "event": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে বাফুফের দোয়া ও খাবার বিতরণ",
-   "region": "জাতীয়",
-   "category": "রাজনীতি",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "prothomalo",
-     "name": "প্রথম আলো",
-     "url": "https://www.prothomalo.com/video/bangladesh/zu656qwk3p",
-     "title": "‘আপসহীন নেত্রী’ খালেদা জিয়ার প্রয়াণের এক বছর",
-     "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-30/vk838v5n/WEB.jpg",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T11:27:21Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1
-  },
   "692471aa95": {
    "id": "692471aa95",
    "event": "খুলনা বিভাগে বিভিন্ন ঘটনা",
@@ -18023,7 +17997,7 @@
     }
    ],
    "created": "2026-12-31T19:22:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -18049,7 +18023,7 @@
     }
    ],
    "created": "2026-12-31T19:22:38Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23475,7 +23449,7 @@
    "event_ref": "545fc28a8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T11:14:20Z",
+   "wave_at": "2027-01-01T11:24:24Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24949,12 +24923,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T04:21:57Z",
-   "story": "15026ce89d",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2027-01-01T04:23:36Z",
    "story": "47292cb1c0",
@@ -26448,67 +26416,73 @@
    "story": "8a2eba9a1d",
    "what": "মেইন পেজের পালা",
    "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T11:24:24Z",
+   "story": "8a2eba9a1d",
+   "what": "মেইন পেজের পালা",
+   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T11:14:20Z",
+   "t": "2027-01-01T11:24:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:14:21Z",
+   "t": "2027-01-01T11:24:25Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:14:37Z",
+   "t": "2027-01-01T11:24:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:14:53Z",
+   "t": "2027-01-01T11:24:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:15:09Z",
+   "t": "2027-01-01T11:25:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:15:26Z",
+   "t": "2027-01-01T11:25:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:15:42Z",
+   "t": "2027-01-01T11:25:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:15:59Z",
+   "t": "2027-01-01T11:26:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:16:15Z",
+   "t": "2027-01-01T11:26:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:16:31Z",
+   "t": "2027-01-01T11:26:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:16:47Z",
+   "t": "2027-01-01T11:26:51Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:17:04Z",
+   "t": "2027-01-01T11:27:07Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:17:20Z",
+   "t": "2027-01-01T11:27:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:17:36Z",
+   "t": "2027-01-01T11:27:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T11:17:52Z",
+   "t": "2027-01-01T11:27:56Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26937,7 +26911,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T11:24:21Z",
+ "main_next_at": "2027-01-01T11:34:25Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
