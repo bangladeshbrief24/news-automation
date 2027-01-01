@@ -6093,42 +6093,6 @@
   }
  },
  "stories": {
-  "82cccb73e6": {
-   "id": "82cccb73e6",
-   "event": "কুষ্টিয়া জেলা কারাগারের দায়িত্ব থেকে সরানো হলো জেল সুপার ও জেলারকে",
-   "region": "জাতীয়",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/kustia/510633/",
-     "title": "কুষ্টিয়া জেলা কারাগারের দায়িত্ব থেকে সরানো হলো জেল সুপার ও জেলারকে",
-     "image": null,
-     "kind": "news"
-    },
-    {
-     "id": "dailystar",
-     "name": "দ্য ডেইলি স্টার বাংলা",
-     "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994731",
-     "title": "থার্টিফার্স্ট: ফানুসের কারণে মেট্রোরেল চলাচলে ব্যাঘাত হলে শাস্তি",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T10:56:57Z",
-   "status": "dropped",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 2,
-   "event_ref": "bfb0556425",
-   "event_link": "related"
-  },
   "8cfadea03e": {
    "id": "8cfadea03e",
    "event": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে বাফুফের দোয়া ও খাবার বিতরণ",
@@ -17763,7 +17727,7 @@
     }
    ],
    "created": "2026-12-31T18:52:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -17797,7 +17761,7 @@
     }
    ],
    "created": "2026-12-31T18:52:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -17825,7 +17789,7 @@
     }
    ],
    "created": "2026-12-31T18:52:48Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -23493,7 +23457,7 @@
    "event_ref": "545fc28a8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T10:44:16Z",
+   "wave_at": "2027-01-01T10:54:16Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24513,12 +24477,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T04:00:00Z",
-   "story": "8545ac407e",
-   "what": "বাদ",
-   "why": "ফিচার বা কম গুরুত্বপূর্ণ প্রাবন্ধিক লেখা"
-  },
   {
    "t": "2027-01-01T04:00:00Z",
    "story": "7ec1b2a39e",
@@ -26012,67 +25970,73 @@
    "story": "8a2eba9a1d",
    "what": "মেইন পেজের পালা",
    "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T10:54:16Z",
+   "story": "8a2eba9a1d",
+   "what": "মেইন পেজের পালা",
+   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T10:43:11Z",
+   "t": "2027-01-01T10:54:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:43:27Z",
+   "t": "2027-01-01T10:54:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:43:43Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T10:43:59Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T10:44:16Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T10:44:16Z",
+   "t": "2027-01-01T10:54:17Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:44:33Z",
+   "t": "2027-01-01T10:54:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:44:49Z",
+   "t": "2027-01-01T10:54:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:45:05Z",
+   "t": "2027-01-01T10:55:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:45:22Z",
+   "t": "2027-01-01T10:55:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:45:38Z",
+   "t": "2027-01-01T10:55:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:45:54Z",
+   "t": "2027-01-01T10:55:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:46:10Z",
+   "t": "2027-01-01T10:56:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:46:26Z",
+   "t": "2027-01-01T10:56:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T10:46:42Z",
+   "t": "2027-01-01T10:56:43Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T10:56:59Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T10:57:15Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T10:57:32Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26501,7 +26465,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T10:54:16Z",
+ "main_next_at": "2027-01-01T11:04:17Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
