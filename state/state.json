@@ -6141,144 +6141,6 @@
   }
  },
  "stories": {
-  "24b99ba985": {
-   "id": "24b99ba985",
-   "event": "যশোর এমএম কলেজে মাস্টার্স চালুর উদ্যোগ",
-   "region": "খুলনা বিভাগ",
-   "category": "শিক্ষা",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/jashore/510655/",
-     "title": "যশোর এমএম কলেজে মাস্টার্স চালুর উদ্যোগ, অতিরিক্ত দায়িত্বে ২২ শিক্ষক",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T12:27:23Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-31T01:26:34Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-31T01:26:35Z",
-   "review_msg": 3166,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "b382a42449": {
-   "id": "b382a42449",
-   "event": "সাতক্ষীরায় পানিতে পড়ে শিশুর মৃত্যু",
-   "region": "খুলনা বিভাগ",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 7,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/khulnanchal/satkhira/510653/",
-     "title": "সাতক্ষীরায় পানিতে পড়ে শিশুর মৃত্যু",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T12:27:23Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "4600b1caa4",
-   "event_link": "update",
-   "wave": false,
-   "wave_at": "2026-12-31T00:13:48Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-31T00:13:49Z",
-   "review_msg": 3148,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
-  "4b88265f80": {
-   "id": "4b88265f80",
-   "event": "জার্মানিতে বহুতল ভবনে ভয়াবহ বিস্ফোরণ, নিহত ৮",
-   "region": "আন্তর্জাতিক",
-   "category": "দুর্ঘটনা",
-   "business": false,
-   "score": 5,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/international/510650/",
-     "title": "জার্মানিতে বহুতল ভবনে ভয়াবহ বিস্ফোরণ, নিহত ৮",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T12:27:23Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "event_ref": "8ecdcffc94",
-   "event_link": "related"
-  },
-  "f4c9151e18": {
-   "id": "f4c9151e18",
-   "event": "সেলিমা রহমানের মৃত্যুতে তার আসন শূন্য ঘোষণা",
-   "region": "খুলনা বিভাগ",
-   "category": "অপরাধ-আদালত",
-   "business": false,
-   "score": 6,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "khulnagazette",
-     "name": "খুলনা গেজেট",
-     "url": "https://khulnagazette.com/bangladesh/510648/",
-     "title": "সেলিমা রহমানের মৃত্যুতে তার আসন শূন্য ঘোষণা",
-     "image": null,
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T12:27:23Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-31T01:27:38Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "held_at": "2026-12-31T01:28:03Z",
-   "review_msg": 3167,
-   "hold_reason": "সূত্রের লেখা পড়া যায়নি",
-   "reminded": true
-  },
   "f426322a5d": {
    "id": "f426322a5d",
    "event": "ভ্রমণে পিরিয়ড বন্ধের ওষুধ সেবন কি নিরাপদ",
@@ -19786,7 +19648,8 @@
    },
    "held_at": "2027-01-01T10:23:18Z",
    "review_msg": 3339,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: Draft contains information about \"হাসিনার দেশে ফেরার ঘোষণা ঘিরে সহিংসতায় নিহত ৫৪\" which is not present in the source."
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: Draft contains information about \"হাসিনার দেশে ফেরার ঘোষণা ঘিরে সহিংসতায় নিহত ৫৪\" which is not present in the source.",
+   "reminded": true
   },
   "22b643dc9a": {
    "id": "22b643dc9a",
@@ -19939,7 +19802,8 @@
    ],
    "held_at": "2027-01-01T10:24:59Z",
    "review_msg": 3340,
-   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ"
+   "hold_reason": "সংবেদনশীল: রাজনৈতিক সংঘর্ষ/অভিযোগ",
+   "reminded": true
   },
   "1d468bae49": {
    "id": "1d468bae49",
@@ -23327,7 +23191,7 @@
    "event_ref": "545fc28a8c",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T12:14:55Z",
+   "wave_at": "2027-01-01T12:25:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25478,12 +25342,6 @@
   {
    "t": "2027-01-01T05:00:04Z",
    "story": "8b695c19cb",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 6743be0db2, মিল 0.51): নতুন বছরে আমাদের প্রত্যাশা দীপু মাহমুদ"
-  },
-  {
-   "t": "2027-01-01T05:00:04Z",
-   "story": "8b695c19cb",
    "what": "বাদ",
    "why": "স্কোর কম (3): নতুন বছরে আমাদের প্রত্যাশা দীপু মাহমুদ"
   },
@@ -26974,67 +26832,73 @@
    "story": "8a2eba9a1d",
    "what": "মেইন পেজের পালা",
    "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
+  },
+  {
+   "t": "2027-01-01T12:25:00Z",
+   "story": "8a2eba9a1d",
+   "what": "মেইন পেজের পালা",
+   "why": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান → মেইন: any | আঞ্চলিক সারি: khulna"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T12:14:55Z",
+   "t": "2027-01-01T12:24:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:14:56Z",
+   "t": "2027-01-01T12:24:27Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T12:24:43Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T12:25:00Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T12:25:01Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:15:13Z",
+   "t": "2027-01-01T12:25:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:15:29Z",
+   "t": "2027-01-01T12:25:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:15:45Z",
+   "t": "2027-01-01T12:25:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:16:01Z",
+   "t": "2027-01-01T12:26:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:16:17Z",
+   "t": "2027-01-01T12:26:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:16:33Z",
+   "t": "2027-01-01T12:26:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:16:50Z",
+   "t": "2027-01-01T12:26:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:17:06Z",
+   "t": "2027-01-01T12:27:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:17:22Z",
+   "t": "2027-01-01T12:27:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T12:17:38Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T12:17:54Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T12:18:11Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T12:18:27Z",
+   "t": "2027-01-01T12:27:43Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27463,7 +27327,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T12:24:56Z",
+ "main_next_at": "2027-01-01T12:35:01Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
