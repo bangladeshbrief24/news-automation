@@ -6132,67 +6132,6 @@
   }
  },
  "stories": {
-  "029a1afdc0": {
-   "id": "029a1afdc0",
-   "event": "আয়কর রিটার্নে জরিমানা",
-   "region": "জাতীয়",
-   "category": "অর্থনীতি",
-   "business": true,
-   "score": 8,
-   "routine": false,
-   "sensitive": false,
-   "sensitive_reason": "",
-   "sources": [
-    {
-     "id": "timestoday",
-     "name": "টাইমস টুডে",
-     "url": "https://timestodaybd.com/details/নতুন-বছরের-প্রথম-দিন-থেকেই-আয়কর-রিটার্নে-জরিমানা-কত-শতাংশ",
-     "title": "নতুন বছরের প্রথম দিন থেকেই আয়কর রিটার্নে জরিমানা, কত শতাংশ",
-     "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/25a9655c-0ec9-4928-b06a-ea583dc688b8-iFEjg2.webp",
-     "kind": "news"
-    }
-   ],
-   "created": "2026-12-30T21:31:57Z",
-   "status": "expired",
-   "posted_pages": [],
-   "blog": null,
-   "n_sources": 1,
-   "wave": false,
-   "wave_at": "2026-12-31T00:14:52Z",
-   "main_done": false,
-   "main_kind": null,
-   "reg_plan": [],
-   "planned_pages": [],
-   "draft": {
-    "headline": "জাতীয় আয়কর রিটার্নে দেরিতে জমা দিলে অতিরিক্ত কর",
-    "highlights": [
-     "জাতীয়",
-     "অতিরিক্ত কর"
-    ],
-    "paragraphs": [
-     "জাতীয় রাজস্ব বোর্ড (এনবিআর) জানিয়েছে, ২০২৭ সালের ১ জানুয়ারি থেকে ৩১ মার্চের মধ্যে আয়কর রিটার্ন দাখিল না করলে করদাতাকে পরিশোধযোগ্য করের ২ শতাংশ অথবা ৩,০০০ টাকা—যেটি বেশি—অতিরিক্ত কর দিতে হবে।",
-     "১ এপ্রিল থেকে ৩০ জুনের মধ্যে রিটার্ন দাখিল করলে অতিরিক্ত করের হার ৫ শতাংশ অথবা ৫,০০০ টাকা—যেটি বেশি—হবে, এনবিআর একই ঘোষণায় উল্লেখ করেছে।",
-     "উদাহরণস্বরূপ, যদি করযোগ্য আয় ১ লাখ টাকা হয়, তবে জানুয়ারি-মার্চে দেরিতে জমা দিলে অতিরিক্ত ৩,০০০ টাকা, আর এপ্রিল-জুনে দেরিতে জমা দিলে ৫,০০০ টাকা দিতে হবে।",
-     "এখন পর্যন্ত দেশের ট্যাক্সপেয়ার আইডেন্টিফিকেশন নম্বর (টিআইএন) ধারকের সংখ্যা প্রায় ১ কোটি ৩০ লাখ, যার অর্ধেকের বেশি এখনও রিটার্ন দাখিল করেনি, এনবিআর জানিয়েছে।",
-     "২০২৬-২৭ অর্থবছরের প্রথম ছয় মাসে এনবিআরে ৪১ লাখ ৫০ হাজার আয়কর রিটার্ন দাখিল হয়েছে, যা গত অর্থবছরের একই সময়ে ৩২ লাখ ৮০ হাজার রিটার্নের তুলনায় প্রায় ৯ লাখের বৃদ্ধি।",
-     "দাখিলকৃত রিটার্নের ৯৪ শতাংশই অনলাইন মাধ্যমে জমা হয়েছে; এনবিআর-সংশ্লিষ্ট কর্মকর্তারা উল্লেখ করেন, সময়মতো রিটার্ন জমা দিলে করসুবিধা ও অতিরিক্ত করের বিধান থাকায় করদাতাদের আগ্রহ বাড়ছে।",
-     "গত ছয় মাসে রিটার্নের বিপরীতে আয়কর আদায় ৬ কোটি টাকা হয়েছে, যা পূর্ববর্তী অর্থবছরে ৪ কোটি টাকার তুলনায় ২ কোটি টাকার বৃদ্ধি নির্দেশ করে।"
-    ],
-    "topic_labels": [
-     "জাতীয়"
-    ],
-    "hashtags": [
-     "#আয়কর",
-     "#এনবিআর"
-    ],
-    "added_facts": [],
-    "unclear": []
-   },
-   "held_at": "2026-12-31T00:18:00Z",
-   "review_msg": 3149,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম সূত্রের সঙ্গে সঙ্গতিপূর্ণ নয়; শিরোনামে স্থান উল্লেখ নেই এবং শিরোনামের কাঠামো (স্থান + কে/কী + ঘটনা + ফলাফল) অনুসরণ করে না",
-   "reminded": true
-  },
   "32791dc9e2": {
    "id": "32791dc9e2",
    "event": "চৈত্রের আম মিলছে পৌষে, কেজি ৬০০ টাকা",
@@ -18148,7 +18087,7 @@
     }
    ],
    "created": "2027-01-01T05:30:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18204,7 +18143,7 @@
     }
    ],
    "created": "2027-01-01T05:30:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -18284,7 +18223,7 @@
     }
    ],
    "created": "2027-01-01T05:30:04Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22313,7 +22252,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T21:21:33Z",
+   "wave_at": "2027-01-01T21:31:39Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -24494,12 +24433,6 @@
  "decisions": [
   {
    "t": "2027-01-01T11:01:35Z",
-   "story": "6b47531523",
-   "what": "queued",
-   "why": "ফিরছে অ্যালেন স্বপন ও ‘ঊনলৌকিক’, সঙ্গে তিন সিনেমা | সূত্র 1 | স্কোর 4"
-  },
-  {
-   "t": "2027-01-01T11:01:35Z",
    "story": "2b488a3677",
    "what": "ঘটনা-মিল",
    "why": "related (ঘটনা 4cd54ec7cc, মিল 0.40): বর্ষবরণের আগে বার্লিনে পাঁচ টন আতশবাজি ও বিস্ফোরক জব্দ"
@@ -25991,67 +25924,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T21:31:39Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T21:18:50Z",
+   "t": "2027-01-01T21:28:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:19:07Z",
+   "t": "2027-01-01T21:29:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:19:23Z",
+   "t": "2027-01-01T21:29:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:19:39Z",
+   "t": "2027-01-01T21:29:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:19:55Z",
+   "t": "2027-01-01T21:30:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:20:12Z",
+   "t": "2027-01-01T21:30:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:20:28Z",
+   "t": "2027-01-01T21:30:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:20:44Z",
+   "t": "2027-01-01T21:30:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:21:01Z",
+   "t": "2027-01-01T21:31:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:21:17Z",
+   "t": "2027-01-01T21:31:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:21:33Z",
+   "t": "2027-01-01T21:31:39Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:21:34Z",
+   "t": "2027-01-01T21:31:40Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:21:50Z",
+   "t": "2027-01-01T21:31:56Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:22:07Z",
+   "t": "2027-01-01T21:32:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T21:22:23Z",
+   "t": "2027-01-01T21:32:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -26480,7 +26419,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T21:31:34Z",
+ "main_next_at": "2027-01-01T21:41:40Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
