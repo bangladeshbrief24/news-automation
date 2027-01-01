@@ -17268,7 +17268,8 @@
    "status": "approved",
    "posted_pages": [
     "main",
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_372.html",
    "n_sources": 1,
@@ -17325,7 +17326,8 @@
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798771311/bb24/card-1798771311.jpg",
    "fb_links": {
     "main": "https://www.facebook.com/122152202895085510/posts/122154729825085510",
-    "khulna": "https://www.facebook.com/122131623278692424/posts/122134281146692424"
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122134281146692424",
+    "bangladeshbrief": "https://www.facebook.com/122137925924883930/posts/122140694480883930"
    },
    "ig": {
     "main": "ok"
@@ -24471,8 +24473,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-01",
-   "req": 49,
-   "tok": 66413,
+   "req": 50,
+   "tok": 67771,
    "cool_until": null
   },
   "cohere-command": {
@@ -24483,7 +24485,7 @@
   }
  },
  "last_scan": "2027-01-01T03:59:41Z",
- "last_global_post": "2027-01-01T04:04:56Z",
+ "last_global_post": "2027-01-01T04:09:12Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -24596,18 +24598,6 @@
   "n": 12
  },
  "decisions": [
-  {
-   "t": "2027-01-01T01:28:35Z",
-   "story": "4e8da07090",
-   "what": "বাদ",
-   "why": "routine"
-  },
-  {
-   "t": "2027-01-01T01:28:38Z",
-   "story": "2580cbb44a",
-   "what": "ছবি-যাচাই",
-   "why": "টাইমস টুডে: ঠিক (checked)"
-  },
   {
    "t": "2027-01-01T01:28:49Z",
    "story": "2580cbb44a",
@@ -26095,6 +26085,18 @@
    "story": "47292cb1c0",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (any) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_203.html"
+  },
+  {
+   "t": "2027-01-01T04:08:58Z",
+   "story": "f83968ccbf",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-01T04:09:11Z",
+   "story": "f83968ccbf",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_372.html"
   }
  ],
  "errors": [
@@ -26501,7 +26503,6 @@
    "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার"
   ],
   "bangladeshbrief": [
-   "বড়দিন ও নতুন বছরে যুদ্ধবিরতিতে সম্মত পুতিন জেলেনস্কি",
    "গাজীপুরে শিক্ষক নেতা হলে আইনগত ব্যবস্থা নেওয়া হবে",
    "ঢাকায় তিন দিনের রাষ্ট্রীয় সফরে আসছেন মালদ্বীপের প্রেসিডেন্ট",
    "বেলজিয়ামে বাজেট আলোচনা ব্যর্থ হওয়ায় প্রধানমন্ত্রীর পদত্যাগ গ্রহণ",
@@ -26560,7 +26561,8 @@
    "বেলারুশে রাশিয়া-ইউক্রেনের ৭০০ যুদ্ধবন্দি বিনিময় সম্পন্ন",
    "সিলেটের তামাবিল সীমান্তে অস্ত্রসহ বিএসএফ সদস্য আটক",
    "পটুয়াখালীতে প্রধানমন্ত্রীর সফর ঘিরে চার স্তরের নিরাপত্তা বলয় গঠন",
-   "যশোরে পুলিশ সদস্য হত্যায় আওয়ামী লীগের শতাধিক নেতাকর্মীর বিরুদ্ধে মামলা"
+   "যশোরে পুলিশ সদস্য হত্যায় আওয়ামী লীগের শতাধিক নেতাকর্মীর বিরুদ্ধে মামলা",
+   "খুলনায় খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে দোয়া মাহফিল অনুষ্ঠিত"
   ],
   "business": [
    "দেশে স্বর্ণের দাম বেড়ে ভরি ছাড়াল দুই লাখ টাকা",
@@ -26591,19 +26593,15 @@
    "sid": "f83968ccbf",
    "headline": "খুলনায় খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে দোয়া মাহফিল অনুষ্ঠিত",
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_372.html",
-   "pending": [
-    {
-     "page": "bangladeshbrief",
-     "kind": "any"
-    }
-   ],
+   "pending": [],
    "done": [
-    "khulna"
+    "khulna",
+    "bangladeshbrief"
    ],
    "failed": [],
    "tries": {},
    "created": "2027-01-01T02:42:13Z",
-   "last_at": "2027-01-01T04:01:39Z",
+   "last_at": "2027-01-01T04:09:12Z",
    "status": "queued",
    "error": ""
   },
@@ -26646,7 +26644,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-01T04:08:42Z",
+ "regional_next_at": "2027-01-01T04:14:22Z",
  "regional_stats": {
   "done": 105,
   "failed": 3,
