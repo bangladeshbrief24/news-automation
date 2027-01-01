@@ -23400,7 +23400,7 @@
    "event_ref": "b4d0d790f0",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-01T18:09:00Z",
+   "wave_at": "2027-01-01T18:19:15Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25300,12 +25300,6 @@
   {
    "t": "2027-01-01T10:31:30Z",
    "story": "4d4fa78b0d",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 005d28b296, মিল 0.53): শিশু মারিয়ার রক্তাক্ত মরদেহ পাওয়া গেল"
-  },
-  {
-   "t": "2027-01-01T10:31:30Z",
-   "story": "4d4fa78b0d",
    "what": "queued",
    "why": "শিশু মারিয়ার রক্তাক্ত মরদেহ পাওয়া গেল | সূত্র 1 | স্কোর 9"
   },
@@ -26796,67 +26790,73 @@
    "story": "ae85ae9417",
    "what": "মেইন পেজের পালা",
    "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-01T18:19:15Z",
+   "story": "ae85ae9417",
+   "what": "মেইন পেজের পালা",
+   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-01T18:07:57Z",
+   "t": "2027-01-01T18:16:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:08:12Z",
+   "t": "2027-01-01T18:17:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:08:28Z",
+   "t": "2027-01-01T18:17:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:08:44Z",
+   "t": "2027-01-01T18:17:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:09:00Z",
+   "t": "2027-01-01T18:17:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:09:01Z",
+   "t": "2027-01-01T18:18:10Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T18:18:27Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T18:18:43Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T18:18:59Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T18:19:15Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-01T18:19:16Z",
    "m": "AI: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:09:17Z",
+   "t": "2027-01-01T18:19:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:09:33Z",
+   "t": "2027-01-01T18:19:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:09:49Z",
+   "t": "2027-01-01T18:20:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-01T18:10:04Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T18:10:20Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T18:10:36Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T18:10:52Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T18:11:08Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T18:11:24Z",
+   "t": "2027-01-01T18:20:19Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27285,7 +27285,7 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-01T18:19:01Z",
+ "main_next_at": "2027-01-01T18:29:16Z",
  "main_last_at": "2027-01-01T04:04:56Z",
  "regional": [],
  "regional_next_at": "2027-01-01T04:33:49Z",
