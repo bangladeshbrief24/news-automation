@@ -24698,7 +24698,7 @@
    "event_ref": "8593fa70ea",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-02T05:00:58Z",
+   "wave_at": "2027-01-02T05:11:01Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25535,12 +25535,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T01:27:11Z",
-   "story": "e86de678c0",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনামে সংখ্যা ও পদবাচক শব্দের অনুপযুক্ত ব্যবহার (\"নিহত ১\" পরিবর্তে \"নিহত ১ জন\" হওয়া উচিত)।"
-  },
   {
    "t": "2027-01-02T01:27:13Z",
    "story": "e86de678c0",
@@ -27034,13 +27028,15 @@
    "story": "f2712d0ca2",
    "what": "বাদ",
    "why": "একই ঘটনা আগেই আছে (ঘটনা 603affa65a, মিল 0.65): পটুয়াখালীতে প্রধানমন্ত্রী তারেক রহমানের সফর"
+  },
+  {
+   "t": "2027-01-02T05:11:01Z",
+   "story": "590686a21e",
+   "what": "মেইন পেজের পালা",
+   "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2027-01-02T02:46:13Z",
-   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
-  },
   {
    "t": "2027-01-02T02:49:25Z",
    "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
@@ -27095,6 +27091,10 @@
   },
   {
    "t": "2027-01-02T05:00:58Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-02T05:11:01Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27530,7 +27530,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T05:10:58Z",
+ "main_next_at": "2027-01-02T05:21:01Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
