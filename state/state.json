@@ -20656,7 +20656,7 @@
     }
    ],
    "created": "2027-01-01T19:33:49Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2
@@ -25134,7 +25134,7 @@
    "event_ref": "73e0946078",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-02T11:15:42Z",
+   "wave_at": "2027-01-02T11:25:46Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25611,12 +25611,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T03:09:39Z",
-   "story": "1a0d3e4707",
-   "what": "মেইন পেজের পালা",
-   "why": "খুলনা বিভাগে যোগ্যতায় টিকতে হবে বলে তারেক রহমানের বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2027-01-02T03:13:38Z",
    "story": "d7b8250108",
@@ -27110,67 +27104,73 @@
    "story": "424c9d1d29",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় লাজ ফার্মায় দুর্বৃত্তদের গুলিবর্ষণ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T11:25:46Z",
+   "story": "424c9d1d29",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় লাজ ফার্মায় দুর্বৃত্তদের গুলিবর্ষণ → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T11:21:09Z",
+   "t": "2027-01-02T11:31:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:21:25Z",
+   "t": "2027-01-02T11:31:28Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:21:41Z",
+   "t": "2027-01-02T11:31:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:21:59Z",
+   "t": "2027-01-02T11:32:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:22:15Z",
+   "t": "2027-01-02T11:32:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:22:31Z",
+   "t": "2027-01-02T11:32:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:22:47Z",
+   "t": "2027-01-02T11:32:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:23:03Z",
+   "t": "2027-01-02T11:33:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:23:19Z",
+   "t": "2027-01-02T11:33:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:23:35Z",
+   "t": "2027-01-02T11:33:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:23:52Z",
+   "t": "2027-01-02T11:33:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:24:08Z",
+   "t": "2027-01-02T11:34:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:24:24Z",
+   "t": "2027-01-02T11:34:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:24:40Z",
+   "t": "2027-01-02T11:34:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T11:24:56Z",
+   "t": "2027-01-02T11:34:59Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27605,7 +27605,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T11:25:44Z",
+ "main_next_at": "2027-01-02T11:35:48Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
