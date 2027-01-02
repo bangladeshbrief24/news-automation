@@ -24986,7 +24986,7 @@
    "event_ref": "15026ce89d",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-02T10:35:28Z",
+   "wave_at": "2027-01-02T10:45:31Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25886,12 +25886,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T02:40:33Z",
-   "story": "c24b382850",
-   "what": "সম্পাদক আপত্তি",
-   "why": "খসড়ায় আতপ চালের দাম 'প্রতি কেজি ৪৪৮ টাকা' লেখা আছে, কিন্তু সূত্রে '৪৮ টাকা কেজি' উল্লেখ করা হয়েছে।; খসড়ায় 'লক্ষ্যমাত্রা পূরণ হবে বলে তারা আশাবাদী' লেখা আছে, যা সূত্রে নেই (সূত্রে শুধু সময়সীমা ও ক্রয় চলবে বলা হয়েছে)।; শিরোনামে 'কৃষকরা সাড়া দিচ্ছেনা' বলা হয়েছে, যা সূত্রে 'ধান বিক্রি করতে আসে"
-  },
   {
    "t": "2027-01-02T02:40:34Z",
    "story": "c24b382850",
@@ -27385,67 +27379,73 @@
    "story": "cbdf12a236",
    "what": "queued",
    "why": "অশ্লীল অঙ্গভঙ্গি করায় জামায়াত-শিবিরকে ধন্যবাদ রাশেদ খাঁনের | সূত্র 1 | স্কোর 5"
+  },
+  {
+   "t": "2027-01-02T10:45:31Z",
+   "story": "e25248424b",
+   "what": "মেইন পেজের পালা",
+   "why": "ইরান ও ইসরায়েল সম্পর্কিত সামরিক ও রাজনৈতিক ঘটনাগুলি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T10:35:12Z",
+   "t": "2027-01-02T10:46:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:35:28Z",
+   "t": "2027-01-02T10:46:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:35:28Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-02T10:35:45Z",
+   "t": "2027-01-02T10:46:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:36:01Z",
+   "t": "2027-01-02T10:46:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:36:17Z",
+   "t": "2027-01-02T10:47:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:36:33Z",
+   "t": "2027-01-02T10:47:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:36:49Z",
+   "t": "2027-01-02T10:47:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:37:06Z",
+   "t": "2027-01-02T10:47:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:37:22Z",
+   "t": "2027-01-02T10:48:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:37:39Z",
+   "t": "2027-01-02T10:48:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:37:55Z",
+   "t": "2027-01-02T10:48:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:39:17Z",
+   "t": "2027-01-02T10:49:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:39:33Z",
+   "t": "2027-01-02T10:49:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T10:39:49Z",
+   "t": "2027-01-02T10:49:36Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-02T10:49:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27880,7 +27880,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T10:45:28Z",
+ "main_next_at": "2027-01-02T10:55:32Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
