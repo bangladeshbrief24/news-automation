@@ -18016,7 +18016,7 @@
     }
    ],
    "created": "2027-01-01T11:01:35Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19271,7 +19271,7 @@
     }
    ],
    "created": "2027-01-01T13:02:08Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -21206,7 +21206,7 @@
     }
    ],
    "created": "2027-01-01T15:02:44Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -24644,7 +24644,7 @@
    "event_ref": "8593fa70ea",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-02T05:31:17Z",
+   "wave_at": "2027-01-02T05:41:18Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25623,30 +25623,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T01:35:07Z",
-   "story": "1408c1916b",
-   "what": "বাদ",
-   "why": "স্বাস্থ্য বিষয়ক সচেতনতামূলক টিপস বা বিজ্ঞাপন"
-  },
-  {
-   "t": "2027-01-02T01:35:07Z",
-   "story": "1f92a1f305",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 9252386443, মিল 0.39): পানি পায়ের কাছে দাও মন্তব্য নিয়ে বিতর্ক ক্ষমা চাইলেন নায়িকা"
-  },
-  {
-   "t": "2027-01-02T01:35:07Z",
-   "story": "1f92a1f305",
-   "what": "বাদ",
-   "why": "স্কোর কম (3): পানি পায়ের কাছে দাও মন্তব্য নিয়ে বিতর্ক ক্ষমা চাইলেন নায়িকা"
-  },
-  {
-   "t": "2027-01-02T01:35:07Z",
-   "story": "e28e5ba0b4",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা b27b3bd7f9, মিল 0.50): শনিবার রাজধানীর যেসব মার্কেট ও দর্শনীয় স্থান বন্ধ"
-  },
   {
    "t": "2027-01-02T01:35:07Z",
    "story": "e28e5ba0b4",
@@ -27122,67 +27098,91 @@
    "story": "bf257c7d53",
    "what": "বাদ",
    "why": "স্কোর কম (3): ডি-থ্রি ট্রফির প্লে-অফে টিকিটের দাম ১০০ থেকে ৫০০ টাকা"
+  },
+  {
+   "t": "2027-01-02T05:37:18Z",
+   "story": "b4b682e7c4",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-02T05:38:22Z",
+   "story": "28e4544823",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-02T05:40:45Z",
+   "story": "c24b382850",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-02T05:41:18Z",
+   "story": "590686a21e",
+   "what": "মেইন পেজের পালা",
+   "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T05:31:18Z",
-   "m": "AI: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-02T05:33:09Z",
+   "t": "2027-01-02T05:43:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:33:25Z",
+   "t": "2027-01-02T05:43:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:33:41Z",
+   "t": "2027-01-02T05:43:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:33:57Z",
+   "t": "2027-01-02T05:44:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:34:13Z",
+   "t": "2027-01-02T05:44:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:34:29Z",
+   "t": "2027-01-02T05:44:44Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:34:45Z",
+   "t": "2027-01-02T05:45:00Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:35:01Z",
+   "t": "2027-01-02T05:45:16Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:35:17Z",
+   "t": "2027-01-02T05:45:32Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:35:32Z",
+   "t": "2027-01-02T05:45:48Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:35:48Z",
+   "t": "2027-01-02T05:46:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:36:05Z",
+   "t": "2027-01-02T05:46:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:36:20Z",
+   "t": "2027-01-02T05:46:35Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:36:36Z",
+   "t": "2027-01-02T05:46:51Z",
+   "m": "review-draft: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-02T05:47:07Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27618,7 +27618,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T05:41:18Z",
+ "main_next_at": "2027-01-02T05:51:19Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
