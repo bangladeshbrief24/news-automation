@@ -25339,7 +25339,7 @@
      "name": "ঢাকা পোস্ট",
      "url": "https://www.dhakapost.com/international/509858",
      "title": "যুদ্ধ আর এই অঞ্চলে সীমাবদ্ধ নেই, মধ্যপ্রাচ্যের বাইরেও হামলা : ইরান ইরানের বিরুদ্ধে যুক্তরাষ্ট্র ও ইসরায়েলের যুদ্ধ আর ওই অঞ্চলের মধ্যে সীমাবদ্ধ নেই বলে সতর্ক করে দিয়েছেন দেশটির সর্বোচ্চ নেতা...",
-     "image": null,
+     "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/iran-war-20270102150126.jpg?cid=509858",
      "kind": "news"
     },
     {
@@ -25357,7 +25357,13 @@
    "blog": null,
    "n_sources": 2,
    "event_ref": "15026ce89d",
-   "event_link": "related"
+   "event_link": "related",
+   "wave": false,
+   "wave_at": "2027-01-02T09:44:45Z",
+   "main_done": false,
+   "main_kind": null,
+   "reg_plan": [],
+   "planned_pages": []
   },
   "a9b8e1ef06": {
    "id": "a9b8e1ef06",
@@ -25837,12 +25843,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T02:35:45Z",
-   "story": "4a038bbb7a",
-   "what": "queued",
-   "why": "আল-সাইয়েদকে পবিত্র কোরআন হাতে শপথ পড়ানো নিয়ে জেডি ভ্যান্সের মন্তব্য প্রকাশ পেয়েছে | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2027-01-02T02:35:45Z",
    "story": "0027ffcc39",
@@ -27336,67 +27336,73 @@
    "story": "f5d8909e57",
    "what": "queued",
    "why": "বাংলাদেশে আধিপত্যবাদী শক্তির কোনো জায়গা নেই: শিবির সভাপতি | সূত্র 1 | স্কোর 6"
+  },
+  {
+   "t": "2027-01-02T09:44:45Z",
+   "story": "e25248424b",
+   "what": "মেইন পেজের পালা",
+   "why": "ইরান ও ইসরায়েল সম্পর্কিত সামরিক ও রাজনৈতিক ঘটনাগুলি → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T09:35:20Z",
+   "t": "2027-01-02T09:45:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:35:36Z",
+   "t": "2027-01-02T09:46:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:35:52Z",
+   "t": "2027-01-02T09:46:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:36:08Z",
+   "t": "2027-01-02T09:46:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:36:24Z",
+   "t": "2027-01-02T09:46:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:36:40Z",
+   "t": "2027-01-02T09:47:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:36:56Z",
+   "t": "2027-01-02T09:47:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:37:12Z",
+   "t": "2027-01-02T09:47:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:37:29Z",
+   "t": "2027-01-02T09:47:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:37:45Z",
+   "t": "2027-01-02T09:48:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:38:17Z",
+   "t": "2027-01-02T09:48:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:38:33Z",
+   "t": "2027-01-02T09:48:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:38:49Z",
+   "t": "2027-01-02T09:49:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:39:05Z",
+   "t": "2027-01-02T09:49:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T09:39:21Z",
+   "t": "2027-01-02T09:49:35Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27832,7 +27838,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T09:44:32Z",
+ "main_next_at": "2027-01-02T09:54:45Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
