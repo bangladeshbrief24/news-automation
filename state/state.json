@@ -23987,7 +23987,7 @@
    "event_ref": "8593fa70ea",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-02T06:41:50Z",
+   "wave_at": "2027-01-02T06:51:58Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25080,12 +25080,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T01:44:47Z",
-   "story": "7fa1a6367e",
-   "what": "বাদ",
-   "why": "পরিষ্কার ছবি নেই এবং আপনার উত্তরের সারি ভর্তি: ঢাকা পোস্ট: অন্য সংস্থার লোগো/ওয়াটারমার্ক: DHAKA POST"
-  },
   {
    "t": "2027-01-02T01:45:50Z",
    "story": "340532486d",
@@ -26579,67 +26573,73 @@
    "story": "590686a21e",
    "what": "মেইন পেজের পালা",
    "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T06:51:58Z",
+   "story": "590686a21e",
+   "what": "মেইন পেজের পালা",
+   "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T06:43:42Z",
+   "t": "2027-01-02T06:53:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:43:58Z",
+   "t": "2027-01-02T06:53:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:44:13Z",
+   "t": "2027-01-02T06:53:34Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:44:29Z",
+   "t": "2027-01-02T06:53:50Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:44:45Z",
+   "t": "2027-01-02T06:54:06Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:45:01Z",
+   "t": "2027-01-02T06:54:22Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:45:17Z",
+   "t": "2027-01-02T06:54:38Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:45:33Z",
+   "t": "2027-01-02T06:54:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:45:49Z",
+   "t": "2027-01-02T06:55:10Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:46:05Z",
+   "t": "2027-01-02T06:55:26Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:46:21Z",
+   "t": "2027-01-02T06:55:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:46:37Z",
+   "t": "2027-01-02T06:55:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:46:53Z",
+   "t": "2027-01-02T06:56:14Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:47:09Z",
+   "t": "2027-01-02T06:56:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T06:47:25Z",
+   "t": "2027-01-02T06:56:46Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27075,7 +27075,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T06:51:50Z",
+ "main_next_at": "2027-01-02T07:01:58Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
