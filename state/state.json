@@ -22211,7 +22211,8 @@
     "dhaka",
     "rajshahi",
     "sylhet",
-    "barisal"
+    "barisal",
+    "chattogram"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_392.html",
    "n_sources": 1,
@@ -22274,7 +22275,8 @@
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122143285340772872",
     "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153990210737459",
     "sylhet": "https://www.facebook.com/122135171912812234/posts/122138210984812234",
-    "barisal": "https://www.facebook.com/122140620662736288/posts/122144150828736288"
+    "barisal": "https://www.facebook.com/122140620662736288/posts/122144150828736288",
+    "chattogram": "https://www.facebook.com/122140608776789099/posts/122144253992789099"
    },
    "ig": {
     "main": "ok"
@@ -24250,7 +24252,8 @@
    },
    "held_at": "2027-01-02T00:13:34Z",
    "review_msg": 3350,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় 'গৃহস্থালীর সমর্থক' শব্দটি যোগ করা হয়েছে, যা সূত্রে নেই; খসড়ায় অতিরিক্ত বিশদ (বেশিরভাগই গৃহস্থালীর সমর্থক) যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় 'গৃহস্থালীর সমর্থক' শব্দটি যোগ করা হয়েছে, যা সূত্রে নেই; খসড়ায় অতিরিক্ত বিশদ (বেশিরভাগই গৃহস্থালীর সমর্থক) যোগ করা হয়েছে, যা সূত্রে উল্লেখ নেই",
+   "reminded": true
   },
   "ed0718b14d": {
    "id": "ed0718b14d",
@@ -25078,7 +25081,7 @@
    "day": "2027-01-02",
    "req": 0,
    "tok": 0,
-   "cool_until": "2027-01-02T02:16:19Z"
+   "cool_until": "2027-01-02T02:24:26Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -25112,8 +25115,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-02",
-   "req": 18,
-   "tok": 24526,
+   "req": 19,
+   "tok": 25885,
    "cool_until": "2027-01-02T00:43:40Z"
   },
   "cohere-command": {
@@ -25124,7 +25127,7 @@
   }
  },
  "last_scan": "2027-01-02T02:05:01Z",
- "last_global_post": "2027-01-02T02:11:31Z",
+ "last_global_post": "2027-01-02T02:19:39Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -25237,18 +25240,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-01T15:02:44Z",
-   "story": "b89d5027dd",
-   "what": "queued",
-   "why": "কুমারখালীতে জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ৩০ | সূত্র 1 | স্কোর 7"
-  },
-  {
-   "t": "2027-01-01T15:02:44Z",
-   "story": "96685c242b",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা b4d0d790f0, মিল 0.57): খ্রিষ্টীয় নববর্ষ উদ্‌যাপনকে কেন্দ্র করে শব্দদূষণ"
-  },
   {
    "t": "2027-01-01T15:02:44Z",
    "story": "96685c242b",
@@ -26736,6 +26727,18 @@
    "story": "3583d18b76",
    "what": "পোস্ট",
    "why": "Bangladesh Brief Barisal (national) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_392.html"
+  },
+  {
+   "t": "2027-01-02T02:19:28Z",
+   "story": "3583d18b76",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-02T02:19:37Z",
+   "story": "3583d18b76",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Chattogram (national) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_392.html"
   }
  ],
  "errors": [
@@ -27145,7 +27148,8 @@
    "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক",
    "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর",
    "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ",
-   "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার"
+   "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার",
+   "গাজায় ইসরাইলি হামলায় নতুন বছরের প্রথম দিনে ১৭ জনের মৃত্যু"
   ],
   "bangladeshbrief": [
    "আট অঞ্চলে ঘণ্টায় ৬০ কিমি বেগে ঝড়ের শঙ্কা",
@@ -27240,10 +27244,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_392.html",
    "pending": [
     {
-     "page": "chattogram",
-     "kind": "national"
-    },
-    {
      "page": "bangladeshbrief",
      "kind": "any"
     }
@@ -27253,12 +27253,13 @@
     "dhaka",
     "rajshahi",
     "sylhet",
-    "barisal"
+    "barisal",
+    "chattogram"
    ],
    "failed": [],
    "tries": {},
    "created": "2027-01-02T01:32:25Z",
-   "last_at": "2027-01-02T02:11:31Z",
+   "last_at": "2027-01-02T02:19:39Z",
    "status": "queued",
    "error": ""
   },
@@ -27309,7 +27310,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-02T02:19:18Z",
+ "regional_next_at": "2027-01-02T02:25:27Z",
  "regional_stats": {
   "done": 110,
   "failed": 4,
