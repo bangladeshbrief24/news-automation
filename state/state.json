@@ -20169,7 +20169,7 @@
     }
    ],
    "created": "2027-01-01T14:02:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -20265,7 +20265,7 @@
     }
    ],
    "created": "2027-01-01T14:02:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20425,7 +20425,7 @@
     }
    ],
    "created": "2027-01-01T14:02:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -20520,7 +20520,7 @@
     }
    ],
    "created": "2027-01-01T14:02:28Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24644,7 +24644,7 @@
    "event_ref": "8593fa70ea",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-02T05:51:22Z",
+   "wave_at": "2027-01-02T06:01:26Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25623,12 +25623,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T01:35:07Z",
-   "story": "77c5cf2661",
-   "what": "queued",
-   "why": "আগামী মঙ্গলবার পালিত হবে পবিত্র শবে মেরাজ | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2027-01-02T01:35:07Z",
    "story": "52745aea14",
@@ -27122,67 +27116,73 @@
    "story": "590686a21e",
    "what": "মেইন পেজের পালা",
    "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T06:01:26Z",
+   "story": "590686a21e",
+   "what": "মেইন পেজের পালা",
+   "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T05:53:30Z",
+   "t": "2027-01-02T06:02:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:53:46Z",
+   "t": "2027-01-02T06:03:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:54:02Z",
+   "t": "2027-01-02T06:03:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:54:17Z",
+   "t": "2027-01-02T06:03:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:54:33Z",
+   "t": "2027-01-02T06:03:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:54:49Z",
+   "t": "2027-01-02T06:04:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:55:05Z",
+   "t": "2027-01-02T06:04:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:55:21Z",
+   "t": "2027-01-02T06:04:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:55:36Z",
+   "t": "2027-01-02T06:04:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:55:52Z",
+   "t": "2027-01-02T06:05:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:56:08Z",
+   "t": "2027-01-02T06:05:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:56:24Z",
+   "t": "2027-01-02T06:05:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:56:40Z",
+   "t": "2027-01-02T06:05:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:56:55Z",
+   "t": "2027-01-02T06:06:12Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:57:11Z",
+   "t": "2027-01-02T06:06:28Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27618,7 +27618,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T06:01:24Z",
+ "main_next_at": "2027-01-02T06:11:27Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
