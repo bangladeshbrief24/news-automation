@@ -24756,7 +24756,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2027-01-02T13:16:44Z",
+   "wave_at": "2027-01-02T13:26:53Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25106,12 +25106,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T04:46:08Z",
-   "story": "340532486d",
-   "what": "মেয়াদ শেষ",
-   "why": "উত্তর আসেনি"
-  },
   {
    "t": "2027-01-02T04:47:14Z",
    "story": "0cd8c1aafb",
@@ -26605,67 +26599,73 @@
    "story": "469b80f3f4",
    "what": "মেইন পেজের পালা",
    "why": "দুই অধিনায়কের অবনমন, নাহিদ-হাসানের উন্নতি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T13:26:53Z",
+   "story": "469b80f3f4",
+   "what": "মেইন পেজের পালা",
+   "why": "দুই অধিনায়কের অবনমন, নাহিদ-হাসানের উন্নতি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T13:21:59Z",
+   "t": "2027-01-02T13:32:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:22:15Z",
+   "t": "2027-01-02T13:32:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:22:31Z",
+   "t": "2027-01-02T13:32:37Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:22:47Z",
+   "t": "2027-01-02T13:32:53Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:23:04Z",
+   "t": "2027-01-02T13:33:09Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:23:20Z",
+   "t": "2027-01-02T13:33:25Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:23:36Z",
+   "t": "2027-01-02T13:33:42Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:23:53Z",
+   "t": "2027-01-02T13:33:58Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:24:09Z",
+   "t": "2027-01-02T13:34:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:24:25Z",
+   "t": "2027-01-02T13:34:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:24:42Z",
+   "t": "2027-01-02T13:34:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:24:58Z",
+   "t": "2027-01-02T13:35:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:25:14Z",
+   "t": "2027-01-02T13:35:19Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:25:31Z",
+   "t": "2027-01-02T13:35:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T13:25:47Z",
+   "t": "2027-01-02T13:35:53Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27101,7 +27101,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T13:26:45Z",
+ "main_next_at": "2027-01-02T13:36:54Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
