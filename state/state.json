@@ -22297,7 +22297,8 @@
    },
    "held_at": "2027-01-02T01:47:06Z",
    "review_msg": 3371,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ বা রাজনৈতিক বিতর্ক সংক্রান্ত বিধায় স্বয়ংক্রিয়ভাবে প্রকাশের জন্য অনুমোদিত নয় (sensitive=true)।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: সংবাদটি রাজনৈতিক সংঘর্ষ বা রাজনৈতিক বিতর্ক সংক্রান্ত বিধায় স্বয়ংক্রিয়ভাবে প্রকাশের জন্য অনুমোদিত নয় (sensitive=true)।",
+   "reminded": true
   },
   "967ac47256": {
    "id": "967ac47256",
@@ -25261,7 +25262,7 @@
    "event_ref": "8593fa70ea",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-02T03:39:50Z",
+   "wave_at": "2027-01-02T03:50:00Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25557,12 +25558,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T00:30:14Z",
-   "story": "8a2eba9a1d",
-   "what": "সম্পাদক আপত্তি",
-   "why": "শিরোনাম শেষ‑পদে অনুপযুক্ত: সংবাদ শিরোনামের শেষ‑পদে \"পুড়ে\" পরিবর্তে \"পুড়ে গেছে\" বা \"পুড়ে যায়\" ইত্যাদি সম্পূর্ণ ক্রিয়া ব্যবহার করা উচিত।"
-  },
   {
    "t": "2027-01-02T00:30:15Z",
    "story": "8a2eba9a1d",
@@ -27056,13 +27051,15 @@
    "story": "590686a21e",
    "what": "মেইন পেজের পালা",
    "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T03:50:00Z",
+   "story": "590686a21e",
+   "what": "মেইন পেজের পালা",
+   "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
-  {
-   "t": "2027-01-01T23:58:09Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2027-01-01T23:58:25Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27117,6 +27114,10 @@
   },
   {
    "t": "2027-01-02T03:39:51Z",
+   "m": "AI: no provider with a key is configured"
+  },
+  {
+   "t": "2027-01-02T03:50:01Z",
    "m": "AI: no provider with a key is configured"
   }
  ],
@@ -27552,7 +27553,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T03:49:51Z",
+ "main_next_at": "2027-01-02T04:00:01Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
