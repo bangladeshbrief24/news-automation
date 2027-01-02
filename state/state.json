@@ -19682,7 +19682,7 @@
     }
    ],
    "created": "2027-01-01T20:34:10Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 2,
@@ -24393,7 +24393,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2027-01-02T12:16:14Z",
+   "wave_at": "2027-01-02T12:26:15Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25173,12 +25173,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T04:07:28Z",
-   "story": "4b623ec751",
-   "what": "queued",
-   "why": "রাজধানীতে ডিএমপির অভিযানে গ্রেফতার ৩৮৩, মামলা ৪১ | সূত্র 1 | স্কোর 7"
-  },
   {
    "t": "2027-01-02T04:10:21Z",
    "story": "590686a21e",
@@ -26672,67 +26666,73 @@
    "story": "4eab870f08",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় শিক্ষানবীশ আইনজীবীর অপহরণ ও মুক্তি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T12:26:15Z",
+   "story": "4eab870f08",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় শিক্ষানবীশ আইনজীবীর অপহরণ ও মুক্তি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T12:21:39Z",
+   "t": "2027-01-02T12:31:54Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:21:55Z",
+   "t": "2027-01-02T12:32:11Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:22:11Z",
+   "t": "2027-01-02T12:32:27Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:22:27Z",
+   "t": "2027-01-02T12:32:43Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:22:43Z",
+   "t": "2027-01-02T12:32:59Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:23:00Z",
+   "t": "2027-01-02T12:33:15Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:23:16Z",
+   "t": "2027-01-02T12:33:31Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:23:32Z",
+   "t": "2027-01-02T12:33:47Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:23:48Z",
+   "t": "2027-01-02T12:34:03Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:24:04Z",
+   "t": "2027-01-02T12:34:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:24:20Z",
+   "t": "2027-01-02T12:34:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:24:36Z",
+   "t": "2027-01-02T12:34:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:24:52Z",
+   "t": "2027-01-02T12:35:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:25:08Z",
+   "t": "2027-01-02T12:35:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:25:25Z",
+   "t": "2027-01-02T12:35:40Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27168,7 +27168,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T12:26:15Z",
+ "main_next_at": "2027-01-02T12:36:15Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
