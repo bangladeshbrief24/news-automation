@@ -24644,7 +24644,7 @@
    "event_ref": "8593fa70ea",
    "event_link": "related",
    "wave": false,
-   "wave_at": "2027-01-02T05:41:18Z",
+   "wave_at": "2027-01-02T05:51:22Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25623,12 +25623,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T01:35:07Z",
-   "story": "e28e5ba0b4",
-   "what": "queued",
-   "why": "শনিবার রাজধানীর যেসব মার্কেট ও দর্শনীয় স্থান বন্ধ | সূত্র 1 | স্কোর 4"
-  },
   {
    "t": "2027-01-02T01:35:07Z",
    "story": "77c5cf2661",
@@ -27122,67 +27116,73 @@
    "story": "590686a21e",
    "what": "মেইন পেজের পালা",
    "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T05:51:22Z",
+   "story": "590686a21e",
+   "what": "মেইন পেজের পালা",
+   "why": "মার্কিন-ইসরায়েলি হামলায় ইরানের সাবেক পারমাণবিক উপদেষ্টা নিহত → মেইন: any | আঞ্চলিক সারি: khulna, dhaka, rajshahi, sylhet, barisal, chattogram, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T05:43:25Z",
+   "t": "2027-01-02T05:53:30Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:43:41Z",
+   "t": "2027-01-02T05:53:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:43:57Z",
+   "t": "2027-01-02T05:54:02Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:44:13Z",
+   "t": "2027-01-02T05:54:17Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:44:29Z",
+   "t": "2027-01-02T05:54:33Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:44:44Z",
+   "t": "2027-01-02T05:54:49Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:45:00Z",
+   "t": "2027-01-02T05:55:05Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:45:16Z",
+   "t": "2027-01-02T05:55:21Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:45:32Z",
+   "t": "2027-01-02T05:55:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:45:48Z",
+   "t": "2027-01-02T05:55:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:46:04Z",
+   "t": "2027-01-02T05:56:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:46:19Z",
+   "t": "2027-01-02T05:56:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:46:35Z",
+   "t": "2027-01-02T05:56:40Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:46:51Z",
+   "t": "2027-01-02T05:56:55Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T05:47:07Z",
+   "t": "2027-01-02T05:57:11Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27221,7 +27221,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2027-01-02T02:49:25Z",
+  "llm": "2027-01-02T05:51:23Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z",
   "job:j94": "2026-12-28T01:28:01Z",
@@ -27618,7 +27618,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T05:51:19Z",
+ "main_next_at": "2027-01-02T06:01:24Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
