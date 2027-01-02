@@ -19454,7 +19454,7 @@
     }
    ],
    "created": "2027-01-01T21:04:21Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -24137,7 +24137,7 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2027-01-02T12:46:35Z",
+   "wave_at": "2027-01-02T12:56:37Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
@@ -25247,12 +25247,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-02T04:36:35Z",
-   "story": "16af9ead78",
-   "what": "queued",
-   "why": "ঘরে বসে বাণিজ্য মেলার টিকিট কাটবেন যেভাবে | সূত্র 1 | স্কোর 5"
-  },
   {
    "t": "2027-01-02T04:36:35Z",
    "story": "af070799f1",
@@ -26746,67 +26740,73 @@
    "story": "4eab870f08",
    "what": "মেইন পেজের পালা",
    "why": "খুলনায় শিক্ষানবীশ আইনজীবীর অপহরণ ও মুক্তি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T12:56:37Z",
+   "story": "4eab870f08",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনায় শিক্ষানবীশ আইনজীবীর অপহরণ ও মুক্তি → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
   }
  ],
  "errors": [
   {
-   "t": "2027-01-02T12:51:11Z",
+   "t": "2027-01-02T13:01:46Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:51:28Z",
+   "t": "2027-01-02T13:02:04Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:51:45Z",
+   "t": "2027-01-02T13:02:20Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:52:01Z",
+   "t": "2027-01-02T13:02:36Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:52:17Z",
+   "t": "2027-01-02T13:02:52Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:52:33Z",
+   "t": "2027-01-02T13:03:08Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:52:49Z",
+   "t": "2027-01-02T13:03:24Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:53:05Z",
+   "t": "2027-01-02T13:03:41Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:53:22Z",
+   "t": "2027-01-02T13:03:57Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:53:38Z",
+   "t": "2027-01-02T13:04:13Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:53:54Z",
+   "t": "2027-01-02T13:04:29Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:54:11Z",
+   "t": "2027-01-02T13:04:45Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:54:27Z",
+   "t": "2027-01-02T13:05:01Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:54:43Z",
+   "t": "2027-01-02T13:05:18Z",
    "m": "review-draft: no provider with a key is configured"
   },
   {
-   "t": "2027-01-02T12:54:59Z",
+   "t": "2027-01-02T13:05:34Z",
    "m": "review-draft: no provider with a key is configured"
   }
  ],
@@ -27242,7 +27242,7 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ]
  },
- "main_next_at": "2027-01-02T12:56:36Z",
+ "main_next_at": "2027-01-02T13:06:38Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [],
  "regional_next_at": "2027-01-02T03:06:28Z",
