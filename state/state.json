@@ -22285,7 +22285,8 @@
     "main",
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_392.html",
    "n_sources": 1,
@@ -22346,7 +22347,8 @@
     "main": "https://www.facebook.com/122152202895085510/posts/122154819975085510",
     "khulna": "https://www.facebook.com/122131623278692424/posts/122134362314692424",
     "dhaka": "https://www.facebook.com/122140110062772872/posts/122143285340772872",
-    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153990210737459"
+    "rajshahi": "https://www.facebook.com/122149881104737459/posts/122153990210737459",
+    "sylhet": "https://www.facebook.com/122135171912812234/posts/122138210984812234"
    },
    "ig": {
     "main": "ok"
@@ -24237,7 +24239,8 @@
    },
    "held_at": "2027-01-02T00:03:10Z",
    "review_msg": 3347,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় রাজনৈতিক বিশ্লেষকদের মন্তব্য যোগ করা হয়েছে, যা সূত্রে নেই"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: খসড়ায় রাজনৈতিক বিশ্লেষকদের মন্তব্য যোগ করা হয়েছে, যা সূত্রে নেই",
+   "reminded": true
   },
   "d7b8250108": {
    "id": "d7b8250108",
@@ -25127,8 +25130,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-02",
-   "req": 16,
-   "tok": 21808,
+   "req": 17,
+   "tok": 23167,
    "cool_until": "2027-01-02T00:43:40Z"
   },
   "cohere-command": {
@@ -25139,7 +25142,7 @@
   }
  },
  "last_scan": "2027-01-02T01:34:52Z",
- "last_global_post": "2027-01-02T02:02:34Z",
+ "last_global_post": "2027-01-02T02:04:26Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -25252,18 +25255,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-01T14:32:24Z",
-   "story": "a5ae901f1b",
-   "what": "ঘটনা-মিল",
-   "why": "related (ঘটনা 55d4634310, মিল 0.50): অ্যাপেক্সে ফ্রেশারদের চাকরি ও প্রভিডেন্ট ফান্ড সুবিধা"
-  },
-  {
-   "t": "2027-01-01T14:32:24Z",
-   "story": "a5ae901f1b",
-   "what": "queued",
-   "why": "অ্যাপেক্সে ফ্রেশারদের চাকরি ও প্রভিডেন্ট ফান্ড সুবিধা | সূত্র 1 | স্কোর 6"
-  },
   {
    "t": "2027-01-01T14:36:12Z",
    "story": "ae85ae9417",
@@ -26751,6 +26742,18 @@
    "story": "263a6fe171",
    "what": "পোস্ট",
    "why": "Bangladesh Brief 24 (business) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_596.html"
+  },
+  {
+   "t": "2027-01-02T02:04:12Z",
+   "story": "3583d18b76",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-02T02:04:25Z",
+   "story": "3583d18b76",
+   "what": "পোস্ট",
+   "why": "Bangladesh Brief Sylhet (national) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_392.html"
   }
  ],
  "errors": [
@@ -27090,7 +27093,8 @@
    "সাতক্ষীরায় ডিবি পরিচয়ে টাকা ছিনতাইকালে যুবদল নেতা আটক",
    "মাগুরায় খালেদািয়াকে তিলে তিলে নির্যাতন অভিযোগ সংস্কৃতিমন্ত্রীর",
    "বাংলাদেশে ভারতের RAW-কে গৃহযুদ্ধের ছক তৈরির অভিযোগ",
-   "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার"
+   "ঝালকাঠি রাজাপুরে এ.লীগ নেতা ছিদ্দিকুর রহমান গ্রেফতার",
+   "গাজায় ইসরাইলি হামলায় নতুন বছরের প্রথম দিনে ১৭ জনের মৃত্যু"
   ],
   "barisal": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -27253,10 +27257,6 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_392.html",
    "pending": [
     {
-     "page": "sylhet",
-     "kind": "national"
-    },
-    {
      "page": "barisal",
      "kind": "national"
     },
@@ -27272,12 +27272,13 @@
    "done": [
     "khulna",
     "dhaka",
-    "rajshahi"
+    "rajshahi",
+    "sylhet"
    ],
    "failed": [],
    "tries": {},
    "created": "2027-01-02T01:32:25Z",
-   "last_at": "2027-01-02T01:54:41Z",
+   "last_at": "2027-01-02T02:04:26Z",
    "status": "queued",
    "error": ""
   },
@@ -27328,7 +27329,7 @@
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-02T02:04:00Z",
+ "regional_next_at": "2027-01-02T02:11:10Z",
  "regional_stats": {
   "done": 110,
   "failed": 4,
