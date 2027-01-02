@@ -20055,12 +20055,12 @@
    "blog": null,
    "n_sources": 1,
    "wave": false,
-   "wave_at": "2027-01-02T02:41:37Z",
+   "wave_at": "2027-01-02T02:49:22Z",
    "main_done": false,
    "main_kind": null,
    "reg_plan": [],
    "planned_pages": [],
-   "main_tries": 1
+   "main_tries": 2
   },
   "1c1644995d": {
    "id": "1c1644995d",
@@ -20830,7 +20830,8 @@
    "created": "2027-01-01T13:02:08Z",
    "status": "queued",
    "posted_pages": [
-    "main"
+    "main",
+    "khulna"
    ],
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_596.html",
    "n_sources": 1,
@@ -20883,7 +20884,8 @@
    "photo_source": "খুলনা গেজেট",
    "card_url": "https://res.cloudinary.com/o9rsntl8/image/upload/v1798855328/bb24/card-1798855327.jpg",
    "fb_links": {
-    "main": "https://www.facebook.com/122152202895085510/posts/122154822291085510"
+    "main": "https://www.facebook.com/122152202895085510/posts/122154822291085510",
+    "khulna": "https://www.facebook.com/122131623278692424/posts/122134366304692424"
    },
    "ig": {
     "main": "ok"
@@ -22776,7 +22778,7 @@
     }
    ],
    "created": "2027-01-01T15:02:44Z",
-   "status": "queued",
+   "status": "published",
    "posted_pages": [
     "main",
     "khulna",
@@ -25898,7 +25900,7 @@
    "day": "2027-01-02",
    "req": 0,
    "tok": 0,
-   "cool_until": "2027-01-02T02:48:18Z"
+   "cool_until": "2027-01-02T02:57:19Z"
   },
   "openrouter-gptoss-120b": {
    "day": "2026-12-05",
@@ -25914,9 +25916,9 @@
   },
   "cloudflare-gptoss-120b": {
    "day": "2027-01-02",
-   "req": 3,
-   "tok": 14020,
-   "cool_until": null
+   "req": 4,
+   "tok": 19500,
+   "cool_until": "2027-01-02T08:49:25Z"
   },
   "cloudflare-llama70b": {
    "day": "2027-01-02",
@@ -25932,8 +25934,8 @@
   },
   "gemini-vision": {
    "day": "2027-01-02",
-   "req": 23,
-   "tok": 31315,
+   "req": 24,
+   "tok": 32674,
    "cool_until": "2027-01-02T00:43:40Z"
   },
   "cohere-command": {
@@ -25944,7 +25946,7 @@
   }
  },
  "last_scan": "2027-01-02T02:35:28Z",
- "last_global_post": "2027-01-02T02:43:33Z",
+ "last_global_post": "2027-01-02T02:52:35Z",
  "pending_msgs": {
   "151": {
    "sid": "3504b53cfa",
@@ -26057,30 +26059,6 @@
   "n": 6
  },
  "decisions": [
-  {
-   "t": "2027-01-01T21:41:55Z",
-   "story": "ae85ae9417",
-   "what": "মেইন পেজের পালা",
-   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2027-01-01T21:52:01Z",
-   "story": "ae85ae9417",
-   "what": "মেইন পেজের পালা",
-   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2027-01-01T22:02:10Z",
-   "story": "ae85ae9417",
-   "what": "মেইন পেজের পালা",
-   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2027-01-01T22:12:13Z",
-   "story": "ae85ae9417",
-   "what": "মেইন পেজের পালা",
-   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
   {
    "t": "2027-01-01T22:22:19Z",
    "story": "ae85ae9417",
@@ -27556,17 +27534,33 @@
    "story": "86de268e90",
    "what": "পোস্ট",
    "why": "Bangladesh Brief (any) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_83.html"
+  },
+  {
+   "t": "2027-01-02T02:45:39Z",
+   "story": "1a0d3e4707",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে যোগ্যতায় টিকতে হবে বলে তারেক রহমানের বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T02:49:22Z",
+   "story": "1a0d3e4707",
+   "what": "মেইন পেজের পালা",
+   "why": "খুলনা বিভাগে যোগ্যতায় টিকতে হবে বলে তারেক রহমানের বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T02:52:21Z",
+   "story": "263a6fe171",
+   "what": "ছবি-যাচাই",
+   "why": "খুলনা গেজেট: ঠিক (checked)"
+  },
+  {
+   "t": "2027-01-02T02:52:34Z",
+   "story": "263a6fe171",
+   "what": "পোস্ট",
+   "why": "Khulna Brief 24 (regional) https://bangladeshbrief24.blogspot.com/2027/01/blog-post_596.html"
   }
  ],
  "errors": [
-  {
-   "t": "2027-01-01T23:56:16Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
-  {
-   "t": "2027-01-01T23:56:32Z",
-   "m": "review-draft: no provider with a key is configured"
-  },
   {
    "t": "2027-01-01T23:56:48Z",
    "m": "review-draft: no provider with a key is configured"
@@ -27618,6 +27612,14 @@
   {
    "t": "2027-01-02T02:42:30Z",
    "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2027-01-02T02:46:13Z",
+   "m": "মেইন পোস্ট ব্যর্থ (Bangladesh Brief 24): 'list' object has no attribute 'get'"
+  },
+  {
+   "t": "2027-01-02T02:49:25Z",
+   "m": "AI: cloudflare-gptoss-120b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would l"
   }
  ],
  "source_feeds": {
@@ -27655,7 +27657,7 @@
  "alerts": {
   "post:rajshahi": "2026-12-02T23:05:33Z",
   "post:main": "2026-12-14T03:37:13Z",
-  "llm": "2027-01-01T21:41:56Z",
+  "llm": "2027-01-02T02:49:25Z",
   "job:j45": "2026-12-14T13:40:31Z",
   "job:j66": "2026-12-19T01:45:11Z",
   "job:j94": "2026-12-28T01:28:01Z",
@@ -27728,7 +27730,6 @@
    "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ],
   "khulna": [
-   "খুলনায় মীর শাহে আলমকে বর্জ্য-বিদ্যুৎ কমিটির আহ্বান",
    "কাউনিয়ায় পুকুর থেকে আওয়ামী লীগ নেতার লাশ উদ্ধার",
    "চট্টগ্রামে গণমাধ্যমের নিবন্ধন ও ওয়েজ বোর্ড নিয়ে তথ্য প্রতিমন্ত্রীর বক্তব্য",
    "ডুমুরিয়ায় স্লুইজ গেট খোলা হলেও কমছে না জলাবদ্ধতা",
@@ -27787,7 +27788,8 @@
    "খুলনায় প্রধানমন্ত্রী তারেক রহমান ছয় দেশের সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন",
    "গোপালগঞ্জের টুঙ্গিপাড়ায় আ.লীগ-সৈন্য সংঘর্ষে ১ নিহত, ২০ আহত",
    "গাজায় ইসরাইলি হামলায় নতুন বছরের প্রথম দিনে ১৭ জনের মৃত্যু",
-   "চার সপ্তাহেও মিলল না কেএনএফের হাতে জিম্মি তিনজনের মুক্তি"
+   "চার সপ্তাহেও মিলল না কেএনএফের হাতে জিম্মি তিনজনের মুক্তি",
+   "খুলনায় শনিবার থেকে গ্রিডে ছয়শ মেগাওয়াট বিদ্যুৎ সরবরাহ"
   ],
   "dhaka": [
    "রাজধানে নিষিদ্ধ আ.লীগের ৪৪ সহ ৪৭৮ গ্রেফতার",
@@ -28051,26 +28053,9 @@
    "ব্যাংক হলিডে উপলক্ষে ব্যাংক ও পুঁজিবাজারে লেনদেন বন্ধ"
   ]
  },
- "main_next_at": "2027-01-02T02:45:30Z",
+ "main_next_at": "2027-01-02T02:59:26Z",
  "main_last_at": "2027-01-02T02:02:34Z",
  "regional": [
-  {
-   "id": "j117",
-   "sid": "86de268e90",
-   "headline": "চার সপ্তাহেও মিলল না কেএনএফের হাতে জিম্মি তিনজনের মুক্তি",
-   "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_83.html",
-   "pending": [],
-   "done": [
-    "khulna",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "tries": {},
-   "created": "2027-01-02T01:48:44Z",
-   "last_at": "2027-01-02T02:43:33Z",
-   "status": "queued",
-   "error": ""
-  },
   {
    "id": "j118",
    "sid": "263a6fe171",
@@ -28078,26 +28063,24 @@
    "blog": "https://bangladeshbrief24.blogspot.com/2027/01/blog-post_596.html",
    "pending": [
     {
-     "page": "khulna",
-     "kind": "regional"
-    },
-    {
      "page": "business",
      "kind": "business"
     }
    ],
-   "done": [],
+   "done": [
+    "khulna"
+   ],
    "failed": [],
    "tries": {},
    "created": "2027-01-02T02:02:34Z",
-   "last_at": null,
+   "last_at": "2027-01-02T02:52:35Z",
    "status": "queued",
    "error": ""
   }
  ],
- "regional_next_at": "2027-01-02T02:51:58Z",
+ "regional_next_at": "2027-01-02T02:59:23Z",
  "regional_stats": {
-  "done": 111,
+  "done": 112,
   "failed": 4,
   "expired": 1
  },
@@ -40306,22 +40289,6 @@
  "seq_job": 118,
  "regional_recent": [
   {
-   "id": "j102",
-   "sid": "2580cbb44a",
-   "status": "complete",
-   "done": [
-    "khulna",
-    "dhaka",
-    "rajshahi",
-    "sylhet",
-    "barisal",
-    "chattogram",
-    "bangladeshbrief"
-   ],
-   "failed": [],
-   "t": "2027-01-01T01:43:39Z"
-  },
-  {
    "id": "j103",
    "sid": "b32e877f04",
    "status": "complete",
@@ -40476,6 +40443,17 @@
    ],
    "failed": [],
    "t": "2027-01-02T02:34:37Z"
+  },
+  {
+   "id": "j117",
+   "sid": "86de268e90",
+   "status": "complete",
+   "done": [
+    "khulna",
+    "bangladeshbrief"
+   ],
+   "failed": [],
+   "t": "2027-01-02T02:52:03Z"
   }
  ]
 }
