@@ -18276,7 +18276,7 @@
     }
    ],
    "created": "2027-01-01T08:31:03Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19656,7 +19656,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19689,7 +19689,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19715,7 +19715,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19743,7 +19743,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19769,7 +19769,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19797,7 +19797,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19823,7 +19823,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19849,7 +19849,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19877,7 +19877,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19903,7 +19903,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -19931,7 +19931,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19957,7 +19957,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1
@@ -19983,7 +19983,7 @@
     }
    ],
    "created": "2027-01-01T11:31:42Z",
-   "status": "queued",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -22717,7 +22717,8 @@
    },
    "held_at": "2027-01-02T01:30:45Z",
    "review_msg": 3366,
-   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে হতে হবে এবং ক্রিয়ার জায়গায় সংবাদের স্বাভাবিক শেষ-পদ থাকতে হবে (যেমন: গ্রেফতার)। খসড়ার শিরোনামটি ব্যাকরণগত নিয়ম ও শেষ-পদের নির্দেশনা পুরোপুরি মেনে চলেনি।"
+   "hold_reason": "কড়া সম্পাদকের আপত্তি: শিরোনাম ৭-১১ শব্দের মধ্যে হতে হবে এবং ক্রিয়ার জায়গায় সংবাদের স্বাভাবিক শেষ-পদ থাকতে হবে (যেমন: গ্রেফতার)। খসড়ার শিরোনামটি ব্যাকরণগত নিয়ম ও শেষ-পদের নির্দেশনা পুরোপুরি মেনে চলেনি।",
+   "reminded": true
   },
   "1ca0254c03": {
    "id": "1ca0254c03",
@@ -22740,7 +22741,7 @@
     }
    ],
    "created": "2027-01-01T15:02:44Z",
-   "status": "held",
+   "status": "expired",
    "posted_pages": [],
    "blog": null,
    "n_sources": 1,
@@ -25716,18 +25717,6 @@
  },
  "decisions": [
   {
-   "t": "2027-01-01T23:22:52Z",
-   "story": "ae85ae9417",
-   "what": "মেইন পেজের পালা",
-   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
-   "t": "2027-01-01T23:33:08Z",
-   "story": "ae85ae9417",
-   "what": "মেইন পেজের পালা",
-   "why": "মোদি-শাহবাজ শরিফসহ ৬ সরকারপ্রধানকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
-  },
-  {
    "t": "2027-01-01T23:34:34Z",
    "story": "c1ca7fc7b0",
    "what": "ঘটনা-মিল",
@@ -27214,6 +27203,18 @@
    "story": "1a0d3e4707",
    "what": "মেইন পেজের পালা",
    "why": "খুলনা বিভাগে যোগ্যতায় টিকতে হবে বলে তারেক রহমানের বক্তব্য → মেইন: any | আঞ্চলিক সারি: khulna, bangladeshbrief"
+  },
+  {
+   "t": "2027-01-02T03:30:22Z",
+   "story": "8a2eba9a1d",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
+  },
+  {
+   "t": "2027-01-02T03:34:36Z",
+   "story": "1ca0254c03",
+   "what": "মেয়াদ শেষ",
+   "why": "উত্তর আসেনি"
   }
  ],
  "errors": [
